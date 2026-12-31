@@ -1,0 +1,196 @@
+/* Studio core: storage, profiles, pool loading, DOM helpers, toasts and undo. All build rules are in engine.js. */
+window.Studio = (() => {
+  'use strict';
+  const Q = window.QueuedEngine, S = {};
+  const $ = S.$ = (id) => document.getElementById(id);
+
+  // ---- DOM. Text always goes in as text nodes; nothing here parses HTML. ----
+  const SVG = 'http://www.w3.org/2000/svg';
+  S.h = function h(tag, props, ...kids) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(props || {})) {
+      if (v == null || v === false) continue;
+      if (k === 'class') el.className = v;
+      else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+      else if (k === 'data') Object.assign(el.dataset, v);
+      else if (['value', 'checked', 'disabled', 'hidden'].includes(k)) el[k] = v;
+      else el.setAttribute(k, v === true ? '' : v);
+    }
+    el.append(...kids.flat().filter((x) => x != null && x !== false));
+    return el;
+  };
+  S.icon = (name) => {
+    const s = document.createElementNS(SVG, 'svg'), u = document.createElementNS(SVG, 'use');
+    s.setAttribute('aria-hidden', 'true'); u.setAttribute('href', `#i-${name}`); s.append(u); return s;
+  };
+  // Rebuild a container without losing keyboard focus or scroll: focusable parts carry data-k.
+  S.fill = (el, ...kids) => {
+    const a = document.activeElement, k = a && el.contains(a) && a.dataset.k, top = el.scrollTop, caret = k && a.tagName === 'INPUT' && a.type === 'text' ? a.selectionStart : null;
+    el.replaceChildren(...kids.flat(2).filter((x) => x != null && x !== false));
+    el.scrollTop = top;
+    if (k) { const n = el.querySelector(`[data-k="${CSS.escape(k)}"]`); if (n && !n.disabled) { n.focus({ preventScroll: true }); if (caret != null) n.setSelectionRange(caret, caret); } }
+  };
+  S.seg = (el, items, value, pick) => S.fill(el, items.map(([v, label]) =>
+    S.h('button', { type: 'button', 'aria-pressed': String(v === value), data: { k: v }, onclick: () => pick(v) }, label)));
+  S.link = (href, text) => S.h('a', { href, target: '_blank', rel: 'noopener noreferrer' }, text);
+  S.plural = (n, one) => `${n} ${n === 1 ? one : one + 's'}`;
+  S.typeWord = (t) => (t === 'series' ? 'Series' : 'Movies');
+  S.debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+  // Posters come from the preview module, which letters the title when an image host fails. Here they sit beside their name.
+  S.art = (meta, wide) => S.h('span', { class: 'art', 'aria-hidden': 'true' }, window.QueuedPreview.poster(meta, { wide }));
+
+  // ---- Storage ----
+  const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } };
+  let warned = false;
+  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { if (!warned) { warned = true; S.toast('This browser is not saving changes. Make a backup under Share before you leave.'); } return false; } };
+  S.prefs = Object.assign({ mode: '', cards: 'poster', host: '', provider: 'gemini', models: {}, worker: '', gh: {}, seen: false, app: 'stremio', way: 'mood' }, read('queued.prefs', {}));
+  S.savePrefs = () => write('queued.prefs', S.prefs);
+  S.keys = read('queued.keys', {});
+  S.setKey = (name, v) => { v = v.trim(); if (v) S.keys[name] = v; else delete S.keys[name]; write('queued.keys', S.keys); };
+  S.store = read('queued.profiles', null);
+  S.save = () => write('queued.profiles', S.store);
+  // True when this browser still has room for `extra` more characters (photos are large).
+  S.fits = (extra) => { let ok = true; try { localStorage.setItem('queued.probe', 'x'.repeat(extra)); } catch { ok = false; } try { localStorage.removeItem('queued.probe'); } catch { /* storage is off */ } return ok; };
+
+  // ---- Change events ----
+  const subs = []; let cache = null;
+  S.onChange = (fn) => subs.push(fn);
+  S.refresh = () => { cache = null; subs.forEach((fn) => fn()); };
+  S.changed = () => { S.save(); S.refresh(); };
+
+  // ---- Profiles ----
+  S.profile = () => S.store.profiles.find((p) => p.id === S.store.active) || S.store.profiles[0];
+  S.uid = () => 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  S.uniqueName = (name) => { const has = (n) => S.store.profiles.some((p) => p.name === n); let n = name, i = 2; while (has(n)) n = `${name} ${i++}`; return n; };
+  S.makeProfile = (name, state, covers) => { const c = Q.cleanState({ ...state, n: name }); delete c.k; S.tidy(c); return { id: S.uid(), name: c.n, state: c, covers: covers || {} }; };
+  S.addProfile = (p) => { S.edit(() => { S.store.profiles.push(p); S.store.active = p.id; S.sel = null; }); return S.load(S.neededIds()).then(S.refresh); };
+
+  // Queue order as blocks: a loose row, or a heading with its tiles. Unlike the engine's layout this keeps switched-off rows.
+  S.blocks = (state) => {
+    const by = new Map(), out = [];
+    for (const r of state.rows) {
+      if (!r.g) { out.push({ kind: 'row', rows: [r] }); continue; }
+      if (!by.has(r.g)) { const b = { kind: 'tiles', title: r.g, aspect: (state.gs || {})[r.g] || 'wide', rows: [] }; by.set(r.g, b); out.push(b); }
+      by.get(r.g).rows.push(r);
+    }
+    return out;
+  };
+  // Keep the tiles of a heading next to each other, so the saved order is the order on screen.
+  S.tidy = (state) => { state.rows = S.blocks(state).flatMap((b) => b.rows); if (state.gs) { for (const g of Object.keys(state.gs)) if (!state.rows.some((r) => r.g === g)) delete state.gs[g]; if (!Object.keys(state.gs).length) delete state.gs; } };
+
+  // Library titles may have no rating yet. Then a rating filter would empty every row, so it is left out.
+  S.hasRatings = (p = S.profile()) => p.state.rows.some((r) => (r.m || []).some((m) => m[4] > 0) || r.s.some((id) => (S.sources[id] || []).some((m) => +m.imdbRating > 0)));
+  // The state that travels in a link. The RPDB key is only in it when this build uses RPDB.
+  S.state = (p = S.profile(), withKey = true) => {
+    const s = { ...p.state, n: p.name }; delete s.k;
+    if (s.r && S.neededIds(p).every((id) => S.sources[id]) && !S.hasRatings(p)) delete s.r;
+    if (withKey && p.rpdb && S.keys.rpdb) s.k = S.keys.rpdb;
+    return Q.cleanState(s);
+  };
+
+  // ---- Undo and redo: snapshots of all profiles. Steps with the same key close together count as one. ----
+  let past = [], future = [], lastKey = '', lastAt = 0;
+  const snap = () => JSON.stringify(S.store);
+  S.edit = (fn, undoText, key) => {
+    const before = snap(); fn(S.profile()); S.store.profiles.forEach((p) => S.tidy(p.state));
+    if (snap() === before) { S.refresh(); return; }
+    const joined = key && key === lastKey && Date.now() - lastAt < 1500; lastKey = key || ''; lastAt = Date.now();
+    if (!joined) past.push(before);
+    if (past.length > 40) past.shift();
+    future = []; S.changed();
+    if (undoText) S.toast(undoText, 'Undo', () => { const i = past.indexOf(before); if (i >= 0) { past.length = i + 1; S.undo(); } });
+  };
+  function travel(from, to) {
+    const b = from.pop(); if (!b) return false;
+    to.push(snap()); lastKey = '';
+    const now = S.store.profiles; S.store = JSON.parse(b);
+    // Where a build was exported to is a fact, not an edit: undo never forgets it.
+    S.store.profiles.forEach((p) => { const c = now.find((x) => x.id === p.id); if (c) for (const k of ['published', 'gist', 'exported', 'dir']) if (c[k]) p[k] = c[k]; else delete p[k]; });
+    S.changed(); S.load(S.neededIds()).then(S.refresh); return true;
+  }
+  S.undo = () => travel(past, future);
+  S.redo = () => travel(future, past);
+  S.canUndo = () => past.length > 0; S.canRedo = () => future.length > 0;
+
+  // ---- Toasts and questions ----
+  S.toast = (text, action, fn) => {
+    const box = $('toasts');
+    while (box.children.length > 1) box.firstChild.remove();
+    const t = S.h('div', { class: 'toast' }, S.h('span', null, text));
+    if (action) t.append(S.h('button', { type: 'button', class: 'btn', onclick: () => { t.remove(); fn(); } }, action));
+    box.append(t);
+    let timer; const arm = () => { clearTimeout(timer); timer = setTimeout(() => t.remove(), action ? 8000 : 4500); };
+    for (const e of ['pointerenter', 'focusin']) t.addEventListener(e, () => clearTimeout(timer));
+    for (const e of ['pointerleave', 'focusout']) t.addEventListener(e, arm);
+    arm();
+  };
+  // choices: [[value, label, className]]; resolves to the value, or null when dismissed.
+  S.ask = (title, text, choices) => new Promise((done) => {
+    const d = $('askDlg'); $('askH').textContent = title; $('askText').textContent = text;
+    let val = null;
+    S.fill($('askBtns'), S.h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => d.close() }, 'Cancel'),
+      choices.map(([v, label, c]) => S.h('button', { type: 'button', class: `btn ${c || ''}`, onclick: () => { val = v; d.close(); } }, label)));
+    d.addEventListener('close', () => done(val), { once: true });
+    d.showModal();
+  });
+  S.copy = async (text, done) => {
+    try { await navigator.clipboard.writeText(text); } catch {
+      const t = S.h('textarea', { class: 'sr-only' }); t.value = text; (document.querySelector('dialog[open]') || document.body).append(t); t.select();
+      const ok = document.execCommand('copy'); t.remove();
+      if (!ok) { S.toast('Copying is blocked here. Select the text and copy it yourself.'); return false; }
+    }
+    S.toast(done); return true;
+  };
+  S.download = (name, data, type) => {
+    const url = URL.createObjectURL(data instanceof Blob ? data : new Blob([data], { type }));
+    S.h('a', { href: url, download: name }).click(); setTimeout(() => URL.revokeObjectURL(url), 10000);
+  };
+
+  // ---- Pool ----
+  S.index = { addon: { id: 'io.github.queued', name: 'Queued', version: '1.0.0' }, categories: [], catalogs: [] };
+  S.sources = {}; S.failed = new Set();
+  S.cat = (id) => S.index.catalogs.find((c) => c.id === id);
+  const loading = {};
+  S.load = (ids) => Promise.all(ids.filter((id) => !S.sources[id]).map((id) => loading[id] = loading[id] || (async () => {
+    const c = S.cat(id);
+    try {
+      if (!c) throw 0;
+      const r = await fetch(c.path); if (!r.ok) throw 0;
+      const j = await r.json(); if (!Array.isArray(j.metas)) throw 0;
+      S.sources[id] = j.metas; S.failed.delete(id);
+    } catch { S.failed.add(id); delete loading[id]; }
+  })()));
+  S.loadAll = () => S.load(S.index.catalogs.map((c) => c.id));
+  S.neededIds = (p = S.profile()) => [...new Set(p.state.rows.flatMap((r) => r.s))];
+  S.pool = () => { const seen = new Set(); return S.index.catalogs.flatMap((c) => S.sources[c.id] || []).filter((m) => !seen.has(m.id) && seen.add(m.id)); };
+  // Only rows that are switched on; look results up by id.
+  S.compiled = () => cache || (cache = Q.compile(S.state(), S.sources));
+  S.rawCount = (row) => new Set([...row.s.flatMap((id) => (S.sources[id] || []).map((m) => m.id)), ...(row.m || []).map((m) => m[0])]).size;
+
+  S.newRowId = (name) => { const ids = new Set(S.profile().state.rows.map((r) => r.i)), b = Q.slug(name); let id = b, n = 2; while (ids.has(id)) id = `${b}-${n++}`; return id; };
+  S.rowFromCatalog = (c) => ({ i: c.id, n: c.name, t: c.type, s: [c.id] });
+  S.siteRows = () => S.index.catalogs.filter((c) => c.default).map(S.rowFromCatalog);
+  S.shapeFor = (heading) => (/genre|mood/i.test(heading) ? 'poster' : 'wide');
+
+  // First visit: four ready builds, found by what each row is rather than by fixed ids.
+  S.seed = () => {
+    const all = S.index.catalogs, text = (c) => `${c.id} ${c.name} ${c.category}`.toLowerCase(), has = (re) => (c) => re.test(text(c));
+    const kid = has(/kid|famil|pixar|ghibli/), ani = has(/anime/), grown = (c) => !kid(c) && !ani(c);
+    const build = (name, ...parts) => { // each part: [heading or '', test, max, shape]
+      const used = new Set(), gs = {}, rows = [];
+      for (const [g, ok, max, shape] of parts) all.filter((c) => !used.has(c.id) && ok(c)).slice(0, max).forEach((c) => { used.add(c.id); rows.push({ ...S.rowFromCatalog(c), ...(g ? { g } : {}) }); if (g && shape) gs[g] = shape; });
+      return S.makeProfile(name, { rows: rows.length ? rows : all.slice(0, 5).map(S.rowFromCatalog), gs });
+    };
+    const inCat = (re) => (c) => re.test(c.category), streaming = inCat(/stream/), genre = inCat(/genre/), series = (c) => c.type === 'series';
+    const profiles = [
+      build('Cinema', ['', (c) => c.type === 'movie' && has(/trending/)(c), 1], ['', (c) => grown(c) && has(/4k/)(c), 1],
+        ['Discover', (c) => grown(c) && !streaming(c) && !genre(c) && has(/trending|award|mind|sci-?fi|studio|decade/)(c), 6],
+        ['Streaming services', streaming, 8], ['Genres', genre, 12, 'poster']),
+      build('Binge', ['', (c) => series(c) && has(/trending/)(c), 1], ['Streaming services', (c) => streaming(c) && series(c), 8], ['', (c) => series(c) && grown(c), 5]),
+      build('Anime', ['', ani, 6]),
+      build('Kids', ['', (c) => kid(c) || has(/disney|animat/)(c), 6]),
+    ];
+    S.store = { active: profiles[0].id, profiles };
+  };
+  return S;
+})();
