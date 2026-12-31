@@ -494,19 +494,13 @@
       }
       if (next) { e.preventDefault(); goTo(next); }
     }
-    // Real pointer travel only, so cards that slide under a resting cursor do not steal the hero.
-    let px = -1, py = -1, drag = null, dragged = false;
+    let drag = null, dragged = false;
     function onMove(e) {
       if (drag) {
         const d = e.clientX - drag.x;
         if (!dragged && Math.abs(d) > 6) { dragged = true; drag.rail.classList.add('qp-dragging'); }
         if (dragged) drag.rail.scrollLeft = drag.left - d;
-        return;
       }
-      if (e.pointerType === 'touch' || (e.clientX === px && e.clientY === py)) return;
-      px = e.clientX; py = e.clientY;
-      const card = e.target.closest('.qp-card');
-      if (card && card !== active) preview(card, 170);
     }
     function onDown(e) {
       dragged = false;

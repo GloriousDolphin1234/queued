@@ -127,7 +127,7 @@
 .qp-tv .qp-rail { padding-top: 1.1cqw; }
 .qp-tv .qp-row:last-child { min-height: 100%; }
 .qp-tv .qp-list { height: 100%; }
-.qp-tv .qp-card.qp-on { transform: scale(1.07); z-index: 2; } .qp-tv .qp-card.qp-on > .qp-poster { box-shadow: 0 0 0 max(1.5px, .22cqw) #fff, 0 .8cqw 2.4cqw rgb(0 0 0 / .55); }
+.qp-tv .qp-card.qp-on > .qp-poster { box-shadow: 0 0 0 max(1.5px, .22cqw) #fff, 0 .8cqw 2.4cqw rgb(0 0 0 / .55); }
 .qp-tv .qp-tile { --qp-radius: max(4px, .9cqw); } .qp-tv .qp-under { font-size: .92em; padding-top: .55em; }
 
 /* ---- Phone ---- */
@@ -228,3 +228,7 @@
 @container qp (max-width: 620px) {
   .qp-tv .qp-rows { height: 29cqw; --qp-card: 12.2cqw; } .qp-tv .qp-copy { top: 3cqw; bottom: 30cqw; width: 50cqw; } .qp-tv .qp-title { --qp-measure: 25cqw; }
 }
+/* The pointer only outlines a card: nothing moves, resizes or changes the picture until it is clicked. */
+@media (hover: hover) { .qp-card:hover > .qp-poster { outline: 2px solid rgb(255 245 255 / .55); outline-offset: 2px; } .qp-tv .qp-card.qp-on:hover > .qp-poster { outline: 0; } }
+/* A scroll always stops at a row, so its heading is never cut in half. */
+.qp-tv .qp-rows { scroll-snap-type: y mandatory; } .qp-tv .qp-rows .qp-row { scroll-snap-align: start; }

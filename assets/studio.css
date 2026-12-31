@@ -154,3 +154,5 @@ dialog[open]:not(.qp-dialog) { display: grid; gap: 16px; } dialog > * { min-widt
   .lib-find { grid-template-columns: 1fr; } #profileList li { flex-wrap: wrap; } .p-name { flex-basis: 100%; } #shareDlg .with-btn { flex-wrap: wrap; } #shareDlg .with-btn .field { flex-basis: 100%; } .btn { min-height: 42px; } .field { min-height: 42px; font-size: 16px; }
 }
 @media (prefers-reduced-transparency: reduce) { .glass { background: var(--aisle); backdrop-filter: none; } }
+/* Blurred glass is redrawn with everything that moves behind it, so it rests during a drag. */
+.sorting .glass { backdrop-filter: none; -webkit-backdrop-filter: none; } .sorting, .sorting * { cursor: grabbing !important; }

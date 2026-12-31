@@ -131,7 +131,11 @@ await test('keyboard, hover, select and the card cap', async () => {
   await page.keyboard.press('ArrowDown');
   assert.equal(await page.evaluate(() => document.activeElement.className.includes('qp-card')), true);
   await page.keyboard.press('Home'); await heroIs(page, 'Dune'); await settle(page);
-  await page.locator('.qp-list .qp-card').nth(3).hover(); await heroIs(page, 'The Matrix');
+  const still = () => page.evaluate(() => JSON.stringify([document.querySelector('.qp-title').textContent, document.querySelector('.qp-rows').scrollTop, ...[...document.querySelectorAll('.qp-list .qp-card')].slice(0, 6).map((c) => { const r = c.getBoundingClientRect(); return [r.x, r.y, r.width, r.height]; })]));
+  const before = await still();
+  await page.locator('.qp-list .qp-card').nth(3).hover(); await page.waitForTimeout(600);
+  assert.equal(await still(), before, 'hovering moves and changes nothing');
+  await page.locator('.qp-list .qp-card').nth(3).click(); await heroIs(page, 'The Matrix');
   await page.close();
 });
 

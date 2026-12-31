@@ -203,37 +203,12 @@
     return li;
   }
 
-  // Pointer drag, the same for mouse, pen and touch. The list reorders under the pointer; the drop saves it.
+  // Pointer drag, the same for mouse, pen and touch. The drop saves the new order.
   function drag(e, li, grip, drop) {
     if (e.button) return;
     e.preventDefault(); grip.focus({ preventScroll: true });
-    const list = li.parentNode, box = $('queueList'), start = [...list.children].indexOf(li), grab = e.clientY - li.getBoundingClientRect().top; let y = e.clientY, raf;
-    li.classList.add('dragging');
-    const mid = (n) => { const b = n.getBoundingClientRect(); return b.top + b.height / 2; };
-    const place = () => {
-      li.style.transform = '';
-      const at = y - grab, tall = li.offsetHeight;
-      for (let n; (n = li.nextElementSibling) && at + tall > mid(n);) n.after(li);
-      for (let n; (n = li.previousElementSibling) && at < mid(n);) list.insertBefore(li, n);
-      li.style.transform = `translateY(${at - li.getBoundingClientRect().top}px)`;
-    };
-    const step = () => {
-      place();
-      const inner = getComputedStyle(box).overflowY === 'auto', sc = inner ? box : document.scrollingElement, b = inner ? box.getBoundingClientRect() : { top: 70, bottom: innerHeight - 80 };
-      if (y < b.top + 30) sc.scrollTop -= 8; else if (y > b.bottom - 30) sc.scrollTop += 8;
-      raf = requestAnimationFrame(step);
-    };
-    raf = requestAnimationFrame(step);
-    // Listening on the window: moving a node in the page drops its pointer capture.
-    const mv = (ev) => { if (ev.pointerId === e.pointerId) y = ev.clientY; };
-    const end = (ev) => {
-      if (ev.pointerId !== e.pointerId) return;
-      cancelAnimationFrame(raf); if (ev.type === 'pointerup') { y = ev.clientY; place(); }
-      removeEventListener('pointermove', mv); removeEventListener('pointerup', end); removeEventListener('pointercancel', end);
-      li.style.transform = ''; li.classList.remove('dragging');
-      const at = [...list.children].indexOf(li); if (at !== start) drop(at);
-    };
-    addEventListener('pointermove', mv); addEventListener('pointerup', end); addEventListener('pointercancel', end);
+    const box = $('queueList'), inner = getComputedStyle(box).overflowY === 'auto', b = inner && box.getBoundingClientRect();
+    dragSort(e, { el: li, items: [...li.parentNode.children], axis: 'y', scroller: inner ? box : null, edges: () => (inner ? [b.top + 30, b.bottom - 30] : [100, innerHeight - 110]), done: drop });
   }
 
   // ---- Filters ----

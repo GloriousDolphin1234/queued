@@ -29,7 +29,7 @@
       const row = by.get(r.id), wait = !r.metas.length && row.s.some((s) => !S.sources[s] && !S.failed.has(s)), aspect = row.g ? gs[row.g] || 'wide' : cards === 'landscape' ? 'wide' : 'poster';
       const lost = row.s.some((x) => S.failed.has(x)), st = p.state;
       const empty = r.metas.length ? '' : lost ? 'The titles could not be loaded. Check your connection and reload the page.' : !S.rawCount(row) ? 'This row has no titles yet.' : st.y ? `No title here is from ${st.y[0] || 'before'} to ${st.y[1] === 9999 ? 'now' : st.y[1]}. Change the years under Filters.` : 'Your filters hide every title here. Change them under Filters.';
-      return { ...r, empty, metas: wait ? null : r.metas, group: row.g, aspect, sources: row.s, cover: row.g ? S.coverUrl({ ...S.coverOf(row), shape: aspect }) : '' };
+      return { ...r, empty, metas: wait ? null : r.metas, group: row.g, aspect, sources: row.s, cover: row.g ? S.tileUrl(row, aspect) : '' };
     }) });
   }
   S.scrollToRow = (id) => { if (screen) screen.show(id); };

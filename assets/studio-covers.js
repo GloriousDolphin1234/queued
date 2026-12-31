@@ -23,8 +23,13 @@
     if (!memo.has(k)) { if (memo.size > 400) memo.clear(); memo.set(k, 'data:image/svg+xml,' + encodeURIComponent(S.coverSvg(c))); }
     return memo.get(k);
   };
+  // An untouched tile shows its ready-made picture file, which looks the same in every browser; a changed one is drawn here.
+  S.tileUrl = (row, shape) => {
+    const site = row.s.length === 1 && !(row.m || []).length && S.cat(row.s[0]);
+    return site && site.cover && !S.profile().covers[row.i] && (site.name === row.n || isScene(S.coverOf(row).theme) || isService(S.coverOf(row).theme)) ? `covers/${shape}/${site.id}.jpg` : S.coverUrl({ ...S.coverOf(row), shape });
+  };
   S.coverPng = (c) => C.toPng(S.coverSvg(c), c.shape === 'wide' ? 960 : c.shape === 'square' ? 640 : 600);
-  S.coverThumb = (row) => { const c = S.coverOf(row); return h('img', { class: `thumb ${row.g ? c.shape : 'square'}`, alt: '', draggable: 'false', src: S.coverUrl(row.g ? c : { ...c, shape: 'square' }) }); };
+  S.coverThumb = (row) => { const c = S.coverOf(row); return h('img', { class: `thumb ${row.g ? c.shape : 'square'}`, alt: '', draggable: 'false', src: row.g ? S.tileUrl(row, c.shape) : S.coverUrl({ ...c, shape: 'square' }) }); };
 
   let shown = null, lastSel = null;
   const row = () => { const r = S.profile().state.rows; return r.find((x) => x.i === shown) || r[0]; };
