@@ -16,6 +16,15 @@
     { id: 'everything', name: 'Everything', blurb: 'Discover, services, genres and rows for everyone.', coverRow: '4k-showcase-movies' },
   ];
 
+  // Screens people shared with the community. Only their layout is used here: headings, order, subjects and shapes, filled by Queued's own
+  // rules and covers. The rows are in assets/community-setups.json, fetched when one is picked. maker: a name to show, hidden while empty.
+  // peek: the covers on the card, [{ group, shape, wear, rows: [[name, ...sources]] }]. How to have one removed: THIRD_PARTY.md.
+  const COMMUNITY = [
+    { id: 'community-people', name: 'Services, genres and people', blurb: 'Services, directors, actors, studios and lists.', maker: '', peek: [{ group: 'Streaming services', wear: 'glass', rows: [['Netflix', '~series.s-netflix'], ['Disney+', '~series.s-disney-plus'], ['Apple TV', '~series.s-apple-tv']] }, { group: 'Directors', shape: 'poster', rows: [['Christopher Nolan', '~movie.p-christopher-nolan'], ['Steven Spielberg', '~movie.p-steven-spielberg'], ['David Fincher', '~movie.p-david-fincher'], ['Quentin Tarantino', '~movie.p-quentin-tarantino'], ['Ridley Scott', '~movie.p-ridley-scott']] }] },
+    { id: 'community-networks', name: 'Services and networks', blurb: 'Services, genres, decades, studios and TV networks.', maker: '', peek: [{ group: 'Networks', wear: 'poster', rows: [['ABC', '~series.u-abc'], ['Adult Swim', '~series.u-adult-swim'], ['BBC', '~series.u-bbc']] }, { group: 'Genres', shape: 'poster', wear: 'daylight', rows: [['Action', '~movie.g-action'], ['Adventure', '~movie.g-adventure'], ['Animation', '~movie.g-animation'], ['Comedy', '~movie.g-comedy'], ['Crime', '~movie.g-crime']] }] },
+    { id: 'community-anime', name: 'Anime by genre and studio', blurb: 'Anime sorted by studio, genre and decade.', maker: '', peek: [{ group: 'Anime by genre', wear: 'gradient', rows: [['Action', '~series.g-anime.g-action'], ['Adventure', '~series.g-anime.g-adventure'], ['Comedy', '~series.g-anime.g-comedy']] }, { group: 'Anime studios', wear: 'poster', rows: [['Studio Ghibli', '~movie.u-studio-ghibli'], ['Kyoto Animation', '~series.u-kyoto-animation'], ['Madhouse', '~series.u-madhouse']] }] },
+  ];
+
   // A wish: a row id, { c: category, t: type } for every row that fits, or [name, wish, cover, shape] to name the first match,
   // give it a cover and, on a loose row, its own card shape. A heading: { g: name, of: wishes, shape: tile shape, look: cover all its tiles start from }.
   const cat = (c, t) => ({ c, t });
@@ -93,5 +102,18 @@
     return { state: Q.cleanState({ v: 1, n: about.name, rows, gs, ...(plan.d ? { d: 1 } : {}) }), covers };
   }
 
-  return { LIST, build };
+  // One setup of community-setups.json as a build. has(source) says whether the library still knows a source; what it lost is left out.
+  // wears: the look of each cover, { row id: [theme, place, how many] }.
+  function community(setup, has = () => true) {
+    const about = COMMUNITY.find((x) => x.id === setup.id), rows = [], gs = {}, wears = {}; if (!about) throw new Error('There is no starting point by that name.');
+    const row = ([n, ...from], g) => { const s = from.filter(has); return s.length ? { i: Q.slug(g ? `${g} ${n}` : n), n, t: s.every((x) => /^~series|-series$|^emmy-|^streaming-/.test(x)) ? 'series' : 'movie', s, ...(s.length > 1 ? { x: 1 } : {}), ...(g ? { g } : {}) } : null; };
+    for (const b of setup.blocks) {
+      if (b.row) { const r = row(b.row); if (r) rows.push(r); continue; }
+      const l = b.rows.map((x) => row(x, b.group)).filter(Boolean); if (!l.length) continue; if (b.shape) gs[b.group] = b.shape;
+      l.forEach((r, i) => { rows.push(r); if (b.wear) wears[r.i] = [b.wear, i, l.length]; });
+    }
+    return { state: Q.cleanState({ v: 1, n: about.name, rows, gs }), wears };
+  }
+
+  return { LIST, COMMUNITY, build, community };
 });

@@ -1,6 +1,6 @@
 // Draws covers ahead, so apps can show them: covers/drawn/<key>.jpg, with list.json (the keys) and looks.json (their designs).
 // A key stands for one exact design (S.coverKey in assets/studio-covers.js). Drawn are the covers of every "Like ..." look, of the
-// shelf's rows of covers, of every theme on the site's own layout, and every theme without words, for covers with another name.
+// shelf's rows of covers, of the community screens, of every theme on the site's own layout, and every theme without words, for covers with another name.
 // Only this project's own art and service logos: nothing is fetched, so themes made of film stills use painted scenes.
 // Run after changing looks.js, themes.js, tiles.js or the shelf: node tools/draw-covers.mjs   Needs Playwright with Chromium.
 import { createRequire } from 'node:module';
@@ -27,7 +27,8 @@ const designs = await pages[0].evaluate(async () => {
   const all = (words) => { const p = S.profile(); for (const r of p.state.rows) if (r.g && !r.o) { const x = S.publicCover(r, p); if (!x) continue; const c = S.coverOf(r, p); if (c.community || c.photo) continue; if (words) add(c); add(S.wordless(c)); } };
   const fresh = async () => { S.seed(); S.changed(); await S.load(S.neededIds()); };
   for (const l of window.QueuedLooks.LIST) { await fresh(); await S.arrange(l); all(true); }
-  await fresh(); for (const g of S.shelfSets()) S.put(g, {}); await S.load(S.neededIds()); await wait(200); all(true); S.wear(null, null, 'Original'); all(true);
+  for (const g of S.shelfSets()) { await fresh(); S.put(g, {}); await S.load(S.neededIds()); await wait(200); all(true); S.wear(null, null, 'Original'); all(true); } // one at a time: a screen with all of them is slow to draw
+  for (const x of window.QueuedStarters.COMMUNITY) { await fresh(); const b = await S.shared(x.id); S.start(x.name, b.state, b.covers); await S.load(S.neededIds()); all(true); }
   for (const t of Y.LIST) { await fresh(); S.wear(null, { theme: t.id }, t.name); all(true); for (const shape of ['wide', 'poster', 'square']) { S.edit((p) => { for (const r of p.state.rows) if (r.g) S.setShape(p.state, r.g, shape); }); all(false); } }
   return out;
 });

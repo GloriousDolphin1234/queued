@@ -1,7 +1,7 @@
 /* Studio start: the screens, the More menu and its dialogs, starters and first load. */
 (async () => {
   'use strict';
-  const S = window.Studio, Q = window.QueuedEngine, Starters = window.QueuedStarters, { $, h, icon, link } = S;
+  const S = window.Studio, Q = window.QueuedEngine, Starters = window.QueuedStarters, T = window.QueuedTiles, Y = window.QueuedThemes, R = window.QueuedRules, { $, h, icon, link } = S;
 
   // ---- Steps ----
   const STEPS = ['start', 'edit', 'install'], where = {};
@@ -142,7 +142,21 @@
       return h('button', { type: 'button', class: 'starter', data: { id: x.id }, onclick: () => S.start(x.name, b.state, JSON.parse(JSON.stringify(b.covers))) }, h('span', { class: 'peeks', 'aria-hidden': 'true', ...(/^#[0-9a-f]{6}$/i.test(accent || '') ? { data: { accent } } : {}) }, top, take(loose[first ? 0 : 1] || rows[1])), h('strong', null, x.name), h('span', { class: 'hint' }, x.blurb));
     });
     cards.forEach((c) => c.querySelectorAll('[data-accent]').forEach((e) => { e.style.backgroundImage = `linear-gradient(${e.dataset.accent}66, ${e.dataset.accent}26)`; }));
-    return cards;
+    return [...cards, ...Starters.COMMUNITY.map(sharedCard)];
+  };
+  // Screens shared by the community. The card needs only a few covers; the rows are fetched when it is picked.
+  // A logo stands for the service alone, so "Netflix Kids" keeps its words.
+  const plainly = (r) => { const d = T.suggest({ name: r.n, sources: r.s, group: r.g }); return d.service && !T.serviceOnly(r.n) ? { ...d, theme: 'wall', service: 'none', showTitle: true } : d; };
+  const worn = (r, shape, [theme, i, n]) => { const { posters, shape: _, seed, title, ...c } = Y.coverFor({ theme }, { id: r.i, name: r.n, s: r.s, g: r.g }, i, n, { defaults: plainly(r), shape }); return { ...c, look: Y.pack({ theme }) }; };
+  const sharedCard = (x) => {
+    const face = ({ group, shape = 'wide', wear, rows }) => h('span', { class: `peek tiles ${shape}` }, rows.map(([n, ...s], i) => { const r = { i: n, n, s, g: group }; return h('img', { alt: '', draggable: 'false', src: S.coverUrl({ ...(wear ? worn(r, shape, [wear, i, rows.length]) : T.suggest({ name: n, sources: s, group })), title: n, shape, seed: n }) }); }));
+    return h('button', { type: 'button', class: 'starter', data: { id: x.id }, onclick: () => S.shared(x.id).then((b) => S.start(x.name, b.state, b.covers), () => S.toast('This screen could not be loaded. Check your connection and try again.')) },
+      h('span', { class: 'peeks', 'aria-hidden': 'true' }, x.peek.map(face)), h('strong', null, x.name), h('span', { class: 'hint' }, x.blurb), h('span', { class: 'hint' }, `Shared by the community${x.maker ? `, made by ${x.maker}` : ''}`));
+  };
+  S.shared = async (id) => {
+    const [all] = await Promise.all([fetch('assets/community-setups.json').then((r) => { if (!r.ok) throw 0; return r.json(); }), S.loadTags()]), known = new Set(S.tags.tags.map((t) => t[1]));
+    const { state, wears } = Starters.community(all.find((x) => x.id === id), (s) => (R.isRule(s) ? R.read(s).tags.every((t) => known.has(t.replace(/^n(?=[a-z]-)/, ''))) : !!S.cat(s)));
+    return { state, covers: Object.fromEntries(state.rows.filter((r) => wears[r.i]).map((r) => [r.i, worn(r, (state.gs || {})[r.g] || 'wide', wears[r.i])])) };
   };
   $('startEmpty').addEventListener('click', () => { S.start('My build', { rows: [] }, {}); S.openAdd({}); });
 
@@ -157,6 +171,7 @@
       h('p', null, `Title search uses Cinemeta. Many posters and backdrops load from metahub. ${a.name} does not store them.`),
       logos.length > 0 && h('p', null, 'Service logos come from ', logos, '.'),
       ((window.QueuedTiles || {}).CREATORS || []).length > 0 && [h('h3', null, 'Community covers'), h('p', null, 'Made by these people and shared with their permission. Thank you.'), h('ul', { class: 'plain' }, window.QueuedTiles.CREATORS.map((c) => h('li', null, /^https:/.test(c.link || '') ? link(c.link, c.name) : c.name)))],
+      h('h3', null, 'Community screens'), h('p', null, 'Some ready-made screens follow layouts people shared with the community, filled with Queued’s own rows and covers. If one is yours and you want it removed or your name on it, ', link('https://github.com/GloriousDolphin1234/queued/issues', 'open an issue'), '.'),
       h('p', null, `Names and logos of streaming services and studios are trademarks of their owners. ${a.name} is not affiliated with them, or with Stremio, AIOStreams, Odin, Nuvio, Jellyfin or any other app named here.`),
       tips.length > 0 && h('p', null, `Support ${a.name}: `, tips.length > 1 ? [tips[0], ' or ', tips[1]] : tips));
   }
