@@ -1,0 +1,33 @@
+/* Queued shared tokens. The room is a cinema with the house lights down: plum-dark walls,
+   a warm projector beam, velvet and screen-silver. --lamp-* is resampled from whatever title is on screen. */
+@font-face { font-family: 'Anybody'; src: url('fonts/anybody.woff2') format('woff2'); font-weight: 100 900; font-stretch: 50% 150%; font-display: swap; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('fonts/hanken-grotesk.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+:root {
+  color-scheme: dark;
+  --house: #17101f; --aisle: #21172d; --seat: #35254a;
+  --screen: #f4eefb; --dim: #b9abc9; --faint: #8f80a3;
+  --beam: #ffcf87; --velvet: #e4486f; --good: #7fd6a8; --warn: #ffcf87; --bad: #ff7d8c;
+  --lamp: 255 190 120; --lamp-2: 190 70 120;
+  --glass: rgb(255 240 255 / .055); --glass-strong: rgb(255 240 255 / .1); --edge: rgb(255 235 255 / .13);
+  --display: 'Anybody', 'Hanken Grotesk', system-ui, sans-serif;
+  --text: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  --r-panel: 22px; --r-control: 10px; --r-card: 6px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--house); }
+body { margin: 0; min-height: 100vh; color: var(--screen); font: 400 15px/1.5 var(--text); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); font-weight: 650; line-height: 1.08; margin: 0; text-wrap: balance; }
+h1 { font-stretch: 140%; font-size: 30px; } h2 { font-stretch: 122%; font-size: 21px; } h3 { font-stretch: 108%; font-size: 16px; }
+p { margin: 0; max-width: 68ch; } a { color: var(--beam); }
+.glass { background: linear-gradient(160deg, rgb(var(--lamp) / .09), transparent 45%), var(--glass); border: 1px solid var(--edge); border-radius: var(--r-panel); backdrop-filter: blur(26px) saturate(1.35); -webkit-backdrop-filter: blur(26px) saturate(1.35); }
+button, input, select, textarea { font: inherit; color: inherit; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 7px 14px; border-radius: var(--r-control); border: 1px solid var(--edge); background: var(--glass-strong); font-weight: 560; cursor: pointer; text-decoration: none; color: var(--screen); }
+.btn:hover { background: rgb(255 240 255 / .16); } .btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: var(--beam); border-color: transparent; color: #2a1605; font-weight: 680; } .btn-primary:hover { background: #ffdca6; }
+.btn-quiet { background: transparent; border-color: transparent; color: var(--dim); } .btn-danger { color: var(--bad); }
+.field { width: 100%; min-height: 38px; padding: 7px 11px; border-radius: var(--r-control); border: 1px solid var(--edge); background: rgb(12 6 20 / .5); }
+.field::placeholder { color: var(--faint); } select.field option { background: var(--aisle); }
+.label { display: block; font-weight: 580; margin-bottom: 5px; } .hint { color: var(--dim); font-size: 13.5px; }
+:focus-visible { outline: 2px solid var(--beam); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
