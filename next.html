@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="assets/cover-editor.css?v=8de6db4f">
 <link rel="stylesheet" href="assets/studio.css?v=f09aaefc">
 <link rel="stylesheet" href="assets/studio-aio.css?v=e4c9d4e8">
-<link rel="stylesheet" href="assets/desk.css?v=8abecfb9">
+<link rel="stylesheet" href="assets/desk.css?v=b8c4636b">
 </head>
 <body data-step="">
 <svg hidden>
@@ -41,13 +41,14 @@
   <symbol id="i-shelf" viewBox="0 0 20 20"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M12 3.5v13"/></symbol>
   <symbol id="i-rows" viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></symbol>
   <symbol id="i-tv" viewBox="0 0 20 20"><rect x="2.500" y="4" width="15" height="10.500" rx="2"/><path d="M7 17.500h6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 20 20"><path d="M3 4.500h14v9.500H9.500L6 17v-3H3z"/></symbol>
   <symbol id="i-star" viewBox="0 0 20 20"><path d="M10 3v14M3 10h14M5.500 5.500l9 9M14.500 5.500l-9 9"/></symbol>
 </svg>
 <header class="top" id="top">
   <a class="brand" href="./" aria-label="Queued, your home screen"><span id="appName">Queued</span></a>
   <div id="viewSeg" class="seg" role="group" aria-label="View" hidden></div>
   <div class="tools">
-    <button type="button" class="btn btn-quiet" id="tplBtn">Templates</button>
+    <button type="button" class="btn btn-quiet" id="tplBtn">Templates</button><button type="button" class="btn btn-quiet" id="helpBtn" aria-expanded="false" aria-controls="helper">Help</button>
     <span id="history"><button class="icon-btn" id="undoBtn" type="button" aria-label="Undo" title="Undo"><svg aria-hidden="true"><use href="#i-undo"/></svg></button><button class="icon-btn" id="redoBtn" type="button" aria-label="Redo" title="Redo"><svg aria-hidden="true"><use href="#i-redo"/></svg></button></span>
     <button class="icon-btn" id="shelfBtn" type="button" aria-label="Add and style" title="Add and style" aria-expanded="false" aria-controls="shelf" hidden><svg aria-hidden="true"><use href="#i-shelf"/></svg></button>
     <button class="icon-btn" id="moreBtn" type="button" aria-label="More" title="More" aria-expanded="false" aria-controls="moreMenu"><svg aria-hidden="true"><use href="#i-more"/></svg></button>
@@ -65,6 +66,7 @@
       <button type="button" data-dlg="linkDlg">Open an existing setup</button>
       <button type="button" data-dlg="filtersDlg">Filters</button>
       <button type="button" data-dlg="healthDlg">Health check</button>
+      <button type="button" id="helpMenu">Help and tour</button>
       <button type="button" data-dlg="aboutDlg">About and credits</button>
     </div>
   </div>
@@ -113,7 +115,15 @@
   <div class="seg" id="designScope" role="group" aria-label="What to change"></div>
   <div id="designBody" class="scrolls"></div>
 </aside>
-<div id="hello" hidden><p><strong>Design your TV home screen.</strong> Pick anything to change it, or drag it to move it.</p><div class="btns"><button type="button" class="btn" id="helloTpl">Start from a template</button><button type="button" class="btn btn-primary" id="helloBtn">Got it</button></div></div>
+<div id="hello" role="region" aria-labelledby="helloH" hidden><p><strong id="helloH">Design your TV home screen</strong> New here? Take five small steps and try each one for real.</p><div class="btns"><button type="button" class="btn btn-quiet" id="helloBtn">Skip</button><button type="button" class="btn" id="helloTpl">Templates</button><button type="button" class="btn btn-primary" id="helloTour">Show me how</button></div></div>
+<div id="tourRing" aria-hidden="true" hidden></div>
+<div id="tour" role="dialog" aria-labelledby="tourH" aria-describedby="tourText" hidden></div>
+<aside id="helper" role="dialog" aria-labelledby="helpH" hidden>
+  <div class="d-top"><h2 id="helpH" tabindex="-1">Help</h2><button type="button" class="icon-btn" id="helpX" aria-label="Close help"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div id="helpLog" class="scrolls" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div>
+  <form id="helpForm" autocomplete="off"><label class="sr-only" for="helpAsk">What do you want to change?</label><input id="helpAsk" class="field" type="text" maxlength="600" placeholder="Make it cozy for a rainy night" enterkeyhint="send"><button class="btn btn-primary">Send</button></form>
+  <p id="helpFoot" class="hint"></p>
+</aside>
 <nav id="dock" aria-label="Tools" hidden></nav>
 <dialog id="addWin" class="wide-dlg" aria-labelledby="addWinH">
   <div class="dlg-head"><h2 id="addWinH" tabindex="-1">Add a row</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
@@ -324,7 +334,9 @@
 <script src="assets/studio-wishes.js?v=20410d72"></script>
 <script src="assets/studio-carry.js?v=b1c6993b"></script>
 <script src="assets/studio-shelf.js?v=6329462d"></script>
-<script src="assets/desk.js?v=5747ec3f"></script>
+<script src="assets/desk.js?v=7bfa18f9"></script>
+<script src="assets/helper.js?v=601fe20d"></script>
+<script src="assets/studio-helper.js?v=77d3fb5e"></script>
 <script src="assets/studio-export.js?v=c1bdf248"></script>
 <script src="assets/studio-aio.js?v=02b4c1f6"></script>
 <script src="assets/studio.js?v=c2aad04e"></script>

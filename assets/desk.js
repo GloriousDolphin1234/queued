@@ -133,14 +133,15 @@
 
   // ---- The frame around it: view switch, the bar on a phone, first words ----
   const VIEWS = [['plain', 'Edit'], ['tv', 'TV'], ['mobile', 'Phone']], setView = S.setView; S.setView = (v) => { setView(v); drawFrame(); };
-  const DOCK = [['add', 'Add', 'plus'], ['rows', 'Rows', 'rows'], ['look', 'Look', 'pic'], ['done', 'Install', 'tv']];
+  const DOCK = [['add', 'Add', 'plus'], ['rows', 'Rows', 'rows'], ['look', 'Look', 'pic'], ['help', 'Help', 'chat'], ['done', 'Install', 'tv']];
   function drawFrame() {
     const on = S.step === 'edit'; $('viewSeg').hidden = !on; S.seg($('viewSeg'), VIEWS, S.prefs.view, S.setView); const plain = on && S.prefs.view === 'plain'; $('layers').hidden = !plain || (!wide.matches && sheet !== 'rows'); $('design').hidden = !plain || (!wide.matches && !(S.sel || sheet === 'look')); $('dock').hidden = !on || wide.matches; $('hello').hidden = !plain || !!S.prefs.met || !S.profile().state.rows.length;
     document.body.classList.toggle('editing', plain); document.body.classList.toggle('sheet-up', !wide.matches && plain && (!$('design').hidden));
-    S.fill($('dock'), DOCK.map(([k, t, i]) => h('button', { type: 'button', 'aria-pressed': String(sheet === k), data: { k: 'dk' + k }, onclick: () => { if (k === 'add') return S.openAdd({}); if (k === 'done') return S.go('install'); if (S.sel) S.sel = null; sheet = sheet === k ? '' : k; if (S.prefs.view !== 'plain') S.setView('plain'); S.drawEdit(); } }, icon(i), t)));
+    S.fill($('dock'), DOCK.map(([k, t, i]) => h('button', { type: 'button', 'aria-pressed': String(sheet === k), data: { k: 'dk' + k }, onclick: () => { if (k === 'add') return S.openAdd({}); if (k === 'done') return S.go('install'); if (k === 'help') return S.talk(true, $('dock').querySelector('[data-k=dkhelp]')); if (S.sel) S.sel = null; sheet = sheet === k ? '' : k; if (S.prefs.view !== 'plain') S.setView('plain'); S.drawEdit(); } }, icon(i), t)));
   }
   $('helloBtn').addEventListener('click', () => { S.prefs.met = true; S.savePrefs(); drawFrame(); }); $('helloTpl').addEventListener('click', () => { S.prefs.met = true; S.savePrefs(); drawFrame(); openTemplates(); }); $('rowsDone').addEventListener('click', () => { sheet = ''; S.drawEdit(); });
   $('layerAdd').addEventListener('click', () => S.openAdd({}));
+  S.sheet = (k) => { S.sel = null; sheet = k; S.drawEdit(); };
   S.design = (now) => { if (now && S.sel && sheet === 'rows') sheet = ''; drawFrame(); if (!now) return; if (!$('layers').hidden) drawRows(); if (!$('design').hidden) { const f = document.activeElement; if (!(f && f.type === 'color')) design(now); } };
   canvas.addEventListener('dblclick', (e) => { const s = e.target.closest('.sec-name'); if (s) S.typeOver(s.closest('[data-key]').dataset.key); });
   wide.addEventListener('change', () => S.drawEdit());
