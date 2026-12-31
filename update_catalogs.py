@@ -240,6 +240,10 @@ def heal(old: dict, fresh_raw: dict) -> dict:
     for key in ("releaseInfo", "genres"):
         if fresh[key]:
             new[key] = fresh[key]
+    # Cinemeta often gives a film's later release abroad (Spirited Away as 2003). Only a film from this year or
+    # later, whose date can still move, takes a new year.
+    if old["type"] == "movie" and 0 < year_of(old["releaseInfo"]) < time.gmtime().tm_year:
+        new["releaseInfo"] = old["releaseInfo"]
     for key in ("cast", "director"):  # Cinemeta lists the first few names; keep a longer list that has them all
         if fresh[key] and not set(fresh[key]) <= set(old[key]):
             new[key] = fresh[key]
@@ -608,6 +612,13 @@ def refresh(rows: list[dict], pool: dict[str, list], texts: dict[str, str], erro
             taken = {m["id"] for m in first}
             healed = (first + [m for m in healed if m["id"] not in taken])[: int(row["source"].get("limit") or DEFAULT_LIMIT)]
         pool[rid] = healed
+
+    # A title that already has a written description in one row uses it in every row.
+    texts_by_id = {m["id"]: m["description"] for r in rows for m in pool[r["id"]] if written(m)}
+    for row in rows:
+        for meta in pool[row["id"]]:
+            if not written(meta) and meta["id"] in texts_by_id:
+                meta["description"] = texts_by_id[meta["id"]]
 
     titles = lambda: {(r["type"], m["id"]) for r in rows for m in pool[r["id"]]}
     if tmdb_up:
