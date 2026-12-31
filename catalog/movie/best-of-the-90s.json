@@ -76,7 +76,13 @@
       "director": [
         "Martin Scorsese"
       ],
-      "description": "Henry Hill rises through the New York mob and then sees that life fall apart."
+      "description": "Henry Hill rises through the New York mob and then sees that life fall apart.",
+      "trailers": [
+        {
+          "source": "PTBRNXGQR9Q",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0133093",
@@ -155,7 +161,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "Visitors to an island park of cloned dinosaurs must survive when the fences fail."
+      "description": "Visitors to an island park of cloned dinosaurs must survive when the fences fail.",
+      "trailers": [
+        {
+          "source": "bx46tthKXmc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0103064",
@@ -178,7 +190,13 @@
       "director": [
         "James Cameron"
       ],
-      "description": "A reprogrammed Terminator protects young John Connor from a more advanced machine."
+      "description": "A reprogrammed Terminator protects young John Connor from a more advanced machine.",
+      "trailers": [
+        {
+          "source": "BuBD2s2NmEM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0102926",
@@ -201,7 +219,13 @@
       "director": [
         "Jonathan Demme"
       ],
-      "description": "An FBI trainee seeks the help of an imprisoned cannibal to catch another killer."
+      "description": "An FBI trainee seeks the help of an imprisoned cannibal to catch another killer.",
+      "trailers": [
+        {
+          "source": "6iB21hsprAQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0108052",
@@ -209,7 +233,7 @@
       "name": "Schindler's List",
       "poster": "https://images.metahub.space/poster/medium/tt0108052/img",
       "background": "https://images.metahub.space/background/medium/tt0108052/img",
-      "releaseInfo": "1993",
+      "releaseInfo": "1994",
       "genres": [
         "Biography",
         "Drama",
@@ -224,7 +248,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "A German businessman saves more than a thousand Jews from the Holocaust by employing them in his factory."
+      "description": "A German businessman saves more than a thousand Jews from the Holocaust by employing them in his factory.",
+      "trailers": [
+        {
+          "source": "v0RB-3sWbBA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0109830",
@@ -275,7 +305,13 @@
       "director": [
         "David Fincher"
       ],
-      "description": "Two detectives track a killer who bases his murders on the seven deadly sins."
+      "description": "Two detectives track a killer who bases his murders on the seven deadly sins.",
+      "trailers": [
+        {
+          "source": "Z86bQ-Arguc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0113277",
@@ -298,7 +334,13 @@
       "director": [
         "Michael Mann"
       ],
-      "description": "A master thief and a driven detective circle each other across Los Angeles."
+      "description": "A master thief and a driven detective circle each other across Los Angeles.",
+      "trailers": [
+        {
+          "source": "14oNcFxiVaQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0114709",
@@ -321,7 +363,13 @@
       "director": [
         "John Lasseter"
       ],
-      "description": "A cowboy doll feels threatened when a flashy space toy becomes his owner's new favourite."
+      "description": "A cowboy doll feels threatened when a flashy space toy becomes his owner's new favourite.",
+      "trailers": [
+        {
+          "source": "CxwTLktovTU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0120815",
@@ -370,7 +418,13 @@
       "director": [
         "Peter Weir"
       ],
-      "description": "A cheerful insurance salesman slowly realises that his whole life is a television show."
+      "description": "A cheerful insurance salesman slowly realises that his whole life is a television show.",
+      "trailers": [
+        {
+          "source": "N1VlDVRiFrk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0110357",
@@ -394,7 +448,13 @@
         "Roger Allers",
         "Rob Minkoff"
       ],
-      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return."
+      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return.",
+      "trailers": [
+        {
+          "source": "UgjEj5mXLlk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0117951",
@@ -416,7 +476,13 @@
       "director": [
         "Danny Boyle"
       ],
-      "description": "A young heroin addict in Edinburgh tries to leave the drug and his friends behind."
+      "description": "A young heroin addict in Edinburgh tries to leave the drug and his friends behind.",
+      "trailers": [
+        {
+          "source": "bKrbNruyFVE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0119217",
@@ -424,7 +490,7 @@
       "name": "Good Will Hunting",
       "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
       "background": "https://images.metahub.space/background/medium/tt0119217/img",
-      "releaseInfo": "1997",
+      "releaseInfo": "1998",
       "genres": [
         "Drama",
         "Romance"
@@ -507,7 +573,7 @@
       "name": "La Haine",
       "poster": "https://images.metahub.space/poster/medium/tt0113247/img",
       "background": "https://images.metahub.space/background/medium/tt0113247/img",
-      "releaseInfo": "1995",
+      "releaseInfo": "1996",
       "genres": [
         "Crime",
         "Drama"
@@ -521,7 +587,13 @@
       "director": [
         "Mathieu Kassovitz"
       ],
-      "description": "Three young men wander through a tense day after a riot in the Paris suburbs."
+      "description": "Three young men wander through a tense day after a riot in the Paris suburbs.",
+      "trailers": [
+        {
+          "source": "FKwcXt3JIaU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0120338",
@@ -570,7 +642,13 @@
       "director": [
         "Clint Eastwood"
       ],
-      "description": "A retired gunslinger takes one last job to support his children."
+      "description": "A retired gunslinger takes one last job to support his children.",
+      "trailers": [
+        {
+          "source": "amE57OniG9Y",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0109424",
@@ -578,7 +656,7 @@
       "name": "Chungking Express",
       "poster": "https://images.metahub.space/poster/medium/tt0109424/img",
       "background": "https://images.metahub.space/background/medium/tt0109424/img",
-      "releaseInfo": "1994",
+      "releaseInfo": "1996",
       "genres": [
         "Comedy",
         "Crime",
@@ -594,7 +672,13 @@
       "director": [
         "Wong Kar-Wai"
       ],
-      "description": "Two lovelorn Hong Kong policemen each cross paths with a mysterious woman."
+      "description": "Two lovelorn Hong Kong policemen each cross paths with a mysterious woman.",
+      "trailers": [
+        {
+          "source": "P9Mxf_6pVA0",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

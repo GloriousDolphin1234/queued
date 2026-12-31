@@ -50,7 +50,13 @@
       "director": [
         "Irvin Kershner"
       ],
-      "description": "Luke Skywalker trains with Yoda while Darth Vader hunts his friends across the galaxy."
+      "description": "Luke Skywalker trains with Yoda while Darth Vader hunts his friends across the galaxy.",
+      "trailers": [
+        {
+          "source": "e0QkbuRaEDc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0082971",
@@ -71,7 +77,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "Archaeologist Indiana Jones races the Nazis to find the Ark of the Covenant."
+      "description": "Archaeologist Indiana Jones races the Nazis to find the Ark of the Covenant.",
+      "trailers": [
+        {
+          "source": "0xQSIdSRlAk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0095016",
@@ -111,7 +123,7 @@
       "genres": [
         "Action",
         "Adventure",
-        "Horror"
+        "Sci-Fi"
       ],
       "cast": [
         "Sigourney Weaver",
@@ -122,7 +134,13 @@
       "director": [
         "James Cameron"
       ],
-      "description": "Ellen Ripley returns with a squad of marines to a colony overrun by the creatures she once survived."
+      "description": "Ellen Ripley returns with a squad of marines to a colony overrun by the creatures she once survived.",
+      "trailers": [
+        {
+          "source": "8OxirbuHsBA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0081505",
@@ -144,7 +162,13 @@
       "director": [
         "Stanley Kubrick"
       ],
-      "description": "A writer takes a winter caretaker job at an isolated hotel, and his mind begins to come apart."
+      "description": "A writer takes a winter caretaker job at an isolated hotel, and his mind begins to come apart.",
+      "trailers": [
+        {
+          "source": "jAE7dNurHR4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0083658",
@@ -167,7 +191,13 @@
       "director": [
         "Ridley Scott"
       ],
-      "description": "In a future Los Angeles, a burned-out detective hunts artificial humans who want longer lives."
+      "description": "In a future Los Angeles, a burned-out detective hunts artificial humans who want longer lives.",
+      "trailers": [
+        {
+          "source": "qoEyZoOTtss",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0084787",
@@ -190,7 +220,13 @@
       "director": [
         "John Carpenter"
       ],
-      "description": "Researchers in Antarctica face a creature that can take the shape of any living thing."
+      "description": "Researchers in Antarctica face a creature that can take the shape of any living thing.",
+      "trailers": [
+        {
+          "source": "GigeANz21rk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0083866",
@@ -212,7 +248,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "A lonely boy hides a stranded alien and tries to help him get home."
+      "description": "A lonely boy hides a stranded alien and tries to help him get home.",
+      "trailers": [
+        {
+          "source": "NsvdZ_z56c0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0088247",
@@ -235,7 +277,13 @@
       "director": [
         "James Cameron"
       ],
-      "description": "A cyborg is sent back from the future to kill the woman whose son will lead the resistance."
+      "description": "A cyborg is sent back from the future to kill the woman whose son will lead the resistance.",
+      "trailers": [
+        {
+          "source": "nGrW-OR2uDk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0087332",
@@ -258,7 +306,13 @@
       "director": [
         "Ivan Reitman"
       ],
-      "description": "Three out-of-work scientists start a ghost-catching business just as New York needs one."
+      "description": "Three out-of-work scientists start a ghost-catching business just as New York needs one.",
+      "trailers": [
+        {
+          "source": "aQF9XnP3uKg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0088847",
@@ -281,7 +335,13 @@
       "director": [
         "John Hughes"
       ],
-      "description": "Five very different students spend a Saturday in detention and find out what they share."
+      "description": "Five very different students spend a Saturday in detention and find out what they share.",
+      "trailers": [
+        {
+          "source": "OVdr9HiAStI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0093058",
@@ -303,7 +363,13 @@
       "director": [
         "Stanley Kubrick"
       ],
-      "description": "Young Marines go from brutal boot camp to the street fighting of the Vietnam War."
+      "description": "Young Marines go from brutal boot camp to the street fighting of the Vietnam War.",
+      "trailers": [
+        {
+          "source": "n2i917l5RFc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0086250",
@@ -353,7 +419,13 @@
       "director": [
         "Martin Scorsese"
       ],
-      "description": "The rage that makes Jake LaMotta a champion boxer ruins his life outside the ring."
+      "description": "The rage that makes Jake LaMotta a champion boxer ruins his life outside the ring.",
+      "trailers": [
+        {
+          "source": "G5RHRg6zEhY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0093779",
@@ -375,7 +447,13 @@
       "director": [
         "Rob Reiner"
       ],
-      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince."
+      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince.",
+      "trailers": [
+        {
+          "source": "ltpgBg-duQE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0092005",
@@ -397,7 +475,13 @@
       "director": [
         "Rob Reiner"
       ],
-      "description": "Four boys walk along the railway tracks to find the body of a missing kid."
+      "description": "Four boys walk along the railway tracks to find the body of a missing kid.",
+      "trailers": [
+        {
+          "source": "2rBenGsz23E",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0097216",
@@ -420,7 +504,13 @@
       "director": [
         "Spike Lee"
       ],
-      "description": "On the hottest day of summer, tensions on a Brooklyn block come to a boil."
+      "description": "On the hottest day of summer, tensions on a Brooklyn block come to a boil.",
+      "trailers": [
+        {
+          "source": "yVAD4fYRcvA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0097165",
@@ -442,7 +532,13 @@
       "director": [
         "Peter Weir"
       ],
-      "description": "An unusual English teacher encourages the boys of a strict school to think for themselves."
+      "description": "An unusual English teacher encourages the boys of a strict school to think for themselves.",
+      "trailers": [
+        {
+          "source": "l8TYfccpdEU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0086879",
@@ -465,7 +561,13 @@
       "director": [
         "Miloš Forman"
       ],
-      "description": "Composer Antonio Salieri recalls his bitter envy of the vulgar young genius Mozart."
+      "description": "Composer Antonio Salieri recalls his bitter envy of the vulgar young genius Mozart.",
+      "trailers": [
+        {
+          "source": "pNnugovJdzM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0087843",
@@ -487,7 +589,13 @@
       "director": [
         "Sergio Leone"
       ],
-      "description": "A former gangster returns to New York to face the friendships and betrayals of his youth."
+      "description": "A former gangster returns to New York to face the friendships and betrayals of his youth.",
+      "trailers": [
+        {
+          "source": "lFw062jAYR0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0095765",
@@ -495,7 +603,7 @@
       "name": "Cinema Paradiso",
       "poster": "https://images.metahub.space/poster/medium/tt0095765/img",
       "background": "https://images.metahub.space/background/medium/tt0095765/img",
-      "releaseInfo": "1988",
+      "releaseInfo": "1990",
       "genres": [
         "Drama",
         "Romance"
@@ -509,7 +617,13 @@
       "director": [
         "Giuseppe Tornatore"
       ],
-      "description": "A famous director remembers his childhood friendship with the projectionist of a village cinema."
+      "description": "A famous director remembers his childhood friendship with the projectionist of a village cinema.",
+      "trailers": [
+        {
+          "source": "JMyVSD6OvO8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0093773",
@@ -531,7 +645,13 @@
       "director": [
         "John McTiernan"
       ],
-      "description": "A team of commandos in the jungle is hunted by something that is not human."
+      "description": "A team of commandos in the jungle is hunted by something that is not human.",
+      "trailers": [
+        {
+          "source": "XY6d4LGd8YM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0098635",
@@ -555,7 +675,13 @@
       "director": [
         "Rob Reiner"
       ],
-      "description": "Over twelve years, two friends keep asking whether men and women can be just friends."
+      "description": "Over twelve years, two friends keep asking whether men and women can be just friends.",
+      "trailers": [
+        {
+          "source": "Lv8W7PPpkdo",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

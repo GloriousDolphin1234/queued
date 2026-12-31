@@ -110,7 +110,7 @@
       "description": "A teenager gains superpowers and learns the truth about his father, the strongest hero on Earth.",
       "trailers": [
         {
-          "source": "jlqTPB3K7_0",
+          "source": "-bfAVpuko5o",
           "type": "Trailer"
         }
       ]
@@ -135,7 +135,13 @@
       "director": [
         "Amy Sherman-Palladino"
       ],
-      "description": "A 1950s housewife discovers that she has a talent for stand-up comedy."
+      "description": "A 1950s housewife discovers that she has a talent for stand-up comedy.",
+      "trailers": [
+        {
+          "source": "fOmwkTrW4OQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1740299",
@@ -160,7 +166,7 @@
       "description": "In a world where the Axis won the war, forbidden films suggest that history could be different.",
       "trailers": [
         {
-          "source": "_SQcJj2XsaI",
+          "source": "hzz_6dmv03I",
           "type": "Trailer"
         }
       ]
@@ -185,7 +191,13 @@
       "director": [
         "Eric Ellis Overmyer"
       ],
-      "description": "A stubborn Los Angeles detective hunts killers and fights the system."
+      "description": "A stubborn Los Angeles detective hunts killers and fights the system.",
+      "trailers": [
+        {
+          "source": "vuVAP_4TQEY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt7631058",
@@ -227,8 +239,8 @@
       ],
       "cast": [
         "Lola Tung",
-        "Jackie Chung",
-        "Rachel Blanchard"
+        "Christopher Briney",
+        "Gavin Casalegno"
       ],
       "director": [
         "Jenny Han"
@@ -236,7 +248,7 @@
       "description": "A teenager spends summers at a beach house and is torn between two brothers.",
       "trailers": [
         {
-          "source": "gtVtE2bZLfs",
+          "source": "faL_S-7z4_I",
           "type": "Trailer"
         }
       ]
@@ -293,7 +305,7 @@
       "description": "A man who dies young lives on in a digital afterlife and falls for his customer service agent.",
       "trailers": [
         {
-          "source": "SXys2yHrRio",
+          "source": "0ZfZj2bn_xg",
           "type": "Trailer"
         }
       ]
@@ -322,7 +334,7 @@
       "description": "After a car crash, a woman finds that she can move through time.",
       "trailers": [
         {
-          "source": "f8kW2LI19K4",
+          "source": "6uWCNHQgfnc",
           "type": "Trailer"
         }
       ]
@@ -333,7 +345,7 @@
       "name": "Transparent",
       "poster": "https://images.metahub.space/poster/medium/tt3502262/img",
       "background": "https://images.metahub.space/background/medium/tt3502262/img",
-      "releaseInfo": "2014",
+      "releaseInfo": "2014–2019",
       "genres": [
         "Comedy",
         "Drama"
@@ -347,7 +359,13 @@
       "director": [
         "Joey Soloway"
       ],
-      "description": "A family in Los Angeles changes when the person they knew as their father comes out as a trans woman."
+      "description": "A family in Los Angeles changes when the person they knew as their father comes out as a trans woman.",
+      "trailers": [
+        {
+          "source": "yawvtaFwfZs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt7462410",
@@ -400,7 +418,7 @@
       "description": "In 1977 New York, a group of Nazi hunters uncovers a plot to build a new Reich.",
       "trailers": [
         {
-          "source": "_VURTfEOOVw",
+          "source": "HBGkjmfIzAw",
           "type": "Trailer"
         }
       ]
@@ -420,13 +438,13 @@
       "cast": [
         "Chris Pratt",
         "Constance Wu",
-        "Taylor Kitsch"
+        "Jared Shaw"
       ],
       "director": [],
       "description": "A Navy SEAL investigates why his platoon was ambushed and finds a conspiracy.",
       "trailers": [
         {
-          "source": "9_5OIq5orqA",
+          "source": "x9FvvsC0B5Q",
           "type": "Trailer"
         }
       ]
@@ -456,7 +474,7 @@
       "description": "A former caseworker cannot remember the secretive programme for soldiers that she once ran.",
       "trailers": [
         {
-          "source": "z4a1ORwXWwo",
+          "source": "9WJSdpE-sJQ",
           "type": "Trailer"
         }
       ]
@@ -485,7 +503,7 @@
       "description": "In a Victorian-style city, a detective and a faerie refugee are caught up in murders and rising hatred.",
       "trailers": [
         {
-          "source": "KOzl_gpelmU",
+          "source": "369LHB9N-Ro",
           "type": "Trailer"
         }
       ]
@@ -504,10 +522,17 @@
       ],
       "cast": [
         "Aldis Hodge",
+        "Alona Tal",
         "Isaiah Mustafa"
       ],
       "director": [],
-      "description": "Detective and psychologist Alex Cross hunts a killer in Washington, DC."
+      "description": "Detective and psychologist Alex Cross hunts a killer in Washington, DC.",
+      "trailers": [
+        {
+          "source": "GOupIB773tI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt13159924",
@@ -555,7 +580,13 @@
         "Joel Edgerton"
       ],
       "director": [],
-      "description": "An enslaved woman flees a Georgia plantation on a railroad that runs beneath the ground."
+      "description": "An enslaved woman flees a Georgia plantation on a railroad that runs beneath the ground.",
+      "trailers": [
+        {
+          "source": "_Pq5Usc_JDA",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

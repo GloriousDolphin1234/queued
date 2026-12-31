@@ -48,7 +48,13 @@
       "director": [
         "Francis Ford Coppola"
       ],
-      "description": "Michael Corleone tightens his hold on the family as the story of his father's rise is told beside his own."
+      "description": "Michael Corleone tightens his hold on the family as the story of his father's rise is told beside his own.",
+      "trailers": [
+        {
+          "source": "7pfqivkYUlE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0099685",
@@ -71,7 +77,13 @@
       "director": [
         "Martin Scorsese"
       ],
-      "description": "Henry Hill rises through the New York mob and then sees that life fall apart."
+      "description": "Henry Hill rises through the New York mob and then sees that life fall apart.",
+      "trailers": [
+        {
+          "source": "PTBRNXGQR9Q",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0110912",
@@ -151,7 +163,13 @@
       "director": [
         "Michael Mann"
       ],
-      "description": "A master thief and a driven detective circle each other across Los Angeles."
+      "description": "A master thief and a driven detective circle each other across Los Angeles.",
+      "trailers": [
+        {
+          "source": "14oNcFxiVaQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0112641",
@@ -173,7 +191,13 @@
       "director": [
         "Martin Scorsese"
       ],
-      "description": "A gambling expert runs a Las Vegas casino for the mob until friendship, marriage and greed undo him."
+      "description": "A gambling expert runs a Las Vegas casino for the mob until friendship, marriage and greed undo him.",
+      "trailers": [
+        {
+          "source": "zFUKn_75m1o",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0317248",
@@ -181,7 +205,7 @@
       "name": "City of God",
       "poster": "https://images.metahub.space/poster/medium/tt0317248/img",
       "background": "https://images.metahub.space/background/medium/tt0317248/img",
-      "releaseInfo": "2002",
+      "releaseInfo": "2004",
       "genres": [
         "Crime",
         "Drama"
@@ -224,7 +248,13 @@
       "director": [
         "Curtis Hanson"
       ],
-      "description": "Three very different detectives uncover corruption in 1950s Los Angeles."
+      "description": "Three very different detectives uncover corruption in 1950s Los Angeles.",
+      "trailers": [
+        {
+          "source": "QeIoelqDzsA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0071315",
@@ -247,7 +277,13 @@
       "director": [
         "Roman Polanski"
       ],
-      "description": "A private eye hired for a routine case uncovers a conspiracy over the water of Los Angeles."
+      "description": "A private eye hired for a routine case uncovers a conspiracy over the water of Los Angeles.",
+      "trailers": [
+        {
+          "source": "RKdXf-fiBcw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0116282",
@@ -271,7 +307,13 @@
         "Joel Coen",
         "Ethan Coen"
       ],
-      "description": "A car salesman's clumsy kidnapping scheme brings a pregnant police chief to his door."
+      "description": "A car salesman's clumsy kidnapping scheme brings a pregnant police chief to his door.",
+      "trailers": [
+        {
+          "source": "Y4h7NITkNG0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0477348",
@@ -295,7 +337,13 @@
         "Ethan Coen",
         "Joel Coen"
       ],
-      "description": "A hunter who takes money from a drug deal gone wrong is pursued by a remorseless killer."
+      "description": "A hunter who takes money from a drug deal gone wrong is pursued by a remorseless killer.",
+      "trailers": [
+        {
+          "source": "A0oNrgumrlE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0105236",
@@ -306,7 +354,6 @@
       "releaseInfo": "1992",
       "genres": [
         "Crime",
-        "Drama",
         "Thriller"
       ],
       "cast": [
@@ -318,7 +365,13 @@
       "director": [
         "Quentin Tarantino"
       ],
-      "description": "After a diamond robbery goes wrong, the surviving thieves suspect that one of them is a cop."
+      "description": "After a diamond robbery goes wrong, the surviving thieves suspect that one of them is a cop.",
+      "trailers": [
+        {
+          "source": "2KLZ4fSXtgI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0208092",
@@ -326,7 +379,7 @@
       "name": "Snatch",
       "poster": "https://images.metahub.space/poster/medium/tt0208092/img",
       "background": "https://images.metahub.space/background/medium/tt0208092/img",
-      "releaseInfo": "2000",
+      "releaseInfo": "2001",
       "genres": [
         "Comedy",
         "Crime"
@@ -340,7 +393,13 @@
       "director": [
         "Guy Ritchie"
       ],
-      "description": "A stolen diamond ties together boxing promoters, small-time crooks and a bare-knuckle fighter."
+      "description": "A stolen diamond ties together boxing promoters, small-time crooks and a bare-knuckle fighter.",
+      "trailers": [
+        {
+          "source": "ni4tEtuTccc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0765429",
@@ -364,7 +423,13 @@
       "director": [
         "Ridley Scott"
       ],
-      "description": "A detective closes in on Frank Lucas, who imports heroin straight from Southeast Asia to Harlem."
+      "description": "A detective closes in on Frank Lucas, who imports heroin straight from Southeast Asia to Harlem.",
+      "trailers": [
+        {
+          "source": "BV_nssS6Zkg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0119008",
@@ -386,7 +451,13 @@
       "director": [
         "Mike Newell"
       ],
-      "description": "An undercover FBI agent wins the trust of an ageing mobster and starts to lose himself."
+      "description": "An undercover FBI agent wins the trust of an ageing mobster and starts to lose himself.",
+      "trailers": [
+        {
+          "source": "TDWkpydv51k",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0067116",
@@ -409,7 +480,13 @@
       "director": [
         "William Friedkin"
       ],
-      "description": "Two New York detectives chase a huge heroin shipment arriving from Marseille."
+      "description": "Two New York detectives chase a huge heroin shipment arriving from Marseille.",
+      "trailers": [
+        {
+          "source": "T76K3RxJY0A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0087843",
@@ -431,7 +508,13 @@
       "director": [
         "Sergio Leone"
       ],
-      "description": "A former gangster returns to New York to face the friendships and betrayals of his youth."
+      "description": "A former gangster returns to New York to face the friendships and betrayals of his youth.",
+      "trailers": [
+        {
+          "source": "lFw062jAYR0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0086250",
@@ -482,7 +565,13 @@
       "director": [
         "David Mackenzie"
       ],
-      "description": "Two brothers rob branches of the bank that is about to take their family ranch."
+      "description": "Two brothers rob branches of the bank that is about to take their family ranch.",
+      "trailers": [
+        {
+          "source": "igD-fXiHRRY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0264464",
@@ -505,7 +594,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "A teenage con man poses as a pilot, a doctor and a lawyer while an FBI agent chases him."
+      "description": "A teenage con man poses as a pilot, a doctor and a lawyer while an FBI agent chases him.",
+      "trailers": [
+        {
+          "source": "71rDQ7z4eFg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1302006",
@@ -527,7 +622,13 @@
       "director": [
         "Martin Scorsese"
       ],
-      "description": "An ageing hitman looks back on his years with the mob and with union boss Jimmy Hoffa."
+      "description": "An ageing hitman looks back on his years with the mob and with union boss Jimmy Hoffa.",
+      "trailers": [
+        {
+          "source": "RS3aHkkfuEI",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

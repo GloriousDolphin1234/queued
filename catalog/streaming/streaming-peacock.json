@@ -42,13 +42,14 @@
       ],
       "cast": [
         "Eddie Redmayne",
-        "Lashana Lynch"
+        "Lashana Lynch",
+        "Eleanor Matsuura"
       ],
       "director": [],
       "description": "An elusive assassin is hunted across Europe by a British intelligence officer.",
       "trailers": [
         {
-          "source": "c_QcqHF9KUk",
+          "source": "EUb_04MdnMI",
           "type": "Trailer"
         }
       ]
@@ -67,8 +68,8 @@
       ],
       "cast": [
         "Anthony Mackie",
-        "Tahj Vaughans",
-        "Stephanie Beatriz"
+        "Stephanie Beatriz",
+        "Joe Seanoa"
       ],
       "director": [],
       "description": "A driver with no memory must deliver a package across a wasteland full of killers.",
@@ -93,8 +94,8 @@
       ],
       "cast": [
         "Joshua Jackson",
-        "Christian Slater",
-        "Alec Baldwin"
+        "Edgar Ramírez",
+        "Mandy Moore"
       ],
       "director": [
         "Patrick Macmanus"
@@ -121,13 +122,14 @@
       ],
       "cast": [
         "Betty Gilpin",
-        "Jake McDorman"
+        "Jake McDorman",
+        "Andy McQueen"
       ],
       "director": [],
       "description": "A nun sets out to destroy a powerful artificial intelligence that everyone else adores.",
       "trailers": [
         {
-          "source": "trrh6b5GT9M",
+          "source": "PIOnrEujKl8",
           "type": "Trailer"
         }
       ]
@@ -144,13 +146,14 @@
       ],
       "cast": [
         "Seth MacFarlane",
-        "Max Burkholder"
+        "Max Burkholder",
+        "Alanna Ubach"
       ],
       "director": [],
       "description": "In 1993, a foul-mouthed teddy bear lives with his teenage best friend and his family near Boston.",
       "trailers": [
         {
-          "source": "pciUlKdcQEM",
+          "source": "aq2Vt7OvQG0",
           "type": "Trailer"
         }
       ]
@@ -161,14 +164,14 @@
       "name": "Bel-Air",
       "poster": "https://images.metahub.space/poster/medium/tt12878838/img",
       "background": "https://images.metahub.space/background/medium/tt12878838/img",
-      "releaseInfo": "2022",
+      "releaseInfo": "2022–2025",
       "genres": [
         "Drama"
       ],
       "cast": [
+        "Jabari Banks",
         "Cassandra Freeman",
-        "Coco Jones",
-        "Akira Akbar"
+        "Jimmy Akingbola"
       ],
       "director": [
         "Andy Borowitz",
@@ -178,7 +181,7 @@
       "description": "A teenager moves from West Philadelphia to his relatives' mansion in a dramatic take on the Fresh Prince.",
       "trailers": [
         {
-          "source": "MYKDbgH0UHE",
+          "source": "_-_P9DPMuy8",
           "type": "Trailer"
         }
       ]
@@ -196,10 +199,17 @@
       ],
       "cast": [
         "Domhnall Gleeson",
-        "Sabrina Impacciatore"
+        "Sabrina Impacciatore",
+        "Chelsea Frei"
       ],
       "director": [],
-      "description": "A documentary crew follows a struggling Ohio newspaper and its team of volunteer reporters."
+      "description": "A documentary crew follows a struggling Ohio newspaper and its team of volunteer reporters.",
+      "trailers": [
+        {
+          "source": "c5v4LJJkvUU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt31314751",
@@ -215,11 +225,17 @@
       ],
       "cast": [
         "Sarah Snook",
-        "Dakota Fanning",
-        "Jake Lacy"
+        "Michael Peña",
+        "Dakota Fanning"
       ],
       "director": [],
-      "description": "A mother arrives to collect her son from a play date and finds that nobody there knows him."
+      "description": "A mother arrives to collect her son from a play date and finds that nobody there knows him.",
+      "trailers": [
+        {
+          "source": "J9y_QvRwu64",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt12661338",
@@ -241,7 +257,13 @@
       "director": [
         "Nick Antosca"
       ],
-      "description": "The true story of the Broberg family, whose daughter was kidnapped twice by a trusted neighbour."
+      "description": "The true story of the Broberg family, whose daughter was kidnapped twice by a trusted neighbour.",
+      "trailers": [
+        {
+          "source": "FsOjzWsO5ls",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt19500224",
@@ -260,7 +282,13 @@
         "Tom Bateman"
       ],
       "director": [],
-      "description": "A couple with money troubles start a podcast with a serial killer."
+      "description": "A couple with money troubles start a podcast with a serial killer.",
+      "trailers": [
+        {
+          "source": "HO4uLABrIuc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt14371926",
@@ -276,13 +304,13 @@
       "cast": [
         "Annette Bening",
         "Sam Neill",
-        "Alison Brie"
+        "Jake Lacy"
       ],
       "director": [],
       "description": "Four grown-up siblings question what they know about their parents when their mother vanishes.",
       "trailers": [
         {
-          "source": "uvzAWPn68n4",
+          "source": "O550dhPh-SQ",
           "type": "Trailer"
         }
       ]
@@ -301,13 +329,14 @@
       ],
       "cast": [
         "Yvonne Strahovski",
-        "Scott Speedman"
+        "Scott Speedman",
+        "Chaske Spencer"
       ],
       "director": [],
       "description": "Neighbours are trapped on a farm in Georgia by a mysterious and deadly threat.",
       "trailers": [
         {
-          "source": "dLikDCYQh5k",
+          "source": "TlgFApr-VLA",
           "type": "Trailer"
         }
       ]
@@ -325,13 +354,15 @@
         "Thriller"
       ],
       "cast": [
-        "Amanda Seyfried"
+        "Amanda Seyfried",
+        "Nicholas Pinnock",
+        "Ashleigh Cummings"
       ],
       "director": [],
       "description": "A Philadelphia police officer searches for her missing sister while a killer targets vulnerable women.",
       "trailers": [
         {
-          "source": "t6rGKce26gc",
+          "source": "1TmXdzid-JA",
           "type": "Trailer"
         }
       ]
@@ -349,14 +380,15 @@
         "Fantasy"
       ],
       "cast": [
+        "Isla Fisher",
         "Josh Gad",
-        "Isla Fisher"
+        "Ariel Donoghue"
       ],
       "director": [],
       "description": "A widower and his daughter meet a woman in Adelaide who is hiding something big.",
       "trailers": [
         {
-          "source": "kkNv7UVt3Ss",
+          "source": "jROlroymMgE",
           "type": "Trailer"
         }
       ]
@@ -369,16 +401,22 @@
       "background": "https://images.metahub.space/background/medium/tt15557874/img",
       "releaseInfo": "2023–",
       "genres": [
-        "Reality-TV",
-        "Game-Show"
+        "Game-Show",
+        "Reality-TV"
       ],
       "cast": [
         "Alan Cumming",
-        "Kate Chastain",
-        "Cirie Fields"
+        "John Ritchie",
+        "Kate Chastain"
       ],
       "director": [],
-      "description": "Contestants in a Scottish castle try to find the traitors hidden among them."
+      "description": "Contestants in a Scottish castle try to find the traitors hidden among them.",
+      "trailers": [
+        {
+          "source": "P3rqVPKOKfQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt14129378",
@@ -386,16 +424,23 @@
       "name": "Killing It",
       "poster": "https://images.metahub.space/poster/medium/tt14129378/img",
       "background": "https://images.metahub.space/background/medium/tt14129378/img",
-      "releaseInfo": "2022",
+      "releaseInfo": "2022–2023",
       "genres": [
         "Comedy"
       ],
       "cast": [
         "Craig Robinson",
-        "Claudia O'Doherty"
+        "Claudia O'Doherty",
+        "Rell Battle"
       ],
       "director": [],
-      "description": "A down-on-his-luck man enters Florida's python hunting contest in the hope of getting rich."
+      "description": "A down-on-his-luck man enters Florida's python hunting contest in the hope of getting rich.",
+      "trailers": [
+        {
+          "source": "XmOvgKSKokY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt10569934",
@@ -410,14 +455,15 @@
         "History"
       ],
       "cast": [
-        "Anthony Hopkins",
-        "Iwan Rheon"
+        "Iwan Rheon",
+        "Sara Martins",
+        "Jojo Macari"
       ],
       "director": [],
       "description": "The corrupt business of chariot racing and gladiator games drives power struggles in ancient Rome.",
       "trailers": [
         {
-          "source": "ZfWSLlAW5Co",
+          "source": "YdHjbI8w9mI",
           "type": "Trailer"
         }
       ]
@@ -428,7 +474,7 @@
       "name": "Rutherford Falls",
       "poster": "https://images.metahub.space/poster/medium/tt11058054/img",
       "background": "https://images.metahub.space/background/medium/tt11058054/img",
-      "releaseInfo": "2021",
+      "releaseInfo": "2021–2022",
       "genres": [
         "Comedy"
       ],
@@ -442,7 +488,13 @@
         "Sierra Teller Ornelas",
         "Michael Schur"
       ],
-      "description": "Two lifelong friends fall out over a statue in a small town beside a Native American reservation."
+      "description": "Two lifelong friends fall out over a statue in a small town beside a Native American reservation.",
+      "trailers": [
+        {
+          "source": "zX3ph5T-yek",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

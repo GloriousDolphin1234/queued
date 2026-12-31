@@ -43,12 +43,18 @@
       "cast": [
         "Mikey Madison",
         "Paul Weissman",
-        "Yura Borisov"
+        "Lindsey Normington"
       ],
       "director": [
         "Sean Baker"
       ],
-      "description": "A young Brooklyn sex worker marries a Russian oligarch's son, and his family wants it annulled."
+      "description": "A young Brooklyn sex worker marries a Russian oligarch's son, and his family wants it annulled.",
+      "trailers": [
+        {
+          "source": "8m6UrWMl18M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt15398776",
@@ -128,7 +134,13 @@
       "director": [
         "Sian Heder"
       ],
-      "description": "The only hearing member of a deaf family discovers that she wants to sing."
+      "description": "The only hearing member of a deaf family discovers that she wants to sing.",
+      "trailers": [
+        {
+          "source": "0pmfrE1YL4I",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt9770150",
@@ -136,19 +148,25 @@
       "name": "Nomadland",
       "poster": "https://images.metahub.space/poster/medium/tt9770150/img",
       "background": "https://images.metahub.space/background/medium/tt9770150/img",
-      "releaseInfo": "2020",
+      "releaseInfo": "2021",
       "genres": [
         "Drama"
       ],
       "cast": [
         "Frances McDormand",
-        "Gay DeForest",
-        "Patricia Grier"
+        "David Strathairn",
+        "Linda May"
       ],
       "director": [
         "Chloé Zhao"
       ],
-      "description": "After losing everything in the recession, a woman lives in her van and travels the American West."
+      "description": "After losing everything in the recession, a woman lives in her van and travels the American West.",
+      "trailers": [
+        {
+          "source": "BZ4o4jwSaHk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6751668",
@@ -225,7 +243,13 @@
       "director": [
         "Guillermo del Toro"
       ],
-      "description": "A mute cleaner in a secret 1960s laboratory falls in love with the creature held there."
+      "description": "A mute cleaner in a secret 1960s laboratory falls in love with the creature held there.",
+      "trailers": [
+        {
+          "source": "oRKnlUanptY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4975722",
@@ -247,7 +271,13 @@
       "director": [
         "Barry Jenkins"
       ],
-      "description": "Three chapters follow a young Black man growing up in Miami and coming to terms with who he is."
+      "description": "Three chapters follow a young Black man growing up in Miami and coming to terms with who he is.",
+      "trailers": [
+        {
+          "source": "9NJj12tJzqc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1895587",
@@ -270,7 +300,13 @@
       "director": [
         "Tom McCarthy"
       ],
-      "description": "Reporters at the Boston Globe uncover child abuse and a cover-up in the Catholic Church."
+      "description": "Reporters at the Boston Globe uncover child abuse and a cover-up in the Catholic Church.",
+      "trailers": [
+        {
+          "source": "WgnrwwiIDlI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2562232",
@@ -291,7 +327,13 @@
       "director": [
         "Alejandro G. Iñárritu"
       ],
-      "description": "An actor once famous as a superhero tries to restart his career with a Broadway play."
+      "description": "An actor once famous as a superhero tries to restart his career with a Broadway play.",
+      "trailers": [
+        {
+          "source": "egYzOALlYyU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2024544",
@@ -314,7 +356,13 @@
       "director": [
         "Steve McQueen"
       ],
-      "description": "A free Black man from New York is kidnapped and sold into slavery in 1841."
+      "description": "A free Black man from New York is kidnapped and sold into slavery in 1841.",
+      "trailers": [
+        {
+          "source": "z02Ie8wKKRg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1024648",
@@ -336,7 +384,13 @@
       "director": [
         "Ben Affleck"
       ],
-      "description": "In 1980, a CIA officer poses as a film producer to get six Americans out of Iran."
+      "description": "In 1980, a CIA officer poses as a film producer to get six Americans out of Iran.",
+      "trailers": [
+        {
+          "source": "3RrtxIci4T0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1655442",
@@ -344,7 +398,7 @@
       "name": "The Artist",
       "poster": "https://images.metahub.space/poster/medium/tt1655442/img",
       "background": "https://images.metahub.space/background/medium/tt1655442/img",
-      "releaseInfo": "2011",
+      "releaseInfo": "2012",
       "genres": [
         "Comedy",
         "Drama",
@@ -360,7 +414,13 @@
       "director": [
         "Michel Hazanavicius"
       ],
-      "description": "A silent film star's career fades as a young actress rises with the arrival of sound."
+      "description": "A silent film star's career fades as a young actress rises with the arrival of sound.",
+      "trailers": [
+        {
+          "source": "qjCQmpNkBI4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1504320",
@@ -384,7 +444,13 @@
       "director": [
         "Tom Hooper"
       ],
-      "description": "King George VI works with an unconventional speech therapist to overcome his stammer."
+      "description": "King George VI works with an unconventional speech therapist to overcome his stammer.",
+      "trailers": [
+        {
+          "source": "HXMqX9s67kY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0887912",
@@ -392,7 +458,7 @@
       "name": "The Hurt Locker",
       "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
       "background": "https://images.metahub.space/background/medium/tt0887912/img",
-      "releaseInfo": "2008",
+      "releaseInfo": "2009",
       "genres": [
         "Drama",
         "Thriller",
@@ -408,7 +474,13 @@
       "director": [
         "Kathryn Bigelow"
       ],
-      "description": "A reckless bomb disposal expert joins a US Army team in Baghdad."
+      "description": "A reckless bomb disposal expert joins a US Army team in Baghdad.",
+      "trailers": [
+        {
+          "source": "4mgWq9wZs2o",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1010048",
@@ -431,7 +503,13 @@
         "Danny Boyle",
         "Loveleen Tandan"
       ],
-      "description": "A young man from the Mumbai slums is one question away from a fortune and is accused of cheating."
+      "description": "A young man from the Mumbai slums is one question away from a fortune and is accused of cheating.",
+      "trailers": [
+        {
+          "source": "AIzbwV7on6Q",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0477348",
@@ -455,7 +533,13 @@
         "Ethan Coen",
         "Joel Coen"
       ],
-      "description": "A hunter who takes money from a drug deal gone wrong is pursued by a remorseless killer."
+      "description": "A hunter who takes money from a drug deal gone wrong is pursued by a remorseless killer.",
+      "trailers": [
+        {
+          "source": "A0oNrgumrlE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0407887",
@@ -492,7 +576,7 @@
       "name": "Crash",
       "poster": "https://images.metahub.space/poster/medium/tt0375679/img",
       "background": "https://images.metahub.space/background/medium/tt0375679/img",
-      "releaseInfo": "2004",
+      "releaseInfo": "2005",
       "genres": [
         "Crime",
         "Drama",
@@ -508,7 +592,13 @@
       "director": [
         "Paul Haggis"
       ],
-      "description": "Over two days, the lives of strangers in Los Angeles collide over race, fear and anger."
+      "description": "Over two days, the lives of strangers in Los Angeles collide over race, fear and anger.",
+      "trailers": [
+        {
+          "source": "dgepOrbliX4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0405159",
@@ -516,7 +606,7 @@
       "name": "Million Dollar Baby",
       "poster": "https://images.metahub.space/poster/medium/tt0405159/img",
       "background": "https://images.metahub.space/background/medium/tt0405159/img",
-      "releaseInfo": "2004",
+      "releaseInfo": "2005",
       "genres": [
         "Drama",
         "Sport"
@@ -530,7 +620,13 @@
       "director": [
         "Clint Eastwood"
       ],
-      "description": "An ageing trainer reluctantly takes on a determined woman who wants to box."
+      "description": "An ageing trainer reluctantly takes on a determined woman who wants to box.",
+      "trailers": [
+        {
+          "source": "5_RsHRmIRBY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0167260",
@@ -553,7 +649,13 @@
       "director": [
         "Peter Jackson"
       ],
-      "description": "Frodo and Sam near Mount Doom while their friends make a last stand against Sauron."
+      "description": "Frodo and Sam near Mount Doom while their friends make a last stand against Sauron.",
+      "trailers": [
+        {
+          "source": "zckJCxYxn1g",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0299658",
@@ -561,7 +663,7 @@
       "name": "Chicago",
       "poster": "https://images.metahub.space/poster/medium/tt0299658/img",
       "background": "https://images.metahub.space/background/medium/tt0299658/img",
-      "releaseInfo": "2002",
+      "releaseInfo": "2003",
       "genres": [
         "Comedy",
         "Crime",
@@ -577,7 +679,13 @@
       "director": [
         "Rob Marshall"
       ],
-      "description": "Two women accused of murder compete for fame and freedom in 1920s Chicago."
+      "description": "Two women accused of murder compete for fame and freedom in 1920s Chicago.",
+      "trailers": [
+        {
+          "source": "YwXWryx-oJ0",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

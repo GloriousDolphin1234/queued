@@ -1,3 +1,310 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-31T01:51:24Z",
+      "added": 32,
+      "removed": 32,
+      "healed": 558,
+      "duplicatesRemoved": 0,
+      "rows": [
+        {
+          "id": "trending-movies",
+          "added": [
+            "The Further Mis-Adventures of Cliff Booth",
+            "Ray Gunn",
+            "Dune",
+            "En nombre de otro",
+            "Home Alone",
+            "Love Actually",
+            "Harry Potter and the Sorcerer's Stone",
+            "Dune: Part Two",
+            "National Lampoon's Christmas Vacation",
+            "You Can See Everything",
+            "I Play Rocky",
+            "It's a Wonderful Life",
+            "Die Hard",
+            "Once Upon a Time in... Hollywood",
+            "Home Alone 2: Lost in New York",
+            "Elf",
+            "The Holiday"
+          ],
+          "removed": [
+            "Avengers: Doomsday",
+            "Dune: Part Three",
+            "Clayface",
+            "Toy Story 5",
+            "The Devil Wears Prada 2",
+            "Disclosure Day",
+            "Backrooms",
+            "Digger",
+            "The Social Reckoning",
+            "Wildwood",
+            "Coyote vs. Acme",
+            "Werwulf",
+            "Michael",
+            "One Battle After Another",
+            "Sinners",
+            "Frankenstein",
+            "Hamnet"
+          ],
+          "healed": 3
+        },
+        {
+          "id": "trending-series",
+          "added": [
+            "Nocturne",
+            "Emily in Paris",
+            "Black Clover",
+            "Goliath",
+            "The Gilded Age",
+            "The Murder of JonBenét Ramsey",
+            "The Body",
+            "Game of Thrones",
+            "Bad Monkey",
+            "Pride and Prejudice",
+            "The Lord of the Rings: The Rings of Power",
+            "The Hunting Wives",
+            "3 Body Problem",
+            "The Mentalist",
+            "Breaking Bad"
+          ],
+          "removed": [
+            "A Knight of the Seven Kingdoms",
+            "House of the Dragon",
+            "Lanterns",
+            "VisionQuest",
+            "Carrie",
+            "East of Eden",
+            "Ted Lasso",
+            "Silo",
+            "Reacher",
+            "Neagley",
+            "Landman",
+            "The Boys",
+            "Pluribus",
+            "Severance",
+            "Stranger Things"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "4k-showcase-movies",
+          "added": [],
+          "removed": [],
+          "healed": 12
+        },
+        {
+          "id": "4k-showcase-series",
+          "added": [],
+          "removed": [],
+          "healed": 6
+        },
+        {
+          "id": "streaming-netflix",
+          "added": [],
+          "removed": [],
+          "healed": 14
+        },
+        {
+          "id": "streaming-hbo-max",
+          "added": [],
+          "removed": [],
+          "healed": 8
+        },
+        {
+          "id": "streaming-disney-plus",
+          "added": [],
+          "removed": [],
+          "healed": 13
+        },
+        {
+          "id": "streaming-prime-video",
+          "added": [],
+          "removed": [],
+          "healed": 14
+        },
+        {
+          "id": "streaming-apple-tv",
+          "added": [],
+          "removed": [],
+          "healed": 15
+        },
+        {
+          "id": "streaming-hulu",
+          "added": [],
+          "removed": [],
+          "healed": 16
+        },
+        {
+          "id": "streaming-paramount-plus",
+          "added": [],
+          "removed": [],
+          "healed": 9
+        },
+        {
+          "id": "streaming-peacock",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "genre-action",
+          "added": [],
+          "removed": [],
+          "healed": 16
+        },
+        {
+          "id": "genre-adventure",
+          "added": [],
+          "removed": [],
+          "healed": 20
+        },
+        {
+          "id": "genre-animation",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "genre-comedy",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-crime",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "genre-drama",
+          "added": [],
+          "removed": [],
+          "healed": 14
+        },
+        {
+          "id": "genre-fantasy",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "genre-horror",
+          "added": [],
+          "removed": [],
+          "healed": 20
+        },
+        {
+          "id": "genre-mystery",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "genre-romance",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "genre-thriller",
+          "added": [],
+          "removed": [],
+          "healed": 19
+        },
+        {
+          "id": "genre-documentary",
+          "added": [],
+          "removed": [],
+          "healed": 20
+        },
+        {
+          "id": "genre-western",
+          "added": [],
+          "removed": [],
+          "healed": 19
+        },
+        {
+          "id": "anime-series",
+          "added": [],
+          "removed": [],
+          "healed": 11
+        },
+        {
+          "id": "anime-movies",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "mind-bending-movies",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "sci-fi-series",
+          "added": [],
+          "removed": [],
+          "healed": 17
+        },
+        {
+          "id": "a24",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "pixar",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "studio-ghibli",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "best-of-the-80s",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "best-of-the-90s",
+          "added": [],
+          "removed": [],
+          "healed": 15
+        },
+        {
+          "id": "best-picture-winners",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "emmy-best-drama",
+          "added": [],
+          "removed": [],
+          "healed": 12
+        },
+        {
+          "id": "family-movies",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "kids-series",
+          "added": [],
+          "removed": [],
+          "healed": 17
+        }
+      ],
+      "errors": []
+    }
+  ]
 }

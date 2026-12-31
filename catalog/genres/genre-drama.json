@@ -33,7 +33,7 @@
       "name": "Schindler's List",
       "poster": "https://images.metahub.space/poster/medium/tt0108052/img",
       "background": "https://images.metahub.space/background/medium/tt0108052/img",
-      "releaseInfo": "1993",
+      "releaseInfo": "1994",
       "genres": [
         "Biography",
         "Drama",
@@ -48,7 +48,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "A German businessman saves more than a thousand Jews from the Holocaust by employing them in his factory."
+      "description": "A German businessman saves more than a thousand Jews from the Holocaust by employing them in his factory.",
+      "trailers": [
+        {
+          "source": "v0RB-3sWbBA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0109830",
@@ -98,7 +104,13 @@
       "director": [
         "Sidney Lumet"
       ],
-      "description": "One juror asks eleven others to take a second look at a murder case that seems settled."
+      "description": "One juror asks eleven others to take a second look at a murder case that seems settled.",
+      "trailers": [
+        {
+          "source": "TEN-2uTi2c0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0073486",
@@ -119,7 +131,13 @@
       "director": [
         "Miloš Forman"
       ],
-      "description": "A rebellious patient shakes up a mental hospital ward ruled by a controlling nurse."
+      "description": "A rebellious patient shakes up a mental hospital ward ruled by a controlling nurse.",
+      "trailers": [
+        {
+          "source": "F4da9uRIg8c",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0469494",
@@ -127,7 +145,7 @@
       "name": "There Will Be Blood",
       "poster": "https://images.metahub.space/poster/medium/tt0469494/img",
       "background": "https://images.metahub.space/background/medium/tt0469494/img",
-      "releaseInfo": "2007",
+      "releaseInfo": "2008",
       "genres": [
         "Drama"
       ],
@@ -140,7 +158,13 @@
       "director": [
         "Paul Thomas Anderson"
       ],
-      "description": "An oil prospector's hunger for wealth sets him against a young preacher."
+      "description": "An oil prospector's hunger for wealth sets him against a young preacher.",
+      "trailers": [
+        {
+          "source": "-bEwlq_7f4s",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2582802",
@@ -176,7 +200,7 @@
       "name": "Good Will Hunting",
       "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
       "background": "https://images.metahub.space/background/medium/tt0119217/img",
-      "releaseInfo": "1997",
+      "releaseInfo": "1998",
       "genres": [
         "Drama",
         "Romance"
@@ -217,7 +241,13 @@
       "director": [
         "Kenneth Lonergan"
       ],
-      "description": "A withdrawn janitor returns to his home town to care for his teenage nephew."
+      "description": "A withdrawn janitor returns to his home town to care for his teenage nephew.",
+      "trailers": [
+        {
+          "source": "NxQmuJnrjxg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6751668",
@@ -294,7 +324,13 @@
       "director": [
         "Martin Scorsese"
       ],
-      "description": "A lonely veteran driving a cab through night-time New York slides toward violence."
+      "description": "A lonely veteran driving a cab through night-time New York slides toward violence.",
+      "trailers": [
+        {
+          "source": "zdqCqDSTVNI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt7653254",
@@ -315,7 +351,13 @@
       "director": [
         "Noah Baumbach"
       ],
-      "description": "A theatre director and an actress go through a painful divorce while raising their son."
+      "description": "A theatre director and an actress go through a painful divorce while raising their son.",
+      "trailers": [
+        {
+          "source": "BHi-a1n8t7M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1285016",
@@ -350,7 +392,7 @@
       "name": "Room",
       "poster": "https://images.metahub.space/poster/medium/tt3170832/img",
       "background": "https://images.metahub.space/background/medium/tt3170832/img",
-      "releaseInfo": "2015",
+      "releaseInfo": "2016",
       "genres": [
         "Drama",
         "Thriller"
@@ -364,7 +406,13 @@
       "director": [
         "Lenny Abrahamson"
       ],
-      "description": "A young mother and her five-year-old son live as captives in a single small room."
+      "description": "A young mother and her five-year-old son live as captives in a single small room.",
+      "trailers": [
+        {
+          "source": "yfBdUPAjiVQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4975722",
@@ -386,7 +434,13 @@
       "director": [
         "Barry Jenkins"
       ],
-      "description": "Three chapters follow a young Black man growing up in Miami and coming to terms with who he is."
+      "description": "Three chapters follow a young Black man growing up in Miami and coming to terms with who he is.",
+      "trailers": [
+        {
+          "source": "9NJj12tJzqc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0056592",
@@ -394,7 +448,7 @@
       "name": "To Kill a Mockingbird",
       "poster": "https://images.metahub.space/poster/medium/tt0056592/img",
       "background": "https://images.metahub.space/background/medium/tt0056592/img",
-      "releaseInfo": "1962",
+      "releaseInfo": "1963",
       "genres": [
         "Crime",
         "Drama"
@@ -408,7 +462,13 @@
       "director": [
         "Robert Mulligan"
       ],
-      "description": "In the Depression-era South, a lawyer defends a Black man falsely accused of rape as his children look on."
+      "description": "In the Depression-era South, a lawyer defends a Black man falsely accused of rape as his children look on.",
+      "trailers": [
+        {
+          "source": "KR7loA_oziY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0180093",
@@ -455,7 +515,13 @@
       "director": [
         "Sam Mendes"
       ],
-      "description": "A suburban father in a midlife crisis becomes fixated on his daughter's friend."
+      "description": "A suburban father in a midlife crisis becomes fixated on his daughter's friend.",
+      "trailers": [
+        {
+          "source": "XCxzXblZyfQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt10272386",
@@ -463,7 +529,7 @@
       "name": "The Father",
       "poster": "https://images.metahub.space/poster/medium/tt10272386/img",
       "background": "https://images.metahub.space/background/medium/tt10272386/img",
-      "releaseInfo": "2020",
+      "releaseInfo": "2021",
       "genres": [
         "Drama",
         "Mystery"
@@ -477,7 +543,13 @@
       "director": [
         "Florian Zeller"
       ],
-      "description": "An elderly man refuses help from his daughter as his grip on time and place slips."
+      "description": "An elderly man refuses help from his daughter as his grip on time and place slips.",
+      "trailers": [
+        {
+          "source": "g0ox9ExOA1M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt15398776",
@@ -528,7 +600,13 @@
       "director": [
         "Peter Weir"
       ],
-      "description": "An unusual English teacher encourages the boys of a strict school to think for themselves."
+      "description": "An unusual English teacher encourages the boys of a strict school to think for themselves.",
+      "trailers": [
+        {
+          "source": "l8TYfccpdEU",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

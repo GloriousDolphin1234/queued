@@ -20,7 +20,13 @@
       "director": [
         "Rian Johnson"
       ],
-      "description": "A detective investigates the death of a crime novelist and his quarrelsome family."
+      "description": "A detective investigates the death of a crime novelist and his quarrelsome family.",
+      "trailers": [
+        {
+          "source": "qOg3AoRc4nI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt11564570",
@@ -44,7 +50,13 @@
       "director": [
         "Rian Johnson"
       ],
-      "description": "Detective Benoit Blanc joins a tech billionaire's friends for a murder game on a Greek island."
+      "description": "Detective Benoit Blanc joins a tech billionaire's friends for a murder game on a Greek island.",
+      "trailers": [
+        {
+          "source": "gj5ibYSz8C0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0047396",
@@ -67,7 +79,13 @@
       "director": [
         "Alfred Hitchcock"
       ],
-      "description": "Stuck at home with a broken leg, a photographer becomes sure that a neighbour has committed murder."
+      "description": "Stuck at home with a broken leg, a photographer becomes sure that a neighbour has committed murder.",
+      "trailers": [
+        {
+          "source": "iZOTTxwzyMU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0052357",
@@ -90,7 +108,13 @@
       "director": [
         "Alfred Hitchcock"
       ],
-      "description": "A retired detective with a fear of heights becomes obsessed with the woman he is hired to follow."
+      "description": "A retired detective with a fear of heights becomes obsessed with the woman he is hired to follow.",
+      "trailers": [
+        {
+          "source": "UHhsEYDg8GI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1392214",
@@ -225,7 +249,13 @@
       "director": [
         "Christopher Nolan"
       ],
-      "description": "Two magicians in Victorian London become dangerously obsessed with outdoing each other."
+      "description": "Two magicians in Victorian London become dangerously obsessed with outdoing each other.",
+      "trailers": [
+        {
+          "source": "evIumJkQ8c4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0353969",
@@ -248,7 +278,13 @@
       "director": [
         "Bong Joon Ho"
       ],
-      "description": "Detectives in a small South Korean town struggle to catch a serial murderer in the 1980s."
+      "description": "Detectives in a small South Korean town struggle to catch a serial murderer in the 1980s.",
+      "trailers": [
+        {
+          "source": "0n_HQwQU8ls",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0327056",
@@ -270,7 +306,13 @@
       "director": [
         "Clint Eastwood"
       ],
-      "description": "Three childhood friends are brought together again when the daughter of one is murdered."
+      "description": "Three childhood friends are brought together again when the daughter of one is murdered.",
+      "trailers": [
+        {
+          "source": "W7NktJhrRYQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt5362988",
@@ -294,7 +336,13 @@
       "director": [
         "Taylor Sheridan"
       ],
-      "description": "A wildlife tracker and an FBI agent investigate a death on a Wyoming reservation."
+      "description": "A wildlife tracker and an FBI agent investigate a death on a Wyoming reservation.",
+      "trailers": [
+        {
+          "source": "E0qRHABxvfc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1568346",
@@ -316,7 +364,13 @@
       "director": [
         "David Fincher"
       ],
-      "description": "A journalist and a troubled hacker investigate a disappearance from forty years earlier."
+      "description": "A journalist and a troubled hacker investigate a disappearance from forty years earlier.",
+      "trailers": [
+        {
+          "source": "svucpVzRBD4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0071877",
@@ -340,7 +394,13 @@
       "director": [
         "Sidney Lumet"
       ],
-      "description": "Hercule Poirot questions a carriage full of suspects after a passenger is killed on a snowbound train."
+      "description": "Hercule Poirot questions a carriage full of suspects after a passenger is killed on a snowbound train.",
+      "trailers": [
+        {
+          "source": "E-YJjWoanCo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0088930",
@@ -364,7 +424,13 @@
       "director": [
         "Jonathan Lynn"
       ],
-      "description": "Six guests with something to hide gather at a mansion where the host turns up dead."
+      "description": "Six guests with something to hide gather at a mansion where the host turns up dead.",
+      "trailers": [
+        {
+          "source": "KEXdWfsKZ1k",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0033870",
@@ -388,7 +454,13 @@
       "director": [
         "John Huston"
       ],
-      "description": "Private eye Sam Spade is drawn into a ruthless hunt for a jewelled statuette."
+      "description": "Private eye Sam Spade is drawn into a ruthless hunt for a jewelled statuette.",
+      "trailers": [
+        {
+          "source": "Yv-BPuqhW9U",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0037008",
@@ -410,9 +482,16 @@
         "Judith Anderson"
       ],
       "director": [
-        "Otto Preminger"
+        "Otto Preminger",
+        "Rouben Mamoulian"
       ],
-      "description": "A detective investigating the murder of an advertising executive falls for her portrait."
+      "description": "A detective investigating the murder of an advertising executive falls for her portrait.",
+      "trailers": [
+        {
+          "source": "KgGtRJY516E",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0041959",
@@ -420,7 +499,7 @@
       "name": "The Third Man",
       "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
       "background": "https://images.metahub.space/background/medium/tt0041959/img",
-      "releaseInfo": "1949",
+      "releaseInfo": "1950",
       "genres": [
         "Drama",
         "Film-Noir",
@@ -435,7 +514,13 @@
       "director": [
         "Carol Reed"
       ],
-      "description": "In postwar Vienna, a writer looks into the death of an old friend and finds the story does not add up."
+      "description": "In postwar Vienna, a writer looks into the death of an old friend and finds the story does not add up.",
+      "trailers": [
+        {
+          "source": "Y7nwySBGqCo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0166924",
@@ -459,7 +544,13 @@
       "director": [
         "David Lynch"
       ],
-      "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood."
+      "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood.",
+      "trailers": [
+        {
+          "source": "3oa64ktrwKY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0091605",
@@ -483,7 +574,13 @@
       "director": [
         "Jean-Jacques Annaud"
       ],
-      "description": "A Franciscan friar investigates a string of deaths at a medieval abbey."
+      "description": "A Franciscan friar investigates a string of deaths at a medieval abbey.",
+      "trailers": [
+        {
+          "source": "BX2u0cxj-KU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0230600",
@@ -507,7 +604,13 @@
       "director": [
         "Alejandro Amenábar"
       ],
-      "description": "In a dark house on Jersey, a mother becomes convinced that her family is not alone."
+      "description": "In a dark house on Jersey, a mother becomes convinced that her family is not alone.",
+      "trailers": [
+        {
+          "source": "8upnnx2onik",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0280707",
@@ -515,7 +618,7 @@
       "name": "Gosford Park",
       "poster": "https://images.metahub.space/poster/medium/tt0280707/img",
       "background": "https://images.metahub.space/background/medium/tt0280707/img",
-      "releaseInfo": "2001",
+      "releaseInfo": "2002",
       "genres": [
         "Comedy",
         "Drama",
@@ -531,7 +634,13 @@
       "director": [
         "Robert Altman"
       ],
-      "description": "A murder interrupts a weekend shooting party at an English country house in 1932."
+      "description": "A murder interrupts a weekend shooting party at an English country house in 1932.",
+      "trailers": [
+        {
+          "source": "o0m00hg1PKY",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

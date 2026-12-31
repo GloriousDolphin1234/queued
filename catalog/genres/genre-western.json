@@ -6,7 +6,7 @@
       "name": "The Good, the Bad and the Ugly",
       "poster": "https://images.metahub.space/poster/medium/tt0060196/img",
       "background": "https://images.metahub.space/background/medium/tt0060196/img",
-      "releaseInfo": "1966",
+      "releaseInfo": "1967",
       "genres": [
         "Adventure",
         "Drama",
@@ -34,7 +34,7 @@
       "name": "Once Upon a Time in the West",
       "poster": "https://images.metahub.space/poster/medium/tt0064116/img",
       "background": "https://images.metahub.space/background/medium/tt0064116/img",
-      "releaseInfo": "1968",
+      "releaseInfo": "1969",
       "genres": [
         "Drama",
         "Western"
@@ -48,7 +48,13 @@
       "director": [
         "Sergio Leone"
       ],
-      "description": "A harmonica-playing stranger and a widow stand between a hired killer and a valuable piece of land."
+      "description": "A harmonica-playing stranger and a widow stand between a hired killer and a valuable piece of land.",
+      "trailers": [
+        {
+          "source": "Yw-Av9BpC-w",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0105695",
@@ -70,7 +76,13 @@
       "director": [
         "Clint Eastwood"
       ],
-      "description": "A retired gunslinger takes one last job to support his children."
+      "description": "A retired gunslinger takes one last job to support his children.",
+      "trailers": [
+        {
+          "source": "amE57OniG9Y",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1853728",
@@ -105,7 +117,7 @@
       "name": "For a Few Dollars More",
       "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
       "background": "https://images.metahub.space/background/medium/tt0059578/img",
-      "releaseInfo": "1965",
+      "releaseInfo": "1967",
       "genres": [
         "Drama",
         "Western"
@@ -119,7 +131,13 @@
       "director": [
         "Sergio Leone"
       ],
-      "description": "Two bounty hunters form an uneasy partnership to catch the same outlaw."
+      "description": "Two bounty hunters form an uneasy partnership to catch the same outlaw.",
+      "trailers": [
+        {
+          "source": "xZm8i5sGlWI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0058461",
@@ -127,7 +145,7 @@
       "name": "A Fistful of Dollars",
       "poster": "https://images.metahub.space/poster/medium/tt0058461/img",
       "background": "https://images.metahub.space/background/medium/tt0058461/img",
-      "releaseInfo": "1964",
+      "releaseInfo": "1967",
       "genres": [
         "Drama",
         "Western"
@@ -141,7 +159,13 @@
       "director": [
         "Sergio Leone"
       ],
-      "description": "A wandering gunslinger plays two feuding families against each other in a border town."
+      "description": "A wandering gunslinger plays two feuding families against each other in a border town.",
+      "trailers": [
+        {
+          "source": "f_oZUWAdEe8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1403865",
@@ -165,7 +189,13 @@
         "Ethan Coen",
         "Joel Coen"
       ],
-      "description": "A fourteen-year-old hires a hard-drinking marshal to track down her father's killer."
+      "description": "A fourteen-year-old hires a hard-drinking marshal to track down her father's killer.",
+      "trailers": [
+        {
+          "source": "Q5fEgKj9QNs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0108358",
@@ -189,7 +219,13 @@
       "director": [
         "George P. Cosmatos"
       ],
-      "description": "Wyatt Earp hopes for a quiet life in Arizona but ends up at war with a gang of outlaws."
+      "description": "Wyatt Earp hopes for a quiet life in Arizona but ends up at war with a gang of outlaws.",
+      "trailers": [
+        {
+          "source": "XTWYKf5hXIg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0064115",
@@ -213,7 +249,13 @@
       "director": [
         "George Roy Hill"
       ],
-      "description": "Two charming outlaws flee to Bolivia with a relentless posse on their trail."
+      "description": "Two charming outlaws flee to Bolivia with a relentless posse on their trail.",
+      "trailers": [
+        {
+          "source": "YdJW2UxvSFQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0049730",
@@ -236,7 +278,13 @@
       "director": [
         "John Ford"
       ],
-      "description": "A Civil War veteran spends years hunting for the niece taken in a raid on his family."
+      "description": "A Civil War veteran spends years hunting for the niece taken in a raid on his family.",
+      "trailers": [
+        {
+          "source": "pJXgjw_5erE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0044706",
@@ -260,7 +308,13 @@
       "director": [
         "Fred Zinnemann"
       ],
-      "description": "A town marshal faces a returning killer alone as the clock runs down and the townsfolk look away."
+      "description": "A town marshal faces a returning killer alone as the clock runs down and the townsfolk look away.",
+      "trailers": [
+        {
+          "source": "vFRm6xPDLFc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0381849",
@@ -283,7 +337,13 @@
       "director": [
         "James Mangold"
       ],
-      "description": "A struggling rancher agrees to escort a captured outlaw to the prison train."
+      "description": "A struggling rancher agrees to escort a captured outlaw to the prison train.",
+      "trailers": [
+        {
+          "source": "Kv6apbWxb5M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0099348",
@@ -305,7 +365,13 @@
       "director": [
         "Kevin Costner"
       ],
-      "description": "A Union officer posted to the frontier forms a bond with a Lakota community."
+      "description": "A Union officer posted to the frontier forms a bond with a Lakota community.",
+      "trailers": [
+        {
+          "source": "N4gr-uXUg1M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0054047",
@@ -328,7 +394,13 @@
       "director": [
         "John Sturges"
       ],
-      "description": "Seven gunmen are hired to defend a poor Mexican village from bandits."
+      "description": "Seven gunmen are hired to defend a poor Mexican village from bandits.",
+      "trailers": [
+        {
+          "source": "MAOaEaSgwGQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0443680",
@@ -352,7 +424,13 @@
       "director": [
         "Andrew Dominik"
       ],
-      "description": "A young admirer joins the gang of outlaw Jesse James and comes to resent his hero."
+      "description": "A young admirer joins the gang of outlaw Jesse James and comes to resent his hero.",
+      "trailers": [
+        {
+          "source": "SrGmmitc62Q",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3460252",
@@ -374,7 +452,13 @@
       "director": [
         "Quentin Tarantino"
       ],
-      "description": "Eight strangers wait out a blizzard in a Wyoming cabin, and not all of them are who they claim to be."
+      "description": "Eight strangers wait out a blizzard in a Wyoming cabin, and not all of them are who they claim to be.",
+      "trailers": [
+        {
+          "source": "GRG7fAPksbg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6412452",
@@ -397,7 +481,13 @@
         "Ethan Coen",
         "Joel Coen"
       ],
-      "description": "Six tales of the American frontier, from a singing gunslinger to a mysterious stagecoach ride."
+      "description": "Six tales of the American frontier, from a singing gunslinger to a mysterious stagecoach ride.",
+      "trailers": [
+        {
+          "source": "_2PyxzSH1HM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0075029",
@@ -420,7 +510,13 @@
       "director": [
         "Clint Eastwood"
       ],
-      "description": "A Missouri farmer turned outlaw heads for Texas, hunted by the men who killed his family."
+      "description": "A Missouri farmer turned outlaw heads for Texas, hunted by the men who killed his family.",
+      "trailers": [
+        {
+          "source": "YvXl6Ij-LhQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0046303",
@@ -443,7 +539,13 @@
       "director": [
         "George Stevens"
       ],
-      "description": "A drifter with a gunfighter's past sides with homesteaders against a cattle baron."
+      "description": "A drifter with a gunfighter's past sides with homesteaders against a cattle baron.",
+      "trailers": [
+        {
+          "source": "9R16fkT71dM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0065214",
@@ -466,7 +568,13 @@
       "director": [
         "Sam Peckinpah"
       ],
-      "description": "Ageing outlaws take one last job on the Mexican border as their world disappears."
+      "description": "Ageing outlaws take one last job on the Mexican border as their world disappears.",
+      "trailers": [
+        {
+          "source": "kdy0t_8mQBw",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

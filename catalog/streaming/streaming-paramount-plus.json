@@ -14,8 +14,8 @@
       ],
       "cast": [
         "Melissa Navia",
-        "Christina Chong",
-        "Anson Mount"
+        "Anson Mount",
+        "Ethan Peck"
       ],
       "director": [
         "Akiva Goldsman",
@@ -154,8 +154,8 @@
       ],
       "cast": [
         "Jeremy Renner",
-        "Dianne Wiest",
-        "Hugh Dillon"
+        "Hugh Dillon",
+        "Tobi Bamtefa"
       ],
       "director": [
         "Hugh Dillon",
@@ -164,7 +164,7 @@
       "description": "A power broker keeps the peace in a Michigan town whose main business is prisons.",
       "trailers": [
         {
-          "source": "6iOWWVa1iGU",
+          "source": "VkQzvwxOp0s",
           "type": "Trailer"
         }
       ]
@@ -192,7 +192,7 @@
       "description": "The Dutton family crosses the Great Plains in search of a new home in the West.",
       "trailers": [
         {
-          "source": "rN0wIC1hVzg",
+          "source": "Y2Q7Kwz4fU0",
           "type": "Trailer"
         }
       ]
@@ -249,7 +249,7 @@
       "description": "Producer Albert S. Ruddy fights the studio, the mob and the clock to make The Godfather.",
       "trailers": [
         {
-          "source": "FnU1veYAAyU",
+          "source": "iowLzO9-aew",
           "type": "Trailer"
         }
       ]
@@ -322,9 +322,9 @@
       "background": "https://images.metahub.space/background/medium/tt9184820/img",
       "releaseInfo": "2020–2024",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Tawny Newsome",
@@ -377,23 +377,28 @@
       "name": "The Good Fight",
       "poster": "https://images.metahub.space/poster/medium/tt5853176/img",
       "background": "https://images.metahub.space/background/medium/tt5853176/img",
-      "releaseInfo": "2017",
+      "releaseInfo": "2017–2022",
       "genres": [
         "Crime",
         "Drama"
       ],
       "cast": [
         "Christine Baranski",
-        "Rose Leslie",
-        "Cush Jumbo",
-        "Delroy Lindo"
+        "Sarah Steele",
+        "Nyambi Nyambi"
       ],
       "director": [
         "Michelle King",
         "Robert King",
         "Phil Alden Robinson"
       ],
-      "description": "Lawyer Diane Lockhart starts again at a new Chicago firm after losing her savings."
+      "description": "Lawyer Diane Lockhart starts again at a new Chicago firm after losing her savings.",
+      "trailers": [
+        {
+          "source": "tBZpCjzc_oM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2934286",
@@ -410,7 +415,7 @@
       "cast": [
         "Pablo Schreiber",
         "Shabana Azmi",
-        "Natasha Culzac"
+        "Natascha McElhone"
       ],
       "director": [
         "Steven Kane",
@@ -438,8 +443,8 @@
       ],
       "cast": [
         "Peyton List",
-        "Kristian Flores",
-        "Milo Manheim"
+        "Kristian Ventura",
+        "Spencer Macpherson"
       ],
       "director": [
         "Megan Trinrud",
@@ -448,7 +453,7 @@
       "description": "A teenager stuck in her high school's afterlife tries to solve her own disappearance.",
       "trailers": [
         {
-          "source": "5El5uMGZUYk",
+          "source": "nB2w3OuaP64",
           "type": "Trailer"
         }
       ]
@@ -466,9 +471,9 @@
         "Western"
       ],
       "cast": [
-        "Shea Whigham",
         "David Oyelowo",
-        "Forrest Goodluck"
+        "Lauren E. Banks",
+        "Demi Singleton"
       ],
       "director": [
         "Chad Feehan"

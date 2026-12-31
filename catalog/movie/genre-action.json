@@ -79,7 +79,13 @@
         "Chad Stahelski",
         "David Leitch"
       ],
-      "description": "A retired hitman goes after the gangsters who took his car and killed his dog."
+      "description": "A retired hitman goes after the gangsters who took his car and killed his dog.",
+      "trailers": [
+        {
+          "source": "6r0s41Ju5XA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0468569",
@@ -89,9 +95,8 @@
       "background": "https://images.metahub.space/background/medium/tt0468569/img",
       "releaseInfo": "2008",
       "genres": [
-        "Action",
         "Crime",
-        "Drama"
+        "Thriller"
       ],
       "cast": [
         "Christian Bale",
@@ -131,7 +136,13 @@
       "director": [
         "James Cameron"
       ],
-      "description": "A reprogrammed Terminator protects young John Connor from a more advanced machine."
+      "description": "A reprogrammed Terminator protects young John Connor from a more advanced machine.",
+      "trailers": [
+        {
+          "source": "BuBD2s2NmEM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0172495",
@@ -167,7 +178,7 @@
       "name": "The Raid: Redemption",
       "poster": "https://images.metahub.space/poster/medium/tt1899353/img",
       "background": "https://images.metahub.space/background/medium/tt1899353/img",
-      "releaseInfo": "2011",
+      "releaseInfo": "2012",
       "genres": [
         "Action",
         "Crime",
@@ -182,7 +193,13 @@
       "director": [
         "Gareth Evans"
       ],
-      "description": "A police squad is trapped in a Jakarta tower block controlled by a drug lord."
+      "description": "A police squad is trapped in a Jakarta tower block controlled by a drug lord.",
+      "trailers": [
+        {
+          "source": "GDYwcjhvD-Y",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4912910",
@@ -205,7 +222,13 @@
       "director": [
         "Christopher McQuarrie"
       ],
-      "description": "Ethan Hunt and his team race to recover stolen plutonium."
+      "description": "Ethan Hunt and his team race to recover stolen plutonium.",
+      "trailers": [
+        {
+          "source": "MEOOas3JZt0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0266697",
@@ -228,7 +251,13 @@
       "director": [
         "Quentin Tarantino"
       ],
-      "description": "A former assassin wakes from a coma and starts working through a list of the people who betrayed her."
+      "description": "A former assassin wakes from a coma and starts working through a list of the people who betrayed her.",
+      "trailers": [
+        {
+          "source": "sXwXk3jcrfU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0090605",
@@ -240,7 +269,7 @@
       "genres": [
         "Action",
         "Adventure",
-        "Horror"
+        "Sci-Fi"
       ],
       "cast": [
         "Sigourney Weaver",
@@ -251,7 +280,13 @@
       "director": [
         "James Cameron"
       ],
-      "description": "Ellen Ripley returns with a squad of marines to a colony overrun by the creatures she once survived."
+      "description": "Ellen Ripley returns with a squad of marines to a colony overrun by the creatures she once survived.",
+      "trailers": [
+        {
+          "source": "8OxirbuHsBA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0111257",
@@ -274,7 +309,13 @@
       "director": [
         "Jan de Bont"
       ],
-      "description": "A bomb on a Los Angeles bus will go off if the speed drops below fifty miles an hour."
+      "description": "A bomb on a Los Angeles bus will go off if the speed drops below fifty miles an hour.",
+      "trailers": [
+        {
+          "source": "ee6wRRmcjrA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0104684",
@@ -282,7 +323,7 @@
       "name": "Hard Boiled",
       "poster": "https://images.metahub.space/poster/medium/tt0104684/img",
       "background": "https://images.metahub.space/background/medium/tt0104684/img",
-      "releaseInfo": "1992",
+      "releaseInfo": "2025",
       "genres": [
         "Action",
         "Crime",
@@ -290,14 +331,19 @@
       ],
       "cast": [
         "Chow Yun-Fat",
-        "Tony Chiu-Wai Leung",
-        "Teresa Mo",
-        "Philip Chan"
+        "Tony Leung Chiu-wai",
+        "Teresa Mo"
       ],
       "director": [
         "John Woo"
       ],
-      "description": "A Hong Kong cop teams up with an undercover officer to bring down a gang of gun smugglers."
+      "description": "A Hong Kong cop teams up with an undercover officer to bring down a gang of gun smugglers.",
+      "trailers": [
+        {
+          "source": "N_XBwks_MB8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0381061",
@@ -320,7 +366,13 @@
       "director": [
         "Martin Campbell"
       ],
-      "description": "On his first mission as 007, James Bond plays high-stakes poker against a banker to terrorists."
+      "description": "On his first mission as 007, James Bond plays high-stakes poker against a banker to terrorists.",
+      "trailers": [
+        {
+          "source": "p7D4U5YsZlM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0440963",
@@ -342,7 +394,13 @@
       "director": [
         "Paul Greengrass"
       ],
-      "description": "Jason Bourne hunts for the origins of the secret programme that made him an assassin."
+      "description": "Jason Bourne hunts for the origins of the secret programme that made him an assassin.",
+      "trailers": [
+        {
+          "source": "ohkW_xbPl9A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0190332",
@@ -350,7 +408,7 @@
       "name": "Crouching Tiger, Hidden Dragon",
       "poster": "https://images.metahub.space/poster/medium/tt0190332/img",
       "background": "https://images.metahub.space/background/medium/tt0190332/img",
-      "releaseInfo": "2000",
+      "releaseInfo": "2001",
       "genres": [
         "Action",
         "Adventure",
@@ -365,7 +423,13 @@
       "director": [
         "Ang Lee"
       ],
-      "description": "A stolen sword leads two warriors to a young noblewoman with a secret life."
+      "description": "A stolen sword leads two warriors to a young noblewoman with a secret life.",
+      "trailers": [
+        {
+          "source": "q-HrIQLdaNE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1631867",
@@ -387,7 +451,13 @@
       "director": [
         "Doug Liman"
       ],
-      "description": "A soldier relives the same losing battle against aliens and learns a little more each time."
+      "description": "A soldier relives the same losing battle against aliens and learns a little more each time.",
+      "trailers": [
+        {
+          "source": "eb8wTIcGLgQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1745960",
@@ -437,7 +507,13 @@
       "director": [
         "Michael Mann"
       ],
-      "description": "A master thief and a driven detective circle each other across Los Angeles."
+      "description": "A master thief and a driven detective circle each other across Los Angeles.",
+      "trailers": [
+        {
+          "source": "14oNcFxiVaQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3890160",
@@ -460,7 +536,13 @@
       "director": [
         "Edgar Wright"
       ],
-      "description": "A young getaway driver who lives by his playlists is forced into one last heist."
+      "description": "A young getaway driver who lives by his playlists is forced into one last heist.",
+      "trailers": [
+        {
+          "source": "jGGptGEAo2U",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt8178634",
@@ -511,7 +593,13 @@
       "director": [
         "John Woo"
       ],
-      "description": "An FBI agent and a terrorist end up wearing each other's faces."
+      "description": "An FBI agent and a terrorist end up wearing each other's faces.",
+      "trailers": [
+        {
+          "source": "3zebJ_NoduE",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

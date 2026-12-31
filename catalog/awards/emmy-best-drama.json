@@ -157,9 +157,8 @@
       ],
       "cast": [
         "Elisabeth Moss",
-        "Max Minghella",
-        "Amanda Brugel",
-        "Yvonne Strahovski"
+        "Yvonne Strahovski",
+        "Ann Dowd"
       ],
       "director": [
         "Bruce Miller"
@@ -167,7 +166,7 @@
       "description": "In a brutal theocracy, a woman forced to bear children for the powerful fights to survive.",
       "trailers": [
         {
-          "source": "XIpUWQpvGXg",
+          "source": "81PyH5TH-NQ",
           "type": "Trailer"
         }
       ]
@@ -216,14 +215,19 @@
       "cast": [
         "Claire Danes",
         "Mandy Patinkin",
-        "Rupert Friend",
-        "F. Murray Abraham"
+        "Damian Lewis"
       ],
       "director": [
         "Alex Gansa",
         "Howard Gordon"
       ],
-      "description": "A CIA officer suspects that a rescued American marine has been turned by al-Qaeda."
+      "description": "A CIA officer suspects that a rescued American marine has been turned by al-Qaeda.",
+      "trailers": [
+        {
+          "source": "KyFmS3wRPCQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0804503",
@@ -293,10 +297,18 @@
         "Drama"
       ],
       "cast": [
-        "Kiefer Sutherland"
+        "Kiefer Sutherland",
+        "Mary Lynn Rajskub",
+        "Carlos Bernard"
       ],
       "director": [],
-      "description": "Agent Jack Bauer races to stop terrorist plots in seasons that each cover a single day."
+      "description": "Agent Jack Bauer races to stop terrorist plots in seasons that each cover a single day.",
+      "trailers": [
+        {
+          "source": "kyWafhzs6zw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0411008",
@@ -348,7 +360,13 @@
       "director": [
         "Aaron Sorkin"
       ],
-      "description": "A US president and his senior staff handle politics and crises in the White House."
+      "description": "A US president and his senior staff handle politics and crises in the White House.",
+      "trailers": [
+        {
+          "source": "S1-ip47WYWc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0118437",
@@ -363,10 +381,9 @@
         "Mystery"
       ],
       "cast": [
-        "Steve Harris",
-        "Camryn Manheim",
-        "Michael Badalucco",
-        "Dylan McDermott"
+        "Dylan McDermott",
+        "Kelli Williams",
+        "Lara Flynn Boyle"
       ],
       "director": [],
       "description": "Lawyers at a small Boston firm defend difficult clients and wrestle with their consciences."
@@ -384,13 +401,18 @@
         "Mystery"
       ],
       "cast": [
-        "S. Epatha Merkerson",
-        "Sam Waterston",
         "Jerry Orbach",
-        "Steven Hill"
+        "Jesse L. Martin",
+        "Dennis Farina"
       ],
       "director": [],
-      "description": "New York crimes are followed from the police investigation to the courtroom."
+      "description": "New York crimes are followed from the police investigation to the courtroom.",
+      "trailers": [
+        {
+          "source": "RzN8cPlcMTU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0108757",
@@ -412,7 +434,13 @@
       "director": [
         "Michael Crichton"
       ],
-      "description": "Doctors and nurses fight to save lives in a busy Chicago emergency room."
+      "description": "Doctors and nurses fight to save lives in a busy Chicago emergency room.",
+      "trailers": [
+        {
+          "source": "q6Qgrb8lP4k",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0106079",
@@ -428,9 +456,8 @@
       ],
       "cast": [
         "Dennis Franz",
-        "Gordon Clapp",
-        "James McDaniel",
-        "Bill Brochtrup"
+        "Jimmy Smits",
+        "Gordon Clapp"
       ],
       "director": [],
       "description": "Detectives in a Manhattan precinct deal with violent crime and their own demons."
@@ -461,7 +488,7 @@
       "name": "Northern Exposure",
       "poster": "https://images.metahub.space/poster/medium/tt0098878/img",
       "background": "https://images.metahub.space/background/medium/tt0098878/img",
-      "releaseInfo": "1990",
+      "releaseInfo": "1990–1995",
       "genres": [
         "Comedy",
         "Drama"
@@ -472,7 +499,13 @@
         "Barry Corbin"
       ],
       "director": [],
-      "description": "A young New York doctor is sent to work in a remote and eccentric Alaskan town."
+      "description": "A young New York doctor is sent to work in a remote and eccentric Alaskan town.",
+      "trailers": [
+        {
+          "source": "3yipOV5cmrU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0090466",
@@ -485,10 +518,9 @@
         "Drama"
       ],
       "cast": [
-        "Harry Hamlin",
-        "Susan Dey",
         "Corbin Bernsen",
-        "Jill Eikenberry"
+        "Jill Eikenberry",
+        "Alan Rachins"
       ],
       "director": [],
       "description": "The partners and staff of a Los Angeles law firm juggle big cases and tangled private lives."
@@ -499,7 +531,7 @@
       "name": "Hill Street Blues",
       "poster": "https://images.metahub.space/poster/medium/tt0081873/img",
       "background": "https://images.metahub.space/background/medium/tt0081873/img",
-      "releaseInfo": "1981",
+      "releaseInfo": "1981–1987",
       "genres": [
         "Crime",
         "Drama",
@@ -520,7 +552,7 @@
       "name": "Cagney & Lacey",
       "poster": "https://images.metahub.space/poster/medium/tt0083395/img",
       "background": "https://images.metahub.space/background/medium/tt0083395/img",
-      "releaseInfo": "1981",
+      "releaseInfo": "1981–1988",
       "genres": [
         "Crime",
         "Drama",
@@ -528,10 +560,17 @@
       ],
       "cast": [
         "Tyne Daly",
-        "Sharon Gless"
+        "Sharon Gless",
+        "Al Waxman"
       ],
       "director": [],
-      "description": "Two female detectives with very different lives work together in New York City."
+      "description": "Two female detectives with very different lives work together in New York City.",
+      "trailers": [
+        {
+          "source": "FJ-RDj_50oI",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

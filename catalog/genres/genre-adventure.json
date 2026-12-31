@@ -19,7 +19,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "Archaeologist Indiana Jones races the Nazis to find the Ark of the Covenant."
+      "description": "Archaeologist Indiana Jones races the Nazis to find the Ark of the Covenant.",
+      "trailers": [
+        {
+          "source": "0xQSIdSRlAk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0097576",
@@ -40,7 +46,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "Indiana Jones searches for his missing father and for the Holy Grail."
+      "description": "Indiana Jones searches for his missing father and for the Holy Grail.",
+      "trailers": [
+        {
+          "source": "GRfckj3ETh0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0107290",
@@ -62,7 +74,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "Visitors to an island park of cloned dinosaurs must survive when the fences fail."
+      "description": "Visitors to an island park of cloned dinosaurs must survive when the fences fail.",
+      "trailers": [
+        {
+          "source": "bx46tthKXmc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0325980",
@@ -85,7 +103,13 @@
       "director": [
         "Gore Verbinski"
       ],
-      "description": "A blacksmith teams up with the eccentric Captain Jack Sparrow to rescue a governor's daughter."
+      "description": "A blacksmith teams up with the eccentric Captain Jack Sparrow to rescue a governor's daughter.",
+      "trailers": [
+        {
+          "source": "-9HT0l9HV4c",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0089218",
@@ -109,7 +133,13 @@
       "director": [
         "Richard Donner"
       ],
-      "description": "A group of friends follow a pirate's map in the hope of saving their homes."
+      "description": "A group of friends follow a pirate's map in the hope of saving their homes.",
+      "trailers": [
+        {
+          "source": "lYLAGAwcpSQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0113497",
@@ -133,7 +163,13 @@
       "director": [
         "Joe Johnston"
       ],
-      "description": "Two children free a man trapped for decades in a board game, along with the jungle inside it."
+      "description": "Two children free a man trapped for decades in a board game, along with the jungle inside it.",
+      "trailers": [
+        {
+          "source": "veszTagaXik",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0454876",
@@ -145,7 +181,7 @@
       "genres": [
         "Adventure",
         "Drama",
-        "Family"
+        "Fantasy"
       ],
       "cast": [
         "Suraj Sharma",
@@ -157,7 +193,13 @@
       "director": [
         "Ang Lee"
       ],
-      "description": "After a shipwreck, a teenage boy shares a lifeboat with a Bengal tiger."
+      "description": "After a shipwreck, a teenage boy shares a lifeboat with a Bengal tiger.",
+      "trailers": [
+        {
+          "source": "j9Hjrs6WQ8M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0162222",
@@ -179,7 +221,13 @@
       "director": [
         "Robert Zemeckis"
       ],
-      "description": "A delivery company executive survives a plane crash and must live alone on a desert island."
+      "description": "A delivery company executive survives a plane crash and must live alone on a desert island.",
+      "trailers": [
+        {
+          "source": "2dZvTscDGek",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0043265",
@@ -187,7 +235,7 @@
       "name": "The African Queen",
       "poster": "https://images.metahub.space/poster/medium/tt0043265/img",
       "background": "https://images.metahub.space/background/medium/tt0043265/img",
-      "releaseInfo": "1951",
+      "releaseInfo": "1952",
       "genres": [
         "Adventure",
         "Drama",
@@ -203,7 +251,13 @@
       "director": [
         "John Huston"
       ],
-      "description": "A gruff riverboat captain and a prim missionary take on a German warship in East Africa."
+      "description": "A gruff riverboat captain and a prim missionary take on a German warship in East Africa.",
+      "trailers": [
+        {
+          "source": "sFVu74-A6kI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3659388",
@@ -225,7 +279,13 @@
       "director": [
         "Ridley Scott"
       ],
-      "description": "Stranded on Mars, an astronaut must grow his own food until a rescue can reach him."
+      "description": "Stranded on Mars, an astronaut must grow his own food until a rescue can reach him.",
+      "trailers": [
+        {
+          "source": "ej3ioOneTy8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0311113",
@@ -248,7 +308,13 @@
       "director": [
         "Peter Weir"
       ],
-      "description": "During the Napoleonic Wars, a British captain pursues a stronger French ship around South America."
+      "description": "During the Napoleonic Wars, a British captain pursues a stronger French ship around South America.",
+      "trailers": [
+        {
+          "source": "tHTHCNYiiHk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0073195",
@@ -271,7 +337,13 @@
       "director": [
         "Steven Spielberg"
       ],
-      "description": "A police chief, a scientist and a fisherman go after the great white shark terrorising a beach town."
+      "description": "A police chief, a scientist and a fisherman go after the great white shark terrorising a beach town.",
+      "trailers": [
+        {
+          "source": "N9hzLQUGr34",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0360717",
@@ -293,7 +365,13 @@
       "director": [
         "Peter Jackson"
       ],
-      "description": "A film crew sails to an uncharted island and finds a giant ape who takes to their leading lady."
+      "description": "A film crew sails to an uncharted island and finds a giant ape who takes to their leading lady.",
+      "trailers": [
+        {
+          "source": "9extfjDZCts",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0073341",
@@ -317,7 +395,13 @@
       "director": [
         "John Huston"
       ],
-      "description": "Two former British soldiers set out to make themselves kings of a remote mountain land."
+      "description": "Two former British soldiers set out to make themselves kings of a remote mountain land.",
+      "trailers": [
+        {
+          "source": "pJA9HIPbERk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0076759",
@@ -340,7 +424,13 @@
       "director": [
         "George Lucas"
       ],
-      "description": "A farm boy, a smuggler and an old knight set out to rescue a princess from the Empire."
+      "description": "A farm boy, a smuggler and an old knight set out to rescue a princess from the Empire.",
+      "trailers": [
+        {
+          "source": "i-vsILeJ8_8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1160419",
@@ -391,7 +481,13 @@
       "director": [
         "Robert Zemeckis"
       ],
-      "description": "A shy romance novelist heads to Colombia to save her sister and lands in an adventure of her own."
+      "description": "A shy romance novelist heads to Colombia to save her sister and lands in an adventure of her own.",
+      "trailers": [
+        {
+          "source": "DL40GuLfxA8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0040897",
@@ -414,7 +510,13 @@
       "director": [
         "John Huston"
       ],
-      "description": "Two down-on-their-luck Americans go prospecting for gold in Mexico and learn what greed does to men."
+      "description": "Two down-on-their-luck Americans go prospecting for gold in Mexico and learn what greed does to men.",
+      "trailers": [
+        {
+          "source": "1DwXNmorsa0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0029843",
@@ -438,7 +540,13 @@
         "Michael Curtiz",
         "William Keighley"
       ],
-      "description": "An outlawed nobleman robs the rich and fights a usurping prince while King Richard is away."
+      "description": "An outlawed nobleman robs the rich and fights a usurping prince while King Richard is away.",
+      "trailers": [
+        {
+          "source": "dwzLBwPLB_E",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0120616",
@@ -461,7 +569,13 @@
       "director": [
         "Stephen Sommers"
       ],
-      "description": "Treasure hunters in 1920s Egypt wake a cursed priest who has been buried for three thousand years."
+      "description": "Treasure hunters in 1920s Egypt wake a cursed priest who has been buried for three thousand years.",
+      "trailers": [
+        {
+          "source": "OGOBz4t7OXs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1212428",
@@ -485,7 +599,13 @@
       "director": [
         "James Gray"
       ],
-      "description": "British explorer Percy Fawcett keeps returning to the Amazon in search of an ancient city."
+      "description": "British explorer Percy Fawcett keeps returning to the Amazon in search of an ancient city.",
+      "trailers": [
+        {
+          "source": "Yixiv6A0BbU",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

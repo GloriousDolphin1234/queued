@@ -21,7 +21,13 @@
       "director": [
         "John Lasseter"
       ],
-      "description": "A cowboy doll feels threatened when a flashy space toy becomes his owner's new favourite."
+      "description": "A cowboy doll feels threatened when a flashy space toy becomes his owner's new favourite.",
+      "trailers": [
+        {
+          "source": "CxwTLktovTU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0120363",
@@ -31,8 +37,8 @@
       "background": "https://images.metahub.space/background/medium/tt0120363/img",
       "releaseInfo": "1999",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -45,7 +51,13 @@
         "Ash Brannon",
         "Lee Unkrich"
       ],
-      "description": "When Woody is stolen by a toy collector, Buzz and his friends set out to bring him home."
+      "description": "When Woody is stolen by a toy collector, Buzz and his friends set out to bring him home.",
+      "trailers": [
+        {
+          "source": "xNWSGRD5CzU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0198781",
@@ -70,7 +82,13 @@
         "David Silverman",
         "Lee Unkrich"
       ],
-      "description": "Two monsters whose job is scaring children must return a little girl to her world."
+      "description": "Two monsters whose job is scaring children must return a little girl to her world.",
+      "trailers": [
+        {
+          "source": "GnuQH_ASzu8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0266543",
@@ -94,7 +112,13 @@
         "Andrew Stanton",
         "Lee Unkrich"
       ],
-      "description": "A nervous clownfish crosses the ocean to find his captured son."
+      "description": "A nervous clownfish crosses the ocean to find his captured son.",
+      "trailers": [
+        {
+          "source": "ZS_8btMjx2U",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0317705",
@@ -117,7 +141,13 @@
       "director": [
         "Brad Bird"
       ],
-      "description": "A family of retired superheroes is drawn back into action."
+      "description": "A family of retired superheroes is drawn back into action.",
+      "trailers": [
+        {
+          "source": "sJCjKQQOqT0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0382932",
@@ -141,7 +171,13 @@
         "Brad Bird",
         "Jan Pinkava"
       ],
-      "description": "A rat with a gift for cooking teams up with a kitchen worker at a famous Paris restaurant."
+      "description": "A rat with a gift for cooking teams up with a kitchen worker at a famous Paris restaurant.",
+      "trailers": [
+        {
+          "source": "NgsQ8mVkN8w",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0910970",
@@ -164,7 +200,13 @@
       "director": [
         "Andrew Stanton"
       ],
-      "description": "A lonely clean-up robot on a deserted Earth follows a sleek visitor into space."
+      "description": "A lonely clean-up robot on a deserted Earth follows a sleek visitor into space.",
+      "trailers": [
+        {
+          "source": "Tbr_L9Gap_M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1049413",
@@ -188,7 +230,13 @@
         "Pete Docter",
         "Bob Peterson"
       ],
-      "description": "A widower ties balloons to his house to fly to South America, with a young stowaway on board."
+      "description": "A widower ties balloons to his house to fly to South America, with a young stowaway on board.",
+      "trailers": [
+        {
+          "source": "Ajcdb4FAL7A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0435761",
@@ -211,7 +259,13 @@
       "director": [
         "Lee Unkrich"
       ],
-      "description": "With Andy leaving for college, his toys end up at a day-care centre that is not what it seems."
+      "description": "With Andy leaving for college, his toys end up at a day-care centre that is not what it seems.",
+      "trailers": [
+        {
+          "source": "6c3K7LhA9Yc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1217209",
@@ -221,9 +275,9 @@
       "background": "https://images.metahub.space/background/medium/tt1217209/img",
       "releaseInfo": "2012",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Kelly Macdonald",
@@ -237,7 +291,13 @@
         "Brenda Chapman",
         "Steve Purcell"
       ],
-      "description": "A headstrong Scottish princess makes a wish that puts a curse on her family."
+      "description": "A headstrong Scottish princess makes a wish that puts a curse on her family.",
+      "trailers": [
+        {
+          "source": "OKdLpBLp3nM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2096673",
@@ -277,8 +337,8 @@
       "background": "https://images.metahub.space/background/medium/tt2277860/img",
       "releaseInfo": "2016",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -292,7 +352,13 @@
         "Andrew Stanton",
         "Angus MacLane"
       ],
-      "description": "A forgetful blue tang crosses the ocean to find the parents she has begun to remember."
+      "description": "A forgetful blue tang crosses the ocean to find the parents she has begun to remember.",
+      "trailers": [
+        {
+          "source": "NQu-153MnGQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2380307",
@@ -316,7 +382,13 @@
         "Adrian Molina",
         "Lee Unkrich"
       ],
-      "description": "A boy who longs to be a musician is swept into the Land of the Dead."
+      "description": "A boy who longs to be a musician is swept into the Land of the Dead.",
+      "trailers": [
+        {
+          "source": "Rvr68u6k5sI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3606756",
@@ -326,9 +398,9 @@
       "background": "https://images.metahub.space/background/medium/tt3606756/img",
       "releaseInfo": "2018",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Craig T. Nelson",
@@ -339,7 +411,13 @@
       "director": [
         "Brad Bird"
       ],
-      "description": "Helen fights crime in the spotlight while Bob stays at home with the children."
+      "description": "Helen fights crime in the spotlight while Bob stays at home with the children.",
+      "trailers": [
+        {
+          "source": "i5qOzqD9Rms",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1979376",
@@ -349,8 +427,8 @@
       "background": "https://images.metahub.space/background/medium/tt1979376/img",
       "releaseInfo": "2019",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -361,7 +439,13 @@
       "director": [
         "Josh Cooley"
       ],
-      "description": "On a road trip, Woody meets an old friend and a homemade toy who thinks he belongs in the bin."
+      "description": "On a road trip, Woody meets an old friend and a homemade toy who thinks he belongs in the bin.",
+      "trailers": [
+        {
+          "source": "Pl9JS8-gnWQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt7146812",
@@ -371,8 +455,8 @@
       "background": "https://images.metahub.space/background/medium/tt7146812/img",
       "releaseInfo": "2020",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -385,7 +469,13 @@
       "director": [
         "Dan Scanlon"
       ],
-      "description": "Two elf brothers go on a quest to spend one more day with their late father."
+      "description": "Two elf brothers go on a quest to spend one more day with their late father.",
+      "trailers": [
+        {
+          "source": "HxKXiQvyG_o",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2948372",
@@ -395,8 +485,8 @@
       "background": "https://images.metahub.space/background/medium/tt2948372/img",
       "releaseInfo": "2020",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -408,7 +498,13 @@
         "Pete Docter",
         "Kemp Powers"
       ],
-      "description": "A music teacher's soul is separated from his body just before his big break."
+      "description": "A music teacher's soul is separated from his body just before his big break.",
+      "trailers": [
+        {
+          "source": "Gs--6c7Hn_A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt12801262",
@@ -418,8 +514,8 @@
       "background": "https://images.metahub.space/background/medium/tt12801262/img",
       "releaseInfo": "2021",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -432,7 +528,13 @@
       "director": [
         "Enrico Casarosa"
       ],
-      "description": "A young sea monster spends a summer on land in an Italian seaside town."
+      "description": "A young sea monster spends a summer on land in an Italian seaside town.",
+      "trailers": [
+        {
+          "source": "mYfJxlgR2jw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt8097030",
@@ -442,9 +544,9 @@
       "background": "https://images.metahub.space/background/medium/tt8097030/img",
       "releaseInfo": "2022",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Rosalie Chiang",
@@ -456,7 +558,13 @@
       "director": [
         "Domee Shi"
       ],
-      "description": "A thirteen-year-old turns into a giant red panda whenever she gets too excited."
+      "description": "A thirteen-year-old turns into a giant red panda whenever she gets too excited.",
+      "trailers": [
+        {
+          "source": "XdKzUbAiswE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt15789038",
@@ -466,8 +574,8 @@
       "background": "https://images.metahub.space/background/medium/tt15789038/img",
       "releaseInfo": "2023",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -480,7 +588,13 @@
       "director": [
         "Peter Sohn"
       ],
-      "description": "In a city of fire, water, earth and air, a fiery young woman falls for a go-with-the-flow guy."
+      "description": "In a city of fire, water, earth and air, a fiery young woman falls for a go-with-the-flow guy.",
+      "trailers": [
+        {
+          "source": "hXzcyx9V0xw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt22022452",
@@ -490,8 +604,8 @@
       "background": "https://images.metahub.space/background/medium/tt22022452/img",
       "releaseInfo": "2024",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -518,8 +632,8 @@
       "background": "https://images.metahub.space/background/medium/tt0120623/img",
       "releaseInfo": "1998",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -533,7 +647,13 @@
         "John Lasseter",
         "Andrew Stanton"
       ],
-      "description": "A clumsy ant recruits circus bugs, thinking they are warriors, to defend his colony."
+      "description": "A clumsy ant recruits circus bugs, thinking they are warriors, to defend his colony.",
+      "trailers": [
+        {
+          "source": "mE35XQFxbeo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0317219",
@@ -543,8 +663,8 @@
       "background": "https://images.metahub.space/background/medium/tt0317219/img",
       "releaseInfo": "2006",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -556,7 +676,13 @@
         "John Lasseter",
         "Joe Ranft"
       ],
-      "description": "A self-centred race car is stranded in a forgotten town on Route 66."
+      "description": "A self-centred race car is stranded in a forgotten town on Route 66.",
+      "trailers": [
+        {
+          "source": "XszNWHhpaTc",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

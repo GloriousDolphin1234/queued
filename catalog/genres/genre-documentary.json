@@ -8,8 +8,8 @@
       "background": "https://images.metahub.space/background/medium/tt7775622/img",
       "releaseInfo": "2018",
       "genres": [
-        "Adventure",
         "Documentary",
+        "Adventure",
         "Sport"
       ],
       "cast": [
@@ -23,7 +23,13 @@
         "Jimmy Chin",
         "Elizabeth Chai Vasarhelyi"
       ],
-      "description": "Climber Alex Honnold prepares to scale El Capitan without a rope."
+      "description": "Climber Alex Honnold prepares to scale El Capitan without a rope.",
+      "trailers": [
+        {
+          "source": "urRVZ4SW7WU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1155592",
@@ -33,9 +39,9 @@
       "background": "https://images.metahub.space/background/medium/tt1155592/img",
       "releaseInfo": "2008",
       "genres": [
+        "Documentary",
         "Biography",
-        "Crime",
-        "Documentary"
+        "Crime"
       ],
       "cast": [
         "Philippe Petit",
@@ -47,7 +53,13 @@
       "director": [
         "James Marsh"
       ],
-      "description": "The true story of Philippe Petit's illegal high-wire walk between the Twin Towers in 1974."
+      "description": "The true story of Philippe Petit's illegal high-wire walk between the Twin Towers in 1974.",
+      "trailers": [
+        {
+          "source": "EIawNRm9NWM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0428803",
@@ -70,7 +82,13 @@
       "director": [
         "Luc Jacquet"
       ],
-      "description": "Emperor penguins make their yearly trek across the Antarctic ice to breed."
+      "description": "Emperor penguins make their yearly trek across the Antarctic ice to breed.",
+      "trailers": [
+        {
+          "source": "JZWt5YkhVp8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt12888462",
@@ -85,13 +103,19 @@
       ],
       "cast": [
         "Craig Foster",
-        "Tom Foster"
+        "Tom Braden Foster"
       ],
       "director": [
         "Pippa Ehrlich",
         "James Reed"
       ],
-      "description": "A filmmaker diving in a South African kelp forest forms a bond with a wild octopus."
+      "description": "A filmmaker diving in a South African kelp forest forms a bond with a wild octopus.",
+      "trailers": [
+        {
+          "source": "3s0LTDhqe5A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2125608",
@@ -101,8 +125,8 @@
       "background": "https://images.metahub.space/background/medium/tt2125608/img",
       "releaseInfo": "2012",
       "genres": [
-        "Biography",
         "Documentary",
+        "Biography",
         "Music"
       ],
       "cast": [
@@ -115,7 +139,13 @@
       "director": [
         "Malik Bendjelloul"
       ],
-      "description": "Two South African fans try to find out what happened to a forgotten American singer."
+      "description": "Two South African fans try to find out what happened to a forgotten American singer.",
+      "trailers": [
+        {
+          "source": "tDw7OqVBT-w",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2870648",
@@ -125,21 +155,26 @@
       "background": "https://images.metahub.space/background/medium/tt2870648/img",
       "releaseInfo": "2015",
       "genres": [
-        "Biography",
         "Documentary",
+        "Biography",
         "Music"
       ],
       "cast": [
         "Amy Winehouse",
-        "Mitch Winehouse",
-        "Mark Ronson",
-        "Russell Brand",
-        "Lauren Gilbert"
+        "Lauren Gilbert",
+        "Juliette Ashby",
+        "Nick Shymansky"
       ],
       "director": [
         "Asif Kapadia"
       ],
-      "description": "The life of singer Amy Winehouse, told through her own words and private footage."
+      "description": "The life of singer Amy Winehouse, told through her own words and private footage.",
+      "trailers": [
+        {
+          "source": "wAoJVQ5qQQA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1424432",
@@ -147,10 +182,10 @@
       "name": "Senna",
       "poster": "https://images.metahub.space/poster/medium/tt1424432/img",
       "background": "https://images.metahub.space/background/medium/tt1424432/img",
-      "releaseInfo": "2010",
+      "releaseInfo": "2011",
       "genres": [
-        "Biography",
         "Documentary",
+        "Biography",
         "Sport"
       ],
       "cast": [
@@ -163,7 +198,13 @@
       "director": [
         "Asif Kapadia"
       ],
-      "description": "The life and death of Formula One champion Ayrton Senna, told through archive footage."
+      "description": "The life and death of Formula One champion Ayrton Senna, told through archive footage.",
+      "trailers": [
+        {
+          "source": "sfosF-ZAbR4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0310793",
@@ -173,8 +214,8 @@
       "background": "https://images.metahub.space/background/medium/tt0310793/img",
       "releaseInfo": "2002",
       "genres": [
-        "Crime",
         "Documentary",
+        "Crime",
         "Drama"
       ],
       "cast": [
@@ -187,7 +228,13 @@
       "director": [
         "Michael Moore"
       ],
-      "description": "Michael Moore looks at America's relationship with guns after the Columbine shooting."
+      "description": "Michael Moore looks at America's relationship with guns after the Columbine shooting.",
+      "trailers": [
+        {
+          "source": "AElSP38H8OE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0427312",
@@ -197,8 +244,8 @@
       "background": "https://images.metahub.space/background/medium/tt0427312/img",
       "releaseInfo": "2005",
       "genres": [
-        "Biography",
-        "Documentary"
+        "Documentary",
+        "Biography"
       ],
       "cast": [
         "Timothy Treadwell",
@@ -210,7 +257,13 @@
       "director": [
         "Werner Herzog"
       ],
-      "description": "Werner Herzog tells the story of Timothy Treadwell, who lived among Alaska's bears until they killed him."
+      "description": "Werner Herzog tells the story of Timothy Treadwell, who lived among Alaska's bears until they killed him.",
+      "trailers": [
+        {
+          "source": "uWA7GtDmNFU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2545118",
@@ -222,7 +275,7 @@
       "genres": [
         "Documentary",
         "Drama",
-        "Horror"
+        "Thriller"
       ],
       "cast": [
         "Tilikum",
@@ -234,7 +287,13 @@
       "director": [
         "Gabriela Cowperthwaite"
       ],
-      "description": "The story of Tilikum, a captive orca involved in several deaths, and of the industry that kept him."
+      "description": "The story of Tilikum, a captive orca involved in several deaths, and of the industry that kept him.",
+      "trailers": [
+        {
+          "source": "w2vG_Ifu4zg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1587707",
@@ -244,9 +303,9 @@
       "background": "https://images.metahub.space/background/medium/tt1587707/img",
       "releaseInfo": "2010",
       "genres": [
+        "Documentary",
         "Comedy",
-        "Crime",
-        "Documentary"
+        "Crime"
       ],
       "cast": [
         "Banksy",
@@ -258,7 +317,13 @@
       "director": [
         "Banksy"
       ],
-      "description": "A shopkeeper filming street artists meets Banksy, who turns the camera on him."
+      "description": "A shopkeeper filming street artists meets Banksy, who turns the camera on him.",
+      "trailers": [
+        {
+          "source": "oHJBdDSTbLw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4044364",
@@ -268,8 +333,8 @@
       "background": "https://images.metahub.space/background/medium/tt4044364/img",
       "releaseInfo": "2014",
       "genres": [
-        "Biography",
-        "Documentary"
+        "Documentary",
+        "Biography"
       ],
       "cast": [
         "Edward Snowden",
@@ -281,7 +346,13 @@
       "director": [
         "Laura Poitras"
       ],
-      "description": "In a Hong Kong hotel room, Edward Snowden reveals how governments spy on their citizens."
+      "description": "In a Hong Kong hotel room, Edward Snowden reveals how governments spy on their citizens.",
+      "trailers": [
+        {
+          "source": "PX2uyP9QGjs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2375605",
@@ -291,9 +362,9 @@
       "background": "https://images.metahub.space/background/medium/tt2375605/img",
       "releaseInfo": "2012",
       "genres": [
+        "Documentary",
         "Biography",
-        "Crime",
-        "Documentary"
+        "Crime"
       ],
       "cast": [
         "Anwar Congo",
@@ -307,7 +378,13 @@
         "Anonymous",
         "Christine Cynn"
       ],
-      "description": "Former Indonesian death squad leaders re-enact their killings in the style of their favourite films."
+      "description": "Former Indonesian death squad leaders re-enact their killings in the style of their favourite films.",
+      "trailers": [
+        {
+          "source": "cTozJLf-Px0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0110057",
@@ -331,7 +408,13 @@
       "director": [
         "Steve James"
       ],
-      "description": "Filmed over five years, two Chicago teenagers chase their dream of playing professional basketball."
+      "description": "Filmed over five years, two Chicago teenagers chase their dream of playing professional basketball.",
+      "trailers": [
+        {
+          "source": "-TRIx7oD3lo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt8760684",
@@ -354,7 +437,13 @@
       "director": [
         "Todd Douglas Miller"
       ],
-      "description": "The first Moon landing, told entirely through restored archive footage and recordings."
+      "description": "The first Moon landing, told entirely through restored archive footage and recordings.",
+      "trailers": [
+        {
+          "source": "XcIFgM79a0o",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt7905466",
@@ -362,7 +451,7 @@
       "name": "They Shall Not Grow Old",
       "poster": "https://images.metahub.space/poster/medium/tt7905466/img",
       "background": "https://images.metahub.space/background/medium/tt7905466/img",
-      "releaseInfo": "2018",
+      "releaseInfo": "2019",
       "genres": [
         "Documentary",
         "History",
@@ -378,7 +467,13 @@
       "director": [
         "Peter Jackson"
       ],
-      "description": "Restored and colourised footage brings the daily life of First World War soldiers close."
+      "description": "Restored and colourised footage brings the daily life of First World War soldiers close.",
+      "trailers": [
+        {
+          "source": "IrabKK9Bhds",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0096257",
@@ -388,8 +483,8 @@
       "background": "https://images.metahub.space/background/medium/tt0096257/img",
       "releaseInfo": "1988",
       "genres": [
-        "Crime",
-        "Documentary"
+        "Documentary",
+        "Crime"
       ],
       "cast": [
         "Randall Adams",
@@ -401,7 +496,13 @@
       "director": [
         "Errol Morris"
       ],
-      "description": "A documentary re-examines the murder of a Dallas police officer and the man convicted of it."
+      "description": "A documentary re-examines the murder of a Dallas police officer and the man convicted of it.",
+      "trailers": [
+        {
+          "source": "MzZROKde8Nc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1772925",
@@ -409,21 +510,25 @@
       "name": "Jiro Dreams of Sushi",
       "poster": "https://images.metahub.space/poster/medium/tt1772925/img",
       "background": "https://images.metahub.space/background/medium/tt1772925/img",
-      "releaseInfo": "2011",
+      "releaseInfo": "2012",
       "genres": [
         "Documentary"
       ],
       "cast": [
-        "Jiro Ono",
+        "Jirô Ono",
         "Yoshikazu Ono",
-        "Masuhiro Yamamoto",
-        "Daisuke Nakazama",
-        "Hachiro Mizutani"
+        "Masuhiro Yamamoto"
       ],
       "director": [
         "David Gelb"
       ],
-      "description": "A Tokyo sushi master in his eighties still seeks perfection as his son waits to take over."
+      "description": "A Tokyo sushi master in his eighties still seeks perfection as his son waits to take over.",
+      "trailers": [
+        {
+          "source": "0VB_DrsHDQ0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6333060",
@@ -444,7 +549,13 @@
       "director": [
         "Bryan Fogel"
       ],
-      "description": "A cyclist's film about doping turns into the exposure of Russia's state-run cheating programme."
+      "description": "A cyclist's film about doping turns into the exposure of Russia's state-run cheating programme.",
+      "trailers": [
+        {
+          "source": "qXoRdSTrR-4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1313104",
@@ -454,9 +565,9 @@
       "background": "https://images.metahub.space/background/medium/tt1313104/img",
       "releaseInfo": "2009",
       "genres": [
+        "Documentary",
         "Biography",
-        "Crime",
-        "Documentary"
+        "Crime"
       ],
       "cast": [
         "Richard O'Barry",
@@ -468,7 +579,13 @@
       "director": [
         "Louie Psihoyos"
       ],
-      "description": "Activists go undercover to film the secret dolphin hunt in Taiji, Japan."
+      "description": "Activists go undercover to film the secret dolphin hunt in Taiji, Japan.",
+      "trailers": [
+        {
+          "source": "FBWd-1vUNHI",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

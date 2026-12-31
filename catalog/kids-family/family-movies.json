@@ -6,7 +6,7 @@
       "name": "Paddington 2",
       "poster": "https://images.metahub.space/poster/medium/tt4468740/img",
       "background": "https://images.metahub.space/background/medium/tt4468740/img",
-      "releaseInfo": "2017",
+      "releaseInfo": "2018",
       "genres": [
         "Adventure",
         "Comedy",
@@ -22,7 +22,13 @@
       "director": [
         "Paul King"
       ],
-      "description": "Sent to prison for a theft he did not commit, Paddington relies on his friends to clear his name."
+      "description": "Sent to prison for a theft he did not commit, Paddington relies on his friends to clear his name.",
+      "trailers": [
+        {
+          "source": "07Um1PY_P4o",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt29623480",
@@ -45,7 +51,13 @@
       "director": [
         "Chris Sanders"
       ],
-      "description": "A robot stranded on a wild island becomes the guardian of an orphaned gosling."
+      "description": "A robot stranded on a wild island becomes the guardian of an orphaned gosling.",
+      "trailers": [
+        {
+          "source": "VUCNBAmse04",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0126029",
@@ -55,8 +67,8 @@
       "background": "https://images.metahub.space/background/medium/tt0126029/img",
       "releaseInfo": "2001",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -68,7 +80,13 @@
         "Andrew Adamson",
         "Vicky Jenson"
       ],
-      "description": "A grumpy ogre agrees to rescue a princess so he can have his swamp back."
+      "description": "A grumpy ogre agrees to rescue a princess so he can have his swamp back.",
+      "trailers": [
+        {
+          "source": "ppDwfm6e498",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0892769",
@@ -92,7 +110,13 @@
         "Dean DeBlois",
         "Chris Sanders"
       ],
-      "description": "A Viking teenager who is supposed to kill dragons befriends one instead."
+      "description": "A Viking teenager who is supposed to kill dragons befriends one instead.",
+      "trailers": [
+        {
+          "source": "KZtbJ_I9IFM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0110357",
@@ -116,7 +140,13 @@
         "Roger Allers",
         "Rob Minkoff"
       ],
-      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return."
+      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return.",
+      "trailers": [
+        {
+          "source": "UgjEj5mXLlk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3521164",
@@ -126,8 +156,8 @@
       "background": "https://images.metahub.space/background/medium/tt3521164/img",
       "releaseInfo": "2016",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -142,7 +172,13 @@
         "John Musker",
         "Don Hall"
       ],
-      "description": "A chief's daughter sails across the ocean with a demigod to save her island."
+      "description": "A chief's daughter sails across the ocean with a demigod to save her island.",
+      "trailers": [
+        {
+          "source": "LKFuXETZUsI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4633694",
@@ -167,7 +203,13 @@
         "Peter Ramsey",
         "Rodney Rothman"
       ],
-      "description": "Teenager Miles Morales gains spider powers and meets heroes from other dimensions."
+      "description": "Teenager Miles Morales gains spider powers and meets heroes from other dimensions.",
+      "trailers": [
+        {
+          "source": "tg52up16eq0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0129167",
@@ -190,7 +232,13 @@
       "director": [
         "Brad Bird"
       ],
-      "description": "In 1957, a boy befriends a giant robot from space while a government agent hunts for it."
+      "description": "In 1957, a boy befriends a giant robot from space while a government agent hunts for it.",
+      "trailers": [
+        {
+          "source": "fLbS3KJI0lE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0112431",
@@ -214,7 +262,13 @@
       "director": [
         "Chris Noonan"
       ],
-      "description": "An orphaned piglet on a sheep farm decides he wants to herd like the dogs."
+      "description": "An orphaned piglet on a sheep farm decides he wants to herd like the dogs.",
+      "trailers": [
+        {
+          "source": "tVxeoUtVF0o",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0099785",
@@ -252,9 +306,9 @@
       "background": "https://images.metahub.space/background/medium/tt1490017/img",
       "releaseInfo": "2014",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Chris Pratt",
@@ -266,7 +320,13 @@
         "Phil Lord",
         "Christopher Miller"
       ],
-      "description": "An ordinary Lego figure is mistaken for the hero who will stop an evil tyrant."
+      "description": "An ordinary Lego figure is mistaken for the hero who will stop an evil tyrant.",
+      "trailers": [
+        {
+          "source": "fZ_JOBCLF-I",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4729430",
@@ -320,7 +380,13 @@
       "director": [
         "Martin Scorsese"
       ],
-      "description": "An orphan living in a Paris station uncovers a secret tied to his father's broken automaton."
+      "description": "An orphan living in a Paris station uncovers a secret tied to his father's broken automaton.",
+      "trailers": [
+        {
+          "source": "nZGyAx7YyYM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0117008",
@@ -344,7 +410,13 @@
       "director": [
         "Danny DeVito"
       ],
-      "description": "A brilliant girl with neglectful parents uses her special powers against a cruel headmistress."
+      "description": "A brilliant girl with neglectful parents uses her special powers against a cruel headmistress.",
+      "trailers": [
+        {
+          "source": "c2DK0o-uEnU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0093779",
@@ -366,7 +438,13 @@
       "director": [
         "Rob Reiner"
       ],
-      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince."
+      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince.",
+      "trailers": [
+        {
+          "source": "ltpgBg-duQE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0241527",
@@ -389,7 +467,13 @@
       "director": [
         "Chris Columbus"
       ],
-      "description": "An orphan learns he is a wizard and begins his first year at Hogwarts."
+      "description": "An orphan learns he is a wizard and begins his first year at Hogwarts.",
+      "trailers": [
+        {
+          "source": "l91Km49W9qI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0058331",
@@ -397,7 +481,7 @@
       "name": "Mary Poppins",
       "poster": "https://images.metahub.space/poster/medium/tt0058331/img",
       "background": "https://images.metahub.space/background/medium/tt0058331/img",
-      "releaseInfo": "1964",
+      "releaseInfo": "1965",
       "genres": [
         "Comedy",
         "Family",
@@ -413,7 +497,13 @@
       "director": [
         "Robert Stevenson"
       ],
-      "description": "A magical nanny floats into a London household and changes how the family sees each other."
+      "description": "A magical nanny floats into a London household and changes how the family sees each other.",
+      "trailers": [
+        {
+          "source": "H54Ft85U2RA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0032138",
@@ -435,9 +525,16 @@
       ],
       "director": [
         "Victor Fleming",
-        "King Vidor"
+        "George Cukor",
+        "Norman Taurog"
       ],
-      "description": "A tornado carries a Kansas farm girl to a magical land, and a yellow brick road may lead her home."
+      "description": "A tornado carries a Kansas farm girl to a magical land, and a yellow brick road may lead her home.",
+      "trailers": [
+        {
+          "source": "b_A2twyZevo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0441773",
@@ -447,9 +544,9 @@
       "background": "https://images.metahub.space/background/medium/tt0441773/img",
       "releaseInfo": "2008",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Jack Black",
@@ -460,7 +557,13 @@
         "Mark Osborne",
         "John Stevenson"
       ],
-      "description": "A clumsy panda is chosen to become the Dragon Warrior."
+      "description": "A clumsy panda is chosen to become the Dragon Warrior.",
+      "trailers": [
+        {
+          "source": "TD0YUZw_oHY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3915174",
@@ -470,9 +573,9 @@
       "background": "https://images.metahub.space/background/medium/tt3915174/img",
       "releaseInfo": "2022",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Antonio Banderas",
@@ -483,9 +586,15 @@
       ],
       "director": [
         "Joel Crawford",
-        "Januel Mercado"
+        "Januel P. Mercado"
       ],
-      "description": "Down to the last of his nine lives, Puss in Boots goes in search of a wishing star."
+      "description": "Down to the last of his nine lives, Puss in Boots goes in search of a wishing star.",
+      "trailers": [
+        {
+          "source": "tHb7WlgyaUc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2948356",
@@ -495,9 +604,9 @@
       "background": "https://images.metahub.space/background/medium/tt2948356/img",
       "releaseInfo": "2016",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Ginnifer Goodwin",
@@ -539,7 +648,13 @@
         "Adrian Molina",
         "Lee Unkrich"
       ],
-      "description": "A boy who longs to be a musician is swept into the Land of the Dead."
+      "description": "A boy who longs to be a musician is swept into the Land of the Dead.",
+      "trailers": [
+        {
+          "source": "Rvr68u6k5sI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4772188",
@@ -547,10 +662,10 @@
       "name": "Flow",
       "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
       "background": "https://images.metahub.space/background/medium/tt4772188/img",
-      "releaseInfo": "2024",
+      "releaseInfo": "2025",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Family"
       ],
       "cast": [
@@ -561,7 +676,13 @@
       "director": [
         "Gints Zilbalodis"
       ],
-      "description": "A cat and a boatload of other animals must work together after a great flood."
+      "description": "A cat and a boatload of other animals must work together after a great flood.",
+      "trailers": [
+        {
+          "source": "shsVQvHUTxw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0312004",
@@ -571,8 +692,8 @@
       "background": "https://images.metahub.space/background/medium/tt0312004/img",
       "releaseInfo": "2005",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -586,7 +707,13 @@
         "Steve Box",
         "Nick Park"
       ],
-      "description": "Inventor Wallace and his dog Gromit hunt a giant rabbit that is raiding the village vegetables."
+      "description": "Inventor Wallace and his dog Gromit hunt a giant rabbit that is raiding the village vegetables.",
+      "trailers": [
+        {
+          "source": "BXYNHHj4KDw",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

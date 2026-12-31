@@ -44,8 +44,8 @@
       ],
       "cast": [
         "Lee Jung-jae",
-        "Park Hae-soo",
-        "Nandito Hidayattullah Putra"
+        "Wi Ha-joon",
+        "Jeon Young-soo"
       ],
       "director": [
         "Hwang Dong-hyuk"
@@ -141,7 +141,7 @@
       "description": "In the late 1970s, two FBI agents interview serial killers to learn how they think.",
       "trailers": [
         {
-          "source": "CYl14aLjkg0",
+          "source": "evdxH50J3rs",
           "type": "Trailer"
         }
       ]
@@ -170,7 +170,7 @@
       "description": "A financial adviser moves his family to Missouri to launder money for a drug cartel.",
       "trailers": [
         {
-          "source": "HphTNp1zajs",
+          "source": "5hAXVqrljbs",
           "type": "Trailer"
         }
       ]
@@ -188,8 +188,8 @@
       ],
       "cast": [
         "Nicola Coughlan",
-        "Luke Thompson",
-        "Jonathan Bailey"
+        "Claudia Jessie",
+        "Adjoa Andoh"
       ],
       "director": [
         "Chris Van Dusen"
@@ -197,7 +197,7 @@
       "description": "The Bridgerton siblings look for love in the high society of Regency London.",
       "trailers": [
         {
-          "source": "sIsKen3y-mU",
+          "source": "gpv7ayf_tyE",
           "type": "Trailer"
         }
       ]
@@ -225,7 +225,7 @@
       "description": "An orphan with a genius for chess fights addiction on her way to the top.",
       "trailers": [
         {
-          "source": "FU854_5itOk",
+          "source": "oZn3qSgmLqI",
           "type": "Trailer"
         }
       ]
@@ -254,7 +254,7 @@
       "description": "A family's world falls apart when their thirteen-year-old is arrested for the murder of a classmate.",
       "trailers": [
         {
-          "source": "uQ0EGrda6uU",
+          "source": "Wk5OxqtpBR4",
           "type": "Trailer"
         }
       ]
@@ -305,7 +305,13 @@
       "director": [
         "Lee Sung Jin"
       ],
-      "description": "A road rage incident between two strangers grows into a feud that takes over their lives."
+      "description": "A road rage incident between two strangers grows into a feud that takes over their lives.",
+      "trailers": [
+        {
+          "source": "Gq7zgg0AQSA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6763664",
@@ -331,7 +337,7 @@
       "description": "Five siblings are still haunted by the house they lived in as children.",
       "trailers": [
         {
-          "source": "cctNrhq0saw",
+          "source": "E9RP7j6ltHM",
           "type": "Trailer"
         }
       ]
@@ -350,8 +356,8 @@
       ],
       "cast": [
         "Jenna Ortega",
-        "Hunter Doohan",
-        "Percy Hynes White"
+        "Emma Myers",
+        "Hunter Doohan"
       ],
       "director": [
         "Alfred Gough",
@@ -360,7 +366,7 @@
       "description": "Wednesday Addams investigates a series of killings at her new school for outcasts.",
       "trailers": [
         {
-          "source": "SoTmSuThMKc",
+          "source": "Qa5kFRxBkNw",
           "type": "Trailer"
         }
       ]
@@ -456,7 +462,7 @@
       "name": "The Witcher",
       "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
       "background": "https://images.metahub.space/background/medium/tt5180504/img",
-      "releaseInfo": "2019",
+      "releaseInfo": "2019–",
       "genres": [
         "Action",
         "Adventure",
@@ -464,8 +470,8 @@
       ],
       "cast": [
         "Freya Allan",
-        "Henry Cavill",
-        "Anya Chalotra"
+        "Anya Chalotra",
+        "Eamon Farren"
       ],
       "director": [
         "Tomek Baginski"
@@ -527,7 +533,13 @@
       "director": [
         "Richard Gadd"
       ],
-      "description": "A struggling comedian shows kindness to a lonely woman, and she begins to stalk him."
+      "description": "A struggling comedian shows kindness to a lonely woman, and she begins to stalk him.",
+      "trailers": [
+        {
+          "source": "eafm1gB6SCM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt13016388",
@@ -551,7 +563,7 @@
       "description": "Scientists discover that a decision made in 1960s China has drawn an alien civilisation toward Earth.",
       "trailers": [
         {
-          "source": "5lj99Uz1d50",
+          "source": "SdvzhCL7vIA",
           "type": "Trailer"
         }
       ]
@@ -570,13 +582,18 @@
       "cast": [
         "Keri Russell",
         "Rufus Sewell",
-        "Ali Ahn",
-        "Ato Essandoh"
+        "David Gyasi"
       ],
       "director": [
         "Debora Cahn"
       ],
-      "description": "A career diplomat becomes US ambassador to Britain in the middle of a crisis."
+      "description": "A career diplomat becomes US ambassador to Britain in the middle of a crisis.",
+      "trailers": [
+        {
+          "source": "lV6sJlBbhPs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt7909970",
@@ -599,7 +616,13 @@
         "Michael Chabon",
         "Ayelet Waldman"
       ],
-      "description": "Two detectives follow a trail of attacks linked to a teenager who was accused of lying."
+      "description": "Two detectives follow a trail of attacks linked to a teenager who was accused of lying.",
+      "trailers": [
+        {
+          "source": "QTIkUzkbzQk",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

@@ -21,7 +21,13 @@
       "director": [
         "Joe Brumm"
       ],
-      "description": "A playful puppy, her sister and their parents turn everyday life into games."
+      "description": "A playful puppy, her sister and their parents turn everyday life into games.",
+      "trailers": [
+        {
+          "source": "2ZtG5Ba6iT0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0417299",
@@ -45,7 +51,13 @@
         "Michael Dante DiMartino",
         "Bryan Konietzko"
       ],
-      "description": "The last airbender must master four elements to end a century of war."
+      "description": "The last airbender must master four elements to end a century of war.",
+      "trailers": [
+        {
+          "source": "IyZ0xetSb9s",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1865718",
@@ -133,18 +145,23 @@
       "background": "https://images.metahub.space/background/medium/tt0852863/img",
       "releaseInfo": "2007–",
       "genres": [
-        "Action",
-        "Adventure",
-        "Animation"
+        "Animation",
+        "Short",
+        "Action"
       ],
       "cast": [
         "Vincent Martella",
-        "Ashley Tisdale",
-        "Thomas Brodie-Sangster",
-        "Dan Povenmire"
+        "Dan Povenmire",
+        "Ashley French"
       ],
       "director": [],
-      "description": "Two stepbrothers spend the summer building huge inventions while their sister tries to get them caught."
+      "description": "Two stepbrothers spend the summer building huge inventions while their sister tries to get them caught.",
+      "trailers": [
+        {
+          "source": "th9hxCGH_ms",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3061046",
@@ -154,15 +171,14 @@
       "background": "https://images.metahub.space/background/medium/tt3061046/img",
       "releaseInfo": "2013–2019",
       "genres": [
-        "Action",
-        "Adventure",
-        "Animation"
+        "Animation",
+        "Short",
+        "Action"
       ],
       "cast": [
         "Zach Callison",
-        "Deedee Magno",
-        "Michaela Dietz",
-        "Estelle"
+        "Deedee Magno Hall",
+        "Michaela Dietz"
       ],
       "director": [
         "Rebecca Sugar"
@@ -170,7 +186,7 @@
       "description": "A boy with a magical gem learns to protect the Earth beside three alien guardians.",
       "trailers": [
         {
-          "source": "JPcnUOd_AgM",
+          "source": "FUAaThUypEM",
           "type": "Trailer"
         }
       ]
@@ -183,9 +199,9 @@
       "background": "https://images.metahub.space/background/medium/tt8050756/img",
       "releaseInfo": "2020–2023",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Sarah-Nicole Robles",
@@ -198,7 +214,7 @@
       "description": "A human girl finds her way into a world of demons and trains to be a witch.",
       "trailers": [
         {
-          "source": "nPdz1F7U4eE",
+          "source": "1W1FFiT51lg",
           "type": "Trailer"
         }
       ]
@@ -209,15 +225,15 @@
       "name": "Hilda",
       "poster": "https://images.metahub.space/poster/medium/tt6385540/img",
       "background": "https://images.metahub.space/background/medium/tt6385540/img",
-      "releaseInfo": "2018",
+      "releaseInfo": "2018–2023",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Drama"
       ],
       "cast": [
         "Bella Ramsey",
-        "Ameerah Falzon-Ojo",
+        "Ameerah Falzon",
         "Oliver Nelson"
       ],
       "director": [
@@ -225,7 +241,13 @@
         "Luke Pearson",
         "Stephanie Simpson"
       ],
-      "description": "A fearless blue-haired girl moves from the wilderness to a walled city full of creatures."
+      "description": "A fearless blue-haired girl moves from the wilderness to a walled city full of creatures.",
+      "trailers": [
+        {
+          "source": "XCojP2Ubuto",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3718778",
@@ -265,9 +287,9 @@
       "background": "https://images.metahub.space/background/medium/tt5531466/img",
       "releaseInfo": "2017–2021",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "David Tennant",
@@ -319,15 +341,14 @@
       "background": "https://images.metahub.space/background/medium/tt0168366/img",
       "releaseInfo": "1997–2023",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
-        "Ikue Ôtani",
+        "Ikue Otani",
         "Rica Matsumoto",
-        "Rodger Parsons",
-        "Kayzie Rogers"
+        "Megumi Hayashibara"
       ],
       "director": [],
       "description": "Ash and his partner Pikachu travel the world on a journey to become a Pokémon Master.",
@@ -346,9 +367,9 @@
       "background": "https://images.metahub.space/background/medium/tt0426769/img",
       "releaseInfo": "2004–",
       "genres": [
-        "Adventure",
         "Animation",
-        "Comedy"
+        "Short",
+        "Adventure"
       ],
       "cast": [
         "John Sparkes",
@@ -357,7 +378,13 @@
         "Oliver May"
       ],
       "director": [],
-      "description": "A little pig enjoys everyday adventures with her family and friends."
+      "description": "A little pig enjoys everyday adventures with her family and friends.",
+      "trailers": [
+        {
+          "source": "1dLn60P4ncI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0983983",
@@ -368,8 +395,8 @@
       "releaseInfo": "2007–2025",
       "genres": [
         "Animation",
-        "Comedy",
-        "Family"
+        "Short",
+        "Comedy"
       ],
       "cast": [
         "Justin Fletcher",
@@ -393,13 +420,18 @@
         "Drama"
       ],
       "cast": [
-        "Caroll Spinney",
+        "Jim Henson",
         "Frank Oz",
-        "Jerry Nelson",
-        "Martin P. Robinson"
+        "Caroll Spinney"
       ],
       "director": [],
-      "description": "Puppets and people on a friendly city street teach young children letters, numbers and kindness."
+      "description": "Puppets and people on a friendly city street teach young children letters, numbers and kindness.",
+      "trailers": [
+        {
+          "source": "inAuIHmGiug",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0063950",
@@ -407,19 +439,25 @@
       "name": "Scooby Doo, Where Are You!",
       "poster": "https://images.metahub.space/poster/medium/tt0063950/img",
       "background": "https://images.metahub.space/background/medium/tt0063950/img",
-      "releaseInfo": "1969",
+      "releaseInfo": "1969–1970",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
         "Don Messick",
         "Casey Kasem",
-        "Frank Welker"
+        "Nicole Jaffe"
       ],
       "director": [],
-      "description": "Four teenagers and their hungry Great Dane unmask the people behind supposed hauntings."
+      "description": "Four teenagers and their hungry Great Dane unmask the people behind supposed hauntings.",
+      "trailers": [
+        {
+          "source": "P7idsl0lUjM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1695360",
@@ -429,15 +467,14 @@
       "background": "https://images.metahub.space/background/medium/tt1695360/img",
       "releaseInfo": "2012–2014",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Janet Varney",
-        "Jeff Bennett",
-        "Dee Bradley Baker",
-        "P.J. Byrne"
+        "P.J. Byrne",
+        "David Faustino"
       ],
       "director": [
         "Michael Dante DiMartino",
@@ -459,9 +496,9 @@
       "background": "https://images.metahub.space/background/medium/tt0343314/img",
       "releaseInfo": "2003–2006",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Hynden Walch",
@@ -470,7 +507,13 @@
         "Khary Payton"
       ],
       "director": [],
-      "description": "Five young superheroes live together and protect their city while learning to be a team."
+      "description": "Five young superheroes live together and protect their city while learning to be a team.",
+      "trailers": [
+        {
+          "source": "RQ7bLFbQ5jI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0169414",
@@ -480,11 +523,15 @@
       "background": "https://images.metahub.space/background/medium/tt0169414/img",
       "releaseInfo": "1996–2022",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
-      "cast": [],
+      "cast": [
+        "Daniel Brochu",
+        "J.T. Turner",
+        "Jodie Resther"
+      ],
       "director": [],
       "description": "An eight-year-old aardvark deals with school, family and friends."
     },
@@ -494,14 +541,16 @@
       "name": "The Magic School Bus",
       "poster": "https://images.metahub.space/poster/medium/tt0108847/img",
       "background": "https://images.metahub.space/background/medium/tt0108847/img",
-      "releaseInfo": "1994",
+      "releaseInfo": "1994–1997",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
-        "Lily Tomlin"
+        "Lily Tomlin",
+        "Daniel DeSanto",
+        "Lisa Jai"
       ],
       "director": [],
       "description": "Ms Frizzle takes her class on science field trips in a bus that can become almost anything."
@@ -514,9 +563,9 @@
       "background": "https://images.metahub.space/background/medium/tt0458290/img",
       "releaseInfo": "2008–2020",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Tom Kane",

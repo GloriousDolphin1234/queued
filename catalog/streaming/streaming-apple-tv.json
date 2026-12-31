@@ -131,7 +131,7 @@
       "description": "One of the unhappiest people on Earth must save the world from happiness.",
       "trailers": [
         {
-          "source": "gpnizY19kEM",
+          "source": "a6lzvWby9UE",
           "type": "Trailer"
         }
       ]
@@ -160,7 +160,7 @@
       "description": "The space race never ends in a history where the Soviets reach the Moon first.",
       "trailers": [
         {
-          "source": "KZBQVLZVidM",
+          "source": "HZS9M52Bd_w",
           "type": "Trailer"
         }
       ]
@@ -188,7 +188,7 @@
       "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
       "trailers": [
         {
-          "source": "wvOAA1U0li8",
+          "source": "X4QYV5GTz7c",
           "type": "Trailer"
         }
       ]
@@ -215,7 +215,7 @@
       "description": "The team behind a breakfast show is thrown into turmoil when a presenter is fired for misconduct.",
       "trailers": [
         {
-          "source": "BeXtt2X6nDk",
+          "source": "iJjp5p51Cow",
           "type": "Trailer"
         }
       ]
@@ -244,7 +244,7 @@
       "description": "A grieving therapist starts telling his patients exactly what he thinks.",
       "trailers": [
         {
-          "source": "vqJNfAl8fR4",
+          "source": "YjHfjQDWl1A",
           "type": "Trailer"
         }
       ]
@@ -271,7 +271,7 @@
       "description": "The new head of a Hollywood studio tries to make great films and keep the money flowing.",
       "trailers": [
         {
-          "source": "YEhrjVzIj2c",
+          "source": "EIQuE7JGXU8",
           "type": "Trailer"
         }
       ]
@@ -299,7 +299,7 @@
       "description": "A convict can earn his freedom if he gets a suspected serial killer to confess.",
       "trailers": [
         {
-          "source": "D24GX7JKnPs",
+          "source": "aH1FOkJys3Y",
           "type": "Trailer"
         }
       ]
@@ -310,17 +310,23 @@
       "name": "Pachinko",
       "poster": "https://images.metahub.space/poster/medium/tt8888462/img",
       "background": "https://images.metahub.space/background/medium/tt8888462/img",
-      "releaseInfo": "2022",
+      "releaseInfo": "2022–2024",
       "genres": [
         "Drama"
       ],
       "cast": [
-        "Lee Min-Ho",
-        "Soji Arai",
-        "Jin Ha"
+        "Lee Min-ho",
+        "Jin Ha",
+        "Kim Min-ha"
       ],
       "director": [],
-      "description": "Four generations of a Korean family search for a home in Korea, Japan and America."
+      "description": "Four generations of a Korean family search for a home in Korea, Japan and America.",
+      "trailers": [
+        {
+          "source": "O1r5XXJOYNA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt15469618",
@@ -336,11 +342,17 @@
       ],
       "cast": [
         "Sharon Horgan",
-        "Anne-Marie Duff",
-        "Eva Birthistle"
+        "Eve Hewson",
+        "Sarah Greene"
       ],
       "director": [],
-      "description": "Five Irish sisters are investigated after the death of one's abusive husband."
+      "description": "Five Irish sisters are investigated after the death of one's abusive husband.",
+      "trailers": [
+        {
+          "source": "IZUrhfCl0Xc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt19231492",
@@ -382,13 +394,14 @@
       ],
       "cast": [
         "Jake Gyllenhaal",
-        "Ruth Negga"
+        "Ruth Negga",
+        "Bill Camp"
       ],
       "director": [],
       "description": "A prosecutor becomes the chief suspect in the murder of a colleague he was having an affair with.",
       "trailers": [
         {
-          "source": "Vibgdepv8Mc",
+          "source": "ZNSY3lMioHs",
           "type": "Trailer"
         }
       ]
@@ -407,14 +420,14 @@
       ],
       "cast": [
         "Callum Turner",
-        "Anthony Boyle",
-        "Austin Butler"
+        "Austin Butler",
+        "Matt Gavan"
       ],
       "director": [],
       "description": "American bomber crews fly deadly daytime missions over Germany in the Second World War.",
       "trailers": [
         {
-          "source": "wxU47zKAPdU",
+          "source": "lA-1JCRguZ0",
           "type": "Trailer"
         }
       ]
@@ -431,13 +444,15 @@
         "Thriller"
       ],
       "cast": [
-        "Idris Elba"
+        "Idris Elba",
+        "Max Beesley",
+        "Christine Adams"
       ],
       "director": [],
       "description": "A skilled negotiator tries to save the passengers when his flight to London is hijacked.",
       "trailers": [
         {
-          "source": "e4C0d_ZAmco",
+          "source": "WxwKzsklvJo",
           "type": "Trailer"
         }
       ]
@@ -457,8 +472,7 @@
       "cast": [
         "Vince Vaughn",
         "Natalie Martinez",
-        "Tom Nowicki",
-        "John Ortiz"
+        "L. Scott Caldwell"
       ],
       "director": [],
       "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
@@ -492,7 +506,7 @@
       "description": "A grieving couple hire a mysterious nanny to care for a lifelike doll.",
       "trailers": [
         {
-          "source": "B-LMHrWFnko",
+          "source": "N1cOR0sRRIw",
           "type": "Trailer"
         }
       ]
@@ -517,7 +531,7 @@
       "description": "A fired fund manager starts stealing from his wealthy neighbours.",
       "trailers": [
         {
-          "source": "sn3dxp9LInA",
+          "source": "iVRFMd6dEOE",
           "type": "Trailer"
         }
       ]

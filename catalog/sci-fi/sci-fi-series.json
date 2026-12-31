@@ -141,7 +141,13 @@
         "Ronald D. Moore",
         "Glen A. Larson"
       ],
-      "description": "The last survivors of humanity flee through space from the machines they created."
+      "description": "The last survivors of humanity flee through space from the machines they created.",
+      "trailers": [
+        {
+          "source": "q2x14ZhEc9k",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0303461",
@@ -163,7 +169,13 @@
       "director": [
         "Joss Whedon"
       ],
-      "description": "The crew of a small spaceship takes any job it can get while staying away from the authorities."
+      "description": "The crew of a small spaceship takes any job it can get while staying away from the authorities.",
+      "trailers": [
+        {
+          "source": "oBZrZij2-g8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1119644",
@@ -184,7 +196,13 @@
         "John Noble"
       ],
       "director": [],
-      "description": "An FBI agent and a father and son team investigate cases at the edge of science."
+      "description": "An FBI agent and a father and son team investigate cases at the edge of science.",
+      "trailers": [
+        {
+          "source": "bkxJ0DojPJ4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0475784",
@@ -228,10 +246,9 @@
         "Sci-Fi"
       ],
       "cast": [
-        "Matt Smith",
-        "David Tennant",
+        "Jodie Whittaker",
         "Peter Capaldi",
-        "Jenna Coleman"
+        "Pearl Mackie"
       ],
       "director": [
         "Sydney Newman",
@@ -252,7 +269,7 @@
       "name": "Star Trek: The Next Generation",
       "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
       "background": "https://images.metahub.space/background/medium/tt0092455/img",
-      "releaseInfo": "1987",
+      "releaseInfo": "1987–1994",
       "genres": [
         "Action",
         "Adventure",
@@ -267,7 +284,13 @@
       "director": [
         "Gene Roddenberry"
       ],
-      "description": "Captain Picard and the crew of a new Enterprise explore the galaxy a century after Kirk."
+      "description": "Captain Picard and the crew of a new Enterprise explore the galaxy a century after Kirk.",
+      "trailers": [
+        {
+          "source": "HnDtvZXYHgE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0106145",
@@ -288,7 +311,13 @@
         "Alexander Siddig"
       ],
       "director": [],
-      "description": "Commander Sisko runs a space station beside a wormhole as tensions grow toward war."
+      "description": "Commander Sisko runs a space station beside a wormhole as tensions grow toward war.",
+      "trailers": [
+        {
+          "source": "cwNFUgYWGG4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt8134186",
@@ -310,7 +339,13 @@
       "director": [
         "Alex Garland"
       ],
-      "description": "An engineer looks into the secret division of the tech company she blames for her boyfriend's death."
+      "description": "An engineer looks into the secret division of the tech company she blames for her boyfriend's death.",
+      "trailers": [
+        {
+          "source": "Fp9LMsI6uJ8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt9253284",
@@ -364,7 +399,7 @@
       "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
       "trailers": [
         {
-          "source": "wvOAA1U0li8",
+          "source": "X4QYV5GTz7c",
           "type": "Trailer"
         }
       ]
@@ -393,7 +428,7 @@
       "description": "The space race never ends in a history where the Soviets reach the Moon first.",
       "trailers": [
         {
-          "source": "KZBQVLZVidM",
+          "source": "HZS9M52Bd_w",
           "type": "Trailer"
         }
       ]
@@ -446,7 +481,13 @@
       "director": [
         "Chris Carter"
       ],
-      "description": "Two FBI agents investigate unexplained cases, one a believer and the other a sceptic."
+      "description": "Two FBI agents investigate unexplained cases, one a believer and the other a sceptic.",
+      "trailers": [
+        {
+          "source": "_HTByz4RlqI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt9561862",
@@ -456,14 +497,14 @@
       "background": "https://images.metahub.space/background/medium/tt9561862/img",
       "releaseInfo": "2019–",
       "genres": [
-        "Action",
-        "Adventure",
-        "Animation"
+        "Animation",
+        "Short",
+        "Action"
       ],
       "cast": [
+        "Fred Tatasciore",
         "Scott Whyte",
-        "Nolan North",
-        "Matthew Yang King"
+        "Emily O'Brien"
       ],
       "director": [
         "Tim Miller"
@@ -497,7 +538,7 @@
       "description": "One of the unhappiest people on Earth must save the world from happiness.",
       "trailers": [
         {
-          "source": "gpnizY19kEM",
+          "source": "a6lzvWby9UE",
           "type": "Trailer"
         }
       ]
@@ -516,12 +557,17 @@
       ],
       "cast": [
         "Tatiana Maslany",
-        "Jordan Gavaris",
-        "Maria Doyle Kennedy",
-        "Kristian Bruun"
+        "Dylan Bruce",
+        "Jordan Gavaris"
       ],
       "director": [],
-      "description": "A con artist takes the identity of a dead woman who looks just like her and discovers she is a clone."
+      "description": "A con artist takes the identity of a dead woman who looks just like her and discovers she is a clone.",
+      "trailers": [
+        {
+          "source": "OcnIQeWY6MA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0118480",
@@ -542,7 +588,13 @@
         "Richard Dean Anderson"
       ],
       "director": [],
-      "description": "A military team travels through an ancient ring to other planets."
+      "description": "A military team travels through an ancient ring to other planets.",
+      "trailers": [
+        {
+          "source": "wSRS7c_UqaM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2261227",
@@ -559,8 +611,7 @@
       "cast": [
         "Chris Conner",
         "Renée Elise Goldsberry",
-        "Joel Kinnaman",
-        "James Purefoy"
+        "Dichen Lachman"
       ],
       "director": [
         "Laeta Kalogridis"
@@ -568,7 +619,7 @@
       "description": "In a future where minds can change bodies, a former soldier is hired to solve a rich man's murder.",
       "trailers": [
         {
-          "source": "M8PsZki6NGU",
+          "source": "sm_SlyHGYfE",
           "type": "Trailer"
         }
       ]
@@ -585,10 +636,9 @@
         "Sci-Fi"
       ],
       "cast": [
-        "Katherine Parkinson",
         "Gemma Chan",
-        "Lucy Carless",
-        "Tom Goodman-Hill"
+        "Katherine Parkinson",
+        "Colin Morgan"
       ],
       "director": [],
       "description": "Lifelike robot servants are part of everyday life, and some of them have begun to feel.",
@@ -620,7 +670,13 @@
       "director": [
         "Rod Serling"
       ],
-      "description": "Stand-alone tales of the strange and uncanny, each introduced by Rod Serling."
+      "description": "Stand-alone tales of the strange and uncanny, each introduced by Rod Serling.",
+      "trailers": [
+        {
+          "source": "G11AhAIf18A",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

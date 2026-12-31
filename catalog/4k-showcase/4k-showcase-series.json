@@ -13,9 +13,8 @@
       ],
       "cast": [
         "David Attenborough",
-        "Gordon Buchanan",
-        "Fredi Devas",
-        "Elizabeth White"
+        "Chadden Hunter",
+        "Gordon Buchanan"
       ],
       "director": [
         "Alastair Fothergill"
@@ -76,7 +75,7 @@
       "description": "David Attenborough looks at the natural world and at how climate change is altering it.",
       "trailers": [
         {
-          "source": "ZVjo86OEeFc",
+          "source": "aETNYyrqNYE",
           "type": "Trailer"
         }
       ]
@@ -87,15 +86,23 @@
       "name": "Planet Earth III",
       "poster": "https://images.metahub.space/poster/medium/tt9805674/img",
       "background": "https://images.metahub.space/background/medium/tt9805674/img",
-      "releaseInfo": "2023",
+      "releaseInfo": "2023–2024",
       "genres": [
         "Documentary"
       ],
       "cast": [
-        "David Attenborough"
+        "David Attenborough",
+        "Tom Greenhalgh",
+        "Fredi Devas"
       ],
       "director": [],
-      "description": "David Attenborough looks at how animals cope with a planet shaped by people."
+      "description": "David Attenborough looks at how animals cope with a planet shaped by people.",
+      "trailers": [
+        {
+          "source": "nNWXMAJF7ww",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt10324164",
@@ -105,8 +112,8 @@
       "background": "https://images.metahub.space/background/medium/tt10324164/img",
       "releaseInfo": "2022–2025",
       "genres": [
-        "Animation",
         "Documentary",
+        "Animation",
         "Family"
       ],
       "cast": [
@@ -287,7 +294,7 @@
       "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
       "trailers": [
         {
-          "source": "wvOAA1U0li8",
+          "source": "X4QYV5GTz7c",
           "type": "Trailer"
         }
       ]
@@ -599,7 +606,7 @@
       "description": "A small-time con man in 1960s New York is sent to Italy and takes a liking to another man's life.",
       "trailers": [
         {
-          "source": "UE0byWSKp0E",
+          "source": "0ri2biYLeaI",
           "type": "Trailer"
         }
       ]

@@ -148,7 +148,7 @@
       "name": "1917",
       "poster": "https://images.metahub.space/poster/medium/tt8579674/img",
       "background": "https://images.metahub.space/background/medium/tt8579674/img",
-      "releaseInfo": "2019",
+      "releaseInfo": "2020",
       "genres": [
         "Drama",
         "War"
@@ -162,7 +162,13 @@
       "director": [
         "Sam Mendes"
       ],
-      "description": "Two British soldiers cross enemy territory with a message that could save 1,600 men."
+      "description": "Two British soldiers cross enemy territory with a message that could save 1,600 men.",
+      "trailers": [
+        {
+          "source": "gZjQROMAh_s",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0816692",
@@ -198,7 +204,7 @@
       "name": "The Revenant",
       "poster": "https://images.metahub.space/poster/medium/tt1663202/img",
       "background": "https://images.metahub.space/background/medium/tt1663202/img",
-      "releaseInfo": "2015",
+      "releaseInfo": "2016",
       "genres": [
         "Action",
         "Drama",
@@ -212,7 +218,13 @@
       "director": [
         "Alejandro G. Iñárritu"
       ],
-      "description": "Left for dead after a bear attack, a frontiersman crosses the winter wilderness for revenge."
+      "description": "Left for dead after a bear attack, a frontiersman crosses the winter wilderness for revenge.",
+      "trailers": [
+        {
+          "source": "EhffABvfAW0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0062622",
@@ -234,7 +246,13 @@
       "director": [
         "Stanley Kubrick"
       ],
-      "description": "After a strange monolith is found on the Moon, astronauts travel toward Jupiter with a computer called HAL."
+      "description": "After a strange monolith is found on the Moon, astronauts travel toward Jupiter with a computer called HAL.",
+      "trailers": [
+        {
+          "source": "kR2r-A9H3Kg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0056172",
@@ -257,7 +275,13 @@
       "director": [
         "David Lean"
       ],
-      "description": "A British officer unites Arab tribes against the Ottomans and loses his sense of who he is."
+      "description": "A British officer unites Arab tribes against the Ottomans and loses his sense of who he is.",
+      "trailers": [
+        {
+          "source": "KR1yTI8zFJk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1630029",
@@ -273,13 +297,19 @@
       ],
       "cast": [
         "Sam Worthington",
-        "Zoe Saldana",
+        "Zoe Saldaña",
         "Sigourney Weaver"
       ],
       "director": [
         "James Cameron"
       ],
-      "description": "Jake Sully and Neytiri take their children to the reef people when an old enemy returns."
+      "description": "Jake Sully and Neytiri take their children to the reef people when an old enemy returns.",
+      "trailers": [
+        {
+          "source": "o5F8MOz_IDw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt5013056",
@@ -329,7 +359,13 @@
       "director": [
         "Alfonso Cuarón"
       ],
-      "description": "Two astronauts are left adrift after debris destroys their shuttle."
+      "description": "Two astronauts are left adrift after debris destroys their shuttle.",
+      "trailers": [
+        {
+          "source": "OiTiKOy59o4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0103767",
@@ -337,15 +373,23 @@
       "name": "Baraka",
       "poster": "https://images.metahub.space/poster/medium/tt0103767/img",
       "background": "https://images.metahub.space/background/medium/tt0103767/img",
-      "releaseInfo": "1992",
+      "releaseInfo": "1993",
       "genres": [
         "Documentary"
       ],
-      "cast": [],
+      "cast": [
+        "Patrick Disanto"
+      ],
       "director": [
         "Ron Fricke"
       ],
-      "description": "A wordless journey through nature, ritual and city life in more than twenty countries."
+      "description": "A wordless journey through nature, ritual and city life in more than twenty countries.",
+      "trailers": [
+        {
+          "source": "LKGpHu9IONc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0770802",
@@ -353,16 +397,26 @@
       "name": "Samsara",
       "poster": "https://images.metahub.space/poster/medium/tt0770802/img",
       "background": "https://images.metahub.space/background/medium/tt0770802/img",
-      "releaseInfo": "2011",
+      "releaseInfo": "2012",
       "genres": [
         "Documentary",
         "Music"
       ],
-      "cast": [],
+      "cast": [
+        "Balinese Tari Legong Dancers",
+        "Ni Made Megahadi Pratiwi",
+        "Puti Sri Candra Dewi"
+      ],
       "director": [
         "Ron Fricke"
       ],
-      "description": "A wordless film shot in twenty-five countries about birth, death and everything between."
+      "description": "A wordless film shot in twenty-five countries about birth, death and everything between.",
+      "trailers": [
+        {
+          "source": "YdOd0CbKDvM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0454876",
@@ -374,7 +428,7 @@
       "genres": [
         "Adventure",
         "Drama",
-        "Family"
+        "Fantasy"
       ],
       "cast": [
         "Suraj Sharma",
@@ -386,7 +440,13 @@
       "director": [
         "Ang Lee"
       ],
-      "description": "After a shipwreck, a teenage boy shares a lifeboat with a Bengal tiger."
+      "description": "After a shipwreck, a teenage boy shares a lifeboat with a Bengal tiger.",
+      "trailers": [
+        {
+          "source": "j9Hjrs6WQ8M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt10366206",
@@ -402,14 +462,19 @@
       ],
       "cast": [
         "Keanu Reeves",
-        "Donnie Yen",
-        "Bill Skarsgård",
-        "Laurence Fishburne"
+        "Laurence Fishburne",
+        "George Georgiou"
       ],
       "director": [
         "Chad Stahelski"
       ],
-      "description": "John Wick fights for his freedom from the High Table in cities around the world."
+      "description": "John Wick fights for his freedom from the High Table in cities around the world.",
+      "trailers": [
+        {
+          "source": "yjRHZEUamCc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt9362722",
@@ -491,7 +556,13 @@
       "director": [
         "Francis Ford Coppola"
       ],
-      "description": "During the Vietnam War, a captain travels upriver to find and kill a colonel who has gone rogue."
+      "description": "During the Vietnam War, a captain travels upriver to find and kill a colonel who has gone rogue.",
+      "trailers": [
+        {
+          "source": "9l-ViOOFH-s",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0113277",
@@ -514,7 +585,13 @@
       "director": [
         "Michael Mann"
       ],
-      "description": "A master thief and a driven detective circle each other across Los Angeles."
+      "description": "A master thief and a driven detective circle each other across Los Angeles.",
+      "trailers": [
+        {
+          "source": "14oNcFxiVaQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt31193180",

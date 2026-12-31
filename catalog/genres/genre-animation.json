@@ -6,7 +6,7 @@
       "name": "Spirited Away",
       "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
       "background": "https://images.metahub.space/background/medium/tt0245429/img",
-      "releaseInfo": "2001",
+      "releaseInfo": "2003",
       "genres": [
         "Animation",
         "Adventure",
@@ -52,7 +52,13 @@
         "Peter Ramsey",
         "Rodney Rothman"
       ],
-      "description": "Teenager Miles Morales gains spider powers and meets heroes from other dimensions."
+      "description": "Teenager Miles Morales gains spider powers and meets heroes from other dimensions.",
+      "trailers": [
+        {
+          "source": "tg52up16eq0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0910970",
@@ -75,7 +81,13 @@
       "director": [
         "Andrew Stanton"
       ],
-      "description": "A lonely clean-up robot on a deserted Earth follows a sleek visitor into space."
+      "description": "A lonely clean-up robot on a deserted Earth follows a sleek visitor into space.",
+      "trailers": [
+        {
+          "source": "Tbr_L9Gap_M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0110357",
@@ -99,7 +111,13 @@
         "Roger Allers",
         "Rob Minkoff"
       ],
-      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return."
+      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return.",
+      "trailers": [
+        {
+          "source": "UgjEj5mXLlk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4729430",
@@ -137,7 +155,7 @@
       "name": "Persepolis",
       "poster": "https://images.metahub.space/poster/medium/tt0808417/img",
       "background": "https://images.metahub.space/background/medium/tt0808417/img",
-      "releaseInfo": "2007",
+      "releaseInfo": "2008",
       "genres": [
         "Animation",
         "Biography",
@@ -154,7 +172,13 @@
         "Vincent Paronnaud",
         "Marjane Satrapi"
       ],
-      "description": "An outspoken girl grows up during the Iranian Revolution and later in exile."
+      "description": "An outspoken girl grows up during the Iranian Revolution and later in exile.",
+      "trailers": [
+        {
+          "source": "pr-ffssDVgI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0129167",
@@ -177,7 +201,13 @@
       "director": [
         "Brad Bird"
       ],
-      "description": "In 1957, a boy befriends a giant robot from space while a government agent hunts for it."
+      "description": "In 1957, a boy befriends a giant robot from space while a government agent hunts for it.",
+      "trailers": [
+        {
+          "source": "fLbS3KJI0lE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0432283",
@@ -187,8 +217,8 @@
       "background": "https://images.metahub.space/background/medium/tt0432283/img",
       "releaseInfo": "2009",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -201,7 +231,13 @@
       "director": [
         "Wes Anderson"
       ],
-      "description": "A sly fox cannot resist one last raid on three mean farmers."
+      "description": "A sly fox cannot resist one last raid on three mean farmers.",
+      "trailers": [
+        {
+          "source": "VuIaCvIFWIA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0327597",
@@ -225,7 +261,13 @@
       "director": [
         "Henry Selick"
       ],
-      "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes."
+      "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
+      "trailers": [
+        {
+          "source": "T6iQnnHNF50",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4302938",
@@ -235,9 +277,9 @@
       "background": "https://images.metahub.space/background/medium/tt4302938/img",
       "releaseInfo": "2016",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Charlize Theron",
@@ -248,7 +290,13 @@
       "director": [
         "Travis Knight"
       ],
-      "description": "A boy who brings origami to life must find his father's magical armour."
+      "description": "A boy who brings origami to life must find his father's magical armour.",
+      "trailers": [
+        {
+          "source": "Pz49Ml_rB34",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3262342",
@@ -273,7 +321,13 @@
         "DK Welchman",
         "Hugh Welchman"
       ],
-      "description": "A man looks into Vincent van Gogh's final days in a film made of hand-painted oil frames."
+      "description": "A man looks into Vincent van Gogh's final days in a film made of hand-painted oil frames.",
+      "trailers": [
+        {
+          "source": "Gy0RVDM1sNA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0101414",
@@ -296,7 +350,13 @@
         "Gary Trousdale",
         "Kirk Wise"
       ],
-      "description": "A young woman takes her father's place as prisoner in the castle of an enchanted beast."
+      "description": "A young woman takes her father's place as prisoner in the castle of an enchanted beast.",
+      "trailers": [
+        {
+          "source": "0QwuPbbT_zk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0892769",
@@ -320,7 +380,13 @@
         "Dean DeBlois",
         "Chris Sanders"
       ],
-      "description": "A Viking teenager who is supposed to kill dragons befriends one instead."
+      "description": "A Viking teenager who is supposed to kill dragons befriends one instead.",
+      "trailers": [
+        {
+          "source": "KZtbJ_I9IFM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0107688",
@@ -330,8 +396,8 @@
       "background": "https://images.metahub.space/background/medium/tt0107688/img",
       "releaseInfo": "1993",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Family"
       ],
       "cast": [
@@ -344,7 +410,13 @@
       "director": [
         "Henry Selick"
       ],
-      "description": "The Pumpkin King of Halloween Town discovers Christmas and decides to run it himself."
+      "description": "The Pumpkin King of Halloween Town discovers Christmas and decides to run it himself.",
+      "trailers": [
+        {
+          "source": "IoYahD_xNR0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1865505",
@@ -352,10 +424,10 @@
       "name": "Song of the Sea",
       "poster": "https://images.metahub.space/poster/medium/tt1865505/img",
       "background": "https://images.metahub.space/background/medium/tt1865505/img",
-      "releaseInfo": "2014",
+      "releaseInfo": "2015",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Drama"
       ],
       "cast": [
@@ -368,7 +440,13 @@
       "director": [
         "Tomm Moore"
       ],
-      "description": "An Irish boy discovers that his little sister can turn into a seal."
+      "description": "An Irish boy discovers that his little sister can turn into a seal.",
+      "trailers": [
+        {
+          "source": "VrhoOzW8oF8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt5198068",
@@ -378,9 +456,9 @@
       "background": "https://images.metahub.space/background/medium/tt5198068/img",
       "releaseInfo": "2020",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Honor Kneafsey",
@@ -392,7 +470,13 @@
         "Tomm Moore",
         "Ross Stewart"
       ],
-      "description": "A hunter's daughter in 17th-century Ireland befriends a girl who becomes a wolf when she sleeps."
+      "description": "A hunter's daughter in 17th-century Ireland befriends a girl who becomes a wolf when she sleeps.",
+      "trailers": [
+        {
+          "source": "d_Z_tybgPgg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0978762",
@@ -415,7 +499,13 @@
       "director": [
         "Adam Elliot"
       ],
-      "description": "A lonely Australian girl and a New Yorker with Asperger's become pen pals for twenty years."
+      "description": "A lonely Australian girl and a New Yorker with Asperger's become pen pals for twenty years.",
+      "trailers": [
+        {
+          "source": "kGATShQbydk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt4772188",
@@ -423,10 +513,10 @@
       "name": "Flow",
       "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
       "background": "https://images.metahub.space/background/medium/tt4772188/img",
-      "releaseInfo": "2024",
+      "releaseInfo": "2025",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Family"
       ],
       "cast": [
@@ -437,7 +527,13 @@
       "director": [
         "Gints Zilbalodis"
       ],
-      "description": "A cat and a boatload of other animals must work together after a great flood."
+      "description": "A cat and a boatload of other animals must work together after a great flood.",
+      "trailers": [
+        {
+          "source": "shsVQvHUTxw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0029583",
@@ -445,10 +541,10 @@
       "name": "Snow White and the Seven Dwarfs",
       "poster": "https://images.metahub.space/poster/medium/tt0029583/img",
       "background": "https://images.metahub.space/background/medium/tt0029583/img",
-      "releaseInfo": "1937",
+      "releaseInfo": "1938",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Family"
       ],
       "cast": [
@@ -463,7 +559,13 @@
         "David Hand",
         "Wilfred Jackson"
       ],
-      "description": "A princess hiding from her jealous stepmother finds shelter with seven miners in the forest."
+      "description": "A princess hiding from her jealous stepmother finds shelter with seven miners in the forest.",
+      "trailers": [
+        {
+          "source": "ZZ38rMz9U14",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0286244",
@@ -471,10 +573,10 @@
       "name": "The Triplets of Belleville",
       "poster": "https://images.metahub.space/poster/medium/tt0286244/img",
       "background": "https://images.metahub.space/background/medium/tt0286244/img",
-      "releaseInfo": "2003",
+      "releaseInfo": "2004",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -487,7 +589,13 @@
       "director": [
         "Sylvain Chomet"
       ],
-      "description": "When her cyclist grandson is kidnapped during the Tour de France, an old woman and her dog go after him."
+      "description": "When her cyclist grandson is kidnapped during the Tour de France, an old woman and her dog go after him.",
+      "trailers": [
+        {
+          "source": "ECtTChc6oyw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt5104604",
@@ -497,8 +605,8 @@
       "background": "https://images.metahub.space/background/medium/tt5104604/img",
       "releaseInfo": "2018",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -509,7 +617,13 @@
       "director": [
         "Wes Anderson"
       ],
-      "description": "A boy searches for his lost dog on an island where all dogs have been exiled."
+      "description": "A boy searches for his lost dog on an island where all dogs have been exiled.",
+      "trailers": [
+        {
+          "source": "dt__kig8PVU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt5311514",
@@ -517,22 +631,27 @@
       "name": "Your Name.",
       "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
       "background": "https://images.metahub.space/background/medium/tt5311514/img",
-      "releaseInfo": "2016",
+      "releaseInfo": "2017",
       "genres": [
         "Animation",
         "Drama",
         "Fantasy"
       ],
       "cast": [
-        "Ryūnosuke Kamiki",
+        "Ryûnosuke Kamiki",
         "Mone Kamishiraishi",
-        "Ryō Narita",
-        "Aoi Yûki"
+        "Ryo Narita"
       ],
       "director": [
         "Makoto Shinkai"
       ],
-      "description": "A city boy and a country girl who have never met begin to swap bodies."
+      "description": "A city boy and a country girl who have never met begin to swap bodies.",
+      "trailers": [
+        {
+          "source": "TYku4P7MHdo",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

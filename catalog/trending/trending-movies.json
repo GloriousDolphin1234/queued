@@ -1,36 +1,68 @@
 {
   "metas": [
     {
-      "id": "tt21357150",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "Avengers: Doomsday",
-      "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
-      "background": "https://images.metahub.space/background/medium/tt21357150/img",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "background": "https://images.metahub.space/background/medium/tt36408401/img",
       "releaseInfo": "2026",
       "genres": [
         "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Comedy",
+        "Crime"
       ],
       "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal"
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan"
       ],
       "director": [
-        "Anthony Russo",
-        "Joe Russo"
+        "David Fincher"
       ],
-      "description": "Heroes from different worlds come together to face Doctor Doom."
+      "description": "2026 film directed by David Fincher, with Brad Pitt and Elizabeth Debicki.",
+      "trailers": [
+        {
+          "source": "fJH-wfSXnWg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
-      "id": "tt31378509",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Dune: Part Three",
-      "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-      "background": "https://images.metahub.space/background/medium/tt31378509/img",
+      "name": "Ray Gunn",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+      "background": "https://images.metahub.space/background/medium/tt18270542/img",
       "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits"
+      ],
+      "director": [
+        "Brad Bird"
+      ],
+      "description": "2026 film directed by Brad Bird, with Sam Rockwell and Scarlett Johansson.",
+      "trailers": [
+        {
+          "source": "oAmCTknTA6I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+      "background": "https://images.metahub.space/background/medium/tt1160419/img",
+      "releaseInfo": "2021",
       "genres": [
         "Action",
         "Adventure",
@@ -38,14 +70,72 @@
       ],
       "cast": [
         "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Florence Pugh"
+        "Rebecca Ferguson",
+        "Zendaya"
       ],
       "director": [
         "Denis Villeneuve"
       ],
-      "description": "Years into his rule, Emperor Paul Atreides faces the cost of the holy war fought in his name."
+      "description": "2021 film directed by Denis Villeneuve, with Timothée Chalamet and Rebecca Ferguson.",
+      "trailers": [
+        {
+          "source": "w0HgHet0sxg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "En nombre de otro",
+      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+      "background": "https://images.metahub.space/background/medium/tt38973703/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "cast": [
+        "Josep Maria Alejandre",
+        "Mario Casas",
+        "Eduard Fernández"
+      ],
+      "director": [
+        "Oriol Paulo"
+      ],
+      "description": "2026 film directed by Oriol Paulo, with Josep Maria Alejandre and Mario Casas.",
+      "trailers": [
+        {
+          "source": "drVqSxPSa6w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0099785",
+      "type": "movie",
+      "name": "Home Alone",
+      "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
+      "background": "https://images.metahub.space/background/medium/tt0099785/img",
+      "releaseInfo": "1990",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern"
+      ],
+      "director": [
+        "Chris Columbus"
+      ],
+      "description": "1990 film directed by Chris Columbus, with Macaulay Culkin and Joe Pesci.",
+      "trailers": [
+        {
+          "source": "sptc2IcHnc4",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt33764258",
@@ -77,6 +167,310 @@
       ]
     },
     {
+      "id": "tt0314331",
+      "type": "movie",
+      "name": "Love Actually",
+      "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
+      "background": "https://images.metahub.space/background/medium/tt0314331/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Hugh Grant",
+        "Martine McCutcheon",
+        "Liam Neeson"
+      ],
+      "director": [
+        "Richard Curtis"
+      ],
+      "description": "2003 film directed by Richard Curtis, with Hugh Grant and Martine McCutcheon.",
+      "trailers": [
+        {
+          "source": "r3mJrSA1x5s",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0241527",
+      "type": "movie",
+      "name": "Harry Potter and the Sorcerer's Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
+      "background": "https://images.metahub.space/background/medium/tt0241527/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson"
+      ],
+      "director": [
+        "Chris Columbus"
+      ],
+      "description": "2001 film directed by Chris Columbus, with Daniel Radcliffe and Rupert Grint.",
+      "trailers": [
+        {
+          "source": "l91Km49W9qI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "background": "https://images.metahub.space/background/medium/tt15239678/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "2024 film directed by Denis Villeneuve, with Timothée Chalamet and Zendaya.",
+      "trailers": [
+        {
+          "source": "U2Qp5pL3ovA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0097958",
+      "type": "movie",
+      "name": "National Lampoon's Christmas Vacation",
+      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
+      "background": "https://images.metahub.space/background/medium/tt0097958/img",
+      "releaseInfo": "1989",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Chevy Chase",
+        "Beverly D'Angelo",
+        "Juliette Lewis"
+      ],
+      "director": [
+        "Jeremiah S. Chechik"
+      ],
+      "description": "1989 film directed by Jeremiah S. Chechik, with Chevy Chase and Beverly D'Angelo.",
+      "trailers": [
+        {
+          "source": "tLVd4ipC5Lc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity",
+      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
+      "background": "https://images.metahub.space/background/medium/tt32261958/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Dakota Johnson",
+        "Josh Hartnett"
+      ],
+      "director": [
+        "Michael Showalter"
+      ],
+      "description": "A struggling writer hired to finish a famous author's novels finds a disturbing manuscript in her home.",
+      "trailers": [
+        {
+          "source": "xdPMKhjMSFs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt45368240",
+      "type": "movie",
+      "name": "You Can See Everything",
+      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+      "background": "https://images.metahub.space/background/medium/tt45368240/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "cast": [
+        "Billy Evans",
+        "Nathan Fielder",
+        "Elizabeth Holmes"
+      ],
+      "director": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "description": "2026 film directed by Nathan Fielder and Lance Oppenheim, with Billy Evans and Nathan Fielder.",
+      "trailers": [
+        {
+          "source": "IEx8D1Wb__U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11995650",
+      "type": "movie",
+      "name": "I Play Rocky",
+      "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+      "background": "https://images.metahub.space/background/medium/tt11995650/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "cast": [
+        "AnnaSophia Robb",
+        "Toby Kebbell",
+        "Matt Dillon"
+      ],
+      "director": [
+        "Peter Farrelly"
+      ],
+      "description": "2026 film directed by Peter Farrelly, with AnnaSophia Robb and Toby Kebbell.",
+      "trailers": [
+        {
+          "source": "jq5oCjhQtIc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+      "background": "https://images.metahub.space/background/medium/tt7526136/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "J.K. Simmons",
+        "Anna Lambe",
+        "Justin Melnick"
+      ],
+      "director": [
+        "David Ayer"
+      ],
+      "description": "After a plane crash in Alaska, a veteran and his dog must fight to stay alive.",
+      "trailers": [
+        {
+          "source": "UkMuGKqAux4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0038650",
+      "type": "movie",
+      "name": "It's a Wonderful Life",
+      "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
+      "background": "https://images.metahub.space/background/medium/tt0038650/img",
+      "releaseInfo": "1947",
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "cast": [
+        "James Stewart",
+        "Donna Reed",
+        "Lionel Barrymore"
+      ],
+      "director": [
+        "Frank Capra"
+      ],
+      "description": "1947 film directed by Frank Capra, with James Stewart and Donna Reed.",
+      "trailers": [
+        {
+          "source": "iLR3gZrU2Xo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Die Hard",
+      "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+      "background": "https://images.metahub.space/background/medium/tt0095016/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Bonnie Bedelia"
+      ],
+      "director": [
+        "John McTiernan"
+      ],
+      "description": "1988 film directed by John McTiernan, with Bruce Willis and Alan Rickman.",
+      "trailers": [
+        {
+          "source": "TotSHi0ViUc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7131622",
+      "type": "movie",
+      "name": "Once Upon a Time in... Hollywood",
+      "poster": "https://images.metahub.space/poster/medium/tt7131622/img",
+      "background": "https://images.metahub.space/background/medium/tt7131622/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie"
+      ],
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "description": "2019 film directed by Quentin Tarantino, with Leonardo DiCaprio and Brad Pitt.",
+      "trailers": [
+        {
+          "source": "vKgITiP1UMg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt22084616",
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
@@ -85,8 +479,7 @@
       "releaseInfo": "2026",
       "genres": [
         "Action",
-        "Adventure",
-        "Fantasy"
+        "Adventure"
       ],
       "cast": [
         "Tom Holland",
@@ -100,6 +493,116 @@
       "trailers": [
         {
           "source": "P3uI5sLosKU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0104431",
+      "type": "movie",
+      "name": "Home Alone 2: Lost in New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+      "background": "https://images.metahub.space/background/medium/tt0104431/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern"
+      ],
+      "director": [
+        "Chris Columbus"
+      ],
+      "description": "1992 film directed by Chris Columbus, with Macaulay Culkin and Joe Pesci.",
+      "trailers": [
+        {
+          "source": "k0kJieJ1k6k",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37287335",
+      "type": "movie",
+      "name": "Obsession",
+      "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
+      "background": "https://images.metahub.space/background/medium/tt37287335/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson"
+      ],
+      "director": [
+        "Curry Barker"
+      ],
+      "description": "A young man uses a wish-granting toy to win his crush and gets far more devotion than he wanted.",
+      "trailers": [
+        {
+          "source": "gMC8kkwbIQQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0319343",
+      "type": "movie",
+      "name": "Elf",
+      "poster": "https://images.metahub.space/poster/medium/tt0319343/img",
+      "background": "https://images.metahub.space/background/medium/tt0319343/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Will Ferrell",
+        "James Caan",
+        "Bob Newhart"
+      ],
+      "director": [
+        "Jon Favreau"
+      ],
+      "description": "2003 film directed by Jon Favreau, with Will Ferrell and James Caan.",
+      "trailers": [
+        {
+          "source": "14o38xfHlXc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0457939",
+      "type": "movie",
+      "name": "The Holiday",
+      "poster": "https://images.metahub.space/poster/medium/tt0457939/img",
+      "background": "https://images.metahub.space/background/medium/tt0457939/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Kate Winslet",
+        "Cameron Diaz",
+        "Jude Law"
+      ],
+      "director": [
+        "Nancy Meyers"
+      ],
+      "description": "2006 film directed by Nancy Meyers, with Kate Winslet and Cameron Diaz.",
+      "trailers": [
+        {
+          "source": "NLVLsyE4uUA",
           "type": "Trailer"
         }
       ]
@@ -155,486 +658,10 @@
       "director": [
         "Francis Lawrence"
       ],
-      "description": "Twenty-four years before Katniss, young Haymitch Abernathy is chosen for the 50th Hunger Games."
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
-      "background": "https://images.metahub.space/background/medium/tt34890576/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "cast": [
-        "Tom Rhys Harries",
-        "Tim Faraday",
-        "Naomi Todd",
-        "Melanie-Joyce Bermudez"
-      ],
-      "director": [
-        "James Watkins"
-      ],
-      "description": "A rising actor's face can change into any shape after an experiment that turns him into a monster.",
+      "description": "Twenty-four years before Katniss, young Haymitch Abernathy is chosen for the 50th Hunger Games.",
       "trailers": [
         {
-          "source": "f7jlCqdtwdM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt29355505",
-      "type": "movie",
-      "name": "Toy Story 5",
-      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
-      "background": "https://images.metahub.space/background/medium/tt29355505/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy"
-      ],
-      "cast": [
-        "Tom Hanks",
-        "Tim Allen",
-        "Joan Cusack"
-      ],
-      "director": [
-        "McKenna Harris",
-        "Andrew Stanton"
-      ],
-      "description": "Jessie, Woody and Buzz face a new rival for children's attention: electronic devices."
-    },
-    {
-      "id": "tt33612209",
-      "type": "movie",
-      "name": "The Devil Wears Prada 2",
-      "poster": "https://images.metahub.space/poster/medium/tt33612209/img",
-      "background": "https://images.metahub.space/background/medium/tt33612209/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "cast": [
-        "Meryl Streep",
-        "Anne Hathaway",
-        "Emily Blunt",
-        "Stanley Tucci"
-      ],
-      "director": [
-        "David Frankel"
-      ],
-      "description": "Andy Sachs and Miranda Priestly meet again as the magazine business struggles to survive."
-    },
-    {
-      "id": "tt15047880",
-      "type": "movie",
-      "name": "Disclosure Day",
-      "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
-      "background": "https://images.metahub.space/background/medium/tt15047880/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "cast": [
-        "Emily Blunt",
-        "Josh O'Connor",
-        "Colin Firth"
-      ],
-      "director": [
-        "Steven Spielberg"
-      ],
-      "description": "People around the world face proof that humanity is not alone.",
-      "trailers": [
-        {
-          "source": "icDuEHSxE-w",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37287335",
-      "type": "movie",
-      "name": "Obsession",
-      "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
-      "background": "https://images.metahub.space/background/medium/tt37287335/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Fantasy",
-        "Horror",
-        "Thriller"
-      ],
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson"
-      ],
-      "director": [
-        "Curry Barker"
-      ],
-      "description": "A young man uses a wish-granting toy to win his crush and gets far more devotion than he wanted.",
-      "trailers": [
-        {
-          "source": "gMC8kkwbIQQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
-      "background": "https://images.metahub.space/background/medium/tt26657236/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "cast": [
-        "Chiwetel Ejiofor",
-        "Renate Reinsve",
-        "Mark Duplass"
-      ],
-      "director": [
-        "Kane Parsons"
-      ],
-      "description": "A man finds a gap in reality that opens onto an endless maze of empty yellow rooms.",
-      "trailers": [
-        {
-          "source": "0HjdiohVOik",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31450459",
-      "type": "movie",
-      "name": "Digger",
-      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-      "background": "https://images.metahub.space/background/medium/tt31450459/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "cast": [
-        "Tom Cruise",
-        "Riz Ahmed",
-        "Aetheria Angel"
-      ],
-      "director": [
-        "Alejandro G. Iñárritu"
-      ],
-      "description": "A powerful oilman scrambles to prove he can save the world from a disaster he caused.",
-      "trailers": [
-        {
-          "source": "Rd21PhsDHww",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity",
-      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
-      "background": "https://images.metahub.space/background/medium/tt32261958/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "cast": [
-        "Anne Hathaway",
-        "Dakota Johnson",
-        "Josh Hartnett"
-      ],
-      "director": [
-        "Michael Showalter"
-      ],
-      "description": "A struggling writer hired to finish a famous author's novels finds a disturbing manuscript in her home.",
-      "trailers": [
-        {
-          "source": "xdPMKhjMSFs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37510326",
-      "type": "movie",
-      "name": "The Social Reckoning",
-      "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
-      "background": "https://images.metahub.space/background/medium/tt37510326/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Drama",
-        "Thriller"
-      ],
-      "cast": [
-        "Billy Magnussen",
-        "Betty Gilpin",
-        "Jeremy Allen White"
-      ],
-      "director": [
-        "Aaron Sorkin"
-      ],
-      "description": "A Facebook engineer and a newspaper reporter expose what the company knows about its own harms.",
-      "trailers": [
-        {
-          "source": "R8ANzYpaZaY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2056785",
-      "type": "movie",
-      "name": "Wildwood",
-      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-      "background": "https://images.metahub.space/background/medium/tt2056785/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan",
-        "Tantoo Cardinal"
-      ],
-      "director": [
-        "Travis Knight"
-      ],
-      "description": "A girl enters an enchanted forest outside Portland to find her kidnapped baby brother.",
-      "trailers": [
-        {
-          "source": "bJQGtSeLPII",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1756855",
-      "type": "movie",
-      "name": "Coyote vs. Acme",
-      "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
-      "background": "https://images.metahub.space/background/medium/tt1756855/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "cast": [
-        "Will Forte",
-        "Lana Condor",
-        "John Cena"
-      ],
-      "director": [
-        "Dave Green"
-      ],
-      "description": "After years of faulty gadgets, Wile E. Coyote hires a lawyer and takes the ACME company to court.",
-      "trailers": [
-        {
-          "source": "kMsiD1Nky5I",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt7526136",
-      "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-      "background": "https://images.metahub.space/background/medium/tt7526136/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "cast": [
-        "Brad Pitt",
-        "J.K. Simmons",
-        "Anna Lambe",
-        "Justin Melnick"
-      ],
-      "director": [
-        "David Ayer"
-      ],
-      "description": "After a plane crash in Alaska, a veteran and his dog must fight to stay alive.",
-      "trailers": [
-        {
-          "source": "UkMuGKqAux4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35514120",
-      "type": "movie",
-      "name": "Werwulf",
-      "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
-      "background": "https://images.metahub.space/background/medium/tt35514120/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "cast": [
-        "Aaron Taylor-Johnson",
-        "Jenneth Ridley Young",
-        "Vidal Arzoni",
-        "Káit Feeney"
-      ],
-      "director": [
-        "Robert Eggers"
-      ],
-      "description": "In medieval England, a village is preyed on by a creature from its own folklore."
-    },
-    {
-      "id": "tt11378946",
-      "type": "movie",
-      "name": "Michael",
-      "poster": "https://images.metahub.space/poster/medium/tt11378946/img",
-      "background": "https://images.metahub.space/background/medium/tt11378946/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "cast": [
-        "Jaafar Jackson",
-        "Nia Long",
-        "Colman Domingo",
-        "Juliano Valdi"
-      ],
-      "director": [
-        "Antoine Fuqua"
-      ],
-      "description": "The story of Michael Jackson, from the Jackson 5 to worldwide fame."
-    },
-    {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "One Battle After Another",
-      "poster": "https://images.metahub.space/poster/medium/tt30144839/img",
-      "background": "https://images.metahub.space/background/medium/tt30144839/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Sean Penn",
-        "Benicio Del Toro",
-        "Teyana Taylor"
-      ],
-      "director": [
-        "Paul Thomas Anderson"
-      ],
-      "description": "A former revolutionary must find his missing daughter when an old enemy returns.",
-      "trailers": [
-        {
-          "source": "u6GVb4p7oD4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31193180",
-      "type": "movie",
-      "name": "Sinners",
-      "poster": "https://images.metahub.space/poster/medium/tt31193180/img",
-      "background": "https://images.metahub.space/background/medium/tt31193180/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Horror"
-      ],
-      "cast": [
-        "Michael B. Jordan",
-        "Jack O'Connell",
-        "Hailee Steinfeld"
-      ],
-      "director": [
-        "Ryan Coogler"
-      ],
-      "description": "Twin brothers open a juke joint in 1932 Mississippi, and something evil comes to the door.",
-      "trailers": [
-        {
-          "source": "l2h2lC0vlX4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1312221",
-      "type": "movie",
-      "name": "Frankenstein",
-      "poster": "https://images.metahub.space/poster/medium/tt1312221/img",
-      "background": "https://images.metahub.space/background/medium/tt1312221/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "cast": [
-        "Oscar Isaac",
-        "Jacob Elordi",
-        "Christoph Waltz"
-      ],
-      "director": [
-        "Guillermo del Toro"
-      ],
-      "description": "A brilliant scientist gives life to a creature and refuses to care for what he has made.",
-      "trailers": [
-        {
-          "source": "9WZllcEgWrM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt14905854",
-      "type": "movie",
-      "name": "Hamnet",
-      "poster": "https://images.metahub.space/poster/medium/tt14905854/img",
-      "background": "https://images.metahub.space/background/medium/tt14905854/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "cast": [
-        "Jessie Buckley",
-        "Paul Mescal",
-        "Zac Wishart"
-      ],
-      "director": [
-        "Chloé Zhao"
-      ],
-      "description": "Agnes and William Shakespeare grieve for their young son in the years before Hamlet.",
-      "trailers": [
-        {
-          "source": "xYcgQMxQwmk",
+          "source": "Dr060OLTodE",
           "type": "Trailer"
         }
       ]

@@ -20,7 +20,13 @@
       "director": [
         "Harold Ramis"
       ],
-      "description": "A grumpy weatherman has to live the same day in a small town over and over again."
+      "description": "A grumpy weatherman has to live the same day in a small town over and over again.",
+      "trailers": [
+        {
+          "source": "_ADlbEQG_VA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0118715",
@@ -43,7 +49,13 @@
         "Joel Coen",
         "Ethan Coen"
       ],
-      "description": "A Los Angeles slacker mistaken for a millionaire just wants his rug replaced."
+      "description": "A Los Angeles slacker mistaken for a millionaire just wants his rug replaced.",
+      "trailers": [
+        {
+          "source": "GiwMMziJdqg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0829482",
@@ -63,7 +75,13 @@
       "director": [
         "Greg Mottola"
       ],
-      "description": "Two best friends try to bring alcohol to a party before school ends and they part ways."
+      "description": "Two best friends try to bring alcohol to a party before school ends and they part ways.",
+      "trailers": [
+        {
+          "source": "MuhWxdD0qno",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0080339",
@@ -87,7 +105,13 @@
         "David Zucker",
         "Jerry Zucker"
       ],
-      "description": "A nervous former pilot must land a passenger jet after the crew is felled by food poisoning."
+      "description": "A nervous former pilot must land a passenger jet after the crew is felled by food poisoning.",
+      "trailers": [
+        {
+          "source": "JWNBROLN8Oc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0071853",
@@ -111,7 +135,13 @@
         "Terry Gilliam",
         "Terry Jones"
       ],
-      "description": "King Arthur and his knights seek the Grail, meeting killer rabbits and rude Frenchmen along the way."
+      "description": "King Arthur and his knights seek the Grail, meeting killer rabbits and rude Frenchmen along the way.",
+      "trailers": [
+        {
+          "source": "4b52A3sKz-I",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0053291",
@@ -134,7 +164,13 @@
       "director": [
         "Billy Wilder"
       ],
-      "description": "Two musicians who witnessed a mob killing hide out in an all-female band."
+      "description": "Two musicians who witnessed a mob killing hide out in an all-female band.",
+      "trailers": [
+        {
+          "source": "97TYs2YXbJw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2278388",
@@ -156,7 +192,13 @@
       "director": [
         "Wes Anderson"
       ],
-      "description": "A famous concierge is framed for murder and turns to his loyal lobby boy for help."
+      "description": "A famous concierge is framed for murder and turns to his loyal lobby boy for help.",
+      "trailers": [
+        {
+          "source": "G1jG8HUY4zI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0425112",
@@ -178,7 +220,13 @@
       "director": [
         "Edgar Wright"
       ],
-      "description": "A top London officer is moved to a sleepy village where people keep dying in accidents."
+      "description": "A top London officer is moved to a sleepy village where people keep dying in accidents.",
+      "trailers": [
+        {
+          "source": "L6PKkxn7pq0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0365748",
@@ -199,7 +247,13 @@
       "director": [
         "Edgar Wright"
       ],
-      "description": "A directionless salesman tries to win back his girlfriend in the middle of a zombie outbreak."
+      "description": "A directionless salesman tries to win back his girlfriend in the middle of a zombie outbreak.",
+      "trailers": [
+        {
+          "source": "_QuY93B2FS0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0091042",
@@ -221,7 +275,13 @@
       "director": [
         "John Hughes"
       ],
-      "description": "A charming teenager skips school and leads his friends on a day out in Chicago."
+      "description": "A charming teenager skips school and leads his friends on a day out in Chicago.",
+      "trailers": [
+        {
+          "source": "GDttaV80_BM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1478338",
@@ -243,7 +303,13 @@
       "director": [
         "Paul Feig"
       ],
-      "description": "A single woman's life falls apart while she serves as maid of honour for her best friend."
+      "description": "A single woman's life falls apart while she serves as maid of honour for her best friend.",
+      "trailers": [
+        {
+          "source": "kg6HHhrxBIk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt9484998",
@@ -267,7 +333,13 @@
       "director": [
         "Max Barbakow"
       ],
-      "description": "Two wedding guests are stuck living the same day in Palm Springs over and over."
+      "description": "Two wedding guests are stuck living the same day in Palm Springs over and over.",
+      "trailers": [
+        {
+          "source": "CpBLtXduh_k",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3799694",
@@ -290,7 +362,13 @@
       "director": [
         "Shane Black"
       ],
-      "description": "A hired enforcer and a hapless private eye look for a missing girl in 1970s Los Angeles."
+      "description": "A hired enforcer and a hapless private eye look for a missing girl in 1970s Los Angeles.",
+      "trailers": [
+        {
+          "source": "GQR5zsLHbYw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3416742",
@@ -298,7 +376,7 @@
       "name": "What We Do in the Shadows",
       "poster": "https://images.metahub.space/poster/medium/tt3416742/img",
       "background": "https://images.metahub.space/background/medium/tt3416742/img",
-      "releaseInfo": "2014",
+      "releaseInfo": "2015",
       "genres": [
         "Comedy",
         "Horror",
@@ -314,7 +392,13 @@
         "Jemaine Clement",
         "Taika Waititi"
       ],
-      "description": "A camera crew follows vampire flatmates dealing with modern life in Wellington, New Zealand."
+      "description": "A camera crew follows vampire flatmates dealing with modern life in Wellington, New Zealand.",
+      "trailers": [
+        {
+          "source": "WBly4AfHc3c",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0357413",
@@ -336,7 +420,13 @@
       "director": [
         "Adam McKay"
       ],
-      "description": "A 1970s San Diego newsreader's ego is tested when a talented woman joins the team."
+      "description": "A 1970s San Diego newsreader's ego is tested when a talented woman joins the team.",
+      "trailers": [
+        {
+          "source": "-T3wnP91OnI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0057012",
@@ -358,7 +448,13 @@
       "director": [
         "Stanley Kubrick"
       ],
-      "description": "A rogue American general sends bombers to the Soviet Union, and the war room tries to call them back."
+      "description": "A rogue American general sends bombers to the Soviet Union, and the war room tries to call them back.",
+      "trailers": [
+        {
+          "source": "XjLsIWZdWmc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0088258",
@@ -381,7 +477,13 @@
       "director": [
         "Rob Reiner"
       ],
-      "description": "A film crew follows an ageing British rock band on a disastrous American tour."
+      "description": "A film crew follows an ageing British rock band on a disastrous American tour.",
+      "trailers": [
+        {
+          "source": "_9leMez8sQ8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0151804",
@@ -403,7 +505,13 @@
       "director": [
         "Mike Judge"
       ],
-      "description": "A bored programmer stops caring about his job, and it turns out to be good for his career."
+      "description": "A bored programmer stops caring about his job, and it turns out to be good for his career.",
+      "trailers": [
+        {
+          "source": "3_fG_zLbBeU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0112697",
@@ -426,7 +534,13 @@
       "director": [
         "Amy Heckerling"
       ],
-      "description": "A popular Beverly Hills student plays matchmaker for everyone but herself."
+      "description": "A popular Beverly Hills student plays matchmaker for everyone but herself.",
+      "trailers": [
+        {
+          "source": "KeGqX4GVBZE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0374900",
@@ -448,7 +562,13 @@
       "director": [
         "Jared Hess"
       ],
-      "description": "An awkward teenager in Idaho helps his new friend run for class president."
+      "description": "An awkward teenager in Idaho helps his new friend run for class president.",
+      "trailers": [
+        {
+          "source": "W1IgJoRJ34Q",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt14849194",
@@ -470,7 +590,13 @@
       "director": [
         "Alexander Payne"
       ],
-      "description": "A grumpy teacher, a grieving cook and a stranded student spend Christmas at an empty boarding school."
+      "description": "A grumpy teacher, a grieving cook and a stranded student spend Christmas at an empty boarding school.",
+      "trailers": [
+        {
+          "source": "AhKLpJmHhIg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0838283",
@@ -492,7 +618,13 @@
       "director": [
         "Adam McKay"
       ],
-      "description": "Two spoiled middle-aged men become rivals when their parents marry."
+      "description": "Two spoiled middle-aged men become rivals when their parents marry.",
+      "trailers": [
+        {
+          "source": "CewglxElBK0",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

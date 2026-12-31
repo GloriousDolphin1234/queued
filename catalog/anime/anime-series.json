@@ -51,7 +51,13 @@
       "director": [
         "Hiromu Arakawa"
       ],
-      "description": "Two brothers search for the philosopher's stone to restore the bodies they lost to alchemy."
+      "description": "Two brothers search for the philosopher's stone to restore the bodies they lost to alchemy.",
+      "trailers": [
+        {
+          "source": "RNwNA1M8A94",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0877057",
@@ -72,7 +78,13 @@
         "Ryô Naitô"
       ],
       "director": [],
-      "description": "A student finds a notebook that kills anyone whose name is written in it."
+      "description": "A student finds a notebook that kills anyone whose name is written in it.",
+      "trailers": [
+        {
+          "source": "NlJZ-YgAt-c",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0213338",
@@ -353,7 +365,13 @@
       "director": [
         "Naoki Urasawa"
       ],
-      "description": "A brilliant surgeon hunts the killer whose life he once saved."
+      "description": "A brilliant surgeon hunts the killer whose life he once saved.",
+      "trailers": [
+        {
+          "source": "9aS-EgdAq6U",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0994314",
@@ -391,7 +409,7 @@
       "name": "Mob Psycho 100",
       "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
       "background": "https://images.metahub.space/background/medium/tt5897304/img",
-      "releaseInfo": "2016",
+      "releaseInfo": "2016–2022",
       "genres": [
         "Animation",
         "Action",
@@ -449,8 +467,8 @@
       "background": "https://images.metahub.space/background/medium/tt13616990/img",
       "releaseInfo": "2022",
       "genres": [
-        "Action",
         "Animation",
+        "Action",
         "Fantasy"
       ],
       "cast": [
@@ -475,8 +493,8 @@
       "background": "https://images.metahub.space/background/medium/tt13706018/img",
       "releaseInfo": "2022–",
       "genres": [
-        "Action",
         "Animation",
+        "Action",
         "Comedy"
       ],
       "cast": [
@@ -546,7 +564,7 @@
       "description": "Older and stronger, Naruto returns to his village to face a dangerous group and save a lost friend.",
       "trailers": [
         {
-          "source": "2VkzqPv-9yg",
+          "source": "22R0j8UKRzY",
           "type": "Trailer"
         }
       ]
@@ -559,12 +577,13 @@
       "background": "https://images.metahub.space/background/medium/tt5626028/img",
       "releaseInfo": "2016–2026",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Daiki Yamashita",
+        "Justin Briner",
         "Nobuhiko Okamoto"
       ],
       "director": [],
@@ -600,7 +619,7 @@
       "description": "A short but determined student joins his school volleyball team and aims for the nationals.",
       "trailers": [
         {
-          "source": "EpcbUCVFr6I",
+          "source": "KhZG9Uw7PxM",
           "type": "Trailer"
         }
       ]
@@ -613,9 +632,9 @@
       "background": "https://images.metahub.space/background/medium/tt30217403/img",
       "releaseInfo": "2024–",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Shion Wakayama",
@@ -639,9 +658,9 @@
       "background": "https://images.metahub.space/background/medium/tt21209876/img",
       "releaseInfo": "2024–",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Animation"
+        "Adventure"
       ],
       "cast": [
         "Taito Ban",

@@ -6,7 +6,7 @@
       "name": "Casablanca",
       "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
       "background": "https://images.metahub.space/background/medium/tt0034583/img",
-      "releaseInfo": "1942",
+      "releaseInfo": "1943",
       "genres": [
         "Drama",
         "Romance",
@@ -21,7 +21,13 @@
       "director": [
         "Michael Curtiz"
       ],
-      "description": "In wartime Morocco, a cynical bar owner must choose between an old love and the resistance."
+      "description": "In wartime Morocco, a cynical bar owner must choose between an old love and the resistance.",
+      "trailers": [
+        {
+          "source": "MF7JH_54d8c",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0112471",
@@ -44,7 +50,13 @@
       "director": [
         "Richard Linklater"
       ],
-      "description": "An American man and a French woman meet on a train and spend one night walking around Vienna."
+      "description": "An American man and a French woman meet on a train and spend one night walking around Vienna.",
+      "trailers": [
+        {
+          "source": "jGvcbSabADM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0381681",
@@ -66,7 +78,13 @@
       "director": [
         "Richard Linklater"
       ],
-      "description": "Nine years after one night in Vienna, Jesse and Celine meet again in Paris."
+      "description": "Nine years after one night in Vienna, Jesse and Celine meet again in Paris.",
+      "trailers": [
+        {
+          "source": "jx0UWbMMZOQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0338013",
@@ -144,7 +162,13 @@
       "director": [
         "Joe Wright"
       ],
-      "description": "Elizabeth Bennet clashes with the proud Mr Darcy in Georgian England."
+      "description": "Elizabeth Bennet clashes with the proud Mr Darcy in Georgian England.",
+      "trailers": [
+        {
+          "source": "tbW-pmLT5UU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0098635",
@@ -168,7 +192,13 @@
       "director": [
         "Rob Reiner"
       ],
-      "description": "Over twelve years, two friends keep asking whether men and women can be just friends."
+      "description": "Over twelve years, two friends keep asking whether men and women can be just friends.",
+      "trailers": [
+        {
+          "source": "Lv8W7PPpkdo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0125439",
@@ -192,7 +222,13 @@
       "director": [
         "Roger Michell"
       ],
-      "description": "A London bookshop owner falls for a famous American film star."
+      "description": "A London bookshop owner falls for a famous American film star.",
+      "trailers": [
+        {
+          "source": "sn-m50RUf_Q",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0118694",
@@ -200,7 +236,7 @@
       "name": "In the Mood for Love",
       "poster": "https://images.metahub.space/poster/medium/tt0118694/img",
       "background": "https://images.metahub.space/background/medium/tt0118694/img",
-      "releaseInfo": "2000",
+      "releaseInfo": "2001",
       "genres": [
         "Drama",
         "Romance"
@@ -215,7 +251,13 @@
       "director": [
         "Wong Kar-Wai"
       ],
-      "description": "In 1960s Hong Kong, two neighbours grow close after realising their spouses are having an affair."
+      "description": "In 1960s Hong Kong, two neighbours grow close after realising their spouses are having an affair.",
+      "trailers": [
+        {
+          "source": "rc3QleuaQMw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0120338",
@@ -292,7 +334,13 @@
       "director": [
         "Richard Curtis"
       ],
-      "description": "A young man learns that the men in his family can travel in time and uses it to find love."
+      "description": "A young man learns that the men in his family can travel in time and uses it to find love.",
+      "trailers": [
+        {
+          "source": "7OIFdWk83no",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt5726616",
@@ -300,7 +348,7 @@
       "name": "Call Me by Your Name",
       "poster": "https://images.metahub.space/poster/medium/tt5726616/img",
       "background": "https://images.metahub.space/background/medium/tt5726616/img",
-      "releaseInfo": "2017",
+      "releaseInfo": "2018",
       "genres": [
         "Drama",
         "Romance"
@@ -315,7 +363,13 @@
       "director": [
         "Luca Guadagnino"
       ],
-      "description": "In the Italian summer of 1983, a teenager falls in love with his father's research assistant."
+      "description": "In the Italian summer of 1983, a teenager falls in love with his father's research assistant.",
+      "trailers": [
+        {
+          "source": "Z9AYPxH5NTM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt8613070",
@@ -323,7 +377,7 @@
       "name": "Portrait of a Lady on Fire",
       "poster": "https://images.metahub.space/poster/medium/tt8613070/img",
       "background": "https://images.metahub.space/background/medium/tt8613070/img",
-      "releaseInfo": "2019",
+      "releaseInfo": "2020",
       "genres": [
         "Drama",
         "Romance"
@@ -338,7 +392,13 @@
       "director": [
         "Céline Sciamma"
       ],
-      "description": "In 18th-century France, a painter falls in love with the woman whose wedding portrait she must paint in secret."
+      "description": "In 18th-century France, a painter falls in love with the woman whose wedding portrait she must paint in secret.",
+      "trailers": [
+        {
+          "source": "R-fQPTwma9o",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0211915",
@@ -346,7 +406,7 @@
       "name": "Amélie",
       "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
       "background": "https://images.metahub.space/background/medium/tt0211915/img",
-      "releaseInfo": "2001",
+      "releaseInfo": "2002",
       "genres": [
         "Comedy",
         "Romance"
@@ -360,7 +420,13 @@
       "director": [
         "Jean-Pierre Jeunet"
       ],
-      "description": "A shy Paris waitress secretly sets out to improve the lives of the people around her."
+      "description": "A shy Paris waitress secretly sets out to improve the lives of the people around her.",
+      "trailers": [
+        {
+          "source": "555A7T_kmIc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0046250",
@@ -384,7 +450,13 @@
       "director": [
         "William Wyler"
       ],
-      "description": "A princess slips away from her duties for a day in Rome with an American reporter."
+      "description": "A princess slips away from her duties for a day in Rome with an American reporter.",
+      "trailers": [
+        {
+          "source": "2vm2FdHg7Io",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0100405",
@@ -405,7 +477,13 @@
       "director": [
         "Garry Marshall"
       ],
-      "description": "A wealthy businessman hires an escort for a week in Los Angeles, and neither expects to fall in love."
+      "description": "A wealthy businessman hires an escort for a week in Los Angeles, and neither expects to fall in love.",
+      "trailers": [
+        {
+          "source": "2EBAVoN8L_U",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0147800",
@@ -427,7 +505,13 @@
       "director": [
         "Gil Junger"
       ],
-      "description": "A new student pays a rebel to date the sharp-tongued sister of the girl he likes."
+      "description": "A new student pays a rebel to date the sharp-tongued sister of the girl he likes.",
+      "trailers": [
+        {
+          "source": "GbWQ_VXek6A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt13238346",
@@ -448,7 +532,13 @@
       "director": [
         "Celine Song"
       ],
-      "description": "Two childhood friends from Seoul meet again in New York after twenty years apart."
+      "description": "Two childhood friends from Seoul meet again in New York after twenty years apart.",
+      "trailers": [
+        {
+          "source": "kA244xewjcI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2402927",
@@ -456,7 +546,7 @@
       "name": "Carol",
       "poster": "https://images.metahub.space/poster/medium/tt2402927/img",
       "background": "https://images.metahub.space/background/medium/tt2402927/img",
-      "releaseInfo": "2015",
+      "releaseInfo": "2016",
       "genres": [
         "Drama",
         "Romance"
@@ -471,7 +561,13 @@
       "director": [
         "Todd Haynes"
       ],
-      "description": "In 1950s New York, a shop clerk and an older married woman fall in love."
+      "description": "In 1950s New York, a shop clerk and an older married woman fall in love.",
+      "trailers": [
+        {
+          "source": "Y6ekAV16RIs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0388795",
@@ -479,7 +575,7 @@
       "name": "Brokeback Mountain",
       "poster": "https://images.metahub.space/poster/medium/tt0388795/img",
       "background": "https://images.metahub.space/background/medium/tt0388795/img",
-      "releaseInfo": "2005",
+      "releaseInfo": "2006",
       "genres": [
         "Drama",
         "Romance"
@@ -492,7 +588,13 @@
       "director": [
         "Ang Lee"
       ],
-      "description": "Two ranch hands in 1960s Wyoming begin a love affair that they must hide for years."
+      "description": "Two ranch hands in 1960s Wyoming begin a love affair that they must hide for years.",
+      "trailers": [
+        {
+          "source": "xZvu-SczR1Y",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0092890",
@@ -516,7 +618,13 @@
       "director": [
         "Emile Ardolino"
       ],
-      "description": "On holiday with her parents, a young woman falls for the resort's dance instructor."
+      "description": "On holiday with her parents, a young woman falls for the resort's dance instructor.",
+      "trailers": [
+        {
+          "source": "IJlyeKCn3PQ",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

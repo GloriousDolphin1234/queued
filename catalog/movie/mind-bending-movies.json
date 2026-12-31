@@ -64,7 +64,7 @@
       "name": "Memento",
       "poster": "https://images.metahub.space/poster/medium/tt0209144/img",
       "background": "https://images.metahub.space/background/medium/tt0209144/img",
-      "releaseInfo": "2000",
+      "releaseInfo": "2001",
       "genres": [
         "Mystery",
         "Thriller"
@@ -78,7 +78,13 @@
       "director": [
         "Christopher Nolan"
       ],
-      "description": "A man who cannot form new memories uses notes and tattoos to hunt his wife's killer."
+      "description": "A man who cannot form new memories uses notes and tattoos to hunt his wife's killer.",
+      "trailers": [
+        {
+          "source": "Wyc9TpJxf4A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2543164",
@@ -114,7 +120,7 @@
       "name": "Primer",
       "poster": "https://images.metahub.space/poster/medium/tt0390384/img",
       "background": "https://images.metahub.space/background/medium/tt0390384/img",
-      "releaseInfo": "2004",
+      "releaseInfo": "2005",
       "genres": [
         "Drama",
         "Sci-Fi",
@@ -130,7 +136,13 @@
       "director": [
         "Shane Carruth"
       ],
-      "description": "Two engineers accidentally build a time machine in a garage and lose control of the consequences."
+      "description": "Two engineers accidentally build a time machine in a garage and lose control of the consequences.",
+      "trailers": [
+        {
+          "source": "-vD-yj9o664",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2866360",
@@ -138,7 +150,7 @@
       "name": "Coherence",
       "poster": "https://images.metahub.space/poster/medium/tt2866360/img",
       "background": "https://images.metahub.space/background/medium/tt2866360/img",
-      "releaseInfo": "2013",
+      "releaseInfo": "2014",
       "genres": [
         "Mystery",
         "Sci-Fi",
@@ -154,7 +166,13 @@
       "director": [
         "James Ward Byrkit"
       ],
-      "description": "As a comet passes, eight friends at a dinner party begin to meet other versions of themselves."
+      "description": "As a comet passes, eight friends at a dinner party begin to meet other versions of themselves.",
+      "trailers": [
+        {
+          "source": "YixSld-6PqM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2397535",
@@ -162,7 +180,7 @@
       "name": "Predestination",
       "poster": "https://images.metahub.space/poster/medium/tt2397535/img",
       "background": "https://images.metahub.space/background/medium/tt2397535/img",
-      "releaseInfo": "2014",
+      "releaseInfo": "2015",
       "genres": [
         "Action",
         "Drama",
@@ -177,7 +195,13 @@
         "Michael Spierig",
         "Peter Spierig"
       ],
-      "description": "On his last assignment, an agent travels through time to stop a bomber who has always escaped him."
+      "description": "On his last assignment, an agent travels through time to stop a bomber who has always escaped him.",
+      "trailers": [
+        {
+          "source": "xxG-YfedrfU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0246578",
@@ -199,7 +223,13 @@
       "director": [
         "Richard Kelly"
       ],
-      "description": "A troubled teenager is warned by a figure in a rabbit suit that the world will end in 28 days."
+      "description": "A troubled teenager is warned by a figure in a rabbit suit that the world will end in 28 days.",
+      "trailers": [
+        {
+          "source": "iVdehGAy4zA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0338013",
@@ -249,7 +279,13 @@
       "director": [
         "Alex Garland"
       ],
-      "description": "A biologist enters a mysterious zone where the laws of nature no longer hold."
+      "description": "A biologist enters a mysterious zone where the laws of nature no longer hold.",
+      "trailers": [
+        {
+          "source": "89OP78l9oF0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1187064",
@@ -273,7 +309,13 @@
       "director": [
         "Christopher Smith"
       ],
-      "description": "Friends on a yachting trip board a deserted ocean liner where events seem to repeat."
+      "description": "Friends on a yachting trip board a deserted ocean liner where events seem to repeat.",
+      "trailers": [
+        {
+          "source": "RFLvVYetuTE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6723592",
@@ -295,7 +337,13 @@
       "director": [
         "Christopher Nolan"
       ],
-      "description": "A secret agent uses objects that move backwards through time to prevent a world war."
+      "description": "A secret agent uses objects that move backwards through time to prevent a world war.",
+      "trailers": [
+        {
+          "source": "KJP5RunZUKk",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0166924",
@@ -319,7 +367,13 @@
       "director": [
         "David Lynch"
       ],
-      "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood."
+      "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood.",
+      "trailers": [
+        {
+          "source": "3oa64ktrwKY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0118929",
@@ -335,13 +389,19 @@
       ],
       "cast": [
         "Rufus Sewell",
-        "William Hurt",
-        "Kiefer Sutherland"
+        "Kiefer Sutherland",
+        "Jennifer Connelly"
       ],
       "director": [
         "Alex Proyas"
       ],
-      "description": "A man wakes with no memory in a city where it is always night and strangers rearrange the streets."
+      "description": "A man wakes with no memory in a city where it is always night and strangers rearrange the streets.",
+      "trailers": [
+        {
+          "source": "30mmoegSQCs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0945513",
@@ -363,7 +423,13 @@
       "director": [
         "Duncan Jones"
       ],
-      "description": "A soldier relives the last eight minutes before a train bombing until he can find the bomber."
+      "description": "A soldier relives the last eight minutes before a train bombing until he can find the bomber.",
+      "trailers": [
+        {
+          "source": "0dafmG_c8kc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6710474",
@@ -428,7 +494,7 @@
       "name": "Synecdoche, New York",
       "poster": "https://images.metahub.space/poster/medium/tt0383028/img",
       "background": "https://images.metahub.space/background/medium/tt0383028/img",
-      "releaseInfo": "2008",
+      "releaseInfo": "2009",
       "genres": [
         "Drama"
       ],
@@ -442,7 +508,13 @@
       "director": [
         "Charlie Kaufman"
       ],
-      "description": "A theatre director builds a life-size copy of New York inside a warehouse for a play that never ends."
+      "description": "A theatre director builds a life-size copy of New York inside a warehouse for a play that never ends.",
+      "trailers": [
+        {
+          "source": "i2q8F0yRmrs",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0086541",
@@ -466,7 +538,13 @@
       "director": [
         "David Cronenberg"
       ],
-      "description": "A TV executive finds a violent pirate broadcast that starts to change his mind and body."
+      "description": "A TV executive finds a violent pirate broadcast that starts to change his mind and body.",
+      "trailers": [
+        {
+          "source": "v8BUXKcp8zE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0069293",
@@ -488,7 +566,13 @@
       "director": [
         "Andrei Tarkovsky"
       ],
-      "description": "A psychologist sent to a space station finds the crew haunted by visitors from their own memories."
+      "description": "A psychologist sent to a space station finds the crew haunted by visitors from their own memories.",
+      "trailers": [
+        {
+          "source": "jfzGX6266Vo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0079944",
@@ -496,7 +580,7 @@
       "name": "Stalker",
       "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
       "background": "https://images.metahub.space/background/medium/tt0079944/img",
-      "releaseInfo": "1979",
+      "releaseInfo": "1980",
       "genres": [
         "Drama",
         "Sci-Fi"
@@ -511,7 +595,13 @@
       "director": [
         "Andrei Tarkovsky"
       ],
-      "description": "A guide leads a writer and a professor through a forbidden zone to a room said to grant wishes."
+      "description": "A guide leads a writer and a professor through a forbidden zone to a room said to grant wishes.",
+      "trailers": [
+        {
+          "source": "JCuwthnCRpg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0120601",
@@ -535,7 +625,13 @@
       "director": [
         "Spike Jonze"
       ],
-      "description": "A puppeteer finds a small door that leads into the mind of actor John Malkovich."
+      "description": "A puppeteer finds a small door that leads into the mind of actor John Malkovich.",
+      "trailers": [
+        {
+          "source": "LEtlqumjXLw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1276104",
@@ -558,7 +654,13 @@
       "director": [
         "Rian Johnson"
       ],
-      "description": "A hired killer who disposes of targets from the future is sent his own older self."
+      "description": "A hired killer who disposes of targets from the future is sent his own older self.",
+      "trailers": [
+        {
+          "source": "4Kn-MmuK3BI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1182345",
@@ -582,7 +684,13 @@
       "director": [
         "Duncan Jones"
       ],
-      "description": "Near the end of a three-year shift alone on the Moon, a worker finds he may not be alone."
+      "description": "Near the end of a three-year shift alone on the Moon, a worker finds he may not be alone.",
+      "trailers": [
+        {
+          "source": "xV5udqNpP94",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }

@@ -78,7 +78,13 @@
       "director": [
         "Peter Jackson"
       ],
-      "description": "Frodo and Sam near Mount Doom while their friends make a last stand against Sauron."
+      "description": "Frodo and Sam near Mount Doom while their friends make a last stand against Sauron.",
+      "trailers": [
+        {
+          "source": "zckJCxYxn1g",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0457430",
@@ -86,7 +92,7 @@
       "name": "Pan's Labyrinth",
       "poster": "https://images.metahub.space/poster/medium/tt0457430/img",
       "background": "https://images.metahub.space/background/medium/tt0457430/img",
-      "releaseInfo": "2006",
+      "releaseInfo": "2007",
       "genres": [
         "Drama",
         "Fantasy",
@@ -101,7 +107,13 @@
       "director": [
         "Guillermo del Toro"
       ],
-      "description": "In Spain in 1944, a girl with a cruel stepfather is given three tasks by a faun."
+      "description": "In Spain in 1944, a girl with a cruel stepfather is given three tasks by a faun.",
+      "trailers": [
+        {
+          "source": "OBGKGm3RYos",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0304141",
@@ -123,7 +135,13 @@
       "director": [
         "Alfonso Cuarón"
       ],
-      "description": "In his third year at Hogwarts, Harry learns that an escaped prisoner may be coming for him."
+      "description": "In his third year at Hogwarts, Harry learns that an escaped prisoner may be coming for him.",
+      "trailers": [
+        {
+          "source": "VwErvYgoH70",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0093779",
@@ -145,7 +163,13 @@
       "director": [
         "Rob Reiner"
       ],
-      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince."
+      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince.",
+      "trailers": [
+        {
+          "source": "ltpgBg-duQE",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0032138",
@@ -167,9 +191,16 @@
       ],
       "director": [
         "Victor Fleming",
-        "King Vidor"
+        "George Cukor",
+        "Norman Taurog"
       ],
-      "description": "A tornado carries a Kansas farm girl to a magical land, and a yellow brick road may lead her home."
+      "description": "A tornado carries a Kansas farm girl to a magical land, and a yellow brick road may lead her home.",
+      "trailers": [
+        {
+          "source": "b_A2twyZevo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt5580390",
@@ -191,7 +222,13 @@
       "director": [
         "Guillermo del Toro"
       ],
-      "description": "A mute cleaner in a secret 1960s laboratory falls in love with the creature held there."
+      "description": "A mute cleaner in a secret 1960s laboratory falls in love with the creature held there.",
+      "trailers": [
+        {
+          "source": "oRKnlUanptY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0319061",
@@ -199,7 +236,7 @@
       "name": "Big Fish",
       "poster": "https://images.metahub.space/poster/medium/tt0319061/img",
       "background": "https://images.metahub.space/background/medium/tt0319061/img",
-      "releaseInfo": "2003",
+      "releaseInfo": "2004",
       "genres": [
         "Adventure",
         "Drama",
@@ -213,7 +250,13 @@
       "director": [
         "Tim Burton"
       ],
-      "description": "A son tries to separate fact from fiction in the tall tales of his dying father."
+      "description": "A son tries to separate fact from fiction in the tall tales of his dying father.",
+      "trailers": [
+        {
+          "source": "T6M-jwyz28U",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0099487",
@@ -235,7 +278,13 @@
       "director": [
         "Tim Burton"
       ],
-      "description": "A gentle artificial man with scissors for hands is taken in by a suburban family."
+      "description": "A gentle artificial man with scissors for hands is taken in by a suburban family.",
+      "trailers": [
+        {
+          "source": "S8bBjpUBbro",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0486655",
@@ -259,7 +308,13 @@
       "director": [
         "Matthew Vaughn"
       ],
-      "description": "A young man crosses into a magical realm to fetch a fallen star, who turns out to be a woman."
+      "description": "A young man crosses into a magical realm to fetch a fallen star, who turns out to be a woman.",
+      "trailers": [
+        {
+          "source": "8fsi_QqU5j8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0088323",
@@ -283,7 +338,13 @@
       "director": [
         "Wolfgang Petersen"
       ],
-      "description": "A bullied boy opens a mysterious book and finds that its fantasy world needs him."
+      "description": "A bullied boy opens a mysterious book and finds that its fantasy world needs him.",
+      "trailers": [
+        {
+          "source": "ToUgsvlsemo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0091369",
@@ -307,7 +368,13 @@
       "director": [
         "Jim Henson"
       ],
-      "description": "A girl has thirteen hours to cross a maze and win her baby brother back from the Goblin King."
+      "description": "A girl has thirteen hours to cross a maze and win her baby brother back from the Goblin King.",
+      "trailers": [
+        {
+          "source": "8bJy0GF2RZ0",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0120689",
@@ -343,17 +410,16 @@
       "name": "Howl's Moving Castle",
       "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
       "background": "https://images.metahub.space/background/medium/tt0347149/img",
-      "releaseInfo": "2004",
+      "releaseInfo": "2005",
       "genres": [
         "Animation",
         "Adventure",
         "Family"
       ],
       "cast": [
-        "Chieko Baishō",
+        "Chieko Baisho",
         "Takuya Kimura",
-        "Tatsuya Gashûin",
-        "Akihiro Miwa"
+        "Tatsuya Gashûin"
       ],
       "director": [
         "Hayao Miyazaki"
@@ -388,7 +454,13 @@
       "director": [
         "Andrew Adamson"
       ],
-      "description": "Four children walk through a wardrobe into a land frozen by a witch."
+      "description": "Four children walk through a wardrobe into a land frozen by a witch.",
+      "trailers": [
+        {
+          "source": "3mKPrxjwF7A",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0096446",
@@ -411,7 +483,13 @@
       "director": [
         "Ron Howard"
       ],
-      "description": "A small farmer and aspiring magician must protect a baby from an evil queen."
+      "description": "A small farmer and aspiring magician must protect a baby from an evil queen.",
+      "trailers": [
+        {
+          "source": "9KhFp9fqrHc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0083791",
@@ -436,7 +514,13 @@
         "Jim Henson",
         "Frank Oz"
       ],
-      "description": "On a dying planet, a young Gelfling must restore a shattered crystal before the Skeksis rule for ever."
+      "description": "On a dying planet, a young Gelfling must restore a shattered crystal before the Skeksis rule for ever.",
+      "trailers": [
+        {
+          "source": "P5Dj3jhy7xM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2906216",
@@ -460,7 +544,13 @@
         "John Francis Daley",
         "Jonathan Goldstein"
       ],
-      "description": "A charming thief and a band of misfits set out to steal back a lost relic."
+      "description": "A charming thief and a band of misfits set out to steal back a lost relic.",
+      "trailers": [
+        {
+          "source": "9LLOLEBlVIA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0082198",
@@ -482,7 +572,13 @@
       "director": [
         "John Milius"
       ],
-      "description": "A warrior raised in slavery seeks revenge on the snake-cult leader who murdered his parents."
+      "description": "A warrior raised in slavery seeks revenge on the snake-cult leader who murdered his parents.",
+      "trailers": [
+        {
+          "source": "mwLBes2Gr8E",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0038650",
@@ -490,7 +586,7 @@
       "name": "It's a Wonderful Life",
       "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
       "background": "https://images.metahub.space/background/medium/tt0038650/img",
-      "releaseInfo": "1946",
+      "releaseInfo": "1947",
       "genres": [
         "Drama",
         "Family",

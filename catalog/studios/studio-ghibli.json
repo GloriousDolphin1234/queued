@@ -6,7 +6,7 @@
       "name": "Spirited Away",
       "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
       "background": "https://images.metahub.space/background/medium/tt0245429/img",
-      "releaseInfo": "2001",
+      "releaseInfo": "2003",
       "genres": [
         "Animation",
         "Adventure",
@@ -35,11 +35,11 @@
       "name": "My Neighbor Totoro",
       "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
       "background": "https://images.metahub.space/background/medium/tt0096283/img",
-      "releaseInfo": "1988",
+      "releaseInfo": "1990",
       "genres": [
         "Animation",
         "Adventure",
-        "Family"
+        "Comedy"
       ],
       "cast": [
         "Hitoshi Takagi",
@@ -50,7 +50,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "Two sisters move to the countryside and befriend the gentle spirits of the forest."
+      "description": "Two sisters move to the countryside and befriend the gentle spirits of the forest.",
+      "trailers": [
+        {
+          "source": "_nv94fL_IA8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0119698",
@@ -73,7 +79,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "A cursed prince is caught in a war between a mining town and the gods of the forest."
+      "description": "A cursed prince is caught in a war between a mining town and the gods of the forest.",
+      "trailers": [
+        {
+          "source": "I1dHzoRl0sQ",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0347149",
@@ -81,17 +93,16 @@
       "name": "Howl's Moving Castle",
       "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
       "background": "https://images.metahub.space/background/medium/tt0347149/img",
-      "releaseInfo": "2004",
+      "releaseInfo": "2005",
       "genres": [
         "Animation",
         "Adventure",
         "Family"
       ],
       "cast": [
-        "Chieko Baishō",
+        "Chieko Baisho",
         "Takuya Kimura",
-        "Tatsuya Gashûin",
-        "Akihiro Miwa"
+        "Tatsuya Gashûin"
       ],
       "director": [
         "Hayao Miyazaki"
@@ -110,7 +121,7 @@
       "name": "Kiki's Delivery Service",
       "poster": "https://images.metahub.space/poster/medium/tt0097814/img",
       "background": "https://images.metahub.space/background/medium/tt0097814/img",
-      "releaseInfo": "1989",
+      "releaseInfo": "1990",
       "genres": [
         "Animation",
         "Family",
@@ -124,7 +135,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "A thirteen-year-old witch moves to a seaside city and starts a flying delivery service."
+      "description": "A thirteen-year-old witch moves to a seaside city and starts a flying delivery service.",
+      "trailers": [
+        {
+          "source": "nu4OX6RKeLY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0092067",
@@ -132,10 +149,10 @@
       "name": "Castle in the Sky",
       "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
       "background": "https://images.metahub.space/background/medium/tt0092067/img",
-      "releaseInfo": "1986",
+      "releaseInfo": "1991",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Family"
       ],
       "cast": [
@@ -146,7 +163,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "A girl with a glowing crystal and a young engineer search for a legendary floating city."
+      "description": "A girl with a glowing crystal and a young engineer search for a legendary floating city.",
+      "trailers": [
+        {
+          "source": "6s_wR3uuWec",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0095327",
@@ -154,7 +177,7 @@
       "name": "Grave of the Fireflies",
       "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
       "background": "https://images.metahub.space/background/medium/tt0095327/img",
-      "releaseInfo": "1988",
+      "releaseInfo": "1989",
       "genres": [
         "Animation",
         "Drama",
@@ -169,7 +192,13 @@
       "director": [
         "Isao Takahata"
       ],
-      "description": "A teenage boy and his little sister struggle to survive in Japan at the end of the Second World War."
+      "description": "A teenage boy and his little sister struggle to survive in Japan at the end of the Second World War.",
+      "trailers": [
+        {
+          "source": "QZbcx0WNrMU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2013293",
@@ -177,7 +206,7 @@
       "name": "The Wind Rises",
       "poster": "https://images.metahub.space/poster/medium/tt2013293/img",
       "background": "https://images.metahub.space/background/medium/tt2013293/img",
-      "releaseInfo": "2013",
+      "releaseInfo": "2014",
       "genres": [
         "Animation",
         "Biography",
@@ -191,7 +220,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "A dreamer becomes the designer of the aircraft that Japan will use in the Second World War."
+      "description": "A dreamer becomes the designer of the aircraft that Japan will use in the Second World War.",
+      "trailers": [
+        {
+          "source": "q3kdZpeVbLM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0113824",
@@ -199,7 +234,7 @@
       "name": "Whisper of the Heart",
       "poster": "https://images.metahub.space/poster/medium/tt0113824/img",
       "background": "https://images.metahub.space/background/medium/tt0113824/img",
-      "releaseInfo": "1995",
+      "releaseInfo": "1996",
       "genres": [
         "Animation",
         "Drama",
@@ -213,9 +248,15 @@
         "Shigeru Tsuyuguchi"
       ],
       "director": [
-        "Yoshifumi Kondô"
+        "Yoshifumi Kondo"
       ],
-      "description": "A bookish girl discovers that the same boy has borrowed every library book before her."
+      "description": "A bookish girl discovers that the same boy has borrowed every library book before her.",
+      "trailers": [
+        {
+          "source": "J4lXUZTPAXg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0104652",
@@ -223,10 +264,10 @@
       "name": "Porco Rosso",
       "poster": "https://images.metahub.space/poster/medium/tt0104652/img",
       "background": "https://images.metahub.space/background/medium/tt0104652/img",
-      "releaseInfo": "1992",
+      "releaseInfo": "1994",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -237,7 +278,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "A pilot cursed with the face of a pig fights sky pirates over the Adriatic between the wars."
+      "description": "A pilot cursed with the face of a pig fights sky pirates over the Adriatic between the wars.",
+      "trailers": [
+        {
+          "source": "3LRyNwYg1f8",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0876563",
@@ -245,10 +292,10 @@
       "name": "Ponyo",
       "poster": "https://images.metahub.space/poster/medium/tt0876563/img",
       "background": "https://images.metahub.space/background/medium/tt0876563/img",
-      "releaseInfo": "2008",
+      "releaseInfo": "2009",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -259,7 +306,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "A five-year-old boy befriends a goldfish who wants to become a girl."
+      "description": "A five-year-old boy befriends a goldfish who wants to become a girl.",
+      "trailers": [
+        {
+          "source": "h6XP82TyFWw",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2576852",
@@ -274,16 +327,20 @@
         "Family"
       ],
       "cast": [
-        "Chloë Grace Moretz",
-        "James Caan",
-        "Mary Steenburgen",
-        "James Marsden",
-        "Aki Asakura"
+        "Aki Asakura",
+        "Kengo Kôra",
+        "Takeo Chii"
       ],
       "director": [
         "Isao Takahata"
       ],
-      "description": "A tiny girl found inside a bamboo stalk grows into a noble lady against her own wishes."
+      "description": "A tiny girl found inside a bamboo stalk grows into a noble lady against her own wishes.",
+      "trailers": [
+        {
+          "source": "iPm7HfO3mis",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1568921",
@@ -291,10 +348,10 @@
       "name": "The Secret World of Arrietty",
       "poster": "https://images.metahub.space/poster/medium/tt1568921/img",
       "background": "https://images.metahub.space/background/medium/tt1568921/img",
-      "releaseInfo": "2010",
+      "releaseInfo": "2012",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Drama"
       ],
       "cast": [
@@ -305,7 +362,13 @@
       "director": [
         "Hiromasa Yonebayashi"
       ],
-      "description": "A family of tiny people who live under the floorboards is discovered by a human boy."
+      "description": "A family of tiny people who live under the floorboards is discovered by a human boy.",
+      "trailers": [
+        {
+          "source": "S75QfDA3rDA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt3398268",
@@ -313,7 +376,7 @@
       "name": "When Marnie Was There",
       "poster": "https://images.metahub.space/poster/medium/tt3398268/img",
       "background": "https://images.metahub.space/background/medium/tt3398268/img",
-      "releaseInfo": "2014",
+      "releaseInfo": "2015",
       "genres": [
         "Animation",
         "Drama",
@@ -329,7 +392,13 @@
       "director": [
         "Hiromasa Yonebayashi"
       ],
-      "description": "A lonely girl sent to the seaside befriends a mysterious blonde girl in an old mansion."
+      "description": "A lonely girl sent to the seaside befriends a mysterious blonde girl in an old mansion.",
+      "trailers": [
+        {
+          "source": "YBIfz76BYiY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0102587",
@@ -337,7 +406,7 @@
       "name": "Only Yesterday",
       "poster": "https://images.metahub.space/poster/medium/tt0102587/img",
       "background": "https://images.metahub.space/background/medium/tt0102587/img",
-      "releaseInfo": "1991",
+      "releaseInfo": "2016",
       "genres": [
         "Animation",
         "Drama",
@@ -345,15 +414,19 @@
       ],
       "cast": [
         "Miki Imai",
-        "Toshirô Yanagiba",
-        "Yoko Honna",
-        "Mayumi Izuka",
-        "Mei Oshitani"
+        "Toshiro Yanagiba",
+        "Yoko Honna"
       ],
       "director": [
         "Isao Takahata"
       ],
-      "description": "On a trip to the countryside, a Tokyo office worker looks back on being ten years old."
+      "description": "On a trip to the countryside, a Tokyo office worker looks back on being ten years old.",
+      "trailers": [
+        {
+          "source": "7eeZVdOs2Vc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0347618",
@@ -361,10 +434,10 @@
       "name": "The Cat Returns",
       "poster": "https://images.metahub.space/poster/medium/tt0347618/img",
       "background": "https://images.metahub.space/background/medium/tt0347618/img",
-      "releaseInfo": "2002",
+      "releaseInfo": "2005",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Comedy"
       ],
       "cast": [
@@ -377,7 +450,13 @@
       "director": [
         "Hiroyuki Morita"
       ],
-      "description": "A girl who saves a cat is invited to the Cat Kingdom and may never be allowed to leave."
+      "description": "A girl who saves a cat is invited to the Cat Kingdom and may never be allowed to leave.",
+      "trailers": [
+        {
+          "source": "yVnlvaxFQ6E",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1798188",
@@ -392,16 +471,20 @@
         "Drama"
       ],
       "cast": [
-        "Sarah Bolger",
-        "Chris Noth",
-        "Anton Yelchin",
-        "Christina Hendricks",
-        "Masami Nagasawa"
+        "Masami Nagasawa",
+        "Jun'ichi Okada",
+        "Keiko Takeshita"
       ],
       "director": [
-        "Gorô Miyazaki"
+        "Goro Miyazaki"
       ],
-      "description": "In 1963 Yokohama, two students try to save their school clubhouse and uncover a family secret."
+      "description": "In 1963 Yokohama, two students try to save their school clubhouse and uncover a family secret.",
+      "trailers": [
+        {
+          "source": "a0DIxdy8CZA",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0110008",
@@ -409,7 +492,7 @@
       "name": "Pom Poko",
       "poster": "https://images.metahub.space/poster/medium/tt0110008/img",
       "background": "https://images.metahub.space/background/medium/tt0110008/img",
-      "releaseInfo": "1994",
+      "releaseInfo": "1995",
       "genres": [
         "Animation",
         "Comedy",
@@ -425,7 +508,13 @@
       "director": [
         "Isao Takahata"
       ],
-      "description": "Shape-shifting raccoon dogs fight to save their forest from Tokyo's growing suburbs."
+      "description": "Shape-shifting raccoon dogs fight to save their forest from Tokyo's growing suburbs.",
+      "trailers": [
+        {
+          "source": "KUBqMHPy3bI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0206013",
@@ -433,7 +522,7 @@
       "name": "My Neighbors the Yamadas",
       "poster": "https://images.metahub.space/poster/medium/tt0206013/img",
       "background": "https://images.metahub.space/background/medium/tt0206013/img",
-      "releaseInfo": "1999",
+      "releaseInfo": "2000",
       "genres": [
         "Animation",
         "Comedy",
@@ -449,7 +538,13 @@
       "director": [
         "Isao Takahata"
       ],
-      "description": "Short comic sketches follow the everyday life of a slightly chaotic Japanese family."
+      "description": "Short comic sketches follow the everyday life of a slightly chaotic Japanese family.",
+      "trailers": [
+        {
+          "source": "oJD0k7hWc6M",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0495596",
@@ -459,21 +554,25 @@
       "background": "https://images.metahub.space/background/medium/tt0495596/img",
       "releaseInfo": "2006",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Fantasy"
       ],
       "cast": [
-        "Timothy Dalton",
-        "Willem Dafoe",
-        "Mariska Hargitay",
         "Jun'ichi Okada",
-        "Aoi Teshima"
+        "Aoi Teshima",
+        "Yûko Tanaka"
       ],
       "director": [
-        "Gorô Miyazaki"
+        "Goro Miyazaki"
       ],
-      "description": "A prince on the run meets a wise wizard as magic drains from the world."
+      "description": "A prince on the run meets a wise wizard as magic drains from the world.",
+      "trailers": [
+        {
+          "source": "ybC0PdBN_dg",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt6587046",
@@ -483,8 +582,8 @@
       "background": "https://images.metahub.space/background/medium/tt6587046/img",
       "releaseInfo": "2023",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Drama"
       ],
       "cast": [
@@ -497,7 +596,13 @@
       "director": [
         "Hayao Miyazaki"
       ],
-      "description": "Grieving for his mother, a boy follows a talking heron into another world."
+      "description": "Grieving for his mother, a boy follows a talking heron into another world.",
+      "trailers": [
+        {
+          "source": "A002-b7IH2M",
+          "type": "Trailer"
+        }
+      ]
     }
   ]
 }
