@@ -209,3 +209,22 @@
   .qp-fusion.qp-cards-landscape .qp-rows { --qp-card: 47cqw; }
 }
 @media (prefers-reduced-motion: reduce) { .qp, .qp *, .qp-poster > .qp-img { transition: none !important; } }
+
+/* ---- Quieter hero: many backdrops carry their own title on the left, so the picture sits right and melts away; two rows fit under it ---- */
+.qp-tv .qp-art { left: 32%; -webkit-mask-image: linear-gradient(to right, transparent 16%, rgb(0 0 0 / .55) 44%, #000 72%); mask-image: linear-gradient(to right, transparent 16%, rgb(0 0 0 / .55) 44%, #000 72%); }
+.qp-tv .qp-backdrop { object-position: 100% 18%; }
+.qp-tv .qp-falloff { background: linear-gradient(to top, var(--qp-floor) 38%, color-mix(in srgb, var(--qp-floor) 70%, transparent) 58%, transparent 86%); }
+.qp-tv .qp-rows { height: 35.5cqw; mask-image: linear-gradient(to top, transparent, #000 5%); }
+.qp-tv .qp-copy { bottom: 37cqw; gap: .9cqw; }
+.qp-tv .qp-title { --qp-measure: 25cqw; }
+.qp-tv .qp-desc { display: none; }
+.qp-mobile .qp-hero { height: 98cqw; }
+.qp-mobile .qp-art { bottom: 0; -webkit-mask-image: linear-gradient(to top, transparent 30%, rgb(0 0 0 / .3) 52%, #000 82%); mask-image: linear-gradient(to top, transparent 30%, rgb(0 0 0 / .3) 52%, #000 82%); }
+.qp-mobile .qp-backdrop { object-position: 92% 10%; }
+.qp-mobile .qp-falloff { background: linear-gradient(to bottom, rgb(8 4 14 / .45), transparent 18%), linear-gradient(to right, var(--qp-floor) 4%, transparent 46%); }
+.qp-mobile .qp-title { --qp-measure: 48cqw; }
+.qp-mobile .qp-desc { -webkit-line-clamp: 2; }
+.qp-mobile .qp-play { width: auto; align-self: flex-start; }
+@container qp (max-width: 620px) {
+  .qp-tv .qp-rows { height: 29cqw; --qp-card: 12.2cqw; } .qp-tv .qp-copy { top: 3cqw; bottom: 30cqw; width: 50cqw; } .qp-tv .qp-title { --qp-measure: 25cqw; }
+}
