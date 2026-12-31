@@ -6,12 +6,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https: data: blob:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
 <title>Queued</title>
 <meta name="description" content="Choose, order and restyle the rows on your Stremio, AIOStreams, Odin or Nuvio home screen. No account needed.">
-<meta name="theme-color" content="#17101f">
+<meta name="theme-color" content="#000000">
+<meta name="build" content="91aa2ad9">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/theme.css">
-<link rel="stylesheet" href="assets/preview.css">
-<link rel="stylesheet" href="assets/cover-editor.css">
-<link rel="stylesheet" href="assets/studio.css">
+<link rel="stylesheet" href="assets/theme.css?v=b2b15b5e">
+<link rel="stylesheet" href="assets/preview.css?v=84848e84">
+<link rel="stylesheet" href="assets/cover-editor.css?v=8de6db4f">
+<link rel="stylesheet" href="assets/studio.css?v=6d68e8d5">
 </head>
 <body data-step="">
 <svg hidden>
@@ -27,20 +28,22 @@
   <symbol id="i-left" viewBox="0 0 20 20"><path d="m12 5-5 5 5 5"/></symbol>
   <symbol id="i-right" viewBox="0 0 20 20"><path d="m8 5 5 5-5 5"/></symbol>
   <symbol id="i-edit" viewBox="0 0 20 20"><path d="m4 16 .8-3.300L13.500 4l2.500 2.500-8.700 8.700zM11.700 5.800l2.500 2.500"/></symbol>
+  <symbol id="i-bin" viewBox="0 0 20 20"><path d="M3.500 6h13M7.500 6V3.500h5V6M5 6l.8 10.500h8.400L15 6"/></symbol>
   <symbol id="i-more" viewBox="0 0 20 20"><path d="M4.500 10v.01M10 10v.01M15.500 10v.01" stroke-width="2.800"/></symbol>
 </svg>
-<header class="top">
-  <a class="brand" href="./" aria-label="Queued, start"><img src="assets/logo.svg" alt="" width="28" height="28"><span id="appName">Queued</span></a>
-  <nav class="steps-nav" aria-label="Steps">
-    <button type="button" data-step-btn="start"><span class="num">1</span>Start</button>
-    <button type="button" data-step-btn="edit"><span class="num">2</span>Customize</button>
-    <button type="button" data-step-btn="install"><span class="num">3</span>Install</button>
-  </nav>
+<header class="top" id="top">
+  <a class="brand" href="./" aria-label="Queued, your home screen"><span id="appName">Queued</span></a>
   <div class="tools">
     <span id="history"><button class="icon-btn" id="undoBtn" type="button" aria-label="Undo" title="Undo"><svg aria-hidden="true"><use href="#i-undo"/></svg></button><button class="icon-btn" id="redoBtn" type="button" aria-label="Redo" title="Redo"><svg aria-hidden="true"><use href="#i-redo"/></svg></button></span>
     <button class="icon-btn" id="moreBtn" type="button" aria-label="More" title="More" aria-expanded="false" aria-controls="moreMenu"><svg aria-hidden="true"><use href="#i-more"/></svg></button>
+    <button type="button" class="btn btn-primary pill" id="nextBtn">Install</button>
+    <button type="button" class="btn btn-primary pill" id="backBtn" hidden>My screen</button>
     <div id="moreMenu" hidden>
-      <button type="button" data-dlg="profilesDlg">Profiles</button>
+      <button type="button" data-view="tv">See it on a TV</button>
+      <button type="button" data-view="mobile">See it on a phone</button>
+      <button type="button" id="startBtn">Ready-made screens</button>
+      <button type="button" data-plan>Describe what you like</button>
+      <button type="button" data-dlg="profilesDlg">Profiles <span class="hint" id="buildName"></span></button>
       <button type="button" data-dlg="shareDlg">Share and back up</button>
       <button type="button" data-dlg="linkDlg">Open an existing setup</button>
       <button type="button" data-dlg="filtersDlg">Filters</button>
@@ -52,21 +55,20 @@
 
 <main>
   <section id="start" aria-labelledby="startH" hidden>
-    <div class="wall" id="wall" aria-hidden="true"></div>
     <div class="start-in">
-      <h1 id="startH">Make your home screen yours</h1>
+      <h1 id="startH">Ready-made screens</h1>
       <p class="lead">Pick one to begin. You can change everything after.</p>
       <div id="starters"></div>
-      <p class="or"><button type="button" class="linky" data-plan>Describe what you like</button><button type="button" class="linky" id="startEmpty">Start empty</button></p>
+      <p class="or"><button type="button" class="linky" id="startEmpty">Start empty</button></p>
     </div>
   </section>
 
-  <section id="edit" aria-labelledby="buildName" hidden>
-    <div class="edit-head"><h1><button type="button" id="buildName" data-dlg="profilesDlg" title="Rename or switch"></button></h1><div class="seg" id="views" role="group" aria-label="View"></div></div>
-    <p id="tapHint" hidden>Tap anything to change it</p>
+  <section id="edit" aria-labelledby="editH" hidden>
+    <h1 id="editH" class="sr-only">Your home screen</h1>
+    <div id="hero"></div>
     <div id="canvas"></div>
+    <div id="views" class="seg" role="group" aria-label="View" hidden></div>
     <div id="frame" hidden></div>
-    <div class="next-bar"><button type="button" class="btn btn-primary" id="nextBtn">Install</button></div>
   </section>
 
   <section id="install" aria-labelledby="installH" hidden>
@@ -76,20 +78,33 @@
   </section>
 </main>
 
+<form id="askBar" autocomplete="off" hidden>
+  <div id="askSug" role="group" aria-label="Suggestions" hidden></div>
+  <div class="ask-line"><svg aria-hidden="true"><use href="#i-plus"/></svg><span id="askSpot" hidden></span>
+    <label class="sr-only" for="ask">What do you want to see?</label>
+    <input id="ask" type="text" placeholder="What do you want to see?" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
+    <button class="btn btn-primary pill" id="askAdd" hidden>Add</button></div>
+</form>
+
 <aside id="panel" aria-labelledby="panelH" hidden>
   <div id="sheetGrab" aria-hidden="true"></div>
-  <div class="panel-head"><h2 id="panelH" tabindex="-1"></h2><button type="button" class="btn" id="panelDone">Done</button></div>
-  <div id="panelScroll"><div id="panelCover"></div><div id="panelBody" class="stack"></div></div>
+  <div class="panel-head"><h2 id="panelH" class="sr-only" tabindex="-1"></h2><button type="button" class="icon-btn" id="panelDone" aria-label="Done" title="Done"><svg aria-hidden="true"><use href="#i-check"/></svg></button></div>
+  <div id="panelScroll"><div id="panelBody"></div><div id="panelCover"></div></div>
 </aside>
 
 <dialog id="addDlg" class="wide-dlg" aria-labelledby="addH">
-  <div class="dlg-head"><h2 id="addH">Add a row</h2><button type="button" class="btn" data-close>Done</button></div>
+  <div class="dlg-head"><h2 id="addH">Browse everything</h2><button type="button" class="btn" data-close>Done</button></div>
   <div class="seg" id="makeWays" role="group" aria-label="Where to add from"></div>
   <div id="wayLibrary" class="stack">
-    <label class="sr-only" for="libSearch">Search rows and titles</label>
-    <input id="libSearch" class="field" type="search" placeholder="Search rows or a title" autocomplete="off">
-    <div class="chips" id="libCats" role="group" aria-label="Category"></div>
-    <div id="libList" class="stack"></div>
+    <div><label class="label ask" for="libSearch">What do you want to see?</label>
+      <input id="libSearch" class="field big" type="text" placeholder="trending movies, anime, 90s horror, Netflix" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="askHint">
+      <p class="hint" id="askHint">Use a comma for each row. They fill themselves and update daily.</p></div>
+    <div id="quick" class="stack" aria-live="polite"></div>
+    <div id="wordBox"><div class="seg" id="wordTabs" role="group" aria-label="Words to tap"></div><div class="chips" id="words"></div></div>
+    <div id="gallery" class="stack"><h3 id="galleryH">Or tap a ready-made row</h3>
+      <div class="chips" id="libCats" role="group" aria-label="Category"></div>
+      <div id="libList" class="stack"></div></div>
+    <p class="or" id="otherWays"></p>
   </div>
       <div id="wayMood" class="stack">
         <form id="moodForm" class="stack" autocomplete="off">
@@ -220,26 +235,29 @@
 <div id="toasts" role="status" aria-live="polite"></div>
 <noscript><p class="noscript">This studio needs JavaScript. The ready-made addon still works: add this site's manifest.json address to your app.</p></noscript>
 
-<script src="assets/vendor/lz-string.min.js"></script>
-<script src="assets/vendor/qrcode.js"></script>
-<script src="assets/engine.js"></script>
-<script src="assets/covers.js"></script>
-<script src="assets/tiles.js"></script>
-<script src="assets/cover-editor.js"></script>
-<script src="assets/ai.js"></script>
-<script src="assets/mood.js"></script>
-<script src="assets/plan.js"></script>
-<script src="assets/import.js"></script>
-<script src="assets/starters.js"></script>
-<script src="assets/publish.js"></script>
-<script src="assets/preview.js"></script>
-<script src="assets/studio-core.js"></script>
-<script src="assets/drag-sort.js"></script>
-<script src="assets/studio-edit.js"></script>
-<script src="assets/studio-make.js"></script>
-<script src="assets/studio-plan.js"></script>
-<script src="assets/studio-covers.js"></script>
-<script src="assets/studio-export.js"></script>
-<script src="assets/studio.js"></script>
+<script src="assets/vendor/lz-string.min.js?v=95f4d1cb"></script>
+<script src="assets/vendor/qrcode.js?v=ed6a4625"></script>
+<script src="assets/engine.js?v=8fc2b048"></script>
+<script src="assets/rules.js?v=488eaece"></script>
+<script src="assets/covers.js?v=8b2b5b14"></script>
+<script src="assets/tiles.js?v=39752d76"></script>
+<script src="assets/cover-editor.js?v=64883c04"></script>
+<script src="assets/ai.js?v=855d4dca"></script>
+<script src="assets/mood.js?v=0979d233"></script>
+<script src="assets/plan.js?v=298df9ab"></script>
+<script src="assets/import.js?v=2097373e"></script>
+<script src="assets/starters.js?v=73c0e871"></script>
+<script src="assets/publish.js?v=de2d33b9"></script>
+<script src="assets/preview.js?v=2b3731fd"></script>
+<script src="assets/studio-core.js?v=0e96e96f"></script>
+<script src="assets/drag-sort.js?v=777fd504"></script>
+<script src="assets/studio-edit.js?v=9b9153e0"></script>
+<script src="assets/studio-add.js?v=b77e1ccb"></script>
+<script src="assets/studio-home.js?v=ebed09ee"></script>
+<script src="assets/studio-make.js?v=98ffeb6c"></script>
+<script src="assets/studio-plan.js?v=44de9f7e"></script>
+<script src="assets/studio-covers.js?v=d2240695"></script>
+<script src="assets/studio-export.js?v=b424d401"></script>
+<script src="assets/studio.js?v=aa3d2f36"></script>
 </body>
 </html>

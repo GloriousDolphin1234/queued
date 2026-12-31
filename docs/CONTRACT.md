@@ -24,6 +24,19 @@ Queued has no build step and no server. Plain HTML, CSS and classic scripts.
 - **Protocol mirror.** Stremio always reads `/catalog/<type>/<id>.json`, so `update_catalogs.py` also writes every default row to
   `catalog/movie/<id>.json` or `catalog/series/<id>.json`. Mirrors are generated: never edit them. No category may be called `movie` or `series`.
 
+## Title pool and rules
+`titles/movie.txt` and `titles/series.txt` hold one title per line: `tt|name|yyyymmdd|rating x 10|votes|heat|tmdbId|;tag;tag;`. `titles/tags.json` names the tags.
+`title_pool.py` writes them in the daily update (needs TMDB_API_KEY). `format` in tags.json: a new number makes the next run ask for every title again.
+Heat is what "trending" and "popular" sort by: the place in this week's trending list first, then views and votes.
+- A **rule** is a source id such as `~movie.g-thriller.c-kr.y-1990-1999.o-top`. Letters: g genre, k theme, p person (all must match), c country, s service,
+  u studio, l language (one of each kind is enough), n in front means not, y years, d days, r rating x 10, o order (pop, top, new, gem).
+- Rows with movies and series hold two rules and `x:1`. A library row may have `source: {"kind":"rule","rule":"~movie…","limit":60}`.
+- `assets/rules.js` reads names into rules and picks titles. `worker/worker.js` and `title_pool.py` pick the same titles; `tests/rules.test.mjs` compares the three.
+- Static files hold 100 titles for each rule. The Worker answers `skip` in pages of 100, up to 500.
+
+## Page version
+Files in `index.html` carry `?v=<hash>`, and `<meta name="build">` lets an open page notice a newer one. Run `node tools/stamp.mjs` after changing anything in `assets/`. A test checks it.
+
 ## State
 See the comment at the top of `assets/engine.js`. All compile, manifest, Fusion and validation rules are there. Encoding is LZString `compressToEncodedURIComponent`.
 

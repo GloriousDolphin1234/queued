@@ -77,10 +77,8 @@
     const one = sorted[0], two = sorted.find((b) => gap(b.hue, one.hue) > 40 && b.w > one.w * 0.08) || { hue: (one.hue + 325) % 360, s: one.s * 0.8 };
     return [rgb(one.hue, Math.min(0.92, Math.max(0.5, one.s)), 0.7), rgb(two.hue, Math.min(0.85, Math.max(0.55, two.s)), 0.58)];
   }
-
-  // ---- Fitted titles. Anybody's advance widths scale linearly with font-stretch (50 to 150%),
-  // so a line can be set to an exact measure from this small table, without touching layout. ----
   function advance(ch) {
+  // ---- Fitted titles, from a small table of widths, without touching layout. ----
     if (/[ilIj|!]/.test(ch)) return 0.33;
     if (/[.,:;]/.test(ch)) return 0.27;
     if (/['\u2019]/.test(ch)) return 0.2;
@@ -128,9 +126,9 @@
   function lettered(id, title, note, wide) {
     const f = h('span', 'qp-letter'), t = h('span', 'qp-letter-title');
     f.style.setProperty('--qp-h', hueOf(id)); f.style.setProperty('--qp-h2', hue2Of(id));
-    if (wide) setTitle(t, title, 84, 17, 3, 0.62);
-    else if (/^[!-\u024f]{8,}$/.test(String(title || '').trim())) { f.classList.add('qp-upright'); setTitle(t, title, 116, 34, 1, 0.52); } // one long word runs up the poster
-    else setTitle(t, title, 82, 30, 5, 0.52);
+    if (wide) setTitle(t, title, 84, 17, 3, 0.92);
+    else if (/^[!-\u024f]{8,}$/.test(String(title || '').trim())) { f.classList.add('qp-upright'); setTitle(t, title, 116, 34, 1, 0.92); } // one long word runs up the poster
+    else setTitle(t, title, 82, 30, 5, 0.92);
     f.append(t); if (note) f.append(h('span', 'qp-letter-note', note));
     return f;
   }
@@ -250,7 +248,7 @@
       writeTitle(m);
       const rating = parseFloat(m.imdbRating), bits = [];
       if (yearText(m)) bits.push(h('span', 'qp-year', yearText(m)));
-      if (rating > 0) { const r = h('span', 'qp-rating', icon(STAR), rating.toFixed(1)); r.setAttribute('aria-label', `Rated ${rating.toFixed(1)} on IMDb`); r.setAttribute('role', 'img'); bits.push(r); }
+      if (rating > 0) { const r = h('span', 'qp-rating', icon(STAR), rating.toFixed(1)); r.setAttribute('aria-label', `Rated ${rating.toFixed(1)} on TMDB`); r.setAttribute('role', 'img'); bits.push(r); }
       if (Array.isArray(m.genres) && m.genres.length) bits.push(h('span', 'qp-genres', m.genres.slice(0, 3).join(', ')));
       facts.replaceChildren(...bits);
       desc.textContent = m.description || ''; desc.hidden = !m.description;

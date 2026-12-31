@@ -367,8 +367,9 @@ async function main() {
     }
     if (existsSync(join(ROOT, 'update_catalogs.py'))) {
       const tmp = await mkdtemp(join(tmpdir(), 'queued-'));
-      await cp(join(ROOT, 'update_catalogs.py'), join(tmp, 'update_catalogs.py'));
+      for (const f of ['update_catalogs.py', 'title_pool.py']) await cp(join(ROOT, f), join(tmp, f));
       for (const [p, t] of Object.entries(out)) { await mkdir(dirname(join(tmp, p)), { recursive: true }); await writeFile(join(tmp, p), t); }
+      spawnSync('python3', ['update_catalogs.py', '--offline'], { cwd: tmp }); // the daily update writes the tiles
       const run = spawnSync('python3', ['update_catalogs.py', '--check'], { cwd: tmp, encoding: 'utf8' });
       await rm(tmp, { recursive: true });
       assert.equal(run.status, 0, run.stdout + run.stderr); console.log('     update_catalogs.py --check passed');

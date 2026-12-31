@@ -15,16 +15,18 @@
 
   // ---- State: the compact object that travels in a URL ----
   // { v:1, n:name, d:0|1 dedupe, r:minRating, y:[from,to], k:rpdbKey, rows:[Row] }
-  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId], m:[[tt, name, year, 'm'|'s', rating]], a:'wide'|'square' shape of its own cards (posters when absent), x:1 when its sources take turns (one after the other when absent), g:tile group, o:1 when switched off }
+  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId or rule], m:[[tt, name, year, 'm'|'s', rating]], a:'wide'|'square' shape of its own cards (posters when absent), x:1 when its sources take turns (one after the other when absent), g:tile group, o:1 when switched off }
   // A switched-off row keeps its settings but is left out of previews, addons and every export.
   // gs: { groupName: 'poster'|'square' } tile shape per group; wide when absent.
   // Rows sharing a `g` appear as cover tiles under one heading (Genres: Action, Comedy...) in Nuvio, AIOStreams' own
   // app, Jellyfin apps (see tilesManifest) and the preview. Stremio has no tiles, so groups are left out of addon links (see withoutLayout).
 
+  // A source is a library row, or a rule that picks its own titles from the daily pool: ~movie.g-thriller.c-kr (assets/rules.js).
+  const SOURCE = /^(?:[a-z0-9-]+|~(?:movie|series)(?:\.[a-z]{1,2}-[a-z0-9-]+)*)$/;
   const list = (x) => (Array.isArray(x) ? x : []);
   const cleanRow = (r) => {
     r = r || {};
-    const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => /^[a-z0-9-]+$/.test(x)) };
+    const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => SOURCE.test(x)) };
     const m = list(r.m).filter((x) => Array.isArray(x) && TT.test(x[0]));
     if (m.length) row.m = m.map((x) => [x[0], String(x[1] || ''), x[2] || 0, x[3] === 's' ? 's' : 'm', x[4] || 0]);
     if (r.o) row.o = 1;
@@ -129,14 +131,16 @@
 
   // configurable: true adds a Configure button in Stremio, which opens <base>/configure. The Worker and the Pages
   // site answer it. Files published to raw.githubusercontent.com cannot, so pass { behaviorHints: { configurable: false } }.
-  function manifest(state, addon, extra) {
+  // endless: (source id) => true for sources the Worker can page through. Files on a static site hold one page, so they leave it out.
+  const catalogOf = (r, endless) => ({ type: r.t, id: r.i, name: r.n, ...(endless && r.s.some(endless) ? { extra: [{ name: 'skip' }] } : {}) });
+  function manifest(state, addon, extra, endless) {
     const s = withoutLayout(state);
     return {
       id: `${addon.id}.${hash(JSON.stringify(s))}`, version: addon.version || '1.0.0',
       name: `${addon.name}: ${s.n}`, description: `${s.rows.length} rows built with ${addon.name}.`,
       ...(addon.logo && /^https:/.test(addon.logo) ? { logo: addon.logo } : {}),
       resources: ['catalog'], types: [...new Set(s.rows.map((r) => r.t))], idPrefixes: ['tt'],
-      catalogs: s.rows.map((r) => ({ type: r.t, id: r.i, name: r.n })),
+      catalogs: s.rows.map((r) => catalogOf(r, endless)),
       behaviorHints: { configurable: true, configurationRequired: false }, ...extra,
     };
   }
@@ -273,5 +277,5 @@
 
   const installUrl = (url) => url.replace(/^https?:\/\//, 'stremio://');
 
-  return { TT, MAX_SOURCES, cleanState, active, encodeState, decodeState, withoutLayout, layout, compile, manifest, tileCover, tilesManifest, tilesFiles, fusionExport, nuvioExport, validateManifest, validateMetas, health, slug, hash, fixedId, yearOf, posterFor, backgroundFor, rpdbPoster, inlineMeta, toInline, installUrl };
+  return { TT, SOURCE, MAX_SOURCES, cleanState, active, encodeState, decodeState, withoutLayout, layout, compile, manifest, tileCover, tilesManifest, tilesFiles, fusionExport, nuvioExport, validateManifest, validateMetas, health, slug, hash, fixedId, yearOf, posterFor, backgroundFor, rpdbPoster, inlineMeta, toInline, installUrl };
 });

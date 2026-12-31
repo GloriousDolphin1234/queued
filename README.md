@@ -3,43 +3,41 @@
 Queued gives you rows of films and series for Stremio, AIOStreams, Nuvio and Jellyfin apps such as Odin. It has two parts:
 
 - **An addon** that works as soon as the site is online, with a set of ready-made rows.
-- **A studio**, a web page where you make your own home screen in three steps and install it in your apps.
+- **A studio**, a web page where you make your own home screen and install it in your apps.
 
 It runs for free on GitHub Pages. There is no server, no database and no login. Queued only provides lists of titles. It does not provide streams.
 
 ## Make your home screen
 
-Open the studio and follow the three steps at the top. You can go back and forth between them at any time, and everything is saved in your browser as you go.
+Open the studio. The page is your home screen, already finished. Three things are enough:
 
-### Step 1: Start
+1. **Type what you want to see** in the box at the bottom, for example `trending movies, anime, 90s horror, Netflix`. Each part between commas becomes a row that fills itself.
+2. **Tap anything to change it.** You get its name, its covers or shape, what it shows and its place. The rest waits under **More**.
+3. **Press Install** and choose the app you watch in.
 
-Pick one of the ready-made setups, such as Movie night, Series binge or Everything. You can change all of it afterwards. You can also press **Describe what you like** and write it in your own words, or press **Start empty**.
-
-### Step 2: Customize
-
-You see your home screen. **Tap anything to change it.** One panel opens with the options for the thing you tapped.
+Everything is saved in your browser as you go, and **Undo** takes back any step.
 
 | To do this | Do that |
 | --- | --- |
-| Change the order | Drag a row by its heading, or drag a tile. On a phone, hold for a moment first. With a keyboard, use the arrow keys on the handle. |
-| Add a row | Press **Add a row**, or **Add** between two rows. Choose from the library, describe a mood, bring a list, or search for your own titles. |
-| Rename, reshape or switch off a row | Tap its heading. Each row has its own shape: poster, wide or square. A row that is switched off keeps its settings and is left out of your apps. |
-| Add or remove titles | Tap the row, then open the list of titles. A row you change by hand stops updating daily. **Reset row** brings the original back. |
-| Combine two rows | Tap the row, open **Where titles come from** and choose the other row. You see how many titles you get before you press **Combine**. Play them one after the other or mixed together, and split them again whenever you want. |
-| Use tiles | A tile is one picture that opens a whole row, for example Netflix under Streaming services. Tap a row and open **Show as a tile**. |
-| Change a cover | Tap a tile. Pick a style, change its words and colours, use your own picture, or choose a cover made by the community. **Use this style on everything** gives all tiles the same look. |
-| See the result | Press **TV** or **Phone** above your rows. |
-| Go back | Press **Undo**. |
+| Get movies, series or both | A row shows both unless you type "movies" or "series". Tap the row to change it. |
+| Rename a row | Type a new name. The titles stay as they are, and a button offers to fill the row with what the new name says. |
+| Change the order | Drag a row by its heading, or drag a cover. On a phone, hold for a moment first. With a keyboard, use the arrow keys on the handle. |
+| Restyle covers | Tap a heading to dress all its covers at once, or one cover to change only that. **Design this cover** has words, colours and your own picture. |
+| Pick your own titles | Tap a row, then **More**, and open the list of titles. A row you change by hand becomes your own list and stops updating daily. |
+| Combine two rows | Tap a row, then **More**, then **Where titles come from**. You can split them again whenever you want. |
+| Look through everything | Press **Browse everything** under the box. You can also bring a list, search for one title or describe a mood there. |
 
-The menu with the three dots has the rest: profiles for more than one home screen, a link to share, backups, filters for years, ratings and repeats, and a health check.
+The menu with the three dots has the rest: ready-made screens, how it looks on a TV or a phone, profiles, a link to share, backups, filters and a health check.
 
-### Step 3: Install
+The big picture on top is made by your app. Queued only shows where it sits.
 
-Choose the app you watch in. You get the steps and the right address for that app. [Step 5 below](#5-install-it-in-your-apps) has the same steps in more detail.
+### Rows that fill themselves
+
+The site keeps a pool of several thousand titles, refreshed once a day from TMDB. A row such as "Korean thrillers" is a set of tags, and the titles are looked up each time. With the Worker, a row holds up to 500 titles and your app loads more as you scroll. A build saved to GitHub is a snapshot: publish it again to refresh it.
 
 ## No keys, no accounts
 
-Everything in the three steps above works without an API key and without signing up. That includes the library, moods, adding titles by name, covers, sharing and backups. Lists can come from MDBList, or from a CSV file exported from Letterboxd or IMDb.
+Everything above works without an API key and without signing up. That includes rows that fill themselves, moods, adding titles by name, covers, sharing and backups. Lists can come from MDBList, or from a CSV file exported from Letterboxd or IMDb.
 
 Cover tiles appear in Nuvio, in AIOStreams' own app and, through AIOStreams, in Jellyfin apps. Stremio has no tiles, so there the same rows appear one below the other.
 
@@ -327,7 +325,7 @@ Use names, not web addresses. An empty name keeps the link hidden. Keep in mind 
 
 ## Credits
 
-Details of titles come from Cinemeta, which is run by Stremio, and from TMDB if you use a key. Posters and backgrounds are links to Metahub and TMDB. Ratings come from TMDB.
+Details of titles come from Cinemeta, which is run by Stremio, and from TMDB if you use a key. Posters and backgrounds are links to Metahub and TMDB. Ratings come from TMDB. Which streaming service has a title comes from JustWatch, through TMDB.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 

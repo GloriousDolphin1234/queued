@@ -109,7 +109,7 @@ test('parity: 300 random builds', async () => {
 
 test('parity: the real catalog files', { skip: !existsSync(`${root}catalogs_index.json`) && 'no catalogs_index.json yet' }, async () => {
   const real = JSON.parse(readFileSync(`${root}catalogs_index.json`, 'utf8'));
-  index = real;
+  real.catalogs.forEach((c) => { c.source = null; }); index = real; // rows that fill themselves are in tests/rules.test.mjs
   files = Object.fromEntries(real.catalogs.map((c) => [c.id, JSON.parse(readFileSync(`${root}${c.path}`, 'utf8')).metas]));
   const all = real.catalogs.slice(0, engine.MAX_SOURCES).map((c) => ({ i: c.id, n: c.name, t: c.type, s: [c.id] }));
   await assertParity({ v: 1, n: 'Everything', rows: all });

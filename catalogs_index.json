@@ -70,10 +70,9 @@
       "description": "Movies people are watching now, refreshed daily.",
       "default": true,
       "source": {
-        "kind": "cinemeta",
-        "type": "movie",
-        "catalog": "top",
-        "limit": 24
+        "kind": "rule",
+        "rule": "~movie",
+        "limit": 60
       },
       "cover": true
     },
@@ -87,10 +86,9 @@
       "description": "Series people are watching now, refreshed daily.",
       "default": true,
       "source": {
-        "kind": "cinemeta",
-        "type": "series",
-        "catalog": "top",
-        "limit": 24
+        "kind": "rule",
+        "rule": "~series",
+        "limit": 60
       },
       "cover": true
     },
@@ -127,7 +125,11 @@
       "count": 22,
       "description": "Netflix originals: series made for Netflix.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-netflix",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -139,7 +141,11 @@
       "count": 22,
       "description": "HBO and HBO Max originals: series made for the channel or its streaming service.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-hbo-max",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -151,7 +157,11 @@
       "count": 20,
       "description": "Disney+ originals: series made for Disney+, mostly Star Wars and Marvel.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-disney-plus",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -163,7 +173,11 @@
       "count": 21,
       "description": "Prime Video originals: series made for Amazon.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-prime-video",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -175,7 +189,11 @@
       "count": 20,
       "description": "Apple TV originals: series made for Apple TV.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-apple-tv",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -187,7 +205,11 @@
       "count": 21,
       "description": "Hulu originals: series made for or with Hulu.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-hulu",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -199,7 +221,11 @@
       "count": 18,
       "description": "Paramount+ originals, including shows from when it was CBS All Access.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-paramount-plus",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -211,7 +237,11 @@
       "count": 19,
       "description": "Peacock originals: series made for or with Peacock.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.s-peacock",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -223,7 +253,11 @@
       "count": 21,
       "description": "Action movies with set pieces worth rewatching.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-action",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -235,7 +269,11 @@
       "count": 21,
       "description": "Adventure movies: quests, treasure and long journeys.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-adventure",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -247,7 +285,11 @@
       "count": 22,
       "description": "Animated movies from around the world.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-animation",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -259,7 +301,11 @@
       "count": 22,
       "description": "Comedy movies from Some Like It Hot to The Holdovers.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-comedy",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -271,7 +317,11 @@
       "count": 22,
       "description": "Crime movies: gangsters, heists and the people chasing them.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-crime",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -283,7 +333,11 @@
       "count": 22,
       "description": "Drama movies with big performances and lasting stories.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-drama",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -295,7 +349,11 @@
       "count": 21,
       "description": "Fantasy movies: magic, myth and other lands.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-fantasy",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -307,7 +365,11 @@
       "count": 22,
       "description": "Horror movies, from classics to recent hits.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-horror",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -319,7 +381,11 @@
       "count": 22,
       "description": "Mystery movies that keep you guessing.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-mystery",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -331,7 +397,11 @@
       "count": 22,
       "description": "Romance movies, happy endings not guaranteed.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-romance",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -343,7 +413,11 @@
       "count": 22,
       "description": "Thriller movies that tighten the screws.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-thriller",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -355,7 +429,11 @@
       "count": 20,
       "description": "Documentary movies on music, nature, crime and history.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-documentary",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -367,7 +445,11 @@
       "count": 20,
       "description": "Western movies, from classics to modern takes.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-western",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -379,7 +461,11 @@
       "count": 24,
       "description": "Well-loved anime series, old and new.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.g-anime",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -391,7 +477,11 @@
       "count": 24,
       "description": "Japanese animated movies from Akira to The Boy and the Heron.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-anime",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -403,7 +493,11 @@
       "count": 24,
       "description": "Movies that play with time, memory and what is real.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.k-mind-bending",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -415,7 +509,11 @@
       "count": 24,
       "description": "Space, strange science and other worlds.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.g-sci-fi",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -427,7 +525,11 @@
       "count": 24,
       "description": "Movies released by A24.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.u-a24",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -439,7 +541,11 @@
       "count": 23,
       "description": "Feature films from Pixar.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.u-pixar",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -451,7 +557,11 @@
       "count": 21,
       "description": "Feature films from Studio Ghibli.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.u-studio-ghibli",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -463,7 +573,11 @@
       "count": 24,
       "description": "Standout movies released from 1980 to 1989.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.y-1980-1989.o-top",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -475,7 +589,11 @@
       "count": 24,
       "description": "Standout movies released from 1990 to 1999.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.y-1990-1999.o-top",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -511,7 +629,11 @@
       "count": 24,
       "description": "Movies for children and adults to watch together.",
       "default": true,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~movie.g-family",
+        "limit": 60
+      },
       "cover": true
     },
     {
@@ -523,7 +645,11 @@
       "count": 22,
       "description": "Series for younger viewers, most of them animated.",
       "default": false,
-      "source": null,
+      "source": {
+        "kind": "rule",
+        "rule": "~series.g-kids",
+        "limit": 60
+      },
       "cover": true
     }
   ],

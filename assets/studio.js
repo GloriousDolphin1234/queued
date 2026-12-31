@@ -1,4 +1,4 @@
-/* Studio start: the three steps, the More menu and its dialogs, starters and first load. */
+/* Studio start: the screens, the More menu and its dialogs, starters and first load. */
 (async () => {
   'use strict';
   const S = window.Studio, Q = window.QueuedEngine, Starters = window.QueuedStarters, { $, h, icon, link } = S;
@@ -9,13 +9,13 @@
     if (S.step) where[S.step] = scrollY;
     if (step !== 'edit' && S.sel) { S.sel = null; }
     const moved = S.step !== step; S.step = step; document.body.dataset.step = step; STEPS.forEach((s) => { $(s).hidden = s !== step; });
-    document.querySelectorAll('[data-step-btn]').forEach((b) => { if (b.dataset.stepBtn === step) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
-    if (step === 'start') drawStart();
+    $('nextBtn').hidden = step !== 'edit'; $('backBtn').hidden = step === 'edit';
+    if (step === 'start') drawStart(); if (step !== 'edit' && S.prefs.view !== 'plain') S.setView('plain');
     S.drawEdit(); S.renderExport(); if (moved) scrollTo(0, step === 'edit' ? where.edit || 0 : 0);
   };
-  document.querySelectorAll('[data-step-btn]').forEach((b) => b.addEventListener('click', () => S.go(b.dataset.stepBtn)));
-  $('nextBtn').addEventListener('click', () => S.go('install'));
-  document.querySelector('.brand').addEventListener('click', (e) => { e.preventDefault(); S.go('start'); });
+  $('nextBtn').addEventListener('click', () => S.go('install')); $('backBtn').addEventListener('click', () => S.go('edit')); $('startBtn').addEventListener('click', () => { open(false); S.loadAll().then(() => S.go('start')); });
+  document.querySelector('.brand').addEventListener('click', (e) => { e.preventDefault(); S.close(); S.go('edit'); scrollTo({ top: 0, behavior: 'smooth' }); });
+  document.querySelectorAll('[data-view]').forEach((b) => b.addEventListener('click', () => { open(false); if (S.step !== 'edit') S.go('edit'); S.setView(b.dataset.view); }));
 
   // ---- More menu and dialogs ----
   const menu = $('moreMenu'), open = (on) => { menu.hidden = !on; $('moreBtn').setAttribute('aria-expanded', String(on)); if (on) menu.querySelector('button').focus(); };
@@ -88,7 +88,7 @@
     if (!$('healthDlg').open) return;
     if (!S.neededIds().every((id) => S.sources[id] || S.failed.has(id))) return S.fill($('healthList'), h('li', { class: 'hint' }, 'Loading rows'));
     const a = S.address(), list = Q.health(S.state(), S.compiled(), S.index.addon, a.url);
-    S.neededIds().filter((id) => S.failed.has(id)).forEach((id) => list.unshift({ level: 'error', text: `The row file for ${(S.cat(id) || { name: id }).name} could not be loaded.` }));
+    S.neededIds().filter((id) => S.failed.has(id)).forEach((id) => list.unshift({ level: 'error', text: `The row file for ${S.sourceName(id)} could not be loaded.` }));
     const more = list.length - 6;
     S.fill($('healthList'), list.slice(0, 6).map(finding), more > 0 && h('li', { class: 'hint' }, `And ${more} more like these.`));
   }
@@ -140,8 +140,6 @@
       return h('button', { type: 'button', class: 'starter', data: { id: x.id }, onclick: () => S.start(x.name, b.state, JSON.parse(JSON.stringify(b.covers))) }, h('span', { class: 'peeks', 'aria-hidden': 'true', ...(/^#[0-9a-f]{6}$/i.test(accent || '') ? { data: { accent } } : {}) }, top, take(loose[first ? 0 : 1] || rows[1])), h('strong', null, x.name), h('span', { class: 'hint' }, x.blurb));
     }));
     $('starters').querySelectorAll('[data-accent]').forEach((e) => { e.style.backgroundImage = `linear-gradient(${e.dataset.accent}66, ${e.dataset.accent}26)`; });
-    const all = S.pool().filter((m) => m.poster), n = 9, col = 6, step = Math.max(1, Math.floor(all.length / (n * col)));
-    S.fill($('wall'), Array.from({ length: n }, (_, i) => { const l = Array.from({ length: col }, (_, j) => all[((i + j * n) * step) % all.length]).filter(Boolean), one = () => l.map((m) => S.art(m, '', 'never')); return h('div', null, one(), one()); }));
   }
   $('startEmpty').addEventListener('click', () => { S.start('My build', { rows: [] }, {}); S.openAdd({}); });
 
@@ -152,6 +150,7 @@
     const logos = [...from.values()].flatMap((x, i, all) => [i ? (i === all.length - 1 ? ' and ' : ', ') : '', link(x.url, x.source), ` (${x.licence})`]);
     S.fill($('aboutBody'), h('p', null, `${a.name} is free and open source. It has no accounts and no server of its own. Your builds and keys stay in this browser until you export or share them.`),
       h('h3', null, 'Film data and pictures'), cr.notice && h('p', null, cr.notice, ' ', link('https://www.themoviedb.org', 'Visit themoviedb.org')),
+      h('p', null, 'Which streaming service has a title comes from ', link('https://www.justwatch.com', 'JustWatch'), ', through TMDB.'),
       h('p', null, `Title search uses Cinemeta. Many posters and backdrops load from metahub. ${a.name} does not store them.`),
       logos.length > 0 && h('p', null, 'Service logos come from ', logos, '.'),
       ((window.QueuedTiles || {}).CREATORS || []).length > 0 && [h('h3', null, 'Community covers'), h('p', null, 'Made by these people and shared with their permission. Thank you.'), h('ul', { class: 'plain' }, window.QueuedTiles.CREATORS.map((c) => h('li', null, /^https:/.test(c.link || '') ? link(c.link, c.name) : c.name)))],
@@ -168,8 +167,7 @@
   if (usable && usable.length) { S.store.profiles = usable; usable.forEach((p) => { p.covers = p.covers || {}; p.name = String(p.name || 'My build'); p.state = Q.cleanState(p.state); delete p.state.k; }); } else S.seed();
   if (broken) { S.go('start'); S.fill($('starters'), h('p', { class: 'note bad' }, broken)); return; }
   S.initMake(); S.save(); await S.load(S.neededIds()); S.initEdit(); S.refresh();
-  if (S.profile().auto) await S.loadAll();
-  if (!S.step) S.go(S.profile().auto ? 'start' : 'edit');
+  if (!S.step) S.go('edit');
   const incoming = async () => {
     const at = location.hash; if (!/^#[bg]=/.test(at)) return;
     history.replaceState(null, '', location.pathname + location.search);
@@ -177,4 +175,12 @@
   };
   addEventListener('hashchange', incoming); incoming();
   await S.loadAll(); S.refresh(); document.body.dataset.ready = '1';
+
+  // A tab left open keeps the old Queued. When the site has a newer one, say so; everything is saved already.
+  const mine = (document.querySelector('meta[name=build]') || {}).content; let asked = 0, told = false;
+  const look = async () => {
+    if (told || !mine || document.hidden || Date.now() - asked < 6e5) return; asked = Date.now();
+    try { const t = await (await fetch(location.pathname, { cache: 'no-cache' })).text(), now = /<meta name="build" content="(\w+)">/.exec(t); if (now && now[1] !== mine) { told = true; S.toast('Queued was updated. Your screen is saved.', 'Reload', () => location.reload()); } } catch { /* offline */ }
+  };
+  document.addEventListener('visibilitychange', look); addEventListener('focus', look); setInterval(look, 18e5); asked = Date.now();
 })();

@@ -1,7 +1,7 @@
 /* Studio core: storage, profiles, pool loading, DOM helpers, toasts and undo. All build rules are in engine.js. */
 window.Studio = (() => {
   'use strict';
-  const Q = window.QueuedEngine, S = { step: '' };
+  const Q = window.QueuedEngine, R = window.QueuedRules, S = { step: '' };
   const $ = S.$ = (id) => document.getElementById(id);
 
   // ---- DOM. Text always goes in as text nodes; nothing here parses HTML. ----
@@ -156,10 +156,20 @@ window.Studio = (() => {
   S.index = { addon: { id: 'io.github.queued', name: 'Queued', version: '1.0.0' }, categories: [], catalogs: [] };
   S.sources = {}; S.failed = new Set();
   S.cat = (id) => S.index.catalogs.find((c) => c.id === id);
-  const loading = {};
+  const loading = {}, files = {};
+  // The daily title pool: S.tags is titles/tags.json once it is here, the titles come only when a rule needs them.
+  const file = (name, kind) => files[name] = files[name] || fetch(`titles/${name}`).then((r) => { if (!r.ok) throw 0; return r[kind](); }).catch((e) => { delete files[name]; throw e; });
+  S.tags = null; S.loadTags = () => file('tags.json', 'json').then((t) => (S.tags = t));
+  S.titles = {}; S.loadTitles = (kind) => Promise.all([S.loadTags(), file(`${kind}.txt`, 'text')]).then(([, t]) => (S.titles[kind] = t));
+  S.fromRule = (rule, limit) => { const { kind } = R.read(rule); return S.tags && S.titles[kind] ? R.choose(rule, S.tags, S.titles[kind], limit) : null; };
+  S.sourceName = (id) => (R.isRule(id) ? (S.tags ? R.nameFor(id, S.tags) : 'Titles that fit a rule') : (S.cat(id) || { name: id }).name);
+  // The rule behind a source: the rule itself, or that of a ready-made row that fills itself.
+  S.ruleOf = (id) => (R.isRule(id) ? id : (((S.cat(id) || {}).source || {}).kind === 'rule' ? S.cat(id).source.rule : ''));
+  S.daily = (r) => !r.m && r.s.length > 0 && r.s.every((s) => R.isRule(s) || (S.cat(s) || {}).source);
   S.load = (ids) => Promise.all(ids.filter((id) => !S.sources[id]).map((id) => loading[id] = loading[id] || (async () => {
     const c = S.cat(id);
     try {
+      const rule = S.ruleOf(id); if (rule) { await S.loadTitles(R.read(rule).kind); S.sources[id] = S.fromRule(rule); S.failed.delete(id); return; }
       if (!c) throw 0;
       const r = await fetch(c.path); if (!r.ok) throw 0;
       const j = await r.json(); if (!Array.isArray(j.metas)) throw 0;

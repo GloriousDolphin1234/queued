@@ -45,9 +45,9 @@
   }
 
   // ---- Ways ----
-  const WAYS = [['library', 'Library'], ['mood', 'From a mood'], ['list', 'From a list'], ['name', 'My own titles']];
+  const WAYS = [['library', 'Back'], ['name', 'One title'], ['list', 'From a list'], ['mood', 'From a mood, or ask AI']];
   function way(v) {
-    S.seg($('makeWays'), WAYS, v, way); $('wayLibrary').hidden = v !== 'library'; $('draft').hidden = !draft || v === 'library';
+    $('makeWays').hidden = v === 'library'; S.seg($('makeWays'), WAYS, v, way); $('wayLibrary').hidden = v !== 'library'; $('draft').hidden = !draft || v === 'library';
     $('wayMood').hidden = v !== 'mood'; $('wayName').hidden = v !== 'name'; $('wayList').hidden = v !== 'list'; $('aiBox').hidden = v !== 'mood'; fail('');
   }
 
@@ -123,7 +123,7 @@
     finally { b.disabled = false; b.textContent = 'Show my lists'; }
   });
   S.refreshPmdb = async (id, btn) => {
-    const o = (S.profile().origins || {})[id], p = S.profile().id; if (!S.keys.pmdb) { S.openAdd({}); way('list'); $('pmdbBox').open = true; fail('Enter your PublicMetaDB key to refresh this row.'); $('pmdbKey').focus(); return; }
+    const o = (S.profile().origins || {})[id], p = S.profile().id; if (!S.keys.pmdb) { S.browse({}, 'list'); $('pmdbBox').open = true; fail('Enter your PublicMetaDB key to refresh this row.'); $('pmdbKey').focus(); return; }
     btn.disabled = true; btn.textContent = 'Refreshing';
     try {
       const got = (await pmdbItems(o.pmdb, undefined)).filter((r) => r.meta).map((r) => Q.toInline(r.meta)); if (!got.length) throw new Error('That list came back empty, so the row was left as it is.');
@@ -167,7 +167,8 @@
     } catch (err) { if (!signal.aborted) fail(err.message || 'The answer could not be read. Try again.'); }
     finally { go.disabled = false; go.textContent = 'Ask AI'; }
   });
+  S.fill($('otherWays'), h('span', { class: 'hint' }, 'More ways to add'), WAYS.slice(1).map(([v, t]) => h('button', { type: 'button', class: 'linky', onclick: () => way(v) }, t)));
   S.makeWay = way;
-  S.makeFrom = (text) => { if (!$('addDlg').open) S.openAdd({}); way('mood'); $('moodText').value = text; chips(); $('moodText').focus(); };
+  S.makeFrom = (text) => { if (!$('addDlg').open) S.browse({}); way('mood'); $('moodText').value = text; chips(); $('moodText').focus(); };
   S.initMake = () => { renderProvider(); chips(); way('library'); };
 })();

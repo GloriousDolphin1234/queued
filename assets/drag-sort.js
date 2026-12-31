@@ -18,8 +18,9 @@
       items.forEach((n, i) => { if (n !== el) shift(n, i > from && i <= to ? -step : i < from && i >= to ? step : 0); });
       el.style.transform = `translate${x ? 'X' : 'Y'}(${a - top}px)`;
     };
+    // Scrolls on at an edge, but only while the list itself goes on past it.
     const tick = () => {
-      const s = at(), go = p < edges[0] ? -9 : p > edges[1] ? 9 : 0, next = Math.max(0, Math.min(x ? wide : limit, s + go));
+      const s = at(), end = box[box.length - 1], go = p < edges[0] && box[0][0] - s + base < edges[0] ? -9 : p > edges[1] && end[0] + end[1] - s + base > edges[1] ? 9 : 0, next = Math.max(0, Math.min(x ? wide : limit, s + go));
       if (next !== s) { if (x) sc.scrollLeft = next; else sc.scrollTop = next; }
       const key = p + ':' + next; if (key !== last) { last = key; place(next); }
       raf = requestAnimationFrame(tick);

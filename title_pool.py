@@ -21,7 +21,8 @@ from datetime import date, timedelta
 from pathlib import Path
 
 KINDS = ("movie", "series")
-CAP = {"movie": 7000, "series": 4500}
+CAP = {"movie": 8000, "series": 5500}
+FORMAT = 2  # one more than the last time tags changed their meaning: every title is then asked again
 PAGES_AT_ONCE = 14  # about 30 requests a second; TMDB asks to stay under 40
 PEOPLE_MIN, PEOPLE_CAP = 5, 1000
 RULE = re.compile(r"~(movie|series)(\.[a-z]{1,2}-[a-z0-9-]+)*")
@@ -64,6 +65,15 @@ SERVICES = [
     ("mubi", "MUBI", "", r"mubi"), ("criterion-channel", "Criterion Channel", "criterion", r"criterion channel"), ("amc-plus", "AMC+", "amc plus", r"amc(\+| plus)"),
     ("starz", "Starz", "", r"starz"), ("mgm-plus", "MGM+", "mgm plus", r"mgm (plus|\+)"), ("tubi", "Tubi", "tubi tv", r"tubi( tv)?"), ("britbox", "BritBox", "", r"britbox"),
 ]
+# Services TMDB (through JustWatch) follows best in one country: slug, label, other words, country, TMDB's numbers for it.
+ABROAD = [
+    ("netflix-kids", "Netflix Kids", "", "US", {175}), ("curiosity-stream", "Curiosity Stream", "curiositystream", "US", {190}), ("magellan-tv", "MagellanTV", "magellan", "US", {551}),
+    ("discovery-plus", "Discovery+", "discovery plus", "US", {520, 584}), ("bet-plus", "BET+", "bet plus|bet", "US", {343, 1759}), ("hidive", "HIDIVE", "", "US", {430, 2390}),
+    ("hayu", "Hayu", "", "GB", {223}), ("sky-go", "Sky Go", "sky", "GB", {29}), ("wow", "WOW", "sky ticket", "DE", {30}), ("canal-plus", "Canal+", "canal plus|canal", "FR", {381}), ("crave", "Crave", "", "CA", {230}),
+    ("clarovideo", "Claro video", "clarovideo|claro", "BR", {167}), ("globoplay", "Globoplay", "globo", "BR", {307}), ("jiohotstar", "JioHotstar", "hotstar|jio|disney plus hotstar", "IN", {122, 2336}),
+    ("sony-liv", "Sony LIV", "sonyliv", "IN", {237}), ("zee5", "ZEE5", "zee 5|zee", "IN", {232}), ("nlziet", "NLZIET", "", "NL", {472}), ("videoland", "Videoland", "", "NL", {72}),
+    ("skyshowtime", "SkyShowtime", "", "NL", {1773}), ("blutv", "BluTV", "blu tv", "TR", {341}),
+]
 STUDIOS = [  # label, other words, the names TMDB uses for companies and channels
     ("20th Century", "20th century fox|fox studios", "20th Century Fox|20th Century Studios"), ("A24", "", "A24"), ("Aardman", "", "Aardman|Aardman Animations"),
     ("ABC", "", "ABC"), ("Adult Swim", "", "Adult Swim"), ("AMC", "", "AMC"), ("Amblin", "", "Amblin Entertainment"), ("BBC", "", "BBC One|BBC Two|BBC Three|BBC Film|BBC iPlayer"),
@@ -104,7 +114,7 @@ THEMES = [  # label, other words, TMDB keywords when they differ from the label
     ("Ghosts", "ghost|haunted|haunting|haunted house|paranormal", "ghost|haunted house|haunting|paranormal"), ("Halloween", "", "halloween"), ("Heist", "heists|robbery|robberies|con artist|con artists", "heist|bank robbery|robbery|con artist|jewel heist"),
     ("High school", "teen|teens|teenage|teenager|teenagers|school", "high school|teen movie|teen drama|teenager|teenage girl"), ("Isekai", "", "isekai"), ("Kaiju", "godzilla|giant monster|giant monsters", "kaiju|giant monster"),
     ("Kung fu", "martial arts|karate", "martial arts|kung fu"), ("LGBTQ+", "lgbt|lgbtq|gay|lesbian|queer|pride", "lgbt|gay theme|lesbian relationship|gay relationship|queer"), ("Magic", "wizard|wizards|magical|wizardry", "magic|wizard"),
-    ("Mecha", "giant robot", "mecha|giant robot"), ("Medical", "hospital|hospitals|doctor|doctors|nurse|nurses|nursing|healthcare|medicine", "hospital|medical drama|doctor|nurse|surgeon|medicine"),
+    ("Mecha", "giant robot", "mecha|giant robot"), ("Medical", "hospital|hospitals|doctor|doctors|nurse|nurses|nursing|healthcare|medicine", "hospital|medical drama|medical|nurse|surgeon|emergency room"),
     ("Medieval", "knights|knight|middle ages", "medieval|knight|middle ages (476-1453)"), ("Mind-bending", "mind bending|mind bender|mindfuck|trippy|twist|twists|plot twist|plot twists|mindblowing", "plot twist|alternate reality|parallel universe|dream|simulated reality|nonlinear timeline|surrealism"),
     ("Mockumentary", "mockumentaries", "mockumentary"), ("Monsters", "monster|creature|creatures", "monster|creature|creature feature"), ("Musical", "musicals|sing along", "musical|jukebox musical"),
     ("Mythology", "greek mythology|gods|norse", "mythology|greek mythology|norse mythology"), ("Nature", "wildlife|planet earth", "nature|nature documentary|wildlife"), ("Neo-noir", "neo noir", "neo-noir"),
@@ -139,7 +149,7 @@ def split(words: str) -> list[str]:
 def vocabulary() -> list[tuple[str, str, str]]:
     """Every fixed tag: slug, label, other words. People are added from the titles themselves."""
     return ([(f"g-{s}", label, words) for s, label, words, _ in GENRES] + [(f"c-{code.lower()}", label, words) for label, code, words in COUNTRIES]
-            + [(f"l-{code}", label, words) for label, code, words in LANGUAGES] + [(f"s-{s}", label, words) for s, label, words, _ in SERVICES]
+            + [(f"l-{code}", label, words) for label, code, words in LANGUAGES] + [(f"s-{s}", label, words) for s, label, words, *_ in [*SERVICES, *ABROAD]]
             + [(f"u-{slug(label)}", label, words) for label, words, _ in STUDIOS] + [(f"k-{slug(label)}", label, words) for label, words, _ in THEMES]
             + [(f"k-{s}", label, words) for s, label, words in LENGTHS])
 
@@ -165,9 +175,14 @@ def facts(kind: str, found: dict) -> tuple[list[str], list[str]] | None:
         tags.append("g-anime")
     codes = {str(c).upper() for c in found.get("origin_country") or []}
     tags += [f"c-{code.lower()}" for _, code, _ in COUNTRIES if code in codes] + [f"l-{code}" for _, code, _ in LANGUAGES if code == lang]
-    offers = (((found.get("watch/providers") or {}).get("results") or {}).get("US") or {})
-    offered = [str(p.get("provider_name", "")) for p in (offers.get("flatrate") or []) + (offers.get("ads") or []) + (offers.get("free") or [])]
+    everywhere = (found.get("watch/providers") or {}).get("results") or {}
+
+    def offers(country: str) -> list[dict]:
+        here = everywhere.get(country) or {}
+        return [p for way in ("flatrate", "ads", "free") for p in here.get(way) or []]
+    offered = [str(p.get("provider_name", "")) for p in offers("US")]
     tags += [s for s, pattern in SERVICE_NAMES if any(pattern.fullmatch(name) for name in offered)]
+    tags += [f"s-{s}" for s, _, _, country, numbers in ABROAD if any(p.get("provider_id") in numbers for p in offers(country))]
     makers = [str(c.get("name", "")).lower() for c in (found.get("production_companies") or []) + (found.get("networks") or [])]
     tags += [STUDIO_NAMES[m] for m in makers if m in STUDIO_NAMES] + [t for w in sorted(words) for t in sorted(THEME_WORDS.get(w, ()))]
     if kind == "movie" and 40 <= int(found.get("runtime") or 0) < 95:
@@ -228,7 +243,7 @@ def choose(rule: str, tags: list, lines: list[str], updated: str, limit: int) ->
             continue
         if want["order"] == "gem" and not (rating >= 70 and 40 <= votes <= 1500):
             continue
-        if want["order"] == "new" and pop < 8:
+        if want["order"] == "new" and pop < 16:
             continue
         rank = {"top": score(rating, votes), "gem": score(rating, votes * 10), "new": day}.get(want["order"], pop)
         found.append((-rank, -votes, f[0], f))
@@ -239,9 +254,9 @@ def load(root: Path) -> dict:
     folder = root / "titles"
     try:
         head = json.loads((folder / "tags.json").read_text("utf-8"))
-        return {"updated": head["updated"], "tags": head["tags"], **{k: (folder / f"{k}.txt").read_text("utf-8").splitlines() for k in KINDS}}
+        return {"updated": head["updated"], "format": head.get("format", 1), "tags": head["tags"], **{k: (folder / f"{k}.txt").read_text("utf-8").splitlines() for k in KINDS}}
     except (OSError, ValueError, KeyError):
-        return {"updated": "", "tags": [], "movie": [], "series": []}
+        return {"updated": "", "format": FORMAT, "tags": [], "movie": [], "series": []}
 
 
 # ---------------------------------------------------------------- collecting from TMDB
@@ -280,6 +295,9 @@ def questions(kind: str, today: date, companies: dict[str, list[int]], services:
         ask(8, 20, with_watch_providers=number, watch_region="US")
         for g in genres:
             ask(1, 20, with_watch_providers=number, watch_region="US", with_genres=g)
+    for _, _, _, country, numbers in ABROAD:
+        ask(4, 5, "vote_count.desc", with_watch_providers="|".join(map(str, sorted(numbers))), watch_region=country)
+        ask(4, 5, with_watch_providers="|".join(map(str, sorted(numbers))), watch_region=country)
     for name, numbers in companies.items():
         if numbers:
             ask(5, 20, "vote_count.desc", with_companies="|".join(map(str, numbers)))
@@ -299,9 +317,12 @@ NETWORKS = {"Netflix": 213, "HBO": 49, "Apple TV+": 2552, "Disney+": 2739, "Prim
             "Channel 4": 26, "Showtime": 67, "Adult Swim": 80, "Cartoon Network": 56, "Nickelodeon": 13, "Disney Channel": 54, "NBC": 6, "ABC": 2, "CBS": 16, "FOX": 19, "The CW": 71, "PBS": 14, "ITV1": 9}
 
 
-def quantity(popularity: float) -> int:
-    """Popularity in coarse steps, so the file does not change on every line every day."""
-    return round(4 * math.log2(1 + max(0.0, popularity)))
+def heat(popularity: float, votes: int, place: int | None) -> int:
+    """What "popular" goes by. First what is trending this week, in TMDB's order (place), then titles that many people look at
+    and have seen. Popularity alone puts daily children's series on top of everything. Coarse, so most lines stay as they are."""
+    if place is not None and place < 200:
+        return 400 - place
+    return round(4 * math.log2(1 + max(0.0, popularity)) + 3 * math.log2(1 + max(0, votes)))
 
 
 def collect(root: Path, net, base: str, key: str, today: date, log, errors: list[str], oops) -> bool:
@@ -343,6 +364,8 @@ def collect(root: Path, net, base: str, key: str, today: date, log, errors: list
             asked = [(path, {**params, "page": page}) for path, params, pages in questions(kind, today, companies, services, words, people) for page in range(1, pages + 1)]
             answers = list(pool.map(lambda q: quiet(q[0], **q[1]), asked))
             failed, found = sum(a is None for a in answers), {}
+            trend = [m.get("id") for q, a in zip(asked, answers) if q[0].endswith("/week") for m in (a or {}).get("results") or [] if isinstance(m, dict)]
+            place = {number: i for i, number in enumerate(dict.fromkeys(trend))}
             for a in answers:
                 for m in (a or {}).get("results") or []:
                     if isinstance(m, dict) and m.get("id") and not m.get("adult"):
@@ -358,7 +381,7 @@ def collect(root: Path, net, base: str, key: str, today: date, log, errors: list
             for line in old[kind]:
                 f = line.split("|")
                 known[int(f[6])] = (f[0], [names[int(n)] for n in f[7].split(";") if n and int(n) in names])
-            due = [m for m in keep if m["id"] not in known or m["id"] % 7 == today.toordinal() % 7]
+            due = [m for m in keep if old["format"] != FORMAT or m["id"] not in known or m["id"] % 7 == today.toordinal() % 7]
             asked_again = dict(zip((m["id"] for m in due), pool.map(lambda m: quiet(f"{tv}/{m['id']}", append_to_response="external_ids,keywords,credits,watch/providers"), due)))
             log(f"   title pool: {len(due)} {kind} titles asked in detail")
             out, spent = {}, set()
@@ -380,7 +403,7 @@ def collect(root: Path, net, base: str, key: str, today: date, log, errors: list
                 if not re.fullmatch(r"tt\d{7,10}", tt) or tt in spent or not re.fullmatch(r"\d{8}", day) or day > today.strftime("%Y%m%d") or not name:
                     continue
                 spent.add(tt)
-                out[m["id"]] = (tt, name, day, round(10 * float(m.get("vote_average") or 0)), int(m.get("vote_count") or 0), quantity(float(m.get("popularity") or 0)), m["id"], tags, faces_seen)
+                out[m["id"]] = (tt, name, day, round(10 * float(m.get("vote_average") or 0)), int(m.get("vote_count") or 0), heat(float(m.get("popularity") or 0), int(m.get("vote_count") or 0), place.get(m["id"])), m["id"], tags, faces_seen)
             titles[kind] = out
 
     # People get a tag once enough titles have them. Numbers never change, so the files stay calm.
@@ -404,6 +427,6 @@ def collect(root: Path, net, base: str, key: str, today: date, log, errors: list
         text = "".join("|".join(map(str, t[:7])) + "|;" + "".join(f"{n};" for n in sorted({use[x] for x in t[7] if x in use})) + "\n" for t in rows)
         (folder / f"{kind}.txt").write_text(text, "utf-8")
         log(f"   title pool: {len(rows)} {kind} titles kept, {len(text) // 1024} KB")
-    head = {"updated": today.isoformat(), "movie": len(titles["movie"]), "series": len(titles["series"]), "tags": tags}
-    (folder / "tags.json").write_text('{"updated":"%s","movie":%d,"series":%d,"tags":[\n%s\n]}\n' % (head["updated"], head["movie"], head["series"], ",\n".join(json.dumps(t, ensure_ascii=False, separators=(",", ":")) for t in tags)), "utf-8")
+    head = {"updated": today.isoformat(), "format": FORMAT, "movie": len(titles["movie"]), "series": len(titles["series"]), "tags": tags}
+    (folder / "tags.json").write_text('{"updated":"%s","format":%d,"movie":%d,"series":%d,"tags":[\n%s\n]}\n' % (head["updated"], head["format"], head["movie"], head["series"], ",\n".join(json.dumps(t, ensure_ascii=False, separators=(",", ":")) for t in tags)), "utf-8")
     return True

@@ -11,6 +11,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import title_pool  # noqa: E402
+
 SCRIPT = Path(__file__).resolve().parent.parent / "update_catalogs.py"
 OLD, MID, DEAD, REBORN, NEW, FUTURE = "tt0000001", "tt0000002", "tt0000003", "tt0000033", "tt0000004", "tt0000005"
 
@@ -196,7 +199,8 @@ class Updater(unittest.TestCase):
         tags = {t[1]: t for t in head["tags"]}
         names = lambda line: {t[1] for t in head["tags"] if f";{t[0]};" in line}
         self.assertNotIn("tt0000110", movies)
-        self.assertTrue(movies.startswith("tt0000101|Pool 1|19990501|76|900|20|1|;"))
+        self.assertTrue(movies.startswith("tt0000101|Pool 1|19990501|76|900|49|1|;"), movies)
+        self.assertEqual((title_pool.heat(30.0, 900, None), title_pool.heat(30.0, 900, 3), title_pool.heat(30.0, 900, 250)), (49, 397, 49))
         self.assertEqual(names(movies.splitlines()[0]), {"g-thriller", "c-kr", "s-netflix", "k-heist", "p-song-kang-ho"})
         self.assertLessEqual({"g-anime", "g-sci-fi", "g-fantasy", "g-horror", "l-en"} - {"l-en"}, names(shows))
         self.assertEqual(tags["p-song-kang-ho"][2:5], ["Song Kang-ho", 6, 1])

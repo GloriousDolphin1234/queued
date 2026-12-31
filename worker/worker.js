@@ -1,16 +1,18 @@
 /* Queued edge compiler: turns a build packed into a link into Stremio v3 JSON.
  * Optional. No database, no dependencies: paste it into the Cloudflare dashboard or run `wrangler deploy`.
  *   GET /c/<state>/manifest.json
- *   GET /c/<state>/catalog/<type>/<rowId>.json   (a trailing /skip=0.json is fine, query strings are ignored)
+ *   GET /c/<state>/catalog/<type>/<rowId>.json   (/skip=100.json for the next page of a row that fills itself)
  *   GET /c/<state>/configure                     opens the build in the studio
  *   GET /g/<user>/<gistId>/...                   the same three, for a build kept in a GitHub Gist, so its address never changes
  *   .../tiles/manifest.json, .../tiles/catalog/..., .../tiles/meta/movie/queued.<rowId>.json
  *                                                for AIOStreams' own app and Jellyfin apps: tile groups as collections with covers
+ * A row may also be a rule, such as ~movie.g-thriller.c-kr: its titles come from the daily pool in titles/, so it stays up to date.
  * It only ever reads env.CATALOG_BASE, your GitHub Pages address, and queued-build.json in the Gist named by a /g/ address.
  * The compile rules are a copy of assets/engine.js; tests/parity.test.mjs keeps the two equal. */
 const MAX_SOURCES = 45; // Free plan: 50 subrequests per request. The index and the Gist take one each.
 const MAX_LINK = 16384, MAX_JSON = 400000, MAX_ROWS = 300; // guards against hostile links
 const TT = /^tt\d{7,10}$/, SOURCE_PATH = /^catalog\/[a-z0-9-]+\/[a-z0-9-]+\.json$/;
+const SOURCE = /^(?:[a-z0-9-]+|~(?:movie|series)(?:\.[a-z]{1,2}-[a-z0-9-]+)*)$/; // a library row, or a rule
 const GIST = /^[A-Za-z0-9-]{1,39}\/[0-9a-f]{20,40}$/;
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, HEAD, OPTIONS', 'access-control-allow-headers': '*' };
 
@@ -47,7 +49,7 @@ const yearOf = (m) => +(/\d{4}/.exec(String(m.releaseInfo || '')) || [0])[0];
 const list = (x) => (Array.isArray(x) ? x : []);
 function cleanRow(r) {
   r = r || {};
-  const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => /^[a-z0-9-]+$/.test(x)) };
+  const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => SOURCE.test(x)) };
   const m = list(r.m).filter((x) => Array.isArray(x) && TT.test(x[0]));
   if (m.length) row.m = m.map((x) => [x[0], String(x[1] || ''), x[2] || 0, x[3] === 's' ? 's' : 'm', x[4] || 0]);
   if (r.o) row.o = 1; // switched off
@@ -78,12 +80,13 @@ function parseState(text) { // null when it is not a build this Worker understan
 
 // ---- Manifest and rows, as in assets/engine.js ----
 const withoutLayout = ({ gs, ...s }) => ({ ...s, rows: s.rows.map(({ g, ...r }) => r) });
-const manifest = (s, addon, fixed) => ({ // a build in a Gist keeps one id, so an edit is not seen as a new addon
+const catalogOf = (r, endless) => ({ type: r.t, id: r.i, name: r.n, ...(r.s.some(endless) ? { extra: [{ name: 'skip' }] } : {}) });
+const manifest = (s, addon, fixed, endless) => ({ // a build in a Gist keeps one id, so an edit is not seen as a new addon
   id: `${addon.id}.${fixed ? `g${hash(fixed)}` : hash(JSON.stringify(s))}`, version: addon.version || '1.0.0',
   name: `${addon.name}: ${s.n}`, description: `${s.rows.length} rows built with ${addon.name}.`,
   ...(addon.logo && /^https:/.test(addon.logo) ? { logo: addon.logo } : {}),
   resources: ['catalog'], types: [...new Set(s.rows.map((r) => r.t))], idPrefixes: ['tt'],
-  catalogs: s.rows.map((r) => ({ type: r.t, id: r.i, name: r.n })),
+  catalogs: s.rows.map((r) => catalogOf(r, endless)),
   behaviorHints: { configurable: true, configurationRequired: false },
 });
 const SHAPES = { wide: 'landscape', poster: 'poster', square: 'square' };
@@ -97,10 +100,10 @@ function layout(s) {
   }
   return out;
 }
-function tilesManifest(s, addon, fixed) {
-  const m = manifest(withoutLayout(s), addon, fixed);
+function tilesManifest(s, addon, fixed, endless) {
+  const m = manifest(withoutLayout(s), addon, fixed, endless);
   return { ...m, id: `${m.id}.tiles`, resources: ['catalog', { name: 'meta', types: ['movie'], idPrefixes: ['queued.'] }], types: [...new Set([...m.types, 'movie'])], idPrefixes: ['tt', 'queued.'],
-    catalogs: layout(s).map((p) => (p.rows ? { type: 'movie', id: tilesId(p.title), name: p.title } : { type: p.row.t, id: p.row.i, name: p.row.n })) };
+    catalogs: layout(s).map((p) => (p.rows ? { type: 'movie', id: tilesId(p.title), name: p.title } : catalogOf(p.row, endless))) };
 }
 function tileMeta(row, aspect, index, base, items) {
   const c = row.s.length === 1 && !row.m && index.catalogs.find((x) => x && x.id === row.s[0] && x.cover);
@@ -130,6 +133,42 @@ function compile(s, rows, sources) { // returns the metas of the last row; earli
     metas.forEach((m) => seenAll.add(m.id));
   }
   return metas;
+}
+
+// ---- Rules: rows that pick their own titles from the daily pool, as in assets/rules.js ----
+const LIMIT = 100, DEEP = 500; // titles on one page, and in all from one rule
+const ruleOf = (index, id) => { if (id[0] === '~') return id; const c = index.catalogs.find((x) => x && x.id === id); return c && c.source && c.source.kind === 'rule' && SOURCE.test(c.source.rule) ? c.source.rule : ''; };
+function readRule(rule) {
+  const [kind, ...parts] = rule.slice(1).split('.'), out = { kind, tags: [], order: 'pop', from: 0, to: 9999, days: 0, rating: 0 };
+  for (const part of parts) {
+    const at = part.indexOf('-'), key = part.slice(0, at), value = part.slice(at + 1);
+    if (key === 'o') out.order = value;
+    else if (key === 'y') { const [a, b] = value.split('-'); out.from = +a || 0; out.to = +b || 9999; } else if (key === 'd') out.days = +value || 0;
+    else if (key === 'r') out.rating = +value || 0;
+    else out.tags.push(part);
+  }
+  return out;
+}
+const score = (rating, votes) => Math.floor((rating * votes + 65 * 500) * 100 / (votes + 500));
+// head is titles/tags.json, text is titles/<kind>.txt.
+function choose(rule, head, text, limit = LIMIT) {
+  const want = readRule(rule), number = new Map(head.tags.map((t) => [t[1], `;${t[0]};`])), of = (t) => number.get(t) || ';none;';
+  const every = [], some = {}, never = [], found = [];
+  for (const t of want.tags) { const key = t.split('-')[0]; if (key.length === 2) never.push(of(t.slice(1))); else if ('csul'.includes(key)) (some[key] = some[key] || []).push(of(t)); else every.push(of(t)); }
+  const groups = Object.values(some), since = want.days ? +new Date(Date.parse(head.updated) - want.days * 864e5).toISOString().slice(0, 10).replace(/-/g, '') : 0;
+  for (const line of (head.lines = head.lines || {})[want.kind] = head.lines[want.kind] || text.split('\n')) {
+    if (!line || every.some((n) => !line.includes(n)) || groups.some((g) => !g.some((n) => line.includes(n))) || never.some((n) => line.includes(n))) continue;
+    const f = line.split('|'), day = +f[2], rating = +f[3], votes = +f[4], pop = +f[5], year = Math.floor(day / 1e4);
+    if (year < want.from || year > want.to || day < since || rating < want.rating) continue;
+    if (want.order === 'gem' && !(rating >= 70 && votes >= 40 && votes <= 1500)) continue;
+    if (want.order === 'new' && pop < 16) continue;
+    found.push([want.order === 'top' ? score(rating, votes) : want.order === 'gem' ? score(rating, votes * 10) : want.order === 'new' ? day : pop, votes, f]);
+  }
+  return found.sort((a, b) => b[0] - a[0] || b[1] - a[1] || (a[2][0] < b[2][0] ? -1 : 1)).slice(0, limit).map((x) => pooled(x[2], want.kind, head));
+}
+function pooled(f, type, head) {
+  const art = (kind) => `https://images.metahub.space/${kind}/medium/${f[0]}/img`, genres = head.genres = head.genres || new Map(head.tags.filter((t) => t[1].startsWith('g-')).map((t) => [String(t[0]), t[2]]));
+  return { id: f[0], type, name: f[1], poster: art('poster'), background: art('background'), releaseInfo: f[2].slice(0, 4), genres: f[7].split(';').map((n) => genres.get(n)).filter(Boolean), ...(+f[4] >= 50 && +f[3] ? { imdbRating: (f[3] / 10).toFixed(1) } : {}) };
 }
 
 // ---- Reading files. Good answers stay in Cloudflare's cache for `ttl` seconds, errors do not. ----
@@ -186,25 +225,29 @@ async function handle(request, env) {
   const [, tile] = (tiles && /^meta\/movie\/queued\.([a-z0-9-]+)\.json$/.exec(rest)) || [];
   if (rest !== 'manifest.json' && !type && !tile) throw new Problem(404, 'Nothing here. Addresses look like /c/<build>/manifest.json or /g/<user>/<gist>/manifest.json');
   const state = await build.load();
-  if (!type && !tile) { const { addon } = await readIndex(base); return json(tiles ? tilesManifest(state, addon, build.fixed) : manifest(withoutLayout(state), addon, build.fixed), 200, build.maxAge); }
+  if (!type && !tile) { const index = await readIndex(base), endless = (id) => !!ruleOf(index, id); return json(tiles ? tilesManifest(state, index.addon, build.fixed, endless) : manifest(withoutLayout(state), index.addon, build.fixed, endless), 200, build.maxAge); }
 
-  const last = +new URLSearchParams(extra).get('skip') > 0; // rows have one page
+  const skip = Math.max(0, Math.floor(+new URLSearchParams(extra).get('skip')) || 0);
   const group = tiles && type === 'movie' && layout(state).find((p) => p.rows && tilesId(p.title) === id);
-  if (group) { const index = last || await readIndex(base); return json({ metas: last ? [] : group.rows.map((r) => tileMeta(r, group.aspect, index, base)) }, 200, build.maxAge); }
+  if (group) { const index = skip || await readIndex(base); return json({ metas: skip ? [] : group.rows.map((r) => tileMeta(r, group.aspect, index, base)) }, 200, build.maxAge); }
   const at = state.rows.findIndex((r) => (tile ? r.g && r.i === tile : r.i === id && r.t === type && !(tiles && r.g)));
   if (at < 0) throw new Problem(404, 'This build has no such row.');
-  if (last) return json({ metas: [] }, 200, build.maxAge);
   const rows = state.rows.slice(state.d ? 0 : at, at + 1), row = rows.at(-1);
   const index = await readIndex(base);
+  if (skip && !row.s.some((x) => ruleOf(index, x))) return json({ metas: [] }, 200, build.maxAge); // a picked row has one page
   const paths = new Map(index.catalogs.filter((c) => c && SOURCE_PATH.test(c.path)).map((c) => [c.id, c.path]));
   // The row's own sources come first, so a build over the limit loses some dedupe, not the row itself.
-  const wanted = [...new Set([row, ...rows].flatMap((r) => r.s))].filter((x) => paths.has(x)).slice(0, MAX_SOURCES);
+  const wanted = [...new Set([row, ...rows].flatMap((r) => r.s))].filter((x) => x[0] === '~' || paths.has(x)).slice(0, MAX_SOURCES);
   let whole = true;
+  const once = new Map(), pool = (file) => { if (!once.has(file)) once.set(file, read(`${base}/titles/${file}`, 3600)); return once.get(file); };
+  let parsed; const tags = () => parsed = parsed || pool('tags.json').then(JSON.parse);
   const sources = new Map(await Promise.all(wanted.map(async (x) => {
+    const rule = ruleOf(index, x);
+    if (rule) try { const [head, text] = await Promise.all([tags(), pool(`${readRule(rule).kind}.txt`)]); return [x, choose(rule, head, text, DEEP)]; } catch { whole = false; return [x, []]; }
     try { return [x, JSON.parse(await read(`${base}/${paths.get(x)}`, 900)).metas.filter((m) => m && m.id)]; } catch { whole = false; return [x, []]; }
   })));
-  const metas = compile(state, rows, sources);
-  return json(tile ? { meta: tileMeta(row, (state.gs || {})[row.g] || 'wide', index, base, metas) } : { metas }, 200, whole ? build.maxAge : 60);
+  const metas = compile(state, rows, sources), paged = row.s.some((x) => ruleOf(index, x));
+  return json(tile ? { meta: tileMeta(row, (state.gs || {})[row.g] || 'wide', index, base, metas.slice(0, 2 * LIMIT)) } : { metas: paged ? metas.slice(skip, skip + LIMIT) : metas }, 200, whole ? build.maxAge : 60);
 }
 
 export default {
