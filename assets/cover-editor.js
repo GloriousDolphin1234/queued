@@ -85,9 +85,9 @@
     function colours() {
       const list = tiles.PALETTES[cover.theme] || [['#e4486f'], ['#ffcf87'], ['#3cc8b4'], ['#5c8dff'], ['#b07cff'], ['#f4eefb']];
       const real = list.filter((c) => c[0]), pick = real.length ? real : ['#ff2f92', '#d9541e', '#00a59a', '#1277e8', '#7b2fd0', '#ffb400'].map((c) => [c]), same = (c) => (cover.accent || '').toLowerCase() === c[0] && (!c[1] || (cover.accent2 || c[1]).toLowerCase() === c[1]);
-      const dots = pick.map((c) => h('button', { type: 'button', class: 'ce-dot', 'aria-label': `Colour ${c.join(' and ')}`, style: `--c:${c[1] ? `linear-gradient(135deg, ${c[0]} 50%, ${c[1]} 50%)` : c[0]}`, onclick: () => { set({ accent: c[0], accent2: c[1], tint: undefined }); marks(); } }, h('i')));
-      const box = h('div', { class: 'ce-dots', role: 'group', 'aria-label': 'Colour' }, dots, anyColour('Any colour', 'accent', cover.accent));
-      let pickTab = () => {}; marks = () => { dots.forEach((b, i) => b.setAttribute('aria-pressed', String(same(pick[i])))); pickTab(); }; marks(); pickTab = rove(box); return h('div', { class: 'ce-block' }, h('p', { class: 'ce-h' }, 'Colour'), box);
+      const dots = pick.map((c) => h('button', { type: 'button', class: 'ce-dot', 'aria-label': `Color ${c.join(' and ')}`, style: `--c:${c[1] ? `linear-gradient(135deg, ${c[0]} 50%, ${c[1]} 50%)` : c[0]}`, onclick: () => { set({ accent: c[0], accent2: c[1], tint: undefined }); marks(); } }, h('i')));
+      const box = h('div', { class: 'ce-dots', role: 'group', 'aria-label': 'Color' }, dots, anyColour('Any color', 'accent', cover.accent));
+      let pickTab = () => {}; marks = () => { dots.forEach((b, i) => b.setAttribute('aria-pressed', String(same(pick[i])))); pickTab(); }; marks(); pickTab = rove(box); return h('div', { class: 'ce-block' }, h('p', { class: 'ce-h' }, 'Color'), box);
     }
 
     // ---- Lettering ----
@@ -133,8 +133,8 @@
         pic && [h('h4', null, 'Picture'), pictures(), told && h('p', { class: 'ce-note', role: 'status' }, told), (cover.picture !== 'none' && (cover.picture || tiles.USES[t])) && [range('Zoom', 'zoom', t === 'collage' ? 50 : 100, t === 'collage' ? 200 : 300, 100), t !== 'collage' && range('Left, right', 'px', 0, 100, 50), t !== 'collage' && range('Up, down', 'py', 0, 100, 40)]],
         t === 'shapes' && range('Object size', 'zoom', 50, 160, 100),
         (can('dark') || can('texture')) && [h('h4', null, 'Surface'), range('Darkness', 'dark', 0, 100, 50), range('Texture', 'texture', 0, 100, 50)],
-        can('accent2') && h('div', { class: 'ce-line' }, h('span', { 'aria-hidden': 'true' }, 'Second colour'), h('div', { class: 'ce-row' }, anyColour('Second colour', 'accent2', cover.accent2))),
-        can('bg') && h('div', { class: 'ce-line' }, h('span', { 'aria-hidden': 'true' }, 'Background'), h('div', { class: 'ce-row' }, anyColour('Background colour', 'bg', cover.bg), cover.bg && h('button', { type: 'button', class: 'ce-btn ce-plain', onclick: () => { set({ bg: undefined }); draw(); } }, 'Clear'))),
+        can('accent2') && h('div', { class: 'ce-line' }, h('span', { 'aria-hidden': 'true' }, 'Second color'), h('div', { class: 'ce-row' }, anyColour('Second color', 'accent2', cover.accent2))),
+        can('bg') && h('div', { class: 'ce-line' }, h('span', { 'aria-hidden': 'true' }, 'Background'), h('div', { class: 'ce-row' }, anyColour('Background color', 'bg', cover.bg), cover.bg && h('button', { type: 'button', class: 'ce-btn ce-plain', onclick: () => { set({ bg: undefined }); draw(); } }, 'Clear'))),
       ];
       return h('details', { class: 'ce-fine', open: fineOpen, ontoggle: (e) => { fineOpen = e.target.open; } }, h('summary', null, 'Fine tune'), h('div', { class: 'ce-body' }, body));
     }

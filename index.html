@@ -7,12 +7,12 @@
 <title>Queued</title>
 <meta name="description" content="Choose, order and restyle the rows on your Stremio, AIOStreams, Odin or Nuvio home screen. No account needed.">
 <meta name="theme-color" content="#000000">
-<meta name="build" content="c531f4a1">
+<meta name="build" content="123e4a1c">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/theme.css?v=b2b15b5e">
 <link rel="stylesheet" href="assets/preview.css?v=84848e84">
 <link rel="stylesheet" href="assets/cover-editor.css?v=8de6db4f">
-<link rel="stylesheet" href="assets/studio.css?v=8efcd392">
+<link rel="stylesheet" href="assets/studio.css?v=f09aaefc">
 </head>
 <body data-step="">
 <svg hidden>
@@ -49,6 +49,8 @@
       <button type="button" data-view="tv">See it on a TV</button>
       <button type="button" data-view="mobile">See it on a phone</button>
       <button type="button" id="startBtn">Ready-made screens</button>
+      <button type="button" id="emptyBtn">Empty everything</button>
+      <button type="button" id="lastBtn" hidden>Bring back my last screen</button>
       <button type="button" data-plan>Describe what you like</button>
       <button type="button" data-dlg="profilesDlg">Profiles <span class="hint" id="buildName"></span></button>
       <button type="button" data-dlg="shareDlg">Share and back up</button>
@@ -65,7 +67,7 @@
     <div class="start-in">
       <h1 id="startH">Ready-made screens</h1>
       <p class="lead">Pick one to begin. You can change everything after.</p>
-      <div id="starters"></div>
+      <div id="starters" class="starters"></div>
       <p class="or"><button type="button" class="linky" id="startEmpty">Start empty</button></p>
     </div>
   </section>
@@ -95,8 +97,8 @@
 <form id="askBar" autocomplete="off" hidden>
   <div id="askSug" role="group" aria-label="Suggestions" hidden></div>
   <div class="ask-line"><svg aria-hidden="true"><use href="#i-plus"/></svg><span id="askSpot" hidden></span>
-    <label class="sr-only" for="ask">What do you want to see?</label>
-    <input id="ask" type="text" placeholder="What do you want to see?" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
+    <label class="sr-only" for="ask">Add a row, or say what to change</label>
+    <input id="ask" type="text" placeholder="Add or change anything" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
     <button class="btn btn-primary pill" id="askAdd" hidden>Add</button></div>
 </form>
 
@@ -263,9 +265,10 @@
 <script src="assets/rules.js?v=488eaece"></script>
 <script src="assets/covers.js?v=8b2b5b14"></script>
 <script src="assets/tiles.js?v=39752d76"></script>
-<script src="assets/themes.js?v=7a714ce9"></script>
+<script src="assets/themes.js?v=f62212ce"></script>
 <script src="assets/looks.js?v=02995ef9"></script>
-<script src="assets/cover-editor.js?v=64883c04"></script>
+<script src="assets/wishes.js?v=dc62b587"></script>
+<script src="assets/cover-editor.js?v=cf8c620f"></script>
 <script src="assets/ai.js?v=855d4dca"></script>
 <script src="assets/mood.js?v=0979d233"></script>
 <script src="assets/plan.js?v=298df9ab"></script>
@@ -273,19 +276,20 @@
 <script src="assets/starters.js?v=73c0e871"></script>
 <script src="assets/publish.js?v=de2d33b9"></script>
 <script src="assets/preview.js?v=2b3731fd"></script>
-<script src="assets/studio-core.js?v=8c3effac"></script>
+<script src="assets/studio-core.js?v=81ba5cdf"></script>
 <script src="assets/drag-sort.js?v=0f001262"></script>
-<script src="assets/studio-edit.js?v=41d42ec2"></script>
+<script src="assets/studio-edit.js?v=f8448eb3"></script>
 <script src="assets/studio-add.js?v=b77e1ccb"></script>
-<script src="assets/studio-home.js?v=e5189838"></script>
+<script src="assets/studio-home.js?v=4a36b29f"></script>
 <script src="assets/studio-make.js?v=98ffeb6c"></script>
 <script src="assets/studio-plan.js?v=44de9f7e"></script>
 <script src="assets/studio-covers.js?v=089cc4c1"></script>
 <script src="assets/studio-gallery.js?v=26ac4995"></script>
 <script src="assets/studio-looks.js?v=ebe35401"></script>
+<script src="assets/studio-wishes.js?v=20410d72"></script>
 <script src="assets/studio-carry.js?v=5a85332d"></script>
-<script src="assets/studio-shelf.js?v=8a07f7d1"></script>
-<script src="assets/studio-export.js?v=a1e1568a"></script>
-<script src="assets/studio.js?v=8d224601"></script>
+<script src="assets/studio-shelf.js?v=68506ee5"></script>
+<script src="assets/studio-export.js?v=4c7ab87f"></script>
+<script src="assets/studio.js?v=1db4a442"></script>
 </body>
 </html>

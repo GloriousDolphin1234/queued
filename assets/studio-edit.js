@@ -59,12 +59,22 @@
       h('div', { class: 'sec-head' }, grip, h('h2', null, h('button', { type: 'button', class: 'sec-name', 'aria-label': `Edit ${name}`, data: { k: 'name' + key } }, name, icon('edit'))), off && h('span', { class: 'off-note' }, 'Off'), off && onSwitch(name, false, () => (tiles ? flipGroup(b.title, false) : flipRow(r.i)), 'on' + key)),
       empty || h('div', { class: 'rail-box' }, rail, nudge(rail, -1), nudge(rail, 1)));
     const ends = () => { rail.parentNode.dataset.at = (rail.scrollLeft < 4 ? 'start ' : '') + (rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 4 ? 'end' : ''); };
-    if (!empty) { rail.addEventListener('scroll', ends, { passive: true }); rail.addEventListener('pointerenter', ends); }
+    if (!empty) { rail.addEventListener('scroll', ends, { passive: true }); rail.addEventListener('pointerenter', ends); new ResizeObserver(ends).observe(rail); }
     if (x) requestAnimationFrame(() => { rail.scrollLeft = x; });
     drawn.set(key, { sig, el }); return el;
   }
   const nudge = (rail, d) => h('button', { type: 'button', class: `nudge ${d < 0 ? 'back' : 'next'}`, tabindex: '-1', 'aria-hidden': 'true', onclick: (e) => { e.stopPropagation(); rail.scrollBy({ left: d * rail.clientWidth * .8, behavior: calm.matches ? 'auto' : 'smooth' }); } }, icon(d < 0 ? 'left' : 'right'));
   const adder = (at) => h('div', { class: 'gap' }, h('button', { type: 'button', class: 'add-here', 'aria-label': 'Add a row here', data: { k: 'add' + at }, onclick: () => S.openAdd({ at }) }, icon('plus'), h('span', null, 'Add')));
+
+  // Nothing here yet: a place to drop the first row, whole screens to start from, and the way back to what was here.
+  let clean = null, cleanSig = '';
+  function blank(p) {
+    const other = !p.last && S.store.profiles.find((q) => q.id !== p.id && q.state.rows.length), sig = [document.body.dataset.ready, p.id, !!p.last, other && other.id].join(); if (clean && sig === cleanSig) return clean; cleanSig = sig;
+    return clean = h('div', { class: 'blank' }, h('div', { class: 'blank-top' }, h('h2', null, 'Start with one row, or a whole screen'),
+      p.last ? h('button', { type: 'button', class: 'btn', data: { k: 'back' }, onclick: S.bringBack }, icon('undo'), 'Bring back what I had') : other ? h('button', { type: 'button', class: 'btn', data: { k: 'back' }, onclick: () => { S.store.active = other.id; S.changed(); S.load(S.neededIds()).then(S.refresh); } }, icon('undo'), `Go back to ${other.name}`) : null),
+    h('button', { type: 'button', class: 'drop-here', data: { k: 'blankAdd' }, onclick: () => S.openAdd({}) }, icon('plus'), h('strong', null, 'Add your first row'), h('span', { class: 'hint' }, S.wide() ? 'Drag something here from the right, or click' : 'Tap to choose')),
+    h('div', { class: 'starters' }, S.starterCards()));
+  }
 
   S.quiet = () => { justDragged = true; setTimeout(() => { justDragged = false; }, 0); };
   function drawCanvas() {
@@ -75,7 +85,7 @@
     if (S.prefs.view !== 'plain') return drawScreen();
     const before = calm.matches ? new Map() : new Map([...canvas.querySelectorAll('.sec')].map((e) => [e, e.getBoundingClientRect().top]));
     for (const k of drawn.keys()) if (!keys.has(k)) drawn.delete(k);
-    S.fill(canvas, blocks.map((b, i) => [adder(i), section(b, comp)]).flat(), !blocks.length && h('div', { class: 'blank' }, h('p', null, 'An empty screen. Type what you like below, or start from a ready-made one.'), h('button', { type: 'button', class: 'btn', data: { k: 'blank' }, onclick: () => S.go('start') }, 'Ready-made screens')));
+    S.fill(canvas, blocks.map((b, i) => [adder(i), section(b, comp)]).flat(), blocks.length ? h('div', { class: 'foot' }, h('button', { type: 'button', class: 'btn', data: { k: 'footAdd' }, onclick: () => S.openAdd({}) }, icon('plus'), 'Add a row'), h('button', { type: 'button', class: 'btn btn-quiet', data: { k: 'footEmpty' }, onclick: () => { S.empty(); scrollTo(0, 0); } }, 'Empty everything')) : blank(p));
     if (!moving) for (const [e, y] of before) { if (!e.isConnected) continue; const d = y - e.getBoundingClientRect().top; if (d && Math.abs(d) < 2500) e.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 240, easing: 'cubic-bezier(.2,.8,.2,1)' }); }
     mark();
   }
@@ -296,9 +306,9 @@
   function inks(rows) {
     const look = S.lookOf(rows[0]), Y = window.QueuedThemes; if (rows.every((r) => (S.profile().covers[r.i] || {}).community)) return null; const ids = rows.map((r) => r.i), base = look || { theme: 'gradient' }, C = window.QueuedCovers;
     const dot = (name, hex) => h('button', { type: 'button', class: 'dot' + (hex ? '' : ' none'), 'aria-label': name, title: name, 'aria-pressed': String((base.colour || '') === hex && !!look), data: { k: 'ink' + name }, onclick: () => S.wear(ids, { ...base, colour: hex }, name) }, (() => { const i = h('i'); if (hex) i.style.background = hex; return i; })());
-    const any = h('input', { type: 'color', 'aria-label': 'Any colour', value: base.colour || '#4a48c8', onchange: (e) => S.wear(ids, { ...base, colour: e.target.value }, 'Your colour') });
+    const any = h('input', { type: 'color', 'aria-label': 'Any color', value: base.colour || '#4a48c8', onchange: (e) => S.wear(ids, { ...base, colour: e.target.value }, 'Your color') });
     const faces = Object.entries(C.type.FONTS), now = base.font || (Y.LIST.find((t) => t.id === base.theme) || {}).font; S.lettering();
-    return [quick('Colour', h('div', { class: 'dots', role: 'group', 'aria-label': 'Colour' }, dot('As designed', ''), Y.COLOURS.map((c) => dot(c.name, c.hex)), h('label', { class: 'dot any', title: 'Any colour' }, h('i'), any))),
+    return [quick('Color', h('div', { class: 'dots', role: 'group', 'aria-label': 'Color' }, dot('As designed', ''), Y.COLOURS.map((c) => dot(c.name, c.hex)), h('label', { class: 'dot any', title: 'Any color' }, h('i'), any))),
       quick('Lettering', h('div', { class: 'faces', role: 'group', 'aria-label': 'Lettering' }, faces.map(([id, f]) => { const b = h('button', { type: 'button', class: 'face', 'aria-label': f.name, title: f.name, 'aria-pressed': String(!!look && now === id), data: { k: 'face' + id }, onclick: () => S.wear(ids, { ...base, font: id }, f.name) }, 'Aa'); b.style.fontFamily = `'Queued ${f.name}'`; return b; })))];
   }
 
@@ -349,7 +359,7 @@
   }
   S.initEdit = () => setView('plain');
 
-  S.freeHeading = freeHeading; S.setShape = setShape;
+  S.split = split; S.copyRow = copyRow; S.freeHeading = freeHeading; S.setShape = setShape;
 
   wideScreen.addEventListener('change', () => S.refresh());
   S.drawEdit = () => { drawCanvas(); drawPanel(); };

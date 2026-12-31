@@ -97,7 +97,7 @@ window.Studio = (() => {
   S.kindFor = (r) => { const { o, a, g, ...x } = r, l = Q.compile({ v: 1, rows: [x] }, S.sources)[0].metas; return !l.length ? r.t : l.filter((m) => m.type === 'series').length * 2 >= l.length ? 'series' : 'movie'; }; // a tie goes to series: AIOStreams can take series for films in a movies row
   function retype(p, prev) { for (const r of p.state.rows) if (prev.has(r.i) && prev.get(r.i) !== JSON.stringify([r.s, r.m]) && !(p.kinds || {})[r.i] && r.s.every((s) => S.sources[s])) r.t = S.kindFor(r); }
   S.edit = (fn, undoText, key) => {
-    const before = snap(), was = JSON.stringify(S.profile().state); const prev = new Map(S.profile().state.rows.map((r) => [r.i, JSON.stringify([r.s, r.m])])); fn(S.profile()); retype(S.profile(), prev); S.store.profiles.forEach((p) => S.tidy(p.state));
+    const before = snap(), was = JSON.stringify(S.profile().state); const prev = new Map(S.profile().state.rows.map((r) => [r.i, JSON.stringify([r.s, r.m])])); const old = S.profile(), had = old.state.rows.length ? S.shot(old) : null; fn(S.profile()); if (had && S.profile().id === old.id && !S.profile().state.rows.length) S.profile().last = had; retype(S.profile(), prev); S.store.profiles.forEach((p) => S.tidy(p.state));
     S.store.profiles.forEach((p) => { if (p.auto && p.id === S.store.active && JSON.stringify(p.state) !== was) delete p.auto; });
     if (snap() === before) { S.refresh(); return; }
     const joined = key && key === lastKey && Date.now() - lastAt < 1500; lastKey = key || ''; lastAt = Date.now();
@@ -106,6 +106,11 @@ window.Studio = (() => {
     future = []; S.changed();
     if (undoText) S.toast(undoText, 'Undo', () => { const i = past.indexOf(before); if (i >= 0) { past.length = i + 1; S.undo(); } });
   };
+  // Emptying a screen puts it aside, on this device, until something else is put aside.
+  S.shot = (p) => JSON.parse(JSON.stringify({ rows: p.state.rows, gs: p.state.gs || {}, covers: p.covers, look: p.look, mine: p.mine, like: p.like }));
+  const onto = (p, l) => { p.state.rows = l.rows; p.state.gs = l.gs; p.covers = l.covers; for (const k of ['look', 'mine', 'like']) if (l[k]) p[k] = l[k]; else delete p[k]; };
+  S.empty = () => { S.sel = null; S.edit((p) => onto(p, { rows: [], gs: {}, covers: {} }), 'Emptied your screen'); if (S.wide()) S.openShelf('add'); };
+  S.bringBack = () => { S.sel = null; S.edit((p) => { const l = p.last; if (!l) return; delete p.last; if (p.state.rows.length) p.last = S.shot(p); onto(p, l); }, 'Your screen is back'); S.load(S.neededIds()).then(S.refresh); };
   function travel(from, to) {
     const b = from.pop(); if (!b) return false;
     to.push(snap()); lastKey = '';
@@ -114,6 +119,11 @@ window.Studio = (() => {
     S.store.profiles.forEach((p) => { const c = now.find((x) => x.id === p.id); if (c) for (const k of ['published', 'gist', 'exported', 'dir', 'host']) if (c[k]) p[k] = c[k]; else delete p[k]; });
     S.changed(); S.load(S.neededIds()).then(S.refresh); return true;
   }
+  // Several edits as one step: one Undo takes all of them back.
+  S.together = (fn, text) => {
+    const before = snap(), was = past.slice(); fn(); lastKey = ''; if (snap() === before) return false; past = [...was, before].slice(-40);
+    S.toast(text, 'Undo', () => { const i = past.indexOf(before); if (i >= 0) { past.length = i + 1; S.undo(); } }); return true;
+  };
   S.undo = () => travel(past, future);
   S.redo = () => travel(future, past);
   S.canUndo = () => past.length > 0; S.canRedo = () => future.length > 0;

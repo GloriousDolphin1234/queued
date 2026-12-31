@@ -35,6 +35,7 @@
   function read() {
     const all = parts(), text = all[all.length - 1] || ''; list = [];
     if (!text) return { all, text };
+    const change = S.wish(box.value); if (change) { list = change.list.map((x) => ({ name: x.label, change: x, s: [], left: [] })); return { all: [text], text, miss: change.miss }; }
     const wish = window.QueuedLooks.read(text), like = wish && { name: `Like ${wish.look.name}`, look: wish.look, s: [], left: [] };
     if (like && all.length === 1) { const own = S.understand(wish.look.name); list = wish.sure || !own.s.length ? [like] : [like, { ...own, note: 'Just a row' }]; return { all, text }; }
     if (all.length > 1) { list = all.map((t) => S.understand(t)); return { all, text }; }
@@ -47,22 +48,27 @@
     list = list.slice(0, 5); return { all, text, me };
   }
   const line = (x) => {
+    if (x.change) return h('button', { type: 'button', class: 'sug change', data: { k: 's' + x.name }, onclick: () => carryOut(x.change) }, h('span', { class: 'sug-t' }, h('strong', null, x.name)), icon('check'));
     if (x.look) return h('button', { type: 'button', class: 'sug', data: { k: 's' + x.name }, onclick: () => { box.value = ''; close(); S.arrange(x.look); } }, h('img', { class: 'sug-look', alt: '', src: S.lookPicture(x.look) }), h('span', { class: 'sug-t' }, h('strong', null, x.name), h('span', { class: 'hint' }, 'Arranges your whole screen. Your own rows are kept.')), icon('plus'));
     const wait = waits(x); if (wait) S.load(x.s).then(later); const l = wait ? [] : titlesOf(x), n = l.length;
     return h('button', { type: 'button', class: 'sug', disabled: !x.s.length || (!wait && !n), data: { k: 's' + x.name }, onclick: () => add([x]) }, h('span', { class: 'minis', 'aria-hidden': 'true' }, (wait || !n ? [0, 1, 2, 3].map(() => h('span', { class: 'ghost' })) : l.slice(0, 4).map((m) => S.art(m, '', 'late')))),
       h('span', { class: 'sug-t' }, h('strong', null, x.name), h('span', { class: 'hint' }, !x.s.length ? 'Queued does not know this one' : wait ? 'Finding titles' : n ? `${x.note ? x.note + ', ' : ''}${S.many(x, n)}${S.daily(S.rowFrom(x)) ? ', updates daily' : ''}` : 'Nothing fits all of this')), icon('plus'));
   };
+  const carryOut = (c) => { box.value = ''; if (matchMedia('(hover: none)').matches) close(); else { show(); sug.hidden = true; } S.grant(c); };
+  const say = (text) => { box.value = text; box.focus(); show(); };
   S.many = (x, n) => (x.s.some(S.ruleOf) && n >= R.LIMIT ? `${n}+ titles` : S.plural(n, 'title'));
   let raf = 0; const later = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(show); };
   function show() {
     if (!open && document.activeElement !== box) return; open = true;
-    const { all, text } = read(), have = new Set(S.profile().state.rows.map((r) => R.plain(r.n))); sug.hidden = false; $('askAdd').hidden = !list.some((x) => x.s.length || x.look); $('askAdd').textContent = all.length > 1 ? `Add ${list.filter((x) => x.s.length).length}` : 'Add';
+    const { all, text, miss } = read(), have = new Set(S.profile().state.rows.map((r) => R.plain(r.n))); sug.hidden = false; $('askAdd').hidden = !list.some((x) => x.s.length || x.look || x.change); $('askAdd').textContent = list.some((x) => x.change) ? 'Do it' : all.length > 1 ? `Add ${list.filter((x) => x.s.length).length}` : 'Add';
+    if (miss) return S.fill(sug, h('p', { role: 'status' }, miss.say), miss.close.length > 0 && [h('p', { class: 'hint' }, 'Try one of these'), h('div', { class: 'chips' }, miss.close.map((t) => h('button', { type: 'button', class: 'chip', data: { k: 'w' + t }, onclick: () => say(t) }, t[0].toUpperCase() + t.slice(1))))]);
     const browse = h('div', { class: 'sug-foot' }, h('button', { type: 'button', class: 'linky', data: { k: 'browse' }, onclick: () => { close(); S.browse(S.spot); } }, 'Browse everything'), h('button', { type: 'button', class: 'linky', data: { k: 'aList' }, onclick: () => { close(); S.browse(S.spot, 'list'); } }, 'Bring a list'));
     const chips = (l, t) => [t && h('p', { class: 'hint' }, t), h('div', { class: 'chips' }, l.map((w) => h('button', { type: 'button', class: 'chip', data: { k: 'i' + w }, onclick: () => { const x = S.understand(w); if (x.s.length) add([x]); } }, w)))];
-    if (!text && bar.closest('#shelf')) { sug.hidden = true; return; }
-    if (!text) return S.fill(sug, chips(IDEAS.filter((w) => !have.has(R.plain(w))).slice(0, 9)), browse);
+    const tries = S.wishIdeas(), how = tries.length > 0 && [h('p', { class: 'hint' }, 'Or say what to change'), h('div', { class: 'chips' }, tries.map((t) => h('button', { type: 'button', class: 'chip', data: { k: 'w' + t }, onclick: () => say(t) }, t)))];
+    if (!text && bar.closest('#shelf')) { sug.hidden = !tries.length; return S.fill(sug, how); }
+    if (!text) return S.fill(sug, chips(IDEAS.filter((w) => !have.has(R.plain(w))).slice(0, 9)), how, browse);
     const wait = !S.tags && !list.length; if (wait) return S.fill(sug, h('p', { class: 'hint' }, 'Looking'));
-    if (list.some((x) => x.s.length || x.look)) return S.fill(sug, list.map(line), all.length === 1 && browse);
+    if (list.some((x) => x.s.length || x.look || x.change)) return S.fill(sug, list.map(line), all.length === 1 && !list.some((x) => x.change) && browse);
     S.fill(sug, h('p', null, `Queued does not know what goes in “${text}”. These come closest:`), h('div', { class: 'chips' }, R.closest(text, S.tags, S.index.catalogs).map((o) => h('button', { type: 'button', class: 'chip', data: { k: 'c' + o.label }, onclick: () => add([o.rule ? { name: o.label, s: [o.rule] } : { name: o.label, s: [o.row] }]) }, o.label))), browse);
   }
   const close = () => { open = false; sug.hidden = true; $('askAdd').hidden = true; box.blur(); };
@@ -75,7 +81,7 @@
       setTimeout(() => { const e = document.querySelector(`[data-key="r:${CSS.escape(made[0])}"]`); if (!e) return; e.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'smooth' }); e.classList.add('fresh'); setTimeout(() => e.classList.remove('fresh'), 1800); }, 60);
     });
   }
-  bar.addEventListener('submit', (e) => { e.preventDefault(); const { all } = read(); if (list.length && list[0].look) { const l = list[0].look; box.value = ''; close(); S.arrange(l); } else if (list.length) add(all.length > 1 ? list : list.slice(0, 1)); else show(); });
+  bar.addEventListener('submit', (e) => { e.preventDefault(); const { all, miss } = read(); if (miss) return show(); if (list.length && list[0].change) return carryOut(list[0].change); if (list.length && list[0].look) { const l = list[0].look; box.value = ''; close(); S.arrange(l); } else if (list.length) add(all.length > 1 ? list : list.slice(0, 1)); else show(); });
   box.addEventListener('focus', () => { S.loadTags().then(later, later); show(); });
   box.addEventListener('input', S.debounce(show, 110));
   box.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); box.value = ''; close(); } if (e.key === 'ArrowUp' || e.key === 'ArrowDown') { const b = sug.querySelectorAll('button:not(:disabled)'); if (b.length) { e.preventDefault(); b[e.key === 'ArrowUp' ? b.length - 1 : 0].focus(); } } });

@@ -49,7 +49,7 @@
     const l = LISTS[kind], words = typeof l === 'function' ? l() : l, items = (words || []).map(itemOf).filter(Boolean), few = all ? items : items.slice(0, 8), into = (S.spot || {}).group;
     const sets = SETS.map(([group, shape, w]) => ({ group, shape, rows: w.map(itemOf).filter(Boolean) })).filter((g) => g.rows.length > 2);
     return [
-      h('div', { class: 'chips slide', role: 'group', 'aria-label': 'Kind of row' }, Object.keys(LISTS).map((k) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(k === kind), data: { k: 'sk' + k }, onclick: () => { kind = k; all = false; draw(); } }, k))),
+      h('div', { class: 'chips snug', role: 'group', 'aria-label': 'Kind of row' }, Object.keys(LISTS).map((k) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(k === kind), data: { k: 'sk' + k }, onclick: () => { kind = k; all = false; draw(); } }, k))),
       !S.tags && h('p', { class: 'hint' }, 'Getting the lists'),
       h('div', { class: 'pieces' }, few.map((x) => h('button', { type: 'button', class: 'piece', 'aria-label': `Add ${x.name}`, data: { k: 'sp' + x.name }, onpointerdown: lift({ kind: 'row', item: x, ghost: () => pic(x) }), onclick: () => tapped(x) }, pic(x), h('span', null, x.name)))),
       items.length > few.length && h('button', { type: 'button', class: 'btn wide-btn', data: { k: 'sAll' }, onclick: () => { all = true; draw(); } }, `Show all ${items.length}`),
@@ -66,7 +66,7 @@
   const fan = (g) => h('span', { class: `fan ${g.shape}` }, g.rows.slice(0, 3).map((x) => pic(x, g.group, g.shape)));
 
   // ---- Style ----
-  const arrange = (p) => [h('h3', null, 'Arrange my screen like'), h('div', { class: 'looks-row slide' },
+  const arrange = (p) => [h('h3', null, 'Arrange my screen like'), h('div', { class: 'pieces three' },
     p.mine && h('button', { type: 'button', class: 'piece tap', 'aria-label': 'My own screen', data: { k: 'lkMine' }, onclick: () => { sheetOff(); S.arrangeBack(); } }, h('img', { alt: '', class: 'wide', src: S.lookPicture(null) }), h('span', null, 'My own')),
     window.QueuedLooks.LIST.map((l) => h('button', { type: 'button', class: 'piece tap', 'aria-label': `Like ${l.name}. ${l.note}`, title: l.note, 'aria-pressed': String((p.like || {}).id === l.id), data: { k: 'lk' + l.id }, onclick: () => { sheetOff(); S.arrange(l); } }, h('img', { alt: '', class: 'wide', src: S.lookPicture(l) }), h('span', null, l.name)))),
   h('p', { class: 'hint' }, 'Queued’s own covers and names in a familiar order. Not made or approved by these services. Your own rows are kept.')];
@@ -80,7 +80,7 @@
       ...arrange(p), h('h3', null, 'Covers'),
       h('p', { class: 'hint' }, S.wide() ? 'Tap one for your whole screen, or drag it onto a heading or a single cover.' : 'Tap one for your whole screen, or hold and drag it onto a cover.'),
       h('div', { class: 'btns' }, h('button', { type: 'button', class: 'btn', data: { k: 'sS' }, onclick: () => { last = Y.surprise(seed++, last); S.wear(null, last, 'A surprise'); } }, 'Surprise me'), now && h('button', { type: 'button', class: 'btn btn-quiet', data: { k: 'sO' }, onclick: () => wear(null, 'The original covers') }, 'Back to original')),
-      now && h('div', { class: 'q' }, h('p', { class: 'label' }, 'Colour'), h('div', { class: 'dots', role: 'group', 'aria-label': 'Colour of every cover' }, [{ name: 'As designed', hex: '' }, ...Y.COLOURS].map((c) => { const i = h('i'); if (c.hex) i.style.background = c.hex; return h('button', { type: 'button', class: 'dot' + (c.hex ? '' : ' none'), 'aria-label': c.name, title: c.name, 'aria-pressed': String((now.colour || '') === c.hex), data: { k: 'sc' + c.name }, onclick: () => S.wear(null, { ...now, colour: c.hex }, c.name) }, i); }))),
+      now && h('div', { class: 'q' }, h('p', { class: 'label' }, 'Color'), h('div', { class: 'dots', role: 'group', 'aria-label': 'Color of every cover' }, [{ name: 'As designed', hex: '' }, ...Y.COLOURS].map((c) => { const i = h('i'); if (c.hex) i.style.background = c.hex; return h('button', { type: 'button', class: 'dot' + (c.hex ? '' : ' none'), 'aria-label': c.name, title: c.name, 'aria-pressed': String((now.colour || '') === c.hex), data: { k: 'sc' + c.name }, onclick: () => S.wear(null, { ...now, colour: c.hex }, c.name) }, i); }))),
       h('div', { class: 'pieces' }, card('Original', null, 'none'), Y.LIST.map((t) => card(t.name, { theme: t.id }, t.id))),
       h('p', { class: 'hint' }, 'For covers by grainy and Jeor, or your own photo, tap a cover on your screen.'),
     ];

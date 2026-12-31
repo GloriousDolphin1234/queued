@@ -13,7 +13,8 @@
     if (step === 'start') drawStart(); if (step !== 'edit' && S.prefs.view !== 'plain') S.setView('plain');
     S.drawEdit(); S.renderExport(); if (moved) scrollTo(0, step === 'edit' ? where.edit || 0 : 0);
   };
-  $('nextBtn').addEventListener('click', () => S.go('install')); $('backBtn').addEventListener('click', () => S.go('edit')); $('startBtn').addEventListener('click', () => { open(false); S.loadAll().then(() => S.go('start')); });
+  $('nextBtn').addEventListener('click', () => S.go('install')); $('backBtn').addEventListener('click', () => S.go('edit')); $('emptyBtn').addEventListener('click', () => { open(false); S.go('edit'); S.empty(); scrollTo(0, 0); }); $('lastBtn').addEventListener('click', () => { open(false); S.go('edit'); S.bringBack(); scrollTo(0, 0); }); S.onChange(() => { $('emptyBtn').hidden = !S.profile().state.rows.length; $('lastBtn').hidden = !S.profile().last; });
+  $('startBtn').addEventListener('click', () => { open(false); S.loadAll().then(() => S.go('start')); });
   document.querySelector('.brand').addEventListener('click', (e) => { e.preventDefault(); S.close(); S.go('edit'); scrollTo({ top: 0, behavior: 'smooth' }); });
   document.querySelectorAll('[data-view]').forEach((b) => b.addEventListener('click', () => { open(false); if (S.step !== 'edit') S.go('edit'); S.setView(b.dataset.view); }));
 
@@ -117,6 +118,7 @@
   // ---- Start ----
   // A build nobody touched makes way for the new one. Anything else stays, as its own profile.
   S.start = (name, state, covers, done) => {
+    if (!S.profile().state.rows.length && state.rows.length) { S.edit((p) => { const c = S.makeProfile(p.name, state, covers); p.state = c.state; p.covers = c.covers; for (const k of ['look', 'mine', 'like', 'kinds']) delete p[k]; }, `Started with ${name}`); S.go('edit'); scrollTo(0, 0); S.load(S.neededIds()).then(S.refresh); return; }
     const old = S.profile(), take = old.auto && S.store.profiles.length > 0, p = S.makeProfile(name, state, covers);
     S.edit(() => { if (take) S.store.profiles = S.store.profiles.filter((x) => x.id !== old.id); p.name = p.state.n = S.uniqueName(name); S.store.profiles.push(p); S.store.active = p.id; S.sel = null; });
     if (done) done(); S.go('edit'); scrollTo(0, 0); S.load(S.neededIds()).then(S.refresh);
@@ -129,18 +131,19 @@
     site.rows.forEach((r) => { const c = by.get(at(r)); if (c) covers[r.i] = c; }); return { ...b, state: site, covers };
   };
   let started = false;
-  function drawStart() {
-    if (started) return; started = true;
-    S.fill($('starters'), Starters.LIST.map((x) => {
+  function drawStart() { if (started) return; started = true; S.fill($('starters'), S.starterCards()); }
+  S.starterCards = () => {
+    const cards = Starters.LIST.map((x) => {
       const b = buildOf(x.id), p = { state: Q.cleanState(b.state), covers: b.covers }, rows = p.state.rows.filter((r) => !r.o), tiles = rows.filter((r) => r.g), loose = rows.filter((r) => !r.g), accent = x.accent || b.accent, hero = x.hero || b.hero;
       // The card shows the covers the build gets. Two starters with the same first heading would look alike, so services go first where they are the point.
       const first = tiles.length && (tiles.find((r) => Object.keys(p.covers).length ? p.covers[r.i] : (x.id === 'series' || x.id === 'everything') && /streaming/.test(r.s[0])) || tiles[0]).g, spent = new Set();
       const take = (r) => { const out = [], l = (r && S.sources[r.s[0]]) || [], lead = l.find((m) => m.id === hero || m.name === hero); for (const m of lead ? [lead, ...l] : l) { if (out.length === 5) break; if (!m.poster || spent.has(m.id)) continue; spent.add(m.id); out.push(m); } return h('span', { class: 'peek posters' }, out.map((m) => S.art(m, '', 'late'))); };
       const top = first ? h('span', { class: `peek tiles ${(p.state.gs || {})[first] || 'wide'}` }, tiles.filter((r) => r.g === first).slice(0, 5).map((r) => S.coverImg(r, p))) : take(loose[0]);
       return h('button', { type: 'button', class: 'starter', data: { id: x.id }, onclick: () => S.start(x.name, b.state, JSON.parse(JSON.stringify(b.covers))) }, h('span', { class: 'peeks', 'aria-hidden': 'true', ...(/^#[0-9a-f]{6}$/i.test(accent || '') ? { data: { accent } } : {}) }, top, take(loose[first ? 0 : 1] || rows[1])), h('strong', null, x.name), h('span', { class: 'hint' }, x.blurb));
-    }));
-    $('starters').querySelectorAll('[data-accent]').forEach((e) => { e.style.backgroundImage = `linear-gradient(${e.dataset.accent}66, ${e.dataset.accent}26)`; });
-  }
+    });
+    cards.forEach((c) => c.querySelectorAll('[data-accent]').forEach((e) => { e.style.backgroundImage = `linear-gradient(${e.dataset.accent}66, ${e.dataset.accent}26)`; }));
+    return cards;
+  };
   $('startEmpty').addEventListener('click', () => { S.start('My build', { rows: [] }, {}); S.openAdd({}); });
 
   // ---- About ----
