@@ -36,7 +36,10 @@
   const HIDES = { scene: 1, photo: 1, service: 1 }; // styles that leave the name off unless asked, as in tiles.js
   S.carries = (row, p = S.profile()) => { const c = S.coverOf(row, p); return !!c.community || (c.theme === 'service' && !!c.service && c.service !== 'none') || (c.showTitle == null ? !HIDES[c.theme] : !!c.showTitle); };
   // An untouched tile shows its ready-made picture file, which looks the same in every browser; a changed one is drawn here.
+  // A cover from an opened file is a finished picture: shown as it is, from its own address.
+  S.finished = (c) => !!c && c.theme === 'spotlight' && c.showTitle === false && Object.keys(c).length === 3 && /^https:\/\/[^\s"'<>\\]{4,500}$/i.test(c.picture || '');
   S.tileUrl = (row, p = S.profile()) => {
+    if (S.finished(p.covers[row.i])) return p.covers[row.i].picture;
     const c = S.coverOf(row, p), site = !p.covers[row.i] && S.cat(libraryRow(row));
     return site && site.cover && (site.name === row.n || /scene|service/.test(c.theme)) ? S.pictureOf(site, c.shape) : S.coverUrl(c);
   };
