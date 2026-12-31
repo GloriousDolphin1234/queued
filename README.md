@@ -108,9 +108,19 @@ GitHub switches off scheduled actions in a public repository after 60 days witho
 
 GitHub Pages can only serve finished files. The Worker is one small script that reads a build out of the link itself and answers with exactly those rows. With it, every visitor gets a personal address with no account. It stores nothing. It can also read a build from a GitHub Gist, which gives an address that never changes.
 
-A free Cloudflare account is enough. Choose one of the two ways.
+A free Cloudflare account is enough. The first way is the easiest, and later changes to the Worker then go live by themselves.
 
-### In the browser, without a command line
+### Connect this repository
+
+1. Open `worker/wrangler.toml` on GitHub, press the pencil, set `CATALOG_BASE` to `https://<user>.github.io/<repo>` and commit. (In the original repository it is already right.)
+2. Sign in at [dash.cloudflare.com](https://dash.cloudflare.com), open **Workers & Pages** and press **Create application**.
+3. Choose **GitHub**, sign in if asked, and pick this repository.
+4. Name the Worker `queued`, the same name as in `wrangler.toml`. Set **Root directory** to `worker`. Leave the build command empty and keep the deploy command `npx wrangler deploy`. If you do not see the root directory, find it later under **Settings**, **Build**, **Build configuration**.
+5. Press **Save and Deploy**. Then open the address of the Worker, which looks like `https://queued.<name>.workers.dev`. It should answer with a short status text.
+
+Optional: the daily update commits new titles, and each commit starts a short build. To build only when the Worker itself changed, open **Settings**, **Build**, **Build watch paths** and include only `worker/*`.
+
+### Paste the script instead
 
 1. Sign in at [dash.cloudflare.com](https://dash.cloudflare.com) and open **Workers & Pages**.
 2. Press **Create application**, then **Create Worker** (the "Hello World" example). Name it `queued` and press **Deploy**.

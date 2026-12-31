@@ -11,6 +11,7 @@ Where things come from (docs/CONTRACT.md has the file formats):
                       Its ratings and descriptions are IMDb's, so they are never copied.
   TMDB_API_KEY        ratings (only with 50 votes or more), and a description for titles
                       nobody has written one for. Also rows whose source is "tmdb".
+                      It also fills titles/, the pool that rows with a rule choose from (title_pool.py).
   MDBLIST_API_KEY     rows whose source is "mdblist".
 """
 from __future__ import annotations
@@ -31,6 +32,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
+
+import title_pool
 
 ROOT = Path(os.environ.get("QUEUED_ROOT") or Path(__file__).resolve().parent)
 CINEMETA = os.environ.get("QUEUED_CINEMETA_URL", "https://v3-cinemeta.strem.io").rstrip("/")
@@ -328,7 +331,9 @@ def index_problems(index) -> list[str]:
             out.append(f"{rid}: default must be true or false")
         source = row.get("source")
         if source is not None and (not isinstance(source, dict) or source.get("kind") not in SOURCES):
-            out.append(f"{rid}: source must be null or use cinemeta, tmdb or mdblist")
+            out.append(f"{rid}: source must be null or use rule, cinemeta, tmdb or mdblist")
+        elif source and source["kind"] == "rule" and (not title_pool.RULE.fullmatch(str(source.get("rule"))) or title_pool.read_rule(source["rule"])["kind"] != str(row.get("type"))):
+            out.append(f"{rid}: the rule must look like ~{row.get('type')}.g-comedy.y-1990-1999")
     placed = set()
     for group in [{"name": "loose", "rows": index.get("loose") or []}, *(index.get("tiles") or [])]:
         if not isinstance(group, dict) or not text(group.get("name")) or not isinstance(group.get("rows"), list) or group.get("shape", "wide") not in ("wide", "poster", "square"):
@@ -493,6 +498,14 @@ def from_tmdb(net: Net, row: dict, source: dict, limit: int) -> list:
         return list(pool.map(resolve, dict.fromkeys(found)))
 
 
+def from_rule(net: Net, row: dict, source: dict, limit: int) -> list:
+    """Titles from the pool that match the row's rule. The pool was refreshed just before, when there is a key."""
+    pool = title_pool.load(ROOT)
+    if not pool["updated"]:
+        raise Skipped("the title pool is empty, so the row keeps its titles")
+    return [f[0] for f in title_pool.choose(source["rule"], pool["tags"], pool[row["type"]], pool["updated"], limit * 2)]
+
+
 def from_mdblist(net: Net, row: dict, source: dict, limit: int) -> list:
     query = urllib.parse.urlencode({"apikey": api_key("MDBLIST_API_KEY"), "limit": limit * 2})
     body = net.json(f"{MDBLIST}/lists/{urllib.parse.quote(str(source['list']).strip('/'))}/items?{query}")
@@ -502,7 +515,7 @@ def from_mdblist(net: Net, row: dict, source: dict, limit: int) -> list:
     return [m.get("imdb_id") or (m.get("ids") or {}).get("imdb") for m in body if isinstance(m, dict) and m.get("mediatype", want[0]) in want]
 
 
-SOURCES = {"cinemeta": from_cinemeta, "tmdb": from_tmdb, "mdblist": from_mdblist}
+SOURCES = {"cinemeta": from_cinemeta, "tmdb": from_tmdb, "rule": from_rule, "mdblist": from_mdblist}
 
 
 # ---------------------------------------------------------------- refresh
@@ -601,7 +614,7 @@ def fresh_lists(net: Net, rows: list[dict], errors: list[str]) -> dict[str, list
     return lists
 
 
-def refresh(rows: list[dict], pool: dict[str, list], texts: dict[str, str], errors: list[str]) -> bool:
+def refresh(rows: list[dict], pool: dict[str, list], texts: dict[str, str], errors: list[str], pool_too: bool = True) -> bool:
     """Updates pool in place. False when no source answered at all."""
     net = Net()
     details, key = Details(net), os.environ.get("TMDB_API_KEY", "").strip()
@@ -611,6 +624,8 @@ def refresh(rows: list[dict], pool: dict[str, list], texts: dict[str, str], erro
         log("-- TMDB_API_KEY is not set: ratings are not refreshed.")
     if not cinemeta_up and not tmdb_up:
         return False
+    if tmdb_up and pool_too:
+        title_pool.collect(ROOT, net, TMDB, key, datetime.now(timezone.utc).date(), log, errors, (Missing, SourceError))
 
     lists: dict[str, list[str]] = {}
     if cinemeta_up:  # a new title needs Cinemeta for its details, so there is no point in lists without it
@@ -767,7 +782,7 @@ def update(offline: bool, only: str | None) -> int:
     texts: dict[str, str] = dict(load(ROOT / "tmdb_texts.json", {}))  # descriptions that came from TMDB, so later runs may refresh them
     errors: list[str] = []
 
-    if not offline and not refresh(rows, pool, texts, errors):
+    if not offline and not refresh(rows, pool, texts, errors, not only):
         log("!!")
         log("!! NO NETWORK SOURCE IS REACHABLE. Nothing was changed. The site keeps serving the last good files.")
         log("!!")

@@ -53,6 +53,14 @@ class Fake(BaseHTTPRequestHandler):
             if path.startswith("/tmdb/find/"):
                 found = w.get("tmdb", {}).get(path.split("/")[-1])
                 return self.send(200, {"movie_results": [found] if found else [], "tv_results": []})
+            if path.startswith("/tmdb/discover/") and "pool" in w:
+                tv = path.endswith("tv")
+                rows = [{"id": n, "title": m["title"], "name": m["title"], "release_date": m["day"], "first_air_date": m["day"], "vote_average": m["rating"], "vote_count": m["votes"], "popularity": m["pop"]} for n, m in w["pool"].items() if m.get("tv", False) == tv]
+                return self.send(200, {"results": rows if query.get("page") == ["1"] else [], "total_pages": 1})
+            if path.startswith(("/tmdb/search/", "/tmdb/watch/", "/tmdb/trending/")) and "pool" in w:
+                return self.send(200, {"results": []})
+            if path.split("/")[2] in ("movie", "tv") and path.split("/")[-1].isdigit() and int(path.split("/")[-1]) in w.get("pool", {}):
+                return self.send(200, w["pool"][int(path.split("/")[-1])]["detail"])
             if path == "/tmdb/trending/movie/week":
                 return self.send(200, {"results": [{"id": 4}], "total_pages": 1})
             if path == "/tmdb/movie/4/external_ids":
@@ -169,6 +177,33 @@ class Updater(unittest.TestCase):
         self.assertEqual(list(self.metas()), [OLD])
         self.run_it(TMDB_API_KEY="KEY")
         self.assertEqual(list(self.metas()), [NEW, OLD])
+
+    def test_title_pool_and_a_row_with_a_rule(self):
+        def pooled(tt, name, genres, country, lang, tv=False, words=(), **more):
+            kws = [{"name": k} for k in words]
+            return {"title": name, "day": "1999-05-01", "rating": 7.6, "votes": 900, "pop": 30.0, "tv": tv, "detail": {"genres": [{"id": g} for g in genres], "original_language": lang, "origin_country": [country],
+                    "keywords": {"results" if tv else "keywords": kws}, "credits": {"cast": [{"name": "Song Kang-ho", "order": 0}], "crew": []}, "external_ids": {"imdb_id": tt},
+                    "watch/providers": {"results": {"US": {"flatrate": [{"provider_name": "Netflix Standard with Ads"}]}}}, **more}}
+        self.site([title(OLD, "Old")], {"kind": "rule", "rule": "~movie.g-thriller.c-kr.y-1990-1999", "limit": 5})
+        Fake.world["meta"].update({f"tt000010{n}": upstream(f"tt000010{n}", f"Pool {n}", "1999") for n in range(6)})
+        Fake.world["pool"] = {**{n: pooled(f"tt000010{n}", f"Pool | {n}", [53], "KR", "ko", words=["heist"]) for n in range(1, 6)}, 9: pooled("tt0000109", "French", [53], "FR", "fr"),
+                              10: pooled("tt0000110", "Blocked", [53], "KR", "ko", words=["softcore"]), 20: pooled("tt0000120", "Show", [16, 10765], "JP", "ja", tv=True, words=["horror"])}
+        self.assertIn("the title pool is empty", self.run_it())
+        self.assertEqual(list(self.metas()), [OLD])
+        self.run_it(TMDB_API_KEY="KEY")
+        self.assertEqual(list(self.metas()), ["tt0000101", "tt0000102", "tt0000103", "tt0000104", "tt0000105"])
+        head, movies, shows = self.get("titles/tags.json"), (self.dir / "titles/movie.txt").read_text("utf-8"), (self.dir / "titles/series.txt").read_text("utf-8")
+        tags = {t[1]: t for t in head["tags"]}
+        names = lambda line: {t[1] for t in head["tags"] if f";{t[0]};" in line}
+        self.assertNotIn("tt0000110", movies)
+        self.assertTrue(movies.startswith("tt0000101|Pool 1|19990501|76|900|20|1|;"))
+        self.assertEqual(names(movies.splitlines()[0]), {"g-thriller", "c-kr", "s-netflix", "k-heist", "p-song-kang-ho"})
+        self.assertLessEqual({"g-anime", "g-sci-fi", "g-fantasy", "g-horror", "l-en"} - {"l-en"}, names(shows))
+        self.assertEqual(tags["p-song-kang-ho"][2:5], ["Song Kang-ho", 6, 1])
+        self.run_it("--check")
+        before = self.files()
+        self.run_it(TMDB_API_KEY="KEY")
+        self.assertEqual({k: v for k, v in self.files().items() if k.startswith("titles")}, {k: v for k, v in before.items() if k.startswith("titles")})
 
     def test_failing_source_keeps_the_row(self):
         for status, body in ((500, None), (200, b"<html>"), (200, {"metas": []})):
