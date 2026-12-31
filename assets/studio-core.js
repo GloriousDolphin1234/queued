@@ -120,7 +120,7 @@ window.Studio = (() => {
   // ---- Toasts and questions ----
   S.toast = (text, action, fn) => {
     const box = $('toasts');
-    while (box.children.length > 1) box.firstChild.remove();
+    box.replaceChildren(); // one at a time: a second card would cover what was just changed
     const t = S.h('div', { class: 'toast' }, S.h('span', null, text));
     if (action) t.append(S.h('button', { type: 'button', class: 'btn', onclick: () => { t.remove(); fn(); } }, action));
     box.append(t);

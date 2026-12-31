@@ -90,7 +90,7 @@ const undoToast = (page) => page.locator('.toast >> text=Undo').last().click();
 const more = async (page, dlg) => { await page.click('#moreBtn'); await page.click(`#moreMenu [data-dlg=${dlg}]`); };
 const app = (page, name) => page.click(`#apps .app:text-is("${name}")`);
 const hostBy = async (page, v) => { const o = page.locator('.hosted > button'); if (await o.getAttribute('aria-expanded') !== 'true') await o.click(); await page.check(`input[name=host][value=${v}]`); };
-const browse = async (page) => { if (await page.isVisible('#panel')) await page.click('#panelDone'); await page.click('#ask'); await page.click('#askSug >> text=Browse everything'); await page.waitForSelector('#addDlg[open]'); };
+const browse = async (page) => { if (await page.isVisible('#panel')) await page.click('#panelDone'); if (!(await page.isVisible('#shelf'))) await page.click('#shelfBtn'); await page.click('#shelfBody >> text=Browse everything'); await page.waitForSelector('#addDlg[open]'); };
 const add = async (page, way) => { await browse(page); if (way) await page.click(`#otherWays >> text=${way}`); };
 const view = async (page, v) => { await page.click('#moreBtn'); await page.click(`#moreMenu [data-view=${v}]`); };
 const starter = async (page, id) => { await page.click('#moreBtn'); await page.click('#startBtn'); await page.click(`.starter[data-id=${id}]`); };
@@ -141,7 +141,7 @@ test('add from the library: search, titles inside, add, remove, tiles, a place b
   await page.fill('#libSearch', 'zzzz'); await page.waitForSelector('#quick >> text=does not know'); await page.fill('#libSearch', '');
   await page.click('[aria-label="Add HBO Max"]'); assert.equal((await page.names()).at(-1), 'HBO Max'); await page.click('[aria-label="Remove HBO Max"]'); assert.equal((await page.names()).length, 3);
   await page.click('#libCats >> text=Genres'); await page.click('#libList >> text=/Add all \\d+ as covers/'); const s = await page.state(); assert.ok(s.rows.filter((r) => r.g === 'Genres').length > 5); assert.equal(s.gs.Genres, 'poster');
-  await page.locator('#canvas .gap').nth(1).scrollIntoViewIfNeeded(); await page.locator('#canvas .gap').nth(1).hover(); await page.locator('.add-here').nth(1).click(); await page.click('#askSug >> text=Browse everything'); await page.click('[aria-label="Add HBO Max"]'); assert.equal((await page.names())[1], 'HBO Max');
+  await page.locator('#canvas .gap').nth(1).scrollIntoViewIfNeeded(); await page.locator('#canvas .gap').nth(1).hover(); await page.locator('.add-here').nth(1).click(); await page.click('#shelfBody >> text=Browse everything'); await page.click('[aria-label="Add HBO Max"]'); assert.equal((await page.names())[1], 'HBO Max');
 });
 test('drag rows and tiles with the mouse, move them with keys', async (page) => {
   await own(page, [...THREE.slice(0, 2), ...APPS]);
@@ -150,6 +150,37 @@ test('drag rows and tiles with the mouse, move them with keys', async (page) => 
   await sec(page, 'Trending movies').locator('.grip').press('ArrowUp'); assert.equal((await page.names())[0], 'Trending movies'); assert.equal(await page.evaluate(() => document.activeElement.className), 'grip');
   await tile(page, 'streaming-netflix').press('Alt+ArrowLeft'); assert.deepEqual((await page.names()).slice(2), ['HBO Max', 'Netflix', 'Hulu']);
   await page.click('#undoBtn'); await page.click('#undoBtn'); await page.click('#undoBtn'); assert.deepEqual((await page.names()).slice(0, 3), ['Trending series', 'Trending movies', 'Netflix'], 'one drag is one undo step');
+});
+// Press, wander off a little, arrive, wait, let go. Places are read when they are needed, after scrolling.
+const carry = async (page, from, to, wait = 200) => { const [x, y] = await from(), step = (a, b) => page.mouse.move(a, b); await step(x, y); await page.mouse.down(); await step(x + 12, y + 8); const [u, v] = await to(); await page.mouse.move(u, v, { steps: 12 }); await page.waitForTimeout(wait); await page.mouse.up(); await page.waitForTimeout(320); };
+const at = (l, fx = .5, fy = .5) => async () => { const b = await l.boundingBox(); return [b.x + b.width * fx, b.y + b.height * fy]; };
+const blocks = (page) => page.evaluate(() => Studio.blocks(Studio.profile().state).map((b) => (b.kind === 'row' ? b.rows[0].n : `${b.title}: ${b.rows.map((r) => r.n).join(', ')}`)));
+const centre = (l) => l.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
+const HEADS = [THREE[0], ...APPS, cat('genre-horror', 'Mine'), cat('genre-comedy', 'Mine')];
+test('carry a cover to another heading, make it a row, put it back with keys', async (page) => {
+  await own(page, HEADS); const hulu = tile(page, 'streaming-hulu'); await centre(hulu);
+  await carry(page, at(hulu), at(tile(page, 'genre-comedy'), .4)); assert.deepEqual((await blocks(page)).slice(1), ['Apps: Netflix, HBO Max', 'Mine: Horror movies, Hulu, Comedy movies'].map((x) => x).map((x, i) => i ? `Mine: ${[index.catalogs.find((c) => c.id === 'genre-horror').name, 'Hulu', index.catalogs.find((c) => c.id === 'genre-comedy').name].join(', ')}` : x));
+  await hulu.press('Alt+ArrowUp'); assert.match((await blocks(page))[1], /Hulu/); assert.equal(await page.evaluate(() => document.activeElement.dataset.key), 'r:streaming-hulu');
+  await carry(page, at(hulu), async () => { const b = await sec(page, 'Apps').boundingBox(); return [b.x + 300, b.y + 2]; }); assert.equal((await blocks(page))[1], 'Hulu'); await page.click('#undoBtn');
+  await page.mouse.move(300, 300); const [x, y] = await at(hulu)(); await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.move(x + 90, y + 90, { steps: 5 }); await page.keyboard.press('Escape'); await page.mouse.up(); assert.match((await blocks(page))[1], /Hulu/, 'Escape lets go of it'); await page.waitForFunction(() => !document.querySelector('.ghost-card')); assert.equal(await page.isVisible('#panel'), false);
+});
+test('hold one over another to combine: covers, rows, and split again', async (page) => {
+  await own(page, HEADS); await centre(tile(page, 'streaming-hulu')); await carry(page, at(tile(page, 'streaming-hulu')), at(tile(page, 'streaming-netflix')), 750); assert.match((await blocks(page))[1], /^Apps: Netflix and Hulu, HBO Max$/); let r = (await page.state()).rows.find((x) => x.i === 'streaming-netflix'); assert.deepEqual(r.s, ['streaming-netflix', 'streaming-hulu']); assert.equal(r.x, 1);
+  assert.equal(await page.evaluate(() => Studio.daily(Studio.profile().state.rows[1])), true, 'it still fills itself'); await act(page, 'Split'); assert.equal((await blocks(page))[1], 'Apps: Netflix, Hulu, HBO Max'); await page.click('#panelDone');
+  await own(page, THREE); const names = await page.names(); await page.evaluate(() => scrollTo(0, 300)); const [x, y] = await at(sec(page, names[1]).locator('.sec-head'), .3)(); await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.move(x, y + 10, { steps: 3 }); await page.waitForTimeout(250); const up = await sec(page, names[0]).boundingBox(), me = await sec(page, names[1]).boundingBox(); await page.mouse.move(x, y + 10 - (me.y - up.y) * .4, { steps: 5 }); await page.waitForTimeout(700); assert.equal(await page.locator('.sec.onto').count(), 1); await page.mouse.up(); assert.equal((await page.names()).length, 2); assert.equal((await page.names())[0], `${names[0]} and ${names[1]}`);
+});
+test('the shelf: tap or drag a row, a row of covers, a style; empty ones to fill', async (page) => {
+  await own(page, HEADS); const piece = (n) => page.locator(`#shelf .piece[aria-label="Add ${n}"]`); await piece('Anime').click(); assert.equal((await blocks(page)).at(-1), 'Anime'); await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' })); await page.waitForTimeout(700); await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
+  await carry(page, at(piece('Hidden gems')), async () => { const b = await sec(page, 'Trending movies').boundingBox(); return [300, b.y + 12]; }); assert.equal((await blocks(page))[0], 'Hidden gems');
+  await sec(page, 'Mine').evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' })); await carry(page, at(piece('Trending')), at(tile(page, 'genre-horror'), .1)); assert.match((await blocks(page)).find((x) => /^Mine/.test(x)), /^Mine: Trending, /);
+  await page.click('#shelf [aria-label^="Add Decades,"]'); assert.match((await blocks(page)).at(-1), /^Decades: 2020s, 2010s/); await page.click('#shelfBody >> text="Empty row"'); assert.equal((await blocks(page)).at(-1), 'My row'); await page.keyboard.type('Sunday'); await page.keyboard.press('Enter'); assert.equal((await blocks(page)).at(-1), 'Sunday'); await page.click('#panelDone');
+  await page.click('#shelfTabs >> text=Style'); await sec(page, 'Mine').evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' })); await carry(page, at(page.locator('#shelf .piece[aria-label^="Neon"]')), at(tile(page, 'genre-horror'))); let c = (await page.profile()).covers; assert.equal(c['genre-horror'].look, 'neon'); assert.ok(!c['genre-comedy']);
+  await page.click('#shelf .piece[aria-label^="Pastel"]'); c = (await page.profile()).covers; assert.deepEqual((await page.state()).rows.filter((r) => r.g && (c[r.i] || {}).look !== 'pastel').map((r) => [r.i, c[r.i]]), []); await page.click('#shelfTabs >> text=Add'); await page.click('#shelf [aria-label^="Add Moods,"]'); c = (await page.profile()).covers; assert.ok((await page.state()).rows.filter((r) => r.g === 'Moods').every((r) => c[r.i].look === 'pastel'), 'new covers match the rest');
+  await page.fill('#ask', 'anime + horror'); await page.waitForSelector('#askSug >> text=Anime or horror'); await page.waitForSelector('#askSug >> text=Only titles that are both');
+});
+test('type over a name on the screen; the tools sit beside it', async (page) => {
+  await own(page, HEADS); await edit(page, 'Apps'); await page.keyboard.type('Where to watch'); await page.keyboard.press('Enter'); assert.match((await blocks(page))[1], /^Where to watch: /); assert.equal(await page.isVisible('#tools'), true); await page.click('#tools [aria-label=Poster]'); assert.equal((await page.state()).gs['Where to watch'], 'poster');
+  await sec(page, 'Where to watch').locator('.sec-name').click(); await page.keyboard.type('Nope'); await page.keyboard.press('Escape'); assert.match((await blocks(page))[1], /^Where to watch: /); await page.click('#tools [aria-label=Hide]'); assert.equal((await page.state()).rows.filter((r) => r.o).length, 3);
 });
 test('drag with a finger after a short hold, swipe without moving anything', async (page) => {
   await own(page, THREE); const cdp = await page.context().newCDPSession(page), b = await sec(page, 'Trending movies').locator('.sec-head').boundingBox(), x = b.x + 150, y = b.y + 14, touch = (type, py) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y: py }] });
@@ -160,11 +191,11 @@ test('drag with a finger after a short hold, swipe without moving anything', asy
 test('one row: name, its own shape, switch, place, duplicate, reset, remove, undo and redo', async (page) => {
   await own(page, THREE); const look = () => page.$$eval('.sec.row .rail', (l) => l.map((e) => e.className)); assert.deepEqual(await look(), Array(3).fill('rail poster'));
   await edit(page, 'Trending series'); await page.fill('#rowName', 'On tonight'); assert.equal((await page.names())[1], 'On tonight');
-  await page.locator('#panel .shapes button', { hasText: 'Wide' }).click(); assert.deepEqual(await look(), ['rail poster', 'rail wide', 'rail poster']); assert.equal((await page.state()).rows[1].a, 'wide');
-  await page.locator('#panel .shapes button', { hasText: 'Square' }).click(); assert.deepEqual(await look(), ['rail poster', 'rail square', 'rail poster']); await shot(page, 'row');
+  await page.locator('#tools [aria-label=Wide]').click(); assert.deepEqual(await look(), ['rail poster', 'rail wide', 'rail poster']); assert.equal((await page.state()).rows[1].a, 'wide');
+  await page.locator('#tools [aria-label=Square]').click(); assert.deepEqual(await look(), ['rail poster', 'rail square', 'rail poster']); await shot(page, 'row');
   await page.click('#panel [role=switch]'); assert.equal((await page.state()).rows[1].o, 1); await page.keyboard.press('Escape'); assert.equal(await page.isVisible('#panel'), false); await page.locator('.sec.off .switch').click(); assert.ok(!(await page.state()).rows[1].o);
-  await edit(page, 'On tonight'); await page.click('#panel [aria-label="Move up"]'); assert.equal((await page.names())[0], 'On tonight'); await act(page, 'Duplicate'); assert.deepEqual((await page.names()).slice(0, 2), ['On tonight', 'On tonight copy']);
-  await act(page, 'Reset row'); assert.equal((await page.names())[1], 'Trending series'); await page.click('#panel [aria-label=Remove]'); assert.equal((await page.names()).length, 3); await undoToast(page); assert.equal((await page.names()).length, 4); await page.click('#redoBtn'); assert.equal((await page.names()).length, 3);
+  await edit(page, 'On tonight'); await page.click('#tools [aria-label="Move up"]'); assert.equal((await page.names())[0], 'On tonight'); await act(page, 'Duplicate'); assert.deepEqual((await page.names()).slice(0, 2), ['On tonight', 'On tonight copy']);
+  await act(page, 'Reset row'); assert.equal((await page.names())[1], 'Trending series'); await page.click('#tools [aria-label=Remove]'); assert.equal((await page.names()).length, 3); await undoToast(page); assert.equal((await page.names()).length, 4); await page.click('#redoBtn'); assert.equal((await page.names()).length, 3);
   await page.keyboard.press('Control+z'); assert.equal((await page.names()).length, 4); await page.keyboard.press('Control+Shift+z'); assert.equal((await page.names()).length, 3);
 });
 test('combine two rows: preview, order, automatic kind, split gives them back', async (page) => {
@@ -174,7 +205,7 @@ test('combine two rows: preview, order, automatic kind, split gives them back', 
   assert.match(await page.locator('#panelBody .part summary').first().innerText(), /Movies and series/); const kinds = () => page.evaluate(() => Studio.compiled()[0].metas.slice(0, 4).map((m) => m.type).join()); assert.equal(await kinds(), 'movie,movie,movie,movie');
   await act(page, 'Mixed together'); assert.equal((await row()).x, 1); assert.equal(await kinds(), 'movie,series,movie,series'); await shot(page, 'combined');
   await part(page, 'Advanced'); await page.selectOption('#rowKind', 'movie'); assert.equal((await row()).t, 'movie'); await page.selectOption('#rowKind', ''); assert.equal((await row()).t, 'series');
-  await part(page, 'Where titles come from'); await act(page, 'Split back into separate rows'); assert.equal(JSON.stringify(await page.state()), before);
+  await act(page, 'Split'); assert.equal(JSON.stringify(await page.state()), before);
 });
 test('titles by hand: add, remove, own list, reset', async (page) => {
   await own(page, THREE); await edit(page, 'Trending movies'); await part(page, 'Movies'); const n = +(await page.locator('#panel .count').first().innerText());
@@ -184,8 +215,8 @@ test('titles by hand: add, remove, own list, reset', async (page) => {
 });
 test('headings and tiles: make, rename, shape, switch, take out, turn into rows', async (page) => {
   await own(page, THREE); await edit(page, 'Netflix'); await part(page, 'Show as a cover'); await act(page, 'New heading'); await page.fill('#headName', 'My apps'); let s = await page.state(); assert.deepEqual(s.rows.map((r) => r.g || ''), ['', '', 'My apps']);
-  const q = await page.locator('#panel .shapes button', { hasText: 'Square' }).boundingBox(); await page.mouse.move(q.x + 20, q.y + 20); await page.mouse.down(); await page.waitForTimeout(150); await page.mouse.up(); assert.equal((await page.state()).gs?.['My apps'], 'square', 'a slow click straight after typing a name counts, and for the new name'); await page.fill('#headName', 'Apps'); await page.press('#headName', 'Enter'); s = await page.state(); assert.equal(s.gs.Apps, 'square'); assert.equal(s.gs['My apps'], undefined);
-  await act(page, 'Add a cover'); await page.click('#askSug >> text=Browse everything'); await page.click('[aria-label="Add HBO Max"]'); await page.click('#addDlg [data-close]'); assert.deepEqual((await page.state()).rows.filter((r) => r.g === 'Apps').map((r) => r.n), ['Netflix', 'HBO Max']); await edit(page, 'Apps'); await shot(page, 'heading');
+  const q = await page.locator('#tools [aria-label=Square]').boundingBox(); await page.mouse.move(q.x + 20, q.y + 20); await page.mouse.down(); await page.waitForTimeout(150); await page.mouse.up(); assert.equal((await page.state()).gs?.['My apps'], 'square', 'a slow click straight after typing a name counts, and for the new name'); await page.fill('#headName', 'Apps'); await page.press('#headName', 'Enter'); s = await page.state(); assert.equal(s.gs.Apps, 'square'); assert.equal(s.gs['My apps'], undefined);
+  await act(page, 'Add a cover'); await page.click('#shelfBody >> text=Browse everything'); await page.click('[aria-label="Add HBO Max"]'); await page.click('#addDlg [data-close]'); assert.deepEqual((await page.state()).rows.filter((r) => r.g === 'Apps').map((r) => r.n), ['Netflix', 'HBO Max']); await edit(page, 'Apps'); await shot(page, 'heading');
   await page.click('#panel [aria-label="Show Apps"]'); assert.equal((await page.state()).rows.filter((r) => r.o).length, 2); await page.click('#panel [aria-label="Show Apps"]');
   await tile(page, 'streaming-netflix').click(); await act(page, 'Make it a row'); assert.equal((await page.state()).rows.filter((r) => r.g).length, 1);
   await edit(page, 'Apps'); await act(page, 'Turn into rows'); assert.equal((await page.state()).rows.filter((r) => r.g).length, 0);

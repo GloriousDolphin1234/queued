@@ -18,8 +18,9 @@
   const parts = () => [...new Set(box.value.split(/[,;\n]+/).map((x) => x.trim().replace(/\s+/g, ' ')).filter(Boolean))].slice(0, 12);
   const IDEAS = ['Trending', 'Anime', '90s horror', 'Korean thrillers', 'Hidden gems', 'Netflix', 'Christmas', 'True crime', 'Best sci-fi', 'Tom Hanks', 'Studio Ghibli', 'Rom coms', 'Classics', 'Heist'];
   let open = false;
+  S.drawSpot = () => { const s = $('askSpot'), spot = S.spot || {}, into = spot.group ? `Into ${spot.group}` : spot.at != null ? 'Here' : ''; s.hidden = !into; S.fill(s, into && h('button', { type: 'button', 'aria-label': `${into}. Add at the end instead`, onclick: () => { S.openAdd({}); } }, into, icon('x'))); document.querySelectorAll('#canvas .gap').forEach((g, i) => g.classList.toggle('here', spot.at === i)); };
   S.drawAsk = () => { bar.hidden = !!S.sel || S.step !== 'edit' || S.prefs.view !== 'plain'; };
-  S.openAdd = (spot = {}) => { S.sel = null; S.spot = { ...spot }; S.drawEdit(); const s = $('askSpot'), into = spot.group ? `Into ${spot.group}` : spot.at != null ? 'Here' : ''; s.hidden = !into; S.fill(s, into && h('button', { type: 'button', 'aria-label': `${into}. Add at the end instead`, onclick: () => { S.openAdd({}); } }, into, icon('x'))); box.focus(); show(); };
+  S.openAdd = (spot = {}) => { S.sel = null; S.spot = { ...spot }; if (S.wide()) S.openShelf('add'); else S.drawEdit(); S.drawSpot(); if (S.wide() || matchMedia('(hover: hover)').matches) box.focus({ preventScroll: true }); else S.openShelf('add'); show(); };
 
   // Other ways to end what is being typed: "korean thr" can become "korean thriller" or a ready-made row.
   function endings(text) {
@@ -35,6 +36,10 @@
     const all = parts(), text = all[all.length - 1] || ''; list = [];
     if (!text) return { all, text };
     if (all.length > 1) { list = all.map((t) => S.understand(t)); return { all, text }; }
+    // "anime + horror" can mean either: titles from both lists, or only titles that are both.
+    const two = text.split(/\s*\+\s*|\s+or\s+/i).filter(Boolean).map((t) => S.understand(t)); if (two.length > 1 && two.every((x) => x.s.length && !(x.left || []).length)) {
+      const low = (n, i) => (i && !/[A-Z].*[A-Z]|^\d/.test(n) && S.tags && S.tags.tags.some((t) => /^[gk]-/.test(t[1]) && R.plain(t[2]) === R.plain(n)) ? n.toLowerCase() : n), names = two.map((x, i) => low(x.name, i)), meet = S.understand(two.map((x) => x.name).join(' '));
+      list = [{ name: names.join(' or '), s: [...new Set(two.flatMap((x) => x.s))], left: [], note: 'Everything from both' }]; if (meet.s.length && !(meet.left || []).length) list.push({ name: names.join(' that is also '), s: meet.s, left: [], note: 'Only titles that are both' }); return { all, text }; }
     const me = S.understand(text), sure = me.s.length && !(me.left || []).length, more = endings(text), seen = new Set();
     for (const x of [...(sure ? [me] : []), ...more, ...(!sure && !more.length && me.s.length ? [me] : [])]) { const k = keyOf(x); if (!seen.has(k)) { seen.add(k); list.push(x); } }
     list = list.slice(0, 5); return { all, text, me };
@@ -42,7 +47,7 @@
   const line = (x) => {
     const wait = waits(x); if (wait) S.load(x.s).then(later); const l = wait ? [] : titlesOf(x), n = l.length;
     return h('button', { type: 'button', class: 'sug', disabled: !x.s.length || (!wait && !n), data: { k: 's' + x.name }, onclick: () => add([x]) }, h('span', { class: 'minis', 'aria-hidden': 'true' }, (wait || !n ? [0, 1, 2, 3].map(() => h('span', { class: 'ghost' })) : l.slice(0, 4).map((m) => S.art(m, '', 'late')))),
-      h('span', { class: 'sug-t' }, h('strong', null, x.name), h('span', { class: 'hint' }, !x.s.length ? 'Queued does not know this one' : wait ? 'Finding titles' : n ? `${S.many(x, n)}${S.daily(S.rowFrom(x)) ? ', updates daily' : ''}` : 'Nothing fits all of this')), icon('plus'));
+      h('span', { class: 'sug-t' }, h('strong', null, x.name), h('span', { class: 'hint' }, !x.s.length ? 'Queued does not know this one' : wait ? 'Finding titles' : n ? `${x.note ? x.note + ', ' : ''}${S.many(x, n)}${S.daily(S.rowFrom(x)) ? ', updates daily' : ''}` : 'Nothing fits all of this')), icon('plus'));
   };
   S.many = (x, n) => (x.s.some(S.ruleOf) && n >= R.LIMIT ? `${n}+ titles` : S.plural(n, 'title'));
   let raf = 0; const later = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(show); };
@@ -51,6 +56,7 @@
     const { all, text } = read(), have = new Set(S.profile().state.rows.map((r) => R.plain(r.n))); sug.hidden = false; $('askAdd').hidden = !list.some((x) => x.s.length); $('askAdd').textContent = all.length > 1 ? `Add ${list.filter((x) => x.s.length).length}` : 'Add';
     const browse = h('div', { class: 'sug-foot' }, h('button', { type: 'button', class: 'linky', data: { k: 'browse' }, onclick: () => { close(); S.browse(S.spot); } }, 'Browse everything'), h('button', { type: 'button', class: 'linky', data: { k: 'aList' }, onclick: () => { close(); S.browse(S.spot, 'list'); } }, 'Bring a list'));
     const chips = (l, t) => [t && h('p', { class: 'hint' }, t), h('div', { class: 'chips' }, l.map((w) => h('button', { type: 'button', class: 'chip', data: { k: 'i' + w }, onclick: () => { const x = S.understand(w); if (x.s.length) add([x]); } }, w)))];
+    if (!text && bar.closest('#shelf')) { sug.hidden = true; return; }
     if (!text) return S.fill(sug, chips(IDEAS.filter((w) => !have.has(R.plain(w))).slice(0, 9)), browse);
     const wait = !S.tags && !list.length; if (wait) return S.fill(sug, h('p', { class: 'hint' }, 'Looking'));
     if (list.some((x) => x.s.length)) return S.fill(sug, list.map(line), all.length === 1 && browse);

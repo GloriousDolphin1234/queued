@@ -25,7 +25,7 @@
     const own = p.covers[row.i] || {}, base = row.g ? T.suggest({ name: row.n, sources: row.s, group: row.g }) : {};
     const c = { theme: C.THEMES[parseInt(Q.hash(row.i), 36) % C.THEMES.length].id, ...base, ...Object.fromEntries(Object.entries(own).filter(([, v]) => v !== '' && v != null)) };
     if (!known.has(c.theme)) c.theme = C.THEMES[0].id;
-    c.title = c.title && own.title ? own.title : row.n; c.seed = libraryRow(row) || row.i; c.shape = row.g ? (p.state.gs || {})[row.g] || 'wide' : own.shape || 'poster';
+    delete c.look; c.title = c.title && own.title ? own.title : row.n; c.seed = libraryRow(row) || row.i; c.shape = row.g ? (p.state.gs || {})[row.g] || 'wide' : own.shape || 'poster';
     if (!isPhoto(c.theme)) delete c.photo;
     delete c.posters; if ((T.USES || {})[c.theme] && !c.community) { const l = freshStills(row, p); if (l.length) c.posters = l.slice(0, 9); }
     if (!own.accent && (own.theme || isScene(c.theme))) delete c.accent; // a suggested colour belongs to the suggested look only
@@ -66,7 +66,7 @@
   const sameAs = (r) => JSON.stringify([S.profile().covers[r.i] || 0, r.n, (S.profile().state.gs || {})[r.g], r.s, r.m]);
   // The covers' own typefaces, for the lettering choices. Loaded from bytes: the page's security policy allows no inline styles or data fonts.
   let lettered = false;
-  const lettering = () => { if (lettered || !C.type) return; lettered = true; for (const id of Object.keys(C.type.FONTS)) { const f = C.type.face(id); if (f && f.data) document.fonts.add(new FontFace(`Queued ${f.name}`, Uint8Array.from(atob(f.data), (c) => c.charCodeAt(0)).buffer)); } };
+  const lettering = S.lettering = () => { if (lettered || !C.type) return; lettered = true; for (const id of Object.keys(C.type.FONTS)) { const f = C.type.face(id); if (f && f.data) document.fonts.add(new FontFace(`Queued ${f.name}`, Uint8Array.from(atob(f.data), (c) => c.charCodeAt(0)).buffer)); } };
   S.closeCover = () => { if (edit) { edit.api.destroy(); edit.box.replaceChildren(); edit = null; } };
   S.mountCover = (box, r) => {
     if (edit && edit.id !== r.i) S.closeCover();

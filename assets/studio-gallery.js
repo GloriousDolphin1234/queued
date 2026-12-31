@@ -7,14 +7,24 @@
   const words = () => query.toLowerCase().split(/\s+/).filter(Boolean), found = (...text) => { const t = text.join(' ').toLowerCase(); return words().every((w) => t.includes(w)); };
   const hint = (r) => T.suggest({ name: r.n, sources: r.s, group: r.g });
 
+  // ---- Looks. A cover remembers the look it wears (`look`), so its colour or lettering can change later and a new neighbour can match. ----
+  const place = (r) => { const l = S.profile().state.rows.filter((x) => x.g === r.g), i = l.findIndex((x) => x.i === r.i); return [i < 0 ? l.length : i, l.length]; };
+  S.dressed = (r, look, at = place(r)) => { const { posters, shape, seed, title, ...c } = Y.coverFor(look, { id: r.i, name: r.n, s: r.s, g: r.g }, at[0], at[1], { defaults: hint(r), shape: S.coverOf(r).shape }); return { ...c, look: Y.pack(look) }; };
+  S.lookOf = (r) => { const own = S.profile().covers[r.i]; return !own ? null : own.look ? Y.unpack(own.look) : own.community ? null : Y.fromCover(S.coverOf(r)); };
+  const dress = (p, r, look) => { const was = p.covers[r.i] || {}; p.covers[r.i] = JSON.parse(JSON.stringify({ ...(was.title ? { title: was.title } : {}), ...(was.label ? { label: was.label } : {}), ...S.dressed(r, look) })); };
+  // look null: as they were made. ids null: every cover on the screen, and the ones that come later.
+  S.wear = (ids, look, name) => S.edit((p) => { for (const r of p.state.rows) if (r.g && (!ids || ids.includes(r.i))) { if (look) dress(p, r, look); else delete p.covers[r.i]; } if (!ids) { if (look) p.look = Y.pack(look); else delete p.look; } }, ids ? `${name} on ${ids.length === 1 ? (S.profile().state.rows.find((r) => r.i === ids[0]) || {}).n : S.plural(ids.length, 'cover')}` : `${name} on every cover`);
+  // A new cover wears what its neighbours wear, or the look of the whole screen.
+  S.matchNew = (p, id, fresh = [id]) => { const r = p.state.rows.find((x) => x.i === id); if (!r || !r.g || p.covers[id]) return; const by = p.state.rows.filter((x) => x.g === r.g && !fresh.includes(x.i)).map((x) => (p.covers[x.i] || {}).look), look = by.length && by[0] && by.every((x) => x === by[0]) ? by[0] : by.length ? '' : p.look; if (look) dress(p, r, Y.unpack(look)); };
+
   // ---- What can be picked: { id, name, cover(row, place, total) } ----
-  const themes = () => Y.LIST.map((t) => ({ id: 't-' + t.id, name: t.name, words: `theme ${t.note}`, cover: (r, i, n) => { const { posters, shape, seed, title, ...c } = Y.coverFor(t.id, { id: r.i, name: r.n, s: r.s, g: r.g }, i, n, { defaults: hint(r), shape: S.coverOf(r).shape }); return c; } }));
+  const themes = () => Y.LIST.map((t) => ({ id: 't-' + t.id, name: t.name, words: `theme ${t.note}`, cover: (r, i, n) => S.dressed(r, { theme: t.id }, [i, n]) }));
   const fits = (id, r) => { const d = hint(r); return id === 'photo' ? false : id === 'service' ? !!d.service : id === 'scene' ? !!d.scene : true; };
   const styles = () => [...T.STYLES, ...C.THEMES].filter((s) => targets().some((r) => fits(s.id, r))).map((s) => ({ id: 's-' + s.id, name: s.name, words: 'style queued', cover: (r) => {
     if (!fits(s.id, r)) return null; const d = hint(r); return { theme: s.id, ...(d.service && s.id !== 'scene' ? { service: d.service, showTitle: false } : { showTitle: true }), ...(s.id === 'scene' ? { scene: d.scene } : {}) };
   } }));
   const community = (pack, i) => ({ id: `${pack.id}/${i[0]}`, name: i[1], words: `${i[2]} ${i[4].join(' ')} ${pack.name}`, shapes: i[3], cover: () => ({ community: `${pack.id}/${i[0]}` }) });
-  const asIs = { id: 'none', name: 'Made for it', words: 'original default', cover: () => null, plain: true };
+  const asIs = { id: 'none', name: 'Original', words: 'original default', cover: () => null, plain: true };
 
   function use(o) {
     const l = targets(), all = rowsIn(); if (!l.length) return;
@@ -49,6 +59,7 @@
 
   // ---- Your own photo: kept in this browser, made small enough to travel ----
   const setPicture = (id, picture, label) => { const r = S.profile().state.rows.find((x) => x.i === id); if (!r) return; S.edit((p) => { const was = p.covers[id] || {}; p.covers[id] = { ...(was.title ? { title: was.title } : {}), theme: 'spotlight', picture, showTitle: true }; }, label); marks(); };
+  S.pickPhoto = (id) => { const f = h('input', { type: 'file', accept: 'image/*', onchange: () => { if (f.files[0]) S.usePhoto(id, f.files[0]); } }); f.click(); };
   S.usePhoto = async (id, f) => {
     const url = URL.createObjectURL(f);
     try {

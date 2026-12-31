@@ -3,7 +3,7 @@
   'use strict';
   const S = window.Studio, Q = window.QueuedEngine, { $, h, icon } = S;
   const T = window.QueuedTiles, AI = window.QueuedAI, desk = matchMedia('(min-width: 900px)'), calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const canvas = $('canvas'), panel = $('panel');
+  const canvas = $('canvas'), panel = $('panel'), bubble = $('tools'), wideScreen = matchMedia('(min-width: 1080px)'); S.wide = () => wideScreen.matches;
   const rowById = (id) => S.profile().state.rows.find((r) => r.i === id), gs = () => S.profile().state.gs || {};
   const say = (t) => { $('say').textContent = t; };
   const SHAPES = [['poster', 'Poster'], ['wide', 'Wide'], ['square', 'Square']];
@@ -21,14 +21,14 @@
     drawPanel(); mark(); if (!fresh) return;
     panel.scrollTop = 0; $('panelScroll').scrollTop = 0; $('panelH').focus({ preventScroll: true });
     requestAnimationFrame(() => { // keep the thing itself above the bar
-      const el = find(key); if (!el) return; const tile = el.matches('.tile'), box = (tile ? el : el.closest('.sec')).getBoundingClientRect(), low = panel.getBoundingClientRect().top - 22, high = tile ? 128 : 84;
+      const el = find(key); if (!el) return; const tile = el.matches('.tile'), box = (tile ? el : el.closest('.sec')).getBoundingClientRect(), low = S.wide() ? innerHeight - 40 : panel.getBoundingClientRect().top - 22, high = tile ? 150 : 84;
       const by = box.top < high || box.height > low - high ? box.top - high : box.bottom > low ? box.bottom - low : 0; if (by) scrollBy({ top: by, behavior: calm.matches ? 'auto' : 'smooth' });
-      if (tile) { const rail = el.parentNode, r = rail.getBoundingClientRect(); if (box.left < r.left + 8 || box.right > innerWidth - 16) rail.scrollBy({ left: box.left - r.left - 20, behavior: 'auto' }); }
+      if (tile) { const rail = el.parentNode, r = rail.getBoundingClientRect(); if (box.left < r.left + 8 || box.right > Math.min(r.right, innerWidth) - 16) rail.scrollBy({ left: box.left - r.left - 20, behavior: 'auto' }); }
     });
   };
   S.close = () => { if (!S.sel) return; const el = find(S.sel) || find(cameFrom); S.sel = null; drawPanel(); mark(); if (el) (el.matches('button') ? el : el.querySelector('.sec-name')).focus({ preventScroll: true }); };
   const find = (key) => canvas.querySelector(`[data-key="${CSS.escape(key)}"]`);
-  const mark = () => { canvas.querySelectorAll('.is-open').forEach((e) => e.classList.remove('is-open')); if (S.sel) { const e = find(S.sel); if (e) { e.classList.add('is-open'); e.closest('.sec').classList.add('is-open'); } } };
+  const mark = () => { canvas.querySelectorAll('.is-open').forEach((e) => e.classList.remove('is-open')); if (S.sel) { const e = find(S.sel); if (e) { e.classList.add('is-open'); e.closest('.sec').classList.add('is-open'); } } placeTools(); };
   S.scrollToRow = (id) => S.open('r:' + id);
 
   // ---- Canvas. A section is rebuilt only when what it shows has changed. ----
@@ -52,7 +52,7 @@
     const name = tiles ? b.title : r.n, was = old && old.el.querySelector('.rail'), x = was ? was.scrollLeft : 0; // an empty row has no rail
     const grip = h('button', { type: 'button', class: 'grip', 'aria-label': `Move ${name}. Press the up or down arrow key, or drag`, data: { k: 'grip' + key }, onkeydown: (e) => { const d = { ArrowUp: -1, ArrowDown: 1 }[e.key]; if (d) { e.preventDefault(); moveBlock(key, d); } } }, icon('grip'));
     const rail = h('div', { class: `rail ${shape}` }, tiles
-      ? b.rows.map((t, i) => h('button', { type: 'button', class: 'tile' + (t.o ? ' off' : ''), 'aria-label': `Edit ${t.n}${t.o ? ', switched off' : ''}`, data: { key: 'r:' + t.i, k: 'tile' + t.i }, onkeydown: (e) => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d && e.altKey) { e.preventDefault(); moveTile(t.i, d); } } }, S.coverImg(t, S.profile(), covers[i]), S.carries(t) ? null : h('span', { class: 'under-name' }, t.n), t.o ? h('span', { class: 'tag' }, 'Off') : null)).concat(h('button', { type: 'button', class: 'add-tile', 'aria-label': `Add to ${b.title}`, data: { k: 'at' + b.title }, onclick: (e) => { e.stopPropagation(); S.openAdd({ group: b.title }); } }, icon('plus')))
+      ? b.rows.map((t, i) => h('button', { type: 'button', class: 'tile' + (t.o ? ' off' : ''), 'aria-label': `Edit ${t.n}${t.o ? ', switched off' : ''}`, data: { key: 'r:' + t.i, k: 'tile' + t.i }, onkeydown: (e) => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d && e.altKey) { e.preventDefault(); moveTile(t.i, d); } const v = { ArrowUp: -1, ArrowDown: 1 }[e.key]; if (v && e.altKey) { e.preventDefault(); toNextHeading(t.i, v); } } }, S.coverImg(t, S.profile(), covers[i]), S.carries(t) ? null : h('span', { class: 'under-name' }, t.n), t.o ? h('span', { class: 'tag' }, 'Off') : null)).concat(h('button', { type: 'button', class: 'add-tile', 'aria-label': `Add to ${b.title}`, data: { k: 'at' + b.title }, onclick: (e) => { e.stopPropagation(); S.openAdd({ group: b.title }); } }, icon('plus')))
       : some.map((m) => (shape === 'wide' ? h('div', null, S.art(m, shape), h('span', { class: 'under-name' }, m.name)) : S.art(m, shape))));
     const why = !tiles && !some.length && (wait ? ['Loading titles'] : reason(r)), empty = why && h('div', { class: 'nothing' }, h('p', null, why[0]), why[1] ? h('button', { type: 'button', class: 'btn', data: { k: 'fix' + key }, onclick: (e) => { e.stopPropagation(); why[2](); } }, why[1]) : null);
     const el = h('section', { class: `sec ${tiles ? 'heading' : 'row'}${off ? ' off' : ''}`, 'aria-label': name, data: { key } },
@@ -66,7 +66,9 @@
   const nudge = (rail, d) => h('button', { type: 'button', class: `nudge ${d < 0 ? 'back' : 'next'}`, tabindex: '-1', 'aria-hidden': 'true', onclick: (e) => { e.stopPropagation(); rail.scrollBy({ left: d * rail.clientWidth * .8, behavior: calm.matches ? 'auto' : 'smooth' }); } }, icon(d < 0 ? 'left' : 'right'));
   const adder = (at) => h('div', { class: 'gap' }, h('button', { type: 'button', class: 'add-here', 'aria-label': 'Add a row here', data: { k: 'add' + at }, onclick: () => S.openAdd({ at }) }, icon('plus'), h('span', null, 'Add')));
 
+  S.quiet = () => { justDragged = true; setTimeout(() => { justDragged = false; }, 0); };
   function drawCanvas() {
+    if (S.carrying) { S.missed = true; return; } // something is in the hand: draw when it is put down
     if (S.step !== 'edit') return; S.drawHero();
     const p = S.profile(), blocks = S.blocks(p.state), comp = new Map(S.compiled().map((c) => [c.id, c])), keys = new Set(blocks.map(keyOf));
     $('buildName').textContent = p.name;
@@ -77,7 +79,7 @@
     if (!moving) for (const [e, y] of before) { if (!e.isConnected) continue; const d = y - e.getBoundingClientRect().top; if (d && Math.abs(d) < 2500) e.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 240, easing: 'cubic-bezier(.2,.8,.2,1)' }); }
     mark();
   }
-  canvas.addEventListener('click', (e) => { if (justDragged) return; const t = e.target.closest('.tile, .sec'); if (t && !e.target.closest('.grip, .switch, .nudge')) { if (S.sel === t.dataset.key) S.close(); else S.open(t.dataset.key); } else if (S.sel) S.close(); });
+  canvas.addEventListener('click', (e) => { if (justDragged || e.target.closest('.type-over')) return; const title = e.target.closest('.sec-name, .under-name'); if (title && title.closest('[data-key]') && (title.matches('.sec-name') || title.closest('.tile'))) { const key = title.closest('[data-key]').dataset.key, was = S.sel === key; S.open(key); if (was || matchMedia('(hover: hover)').matches) typeOver(key); return; } const t = e.target.closest('.tile, .sec'); if (t && !e.target.closest('.grip, .switch, .nudge')) { if (S.sel === t.dataset.key) S.close(); else S.open(t.dataset.key); } else if (S.sel) S.close(); });
 
   // ---- Order ----
   const order = (blocks) => S.edit((p) => { p.state.rows = blocks.flatMap((b) => b.rows); });
@@ -90,6 +92,11 @@
     rows.splice(j, 0, rows.splice(i, 1)[0]); order(all); say(`Moved to place ${j + 1} of ${rows.length}`);
   }
 
+  // With the keyboard: a cover goes to the heading above or below.
+  function toNextHeading(id, d) {
+    const all = S.blocks(S.profile().state), i = all.findIndex((b) => b.rows.some((r) => r.i === id)); let j = i + d; while (all[j] && all[j].kind !== 'tiles') j += d; if (!all[j]) return say('There is no other heading that way');
+    S.put({ row: id }, { group: all[j].title, index: Math.min(all[i].rows.findIndex((r) => r.i === id), all[j].rows.length) }); say(`Moved to ${all[j].title}`);
+  }
   // Drag on the canvas: a mouse drags at once, a finger after a short hold. Rows fold up while one of them moves.
   let moving = false, justDragged = false;
   function drag(e, el, axis, done, cls) {
@@ -102,7 +109,7 @@
       const box = axis === 'yy' ? $('panelScroll') : axis === 'x' ? el.parentNode : null, items = [...el.parentNode.children].filter((n) => !cls || n.classList.contains(cls));
       const over = (to) => { justDragged = true; setTimeout(() => { justDragged = false; }, 0); removeEventListener('touchmove', noScroll); removeEventListener('pointermove', track); canvas.classList.remove('folded'); canvas.style.paddingTop = ''; if (to != null) done(to); else drawCanvas(); if (tall) scrollBy(0, el.getBoundingClientRect().top - (y - grab)); moving = false; };
       addEventListener('pointermove', track);
-      window.dragSort({ pointerId: e.pointerId, clientX: x, clientY: y }, { el, items, axis: axis === 'x' ? 'x' : 'y', scroller: box, grab, done: over, cancel: () => over(),
+      window.dragSort({ pointerId: e.pointerId, clientX: x, clientY: y }, { el, items, axis: axis === 'x' ? 'x' : 'y', scroller: box, grab, done: over, cancel: () => over(), onto: cls === 'sec' ? (n) => { const a = el.dataset.key, b = n.dataset.key; justDragged = true; over(); S.quiet(); const key = S.combine(a[0] === 'g' ? { group: a.slice(2) } : { row: a.slice(2) }, b); if (key) S.open(key); } : null, can: (n) => !(el.classList.contains('heading') && !n.classList.contains('heading')),
         edges: () => { if (!box) return [120, innerHeight - 110]; const b = box.getBoundingClientRect(); return axis === 'x' ? [b.left + 50, Math.min(b.right, innerWidth) - 50] : [b.top + 30, b.bottom - 40]; } });
     };
     const track = (v) => { if (v.pointerId === e.pointerId) { x = v.clientX; y = v.clientY; } };
@@ -116,10 +123,11 @@
   canvas.addEventListener('pointerdown', (e) => {
     if (e.target.closest('.switch, .nudge')) return;
     const tile = e.target.closest('.tile'), sec = e.target.closest('.sec'); if (!sec) return;
-    if (tile) drag(e, tile, 'x', (to) => moveTile(tile.dataset.key.slice(2), 0, to), 'tile'); else if (e.target.closest('.sec-head')) drag(e, sec, 'y', (to) => moveBlock(sec.dataset.key, 0, to), 'sec');
+    if (e.target.closest('.type-over')) return;
+    if (tile) S.carryTile(e, tile); else if (e.target.closest('.sec-head')) drag(e, sec, 'y', (to) => moveBlock(sec.dataset.key, 0, to), 'sec');
   });
   // Always there, so the browser asks before it starts to scroll. A listener added during the touch comes too late.
-  canvas.addEventListener('touchmove', (e) => { if (moving && e.cancelable) e.preventDefault(); }, { passive: false });
+  canvas.addEventListener('touchmove', (e) => { if ((moving || S.carrying) && e.cancelable) e.preventDefault(); }, { passive: false });
   canvas.addEventListener('contextmenu', (e) => { if (e.pointerType === 'touch') e.preventDefault(); });
 
   // ---- The panel ----
@@ -171,19 +179,32 @@
       Object.assign(r, both(r, o)); p.parts = { ...p.parts, [id]: parts }; if (inBuild) p.state.rows = p.state.rows.filter((x) => x.i !== o.i);
     }, `Combined with ${o.n}`); pick = { id: '', from: '' }; drawPanel();
   }
+  // Dropping one thing on another. Rows and covers become one that opens both; a heading takes in the covers of another; a row dropped on a heading becomes a cover there.
+  // from: { row: id }, { group: heading } or { name, s } from the shelf. to: the key of what it was dropped on.
+  S.combine = (from, to) => {
+    if (to[0] === 'g') { const g = to.slice(2); if (from.group != null && !from.rows) { S.edit((p) => { const l = p.state.rows.filter((r) => r.g === from.group), rest = p.state.rows.filter((r) => r.g !== from.group), at = rest.reduce((n, r, i) => (r.g === g ? i + 1 : n), 0); l.forEach((r) => { r.g = g; }); p.state.rows = [...rest.slice(0, at), ...l, ...rest.slice(at)]; }, `Put ${from.group} into ${g}`); return to; } return S.put(from, { group: g }); }
+    const id = to.slice(2), r0 = rowById(id), o = from.row ? rowById(from.row) : { ...S.rowFrom(from), i: S.newRowId(from.name) }; if (!r0 || !o || o.i === id) return '';
+    S.load(o.s).then(S.refresh);
+    S.edit((p) => {
+      const r = rowById(id), parts = [r, r.g && !from.row ? { ...o, g: r.g } : o].flatMap((x) => partsOf(p, x) || [clone(x)]); Object.assign(r, both(r, o), { x: 1 }); if (r.n !== o.n) r.n = `${r.n} and ${/^[A-Z][a-z]+$/.test(o.n) && /^(movies|series|shows)$/i.test(o.n) ? o.n.toLowerCase() : o.n}`.slice(0, 80);
+      p.parts = { ...p.parts, [id]: parts }; if (r.g && !p.covers[id]) p.covers[id] = { theme: 'wall', service: 'none', showTitle: true }; if (from.row) p.state.rows = p.state.rows.filter((x) => x.i !== o.i);
+    }, `Combined ${r0.n} and ${o.n}`); return to;
+  };
+  // Shown first on a combined row: how the two are mixed, and the way back.
+  const combined = (r) => { if (!partsOf(S.profile(), r)) return null; const seg = h('div', { class: 'seg small', role: 'group', 'aria-label': 'Order of combined rows' }); S.seg(seg, [['1', 'Mixed together'], ['', 'One after the other']], r.x ? '1' : '', (v) => S.edit(() => { const x = rowById(r.i); if (v) x.x = 1; else delete x.x; })); return h('div', { class: 'q' }, h('p', { class: 'label' }, `Made of ${partsOf(S.profile(), r).map((x) => x.n).join(', ')}`), seg, h('button', { type: 'button', class: 'btn split', data: { k: 'split' }, onclick: () => split(r.i) }, 'Split')); };
   function split(id) {
     S.edit((p) => {
       const r = rowById(id), at = p.state.rows.indexOf(r), used = new Set(p.state.rows.map((x) => x.i).filter((x) => x !== id));
       const kept = partsOf(p, r), parts = (kept || [...r.s.map((s) => S.rowFromCatalog(S.cat(s) || { id: s, name: S.sourceName(s), type: r.t })), ...(r.m ? [{ n: `${r.n} picks`.slice(0, 80), t: r.t, s: [], m: r.m }] : [])]).map(clone);
       parts.forEach((x, i) => { x.i = i ? (x.i && !used.has(x.i) && x.i !== id ? x.i : S.newRowId(x.i || x.n)) : id; used.add(x.i); if (i && kept) return; if (r.g) x.g = r.g; else delete x.g; }); // a tile goes back under its own heading
-      p.state.rows.splice(at, 1, ...parts); if (p.parts) delete p.parts[id];
+      p.state.rows.splice(at, 1, ...parts); if (p.parts) delete p.parts[id]; const c = p.covers[id]; if (c && c.theme === 'wall' && c.service === 'none') delete p.covers[id];
     }, 'Split back into separate rows');
   }
   function sources(r) {
     const many = r.s.length + (r.m ? 1 : 0) > 1, o = pick.id === r.i && other(), now = o && metasOf(both(r, o)).length, sum = o && metasOf(r).length + metasOf(o).length, mates = S.profile().state.rows.filter((x) => x.i !== r.i);
     const order = many && h('div', { class: 'seg', role: 'group', 'aria-label': 'Order' }); if (many) S.seg(order, [['', 'One after the other'], ['1', 'Mixed together']], r.x ? '1' : '', (v) => S.edit(() => { const x = rowById(r.i); if (v) x.x = 1; else delete x.x; }));
     return [r.s.length + (r.m ? 1 : 0) > 0 && h('ul', { class: 'titles' }, r.s.map((s) => h('li', null, h('span', { class: 't-name' }, S.sourceName(s)), h('button', { type: 'button', class: 'icon-btn', disabled: r.s.length < 2 && !r.m, 'aria-label': `Take out ${S.sourceName(s)}`, data: { k: 'sx' + s }, onclick: () => S.edit(() => { const x = rowById(r.i); x.s = x.s.filter((y) => y !== s); }) }, icon('x')))), r.m && h('li', null, h('span', { class: 't-name' }, S.plural(r.m.length, 'title') + ' picked by hand'))),
-      many && h('div', null, h('p', { class: 'label' }, 'Order'), order), many && btn('Split back into separate rows', () => split(r.i)),
+      many && !partsOf(S.profile(), r) && h('div', null, h('p', { class: 'label' }, 'Order'), order), many && !partsOf(S.profile(), r) && btn('Split back into separate rows', () => split(r.i)),
       h('div', null, h('label', { class: 'label', for: 'mergeRow' }, 'Combine with another row'), h('select', { id: 'mergeRow', class: 'field', data: { k: 'mergeRow' }, onchange: async (e) => { pick = { id: r.i, from: e.target.value }; const x = other(); if (x) { await S.load(x.s); } drawPanel(); } }, h('option', { value: '' }, 'Choose a row'), mates.length ? h('optgroup', { label: 'On your home screen' }, mates.map((x) => h('option', { value: 'r:' + x.i, selected: !!o && pick.from === 'r:' + x.i }, x.g ? `${x.n} (${x.g})` : x.n))) : null, libOptions(r.s))),
       o && h('div', { class: 'stack' }, h('p', { role: 'status' }, `${S.plural(now, 'title')} together, ${sum - now ? S.plural(sum - now, 'repeat') + ' left out' : 'no repeats'}.`), btn('Combine', () => combine(r.i), { class: 'btn-primary' }))];
   }
@@ -195,7 +216,7 @@
   }
   function rowActions(r) {
     const c = S.cat(((S.profile().from || {})[r.i] || r).s[0]);
-    return h('div', { class: 'btns acts' }, btn('Duplicate', () => { const id = S.newRowId(r.i); S.edit((p) => { const i = p.state.rows.findIndex((x) => x.i === r.i), copy = { ...JSON.parse(JSON.stringify(r)), i: id, n: `${r.n} copy`.slice(0, 80) }; p.state.rows.splice(i + 1, 0, copy); if (p.covers[r.i]) p.covers[id] = { ...p.covers[r.i] }; if ((p.from || {})[r.i]) p.from[id] = p.from[r.i]; S.sel = 'r:' + id; }, `Duplicated ${r.n}`); }),
+    return h('div', { class: 'btns acts' }, btn('Duplicate', () => copyRow(r)),
       btn('Reset row', () => S.edit((p) => { const x = rowById(r.i), f = (p.from || {})[r.i]; if (f) { x.s = f.s; if (f.m) x.m = f.m; else delete x.m; delete p.from[r.i]; } else if (x.s.length) { x.s = x.s.slice(0, 1); delete x.m; } if (c) { x.n = c.name; x.t = c.type; } delete x.a; delete x.o; }, `Reset ${r.n}`)),
       ((S.profile().origins || {})[r.i] || {}).pmdb ? h('button', { type: 'button', class: 'btn', data: { k: 'pm' }, onclick: (e) => S.refreshPmdb(r.i, e.currentTarget) }, 'Refresh from PublicMetaDB') : null);
   }
@@ -208,16 +229,13 @@
   // More stays open while going from one thing to the next.
   const moreBox = (...x) => h('details', { class: 'all', open: S.prefs.moreOpen }, h('summary', { data: { k: 'more' }, onclick: (e) => { e.preventDefault(); S.prefs.moreOpen = !S.prefs.moreOpen; S.savePrefs(); drawPanel(); } }, S.prefs.moreOpen ? 'Less' : 'More', icon('down')), S.prefs.moreOpen ? h('div', { class: 'all-in' }, x.flat().filter(Boolean)) : null);
 
-  // Looks: one tap dresses every cover under a heading, or one cover.
-  const LOOKS = [['', 'Queued'], ['spotlight', 'Spotlight'], ['duotone', 'Two inks'], ['bigtype', 'Big type'], ['mesh', 'Ribbed glass'], ['tube', 'Neon'], ['grain', 'Grain'], ['wall', 'Textured wall'], ['collage', 'Poster wall']];
+  // Looks: one tap dresses every cover under a heading, or one cover. The creators' sets come first, then the themes.
   function looksFor(rows) {
-    const own = S.profile().covers, sets = T.CREATORS.map((c) => { const m = T.matchSet(c.id, rows); return Object.keys(m).length * 2 >= rows.length ? [c.name, rows.map((r) => m[r.i] || null)] : null; }).filter(Boolean);
-    const all = [[LOOKS[0][1], rows.map(() => null)], ...sets, ...LOOKS.slice(1).map(([id, n]) => [n, rows.map(() => ({ theme: id, showTitle: true }))])];
-    const key = (c) => (!c ? '' : c.community || c.theme || ''), now = rows.map((r) => key(own[r.i])).join();
-    return all.map(([name, covers]) => ({ name, covers, on: covers.map(key).join() === now }));
+    const own = S.profile().covers, Y = window.QueuedThemes, sets = T.CREATORS.map((c) => { const m = T.matchSet(c.id, rows); return Object.keys(m).length * 2 >= rows.length ? { name: c.name, cover: (r) => m[r.i] || null } : null; }).filter(Boolean);
+    return [{ name: 'Original', cover: () => null }, ...sets, ...Y.LIST.map((t) => ({ name: t.name, look: { theme: t.id }, cover: (r) => S.dressed(r, { theme: t.id }) }))].map((l) => ({ ...l, on: rows.every((r) => { const a = own[r.i], c = l.cover(r); return c ? (c.community ? (a || {}).community === c.community : !!a && !!a.look && a.look.split('.')[0] === l.look.theme) : !a; }) }));
   }
-  const looks = (rows, text) => quick(['Covers', h('button', { type: 'button', class: 'linky see-all', data: { k: 'allCovers' }, onclick: () => S.allCovers(rows[0].g, rows.length === 1 ? rows[0].i : '') }, 'See all')], h('div', { class: 'looks', role: 'group', 'aria-label': 'Cover style' }, looksFor(rows).map((l) => { const r = rows[0], p = S.profile(), pic = S.tileUrl(r, { ...p, covers: { ...p.covers, [r.i]: l.covers[0] || undefined } });
-    return h('button', { type: 'button', class: 'look', 'aria-pressed': String(l.on), 'aria-label': l.name, title: l.name, data: { k: 'lk' + l.name }, onclick: () => S.edit((q) => rows.forEach((x, i) => { if (l.covers[i]) q.covers[x.i] = { ...l.covers[i] }; else delete q.covers[x.i]; }), text(l.name)) }, h('img', { alt: '', src: pic, class: S.coverOf(r).shape })); })));
+  const looks = (rows, text) => quick(['Covers', h('button', { type: 'button', class: 'linky see-all', data: { k: 'allCovers' }, onclick: () => S.allCovers(rows[0].g, rows.length === 1 ? rows[0].i : '') }, 'See all')], h('div', { class: 'looks', role: 'group', 'aria-label': 'Cover style' }, looksFor(rows).map((l) => { const r = rows.find((x) => l.cover(x)) || rows[0], p = S.profile(), pic = S.tileUrl(r, { ...p, covers: { ...p.covers, [r.i]: l.cover(r) || undefined } });
+    return h('button', { type: 'button', class: 'look', 'aria-pressed': String(l.on), 'aria-label': l.name, title: l.name, data: { k: 'lk' + l.name }, onclick: () => (l.look ? S.wear(rows.map((x) => x.i), l.look, l.name) : S.edit((q) => rows.forEach((x) => { const c = l.cover(x); if (c) q.covers[x.i] = { ...c }; else delete q.covers[x.i]; }), text(l.name))) }, h('img', { alt: '', src: pic, class: S.coverOf(r).shape })); })));
 
   // Which titles a row that fills itself takes, and an offer to fill it again after a new name.
   const sameRules = (a, b) => [...a].sort().join() === [...b].sort().join();
@@ -227,7 +245,7 @@
     if (auto && S.tags) { const kinds = [...new Set(now.map((x) => R.read(x).kind))], seg = h('div', { class: 'seg small', role: 'group', 'aria-label': 'Movies or series' });
       S.seg(seg, [['movie', 'Movies'], ['series', 'Series'], ['both', 'Both']], kinds.length > 1 ? 'both' : kinds[0], (v) => { const x = R.read(now[0]); setRules(r.i, (v === 'both' ? ['movie', 'series'] : [v]).map((kind) => R.write({ ...x, kind }))); }); out = [quick('Shows', seg)]; }
     const x = S.tags && r.n ? S.understand(r.n) : null, want = x && !x.none && !x.left.length && x.s.length ? x.s : null;
-    const offer = want && !sameRules(want.map((s) => S.ruleOf(s) || s), now.map((n, i) => n || r.s[i])) ? h('button', { type: 'button', class: 'btn offer', data: { k: 'offer' }, onclick: () => { setRules(r.i, want); S.toast(`Filled with ${r.n}`, 'Undo', S.undo); } }, auto ? `Fill it with “${r.n}”` : `Let “${r.n}” fill itself, updated daily`) : null;
+    const offer = want && !partsOf(S.profile(), r) && !sameRules(want.map((s) => S.ruleOf(s) || s), now.map((n, i) => n || r.s[i])) ? h('button', { type: 'button', class: 'btn offer', data: { k: 'offer' }, onclick: () => { setRules(r.i, want); S.toast(`Filled with ${r.n}`, 'Undo', S.undo); } }, auto ? `Fill it with “${r.n}”` : `Let “${r.n}” fill itself, updated daily`) : null;
     return { seg: out, offer };
   }
   const rename = (r) => nameField('rowName', 'Name', r.n, 80, (v) => S.edit(() => { rowById(r.i).n = v; }, '', 'n' + r.i));
@@ -235,15 +253,61 @@
 
   function rowPanel(r, all) {
     const i = all.findIndex((b) => keyOf(b) === 'r:' + r.i), { f, parts } = lines(r);
-    return [h('div', { class: 'quick' }, rename(r), quick('Shape', shapes('Shape of this row', r.a || 'poster', (v) => S.edit(() => { const x = rowById(r.i); if (v === 'poster') delete x.a; else x.a = v; }))), ...f.seg, quick('Order', h('div', { class: 'q-acts' }, moves(i, all.length, (d) => moveBlock('r:' + r.i, d)), bin(() => removeRow(r))))), f.offer,
+    return [h('div', { class: 'quick' }, rename(r), combined(r), !S.wide() && quick('Shape', shapes('Shape of this row', r.a || 'poster', (v) => S.edit(() => { const x = rowById(r.i); if (v === 'poster') delete x.a; else x.a = v; }))), ...(partsOf(S.profile(), r) ? [] : f.seg), !S.wide() && quick('Order', h('div', { class: 'q-acts' }, moves(i, all.length, (d) => moveBlock('r:' + r.i, d)), bin(() => removeRow(r))))), f.offer,
       moreBox(onLine(r.n, !r.o, () => flipRow(r.i)), parts, rowActions(r))];
   }
+  function renameHead(v) { v = v.slice(0, 40).trim(); const cur = S.sel.slice(2); if (!v || v === cur || S.profile().state.rows.some((r) => r.g === v)) return false; S.sel = 'g:' + v; S.edit((p) => { setShape(p.state, v, (p.state.gs || {})[cur] || 'wide'); p.state.rows.forEach((r) => { if (r.g === cur) r.g = v; }); }, '', 'head'); return true; }
+  // Type straight over a name on the screen. Enter or a click elsewhere keeps it, Escape does not.
+  function typeOver(key) {
+    const el = find(key); if (!el || el.querySelector('.type-over')) return; const head = key[0] === 'g', r = head ? null : rowById(key.slice(2)), tile = el.matches('.tile'), now = head ? key.slice(2) : r.n; let done = false;
+    const box = h('input', { class: 'type-over', value: now, maxlength: head ? 40 : 80, 'aria-label': 'Name', autocomplete: 'off', spellcheck: 'false', onclick: (e) => e.stopPropagation() });
+    const fit = () => { box.style.width = `${Math.max(4, box.value.length + 2)}ch`; }, at = tile ? el : el.querySelector('.sec-name'), old = tile ? el.querySelector('.under-name') : null;
+    const end = (keepIt) => { if (done) return; done = true; const v = box.value.trim().replace(/\s+/g, ' '); box.remove(); if (old) old.hidden = false; if (!tile) at.hidden = false; if (!keepIt || !v || v === now) return; if (head) { if (S.sel !== key) S.sel = key; if (!renameHead(v)) S.toast('Another heading already has that name.'); } else S.edit(() => { rowById(r.i).n = v; }, '', 'n' + r.i); };
+    box.addEventListener('input', fit); box.addEventListener('blur', () => end(true)); box.addEventListener('keydown', (e) => { e.stopPropagation(); if (e.key === 'Enter') { e.preventDefault(); end(true); } if (e.key === 'Escape') { e.preventDefault(); end(false); } if (e.key === ' ' && tile) { e.preventDefault(); box.setRangeText(' ', box.selectionStart, box.selectionEnd, 'end'); } });
+    if (!tile) fit(); if (tile) { if (old) old.hidden = true; el.append(box); } else { at.hidden = true; at.after(box); } box.focus({ preventScroll: true }); box.select();
+  }
+  S.typeOver = typeOver;
+
+  // ---- The tools beside the thing that is open ----
+  const tool = (label, ic, fn, cls = '') => h('button', { type: 'button', class: `tool ${cls}`, 'aria-label': label, title: label, data: { k: 'tool' + label }, onclick: fn }, typeof ic === 'string' ? icon(ic) : ic);
+  function drawTools(r, b, all) {
+    const tile = !!(r && r.g), key = S.sel, blocks = all, i = tile ? 0 : blocks.findIndex((x) => keyOf(x) === key), home = tile && all.find((x) => x.rows.includes(r)), n = tile ? home.rows.length : blocks.length, at = tile ? home.rows.indexOf(r) : i;
+    const go = (d) => (tile ? moveTile(r.i, d) : moveBlock(S.sel, d)), step = (d, label, ic) => { const t = tool(label, ic, () => go(d)); t.disabled = d < 0 ? at === 0 : at === n - 1; return t; };
+    const shape = b ? b.aspect : r && !tile ? r.a || 'poster' : '', reshape = (v) => (b ? S.edit((p) => setShape(p.state, S.sel.slice(2), v)) : S.edit(() => { const x = rowById(r.i); if (v === 'poster') delete x.a; else x.a = v; })), off = b ? b.rows.every((x) => x.o) : r.o;
+    S.fill(bubble, [
+      step(-1, tile ? 'Move left' : 'Move up', tile ? 'left' : 'up'), step(1, tile ? 'Move right' : 'Move down', tile ? 'right' : 'down'), h('i', { class: 'bar' }),
+      shape && [SHAPES.map(([v, t]) => { const x = tool(t, h('span', { class: `shape ${v}` }), () => reshape(v)); x.setAttribute('aria-pressed', String(v === shape)); return x; }), h('i', { class: 'bar' })],
+      (tile || b) && tool('Choose a cover', 'pic', () => S.allCovers(tile ? r.g : b.title, tile ? r.i : '')), tile && tool('Use your photo', 'photo', () => S.pickPhoto(r.i)), b && tool('Add a cover', 'plus', () => S.openAdd({ group: S.sel.slice(2) })),
+      !b && tool('Make a copy', 'copy', () => copyRow(r)), tool(off ? 'Show' : 'Hide', off ? 'eye' : 'hide', () => (b ? flipGroup(S.sel.slice(2), !off) : flipRow(r.i))),
+      tool('Remove', 'bin', () => (b ? removeHead(S.sel.slice(2)) : removeRow(r)), 'danger')].flat());
+  }
+  // Beside the name of a row or heading, or above a cover; always inside the screen.
+  function placeTools() {
+    const el = S.sel && S.wide() && !panel.hidden && find(S.sel); bubble.hidden = !el || !!S.carrying; if (bubble.hidden) return;
+    const w = bubble.offsetWidth, hi = bubble.offsetHeight, e = $('edit').getBoundingClientRect(), left = Math.max(12, e.left + 12), right = Math.min(innerWidth, e.right) - 12 - w; let x, y;
+    if (el.matches('.tile')) { const c = el.querySelector('.cover').getBoundingClientRect(); x = c.left + c.width / 2 - w / 2; y = c.top - hi - 10; if (y < 78) y = c.bottom + 10; } else { const c = (el.querySelector('.type-over') || el.querySelector('.sec-name')).getBoundingClientRect(); x = c.right + 18; y = c.top + c.height / 2 - hi / 2; }
+    bubble.style.transform = `translate(${Math.round(Math.max(left, Math.min(right, x)))}px, ${Math.round(y)}px)`; bubble.classList.toggle('away', y < 64 || y > innerHeight - 50);
+  }
+  let late = 0; const soon = () => { if (!late) late = requestAnimationFrame(() => { late = 0; placeTools(); }); }; addEventListener('scroll', soon, { passive: true, capture: true }); addEventListener('resize', soon); S.placeTools = soon;
+  const removeHead = (g) => { S.sel = null; S.edit((p) => { p.state.rows = p.state.rows.filter((r) => r.g !== g); }, `Removed ${g}`); };
+  function copyRow(r) { const id = S.newRowId(r.i); S.edit((p) => { const i = p.state.rows.findIndex((x) => x.i === r.i), copy = { ...JSON.parse(JSON.stringify(r)), i: id, n: `${r.n} copy`.slice(0, 80) }; p.state.rows.splice(i + 1, 0, copy); if (p.covers[r.i]) p.covers[id] = { ...p.covers[r.i] }; if ((p.from || {})[r.i]) p.from[id] = p.from[r.i]; S.sel = 'r:' + id; }, `Duplicated ${r.n}`); }
+
+  // Colour and lettering of the covers that are open, on top of whatever look they wear.
+  function inks(rows) {
+    const look = S.lookOf(rows[0]), Y = window.QueuedThemes; if (rows.every((r) => (S.profile().covers[r.i] || {}).community)) return null; const ids = rows.map((r) => r.i), base = look || { theme: 'gradient' }, C = window.QueuedCovers;
+    const dot = (name, hex) => h('button', { type: 'button', class: 'dot' + (hex ? '' : ' none'), 'aria-label': name, title: name, 'aria-pressed': String((base.colour || '') === hex && !!look), data: { k: 'ink' + name }, onclick: () => S.wear(ids, { ...base, colour: hex }, name) }, (() => { const i = h('i'); if (hex) i.style.background = hex; return i; })());
+    const any = h('input', { type: 'color', 'aria-label': 'Any colour', value: base.colour || '#4a48c8', onchange: (e) => S.wear(ids, { ...base, colour: e.target.value }, 'Your colour') });
+    const faces = Object.entries(C.type.FONTS), now = base.font || (Y.LIST.find((t) => t.id === base.theme) || {}).font; S.lettering();
+    return [quick('Colour', h('div', { class: 'dots', role: 'group', 'aria-label': 'Colour' }, dot('As designed', ''), Y.COLOURS.map((c) => dot(c.name, c.hex)), h('label', { class: 'dot any', title: 'Any colour' }, h('i'), any))),
+      quick('Lettering', h('div', { class: 'faces', role: 'group', 'aria-label': 'Lettering' }, faces.map(([id, f]) => { const b = h('button', { type: 'button', class: 'face', 'aria-label': f.name, title: f.name, 'aria-pressed': String(!!look && now === id), data: { k: 'face' + id }, onclick: () => S.wear(ids, { ...base, font: id }, f.name) }, 'Aa'); b.style.fontFamily = `'Queued ${f.name}'`; return b; })))];
+  }
+
   function headPanel(b, all) {
     const g = b.title, now = () => S.sel.slice(2), i = all.indexOf(b), on = b.rows.some((r) => !r.o);
-    return [h('div', { class: 'quick' }, nameField('headName', 'Name', g, 40, (v) => { v = v.slice(0, 40).trim(); const cur = S.sel.slice(2); if (v === cur || S.profile().state.rows.some((r) => r.g === v)) return; S.sel = 'g:' + v; S.edit((p) => { setShape(p.state, v, (p.state.gs || {})[cur] || 'wide'); p.state.rows.forEach((r) => { if (r.g === cur) r.g = v; }); }, '', 'head'); }),
-      looks(b.rows, (n) => `${n} covers on ${g}`), quick('Shape', shapes('Shape of these covers', b.aspect, (v) => S.edit((p) => setShape(p.state, now(), v)))), // now(): the heading may have been renamed since this was drawn
-      quick('Order', h('div', { class: 'q-acts' }, moves(i, all.length, (d) => moveBlock('g:' + now(), d)), bin(() => { const n = now(); S.sel = null; S.edit((p) => { p.state.rows = p.state.rows.filter((r) => r.g !== n); }, `Removed ${n}`); })))),
-      moreBox(onLine(g, on, () => flipGroup(now(), on)),
+    return [h('div', { class: 'quick' }, nameField('headName', 'Name', g, 40, (v) => renameHead(v)),
+      looks(b.rows, (n) => `${n} covers on ${g}`), S.wide() && inks(b.rows), !S.wide() && quick('Shape', shapes('Shape of these covers', b.aspect, (v) => S.edit((p) => setShape(p.state, now(), v)))), // now(): the heading may have been renamed since this was drawn
+      !S.wide() && quick('Order', h('div', { class: 'q-acts' }, moves(i, all.length, (d) => moveBlock('g:' + now(), d)), bin(() => removeHead(now()))))),
+      moreBox(onLine(g, on, () => flipGroup(now(), on)), !S.wide() && inks(b.rows),
         h('div', null, h('p', { class: 'label' }, S.plural(b.rows.length, 'cover')), h('ul', { class: 'titles tiles' }, b.rows.map((r) => h('li', { class: r.o ? 'off' : '' }, h('button', { type: 'button', class: 'grip', 'aria-label': `Move ${r.n}. Press the up or down arrow key, or drag`, data: { k: 'hg' + r.i }, onkeydown: (e) => { const d = { ArrowUp: -1, ArrowDown: 1 }[e.key]; if (d) { e.preventDefault(); moveTile(r.i, d); } }, onpointerdown: (e) => { const li = e.currentTarget.closest('li'); drag(e, li, 'yy', (to) => moveTile(r.i, 0, to), ''); } }, icon('grip')), h('button', { type: 'button', class: 't-open', data: { k: 'ho' + r.i }, onclick: () => S.open('r:' + r.i) }, S.coverImg(r), h('span', { class: 't-name' }, r.n)), onSwitch(r.n, !r.o, () => flipRow(r.i), 'hs' + r.i))))),
         h('div', { class: 'btns acts' }, btn('Add a cover', () => S.openAdd({ group: now() }), { icon: 'plus' }), btn('Turn into rows', () => { const n = now(); S.sel = null; S.edit((p) => p.state.rows.forEach((r) => { if (r.g === n) delete r.g; }), `${n} is now separate rows`); })))];
   }
@@ -251,14 +315,15 @@
   function tilePanel(r, all) {
     const b = all.find((x) => x.title === r.g && x.kind === 'tiles'), i = b.rows.indexOf(r), { f, parts } = lines(r, true);
     const spread = (which, text) => S.edit((p) => { const own = ['title', 'label', 'corner', 'service', 'scene', 'photo', 'picture', 'zoom', 'px', 'py'], look = S.coverOf(rowById(r.i)); [...own, 'posters', 'seed', 'shape', 'community'].forEach((k) => delete look[k]); p.state.rows.forEach((x) => { if (x.i === r.i || !x.g || (which && x.g !== which)) return; const was = p.covers[x.i] || {}; p.covers[x.i] = JSON.parse(JSON.stringify({ ...Object.fromEntries(own.map((k) => [k, was[k]])), ...look })); }); }, text);
-    return [h('div', { class: 'quick' }, rename(r), looks([r], (n) => `${n} cover on ${r.n}`), ...f.seg, quick('Order', h('div', { class: 'q-acts' }, moves(i, b.rows.length, (d) => moveTile(r.i, d), true), bin(() => removeRow(r))))), f.offer,
+    return [h('div', { class: 'quick' }, rename(r), combined(r), looks([r], (n) => `${n} cover on ${r.n}`), S.wide() && inks([r]), ...(partsOf(S.profile(), r) ? [] : f.seg), !S.wide() && quick('Order', h('div', { class: 'q-acts' }, moves(i, b.rows.length, (d) => moveTile(r.i, d), true), bin(() => removeRow(r))))), f.offer,
       h('div', { class: 'btns' }, h('button', { type: 'button', class: 'btn', 'aria-expanded': String(designing), data: { k: 'design' }, onclick: () => { designing = !designing; drawPanel(); if (designing) requestAnimationFrame(() => $('panelCover').scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' })); } }, designing ? 'Close the designer' : 'Design this cover'), btn(`Edit all of ${r.g}`, () => S.open('g:' + r.g))),
-      moreBox(onLine(r.n, !r.o, () => flipRow(r.i)), !(S.profile().covers[r.i] || {}).community && h('div', { class: 'btns' }, btn(`Use this style on every cover in ${r.g}`, () => spread(r.g, `Used this style in ${r.g}`)), btn('Use this style on everything', () => spread('', 'Used this style on every cover'))), parts, btn('Make it a row', () => S.edit(() => { delete rowById(r.i).g; }, `${r.n} is now a row`)), rowActions(r))];
+      moreBox(onLine(r.n, !r.o, () => flipRow(r.i)), !S.wide() && inks([r]), !(S.profile().covers[r.i] || {}).community && h('div', { class: 'btns' }, btn(`Use this style on every cover in ${r.g}`, () => spread(r.g, `Used this style in ${r.g}`)), btn('Use this style on everything', () => spread('', 'Used this style on every cover'))), parts, btn('Make it a row', () => S.edit(() => { delete rowById(r.i).g; }, `${r.n} is now a row`)), rowActions(r))];
   }
   function drawPanel() {
     const all = S.blocks(S.profile().state), k = S.sel, r = k && k[0] === 'r' && rowById(k.slice(2)), b = k && k[0] === 'g' && all.find((x) => keyOf(x) === k);
     const open = !!(r || b) && S.step === 'edit'; if (k && !r && !b) S.sel = null;
-    panel.hidden = !open; document.body.classList.toggle('panel-open', open); S.drawAsk(); if (!open) { designing = false; S.closeCover(); return; }
+    panel.hidden = !open; document.body.classList.toggle('panel-open', open); S.drawAsk(); S.drawShelf(); if (!open) { designing = false; bubble.hidden = true; S.closeCover(); return; }
+    drawTools(b ? null : r, b, all); placeTools();
     const f = document.activeElement; $('panelH').textContent = b ? `${b.title}, covers` : r.g ? `${r.n}, a cover in ${r.g}` : `${r.n}, a row`;
     if (r && r.g && designing) S.mountCover($('panelCover'), r); else S.closeCover();
     panel.classList.toggle('big', !!S.prefs.moreOpen || !!(r && r.g && designing));
@@ -277,7 +342,7 @@
   // ---- TV and phone frames: a look at the same build, not another editor ----
   let screen = null;
   const VIEWS = [['plain', 'Back to editing'], ['tv', 'TV'], ['mobile', 'Phone']];
-  const setView = S.setView = (v) => { S.prefs.view = v; S.savePrefs(); const plain = v === 'plain'; if (!plain) { S.sel = null; drawPanel(); } document.body.classList.toggle('viewing', !plain); $('frame').hidden = $('views').hidden = plain; $('frame').className = 'is-' + v; canvas.hidden = $('hero').hidden = !plain; if (plain && screen) { screen.destroy(); screen = null; } S.seg($('views'), VIEWS, v, setView); drawCanvas(); S.drawAsk(); scrollTo(0, 0); };
+  const setView = S.setView = (v) => { S.prefs.view = v; S.savePrefs(); const plain = v === 'plain'; if (!plain) { S.sel = null; drawPanel(); } document.body.classList.toggle('viewing', !plain); $('frame').hidden = $('views').hidden = plain; $('frame').className = 'is-' + v; canvas.hidden = $('hero').hidden = !plain; if (plain && screen) { screen.destroy(); screen = null; } S.seg($('views'), VIEWS, v, setView); drawCanvas(); S.drawAsk(); S.drawShelf(); scrollTo(0, 0); };
   function drawScreen() {
     const p = S.profile(), by = new Map(p.state.rows.map((r) => [r.i, r])); screen = screen || window.QueuedPreview.mount($('frame'), {});
     screen.update({ mode: S.prefs.view, rows: S.compiled().map((r) => { const row = by.get(r.id); return { ...r, empty: r.metas.length ? '' : reason(row)[0], metas: !r.metas.length && waiting(row) ? null : r.metas, group: row.g, aspect: gs()[row.g] || 'wide', sources: row.s, cover: row.g ? S.tileUrl(row) : '', carries: !!row.g && S.carries(row) }; }) });
@@ -286,6 +351,7 @@
 
   S.freeHeading = freeHeading; S.setShape = setShape;
 
+  wideScreen.addEventListener('change', () => S.refresh());
   S.drawEdit = () => { drawCanvas(); drawPanel(); };
   S.onChange(S.drawEdit);
 })();
