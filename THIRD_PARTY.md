@@ -9,6 +9,11 @@ These files are included in this repository. The full licence texts follow.
 | `assets/vendor/qrcode.js` | qrcode-generator 2.0.4 by Kazuhiko Arase, https://github.com/kazuhikoarase/qrcode-generator | MIT |
 | `assets/fonts/anybody.woff2` | Anybody, by the Anybody Project Authors, packaged by Fontsource | SIL Open Font License 1.1 |
 | `assets/fonts/hanken-grotesk.woff2` | Hanken Grotesk, by the Hanken Grotesk Project Authors, packaged by Fontsource | SIL Open Font License 1.1 |
+| `assets/tiles.js` (streaming service logos) | Simple Icons, https://github.com/simple-icons/simple-icons | CC0 1.0 |
+| `assets/tiles.js` (Netflix, Hulu, Peacock, Crunchyroll logos) | theSVG, https://github.com/glincker/thesvg | MIT |
+| `assets/tiles.js` (Disney+ and HBO Max logos, resized) | selfh.st/icons, https://github.com/selfhst/icons | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+Service names and logos are trademarks of their owners and are used only to identify the service a row links to. Queued is not affiliated with or endorsed by any of them. The licences above cover the vector files, not the trademarks. The genre scenes and wall textures are original to this project.
 
 "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
 
@@ -240,4 +245,30 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
+```
+
+## theSVG
+
+```
+MIT License
+
+Copyright (c) 2025 thesvg.org
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
