@@ -9,7 +9,8 @@
       "githubSponsors": ""
     },
     "description": "Ready-made movie and series rows for Stremio, AIOStreams, Nuvio and more. No account, no server.",
-    "site": "https://gloriousdolphin1234.github.io/queued"
+    "site": "https://gloriousdolphin1234.github.io/queued",
+    "worker": "https://queued.g4pbd845wz.workers.dev"
   },
   "credits": {
     "ratings": "TMDB",
