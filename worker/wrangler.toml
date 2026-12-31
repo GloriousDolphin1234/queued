@@ -1,4 +1,5 @@
-# Optional Cloudflare Worker for Queued. Deploy from this folder: npx wrangler deploy
+# Optional Cloudflare Worker for Queued. Connect this repository in Cloudflare with "worker" as the root directory,
+# or deploy from this folder: npx wrangler deploy
 # Free plan (checked December 2026): 100,000 requests a day, 10 ms CPU and 50 subrequests per request.
 # https://developers.cloudflare.com/workers/platform/limits/
 name = "queued"
@@ -10,10 +11,10 @@ workers_dev = true
 preview_urls = false
 
 [vars]
-# Change this to your GitHub Pages address. The Worker reads only this address, plus the
+# In your own copy, change this to your GitHub Pages address. The Worker reads only this address, plus the
 # build file of a Gist when someone uses a /g/<user>/<gist>/ address.
 # With a custom domain on Pages, put that domain here: redirects are not followed.
-CATALOG_BASE = "https://<user>.github.io/queued"
+CATALOG_BASE = "https://gloriousdolphin1234.github.io/queued"
 
 # Repeat visits are answered from Cloudflare's cache without running the Worker.
 # They still count as requests. Needs Wrangler 4.69 or newer.
