@@ -1,0 +1,655 @@
+{
+  "meta": {
+    "id": "queued.genre-mystery",
+    "type": "movie",
+    "name": "Mystery",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-mystery.jpg",
+    "posterShape": "poster",
+    "collection": {
+      "items": [
+        {
+          "id": "tt8946378",
+          "type": "movie",
+          "name": "Knives Out",
+          "poster": "https://images.metahub.space/poster/medium/tt8946378/img",
+          "background": "https://images.metahub.space/background/medium/tt8946378/img",
+          "releaseInfo": "2019",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Daniel Craig",
+            "Chris Evans",
+            "Ana de Armas"
+          ],
+          "director": [
+            "Rian Johnson"
+          ],
+          "description": "A detective investigates the death of a crime novelist and his quarrelsome family.",
+          "trailers": [
+            {
+              "source": "qOg3AoRc4nI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt11564570",
+          "type": "movie",
+          "name": "Glass Onion",
+          "poster": "https://images.metahub.space/poster/medium/tt11564570/img",
+          "background": "https://images.metahub.space/background/medium/tt11564570/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Daniel Craig",
+            "Edward Norton",
+            "Kate Hudson",
+            "Dave Bautista",
+            "Janelle Monáe"
+          ],
+          "director": [
+            "Rian Johnson"
+          ],
+          "description": "Detective Benoit Blanc joins a tech billionaire's friends for a murder game on a Greek island.",
+          "trailers": [
+            {
+              "source": "gj5ibYSz8C0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0047396",
+          "type": "movie",
+          "name": "Rear Window",
+          "poster": "https://images.metahub.space/poster/medium/tt0047396/img",
+          "background": "https://images.metahub.space/background/medium/tt0047396/img",
+          "releaseInfo": "1954",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "James Stewart",
+            "Grace Kelly",
+            "Wendell Corey",
+            "Thelma Ritter"
+          ],
+          "director": [
+            "Alfred Hitchcock"
+          ],
+          "description": "Stuck at home with a broken leg, a photographer becomes sure that a neighbour has committed murder.",
+          "trailers": [
+            {
+              "source": "iZOTTxwzyMU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0052357",
+          "type": "movie",
+          "name": "Vertigo",
+          "poster": "https://images.metahub.space/poster/medium/tt0052357/img",
+          "background": "https://images.metahub.space/background/medium/tt0052357/img",
+          "releaseInfo": "1958",
+          "genres": [
+            "Mystery",
+            "Romance",
+            "Thriller"
+          ],
+          "cast": [
+            "James Stewart",
+            "Kim Novak",
+            "Barbara Bel Geddes",
+            "Tom Helmore"
+          ],
+          "director": [
+            "Alfred Hitchcock"
+          ],
+          "description": "A retired detective with a fear of heights becomes obsessed with the woman he is hired to follow.",
+          "trailers": [
+            {
+              "source": "UHhsEYDg8GI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1392214",
+          "type": "movie",
+          "name": "Prisoners",
+          "poster": "https://images.metahub.space/poster/medium/tt1392214/img",
+          "background": "https://images.metahub.space/background/medium/tt1392214/img",
+          "releaseInfo": "2013",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Hugh Jackman",
+            "Jake Gyllenhaal",
+            "Viola Davis"
+          ],
+          "director": [
+            "Denis Villeneuve"
+          ],
+          "description": "When his daughter disappears, a desperate father takes the investigation into his own hands.",
+          "trailers": [
+            {
+              "source": "yszyHq-S9W8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0443706",
+          "type": "movie",
+          "name": "Zodiac",
+          "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
+          "background": "https://images.metahub.space/background/medium/tt0443706/img",
+          "releaseInfo": "2007",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Jake Gyllenhaal",
+            "Robert Downey Jr.",
+            "Mark Ruffalo"
+          ],
+          "director": [
+            "David Fincher"
+          ],
+          "description": "A cartoonist becomes obsessed with identifying the killer who taunts San Francisco with coded letters.",
+          "trailers": [
+            {
+              "source": "yNncHPl1UXg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2267998",
+          "type": "movie",
+          "name": "Gone Girl",
+          "poster": "https://images.metahub.space/poster/medium/tt2267998/img",
+          "background": "https://images.metahub.space/background/medium/tt2267998/img",
+          "releaseInfo": "2014",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Ben Affleck",
+            "Rosamund Pike",
+            "Neil Patrick Harris"
+          ],
+          "director": [
+            "David Fincher"
+          ],
+          "description": "A man becomes the chief suspect when his wife disappears on their fifth anniversary.",
+          "trailers": [
+            {
+              "source": "2-_-1nJf8Vg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1130884",
+          "type": "movie",
+          "name": "Shutter Island",
+          "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+          "background": "https://images.metahub.space/background/medium/tt1130884/img",
+          "releaseInfo": "2010",
+          "genres": [
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Leonardo DiCaprio",
+            "Emily Mortimer",
+            "Mark Ruffalo",
+            "Ben Kingsley"
+          ],
+          "director": [
+            "Martin Scorsese"
+          ],
+          "description": "A US marshal looks for a missing patient at a hospital for the criminally insane.",
+          "trailers": [
+            {
+              "source": "qdPw9x9h5CY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0482571",
+          "type": "movie",
+          "name": "The Prestige",
+          "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
+          "background": "https://images.metahub.space/background/medium/tt0482571/img",
+          "releaseInfo": "2006",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Christian Bale",
+            "Hugh Jackman",
+            "Scarlett Johansson",
+            "Michael Caine"
+          ],
+          "director": [
+            "Christopher Nolan"
+          ],
+          "description": "Two magicians in Victorian London become dangerously obsessed with outdoing each other.",
+          "trailers": [
+            {
+              "source": "evIumJkQ8c4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0353969",
+          "type": "movie",
+          "name": "Memories of Murder",
+          "poster": "https://images.metahub.space/poster/medium/tt0353969/img",
+          "background": "https://images.metahub.space/background/medium/tt0353969/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Song Kang-ho",
+            "Kim Sang-kyung",
+            "Kim Roe-ha",
+            "Song Jae-ho"
+          ],
+          "director": [
+            "Bong Joon Ho"
+          ],
+          "description": "Detectives in a small South Korean town struggle to catch a serial murderer in the 1980s.",
+          "trailers": [
+            {
+              "source": "0n_HQwQU8ls",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0327056",
+          "type": "movie",
+          "name": "Mystic River",
+          "poster": "https://images.metahub.space/poster/medium/tt0327056/img",
+          "background": "https://images.metahub.space/background/medium/tt0327056/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Sean Penn",
+            "Tim Robbins",
+            "Kevin Bacon"
+          ],
+          "director": [
+            "Clint Eastwood"
+          ],
+          "description": "Three childhood friends are brought together again when the daughter of one is murdered.",
+          "trailers": [
+            {
+              "source": "W7NktJhrRYQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5362988",
+          "type": "movie",
+          "name": "Wind River",
+          "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
+          "background": "https://images.metahub.space/background/medium/tt5362988/img",
+          "releaseInfo": "2017",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Elizabeth Olsen",
+            "Jeremy Renner",
+            "Graham Greene",
+            "Kelsey Asbille",
+            "Julia Jones"
+          ],
+          "director": [
+            "Taylor Sheridan"
+          ],
+          "description": "A wildlife tracker and an FBI agent investigate a death on a Wyoming reservation.",
+          "trailers": [
+            {
+              "source": "E0qRHABxvfc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1568346",
+          "type": "movie",
+          "name": "The Girl with the Dragon Tattoo",
+          "poster": "https://images.metahub.space/poster/medium/tt1568346/img",
+          "background": "https://images.metahub.space/background/medium/tt1568346/img",
+          "releaseInfo": "2011",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Daniel Craig",
+            "Rooney Mara",
+            "Christopher Plummer"
+          ],
+          "director": [
+            "David Fincher"
+          ],
+          "description": "A journalist and a troubled hacker investigate a disappearance from forty years earlier.",
+          "trailers": [
+            {
+              "source": "svucpVzRBD4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0071877",
+          "type": "movie",
+          "name": "Murder on the Orient Express",
+          "poster": "https://images.metahub.space/poster/medium/tt0071877/img",
+          "background": "https://images.metahub.space/background/medium/tt0071877/img",
+          "releaseInfo": "1974",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Albert Finney",
+            "Lauren Bacall",
+            "Ingrid Bergman",
+            "Sean Connery",
+            "Martin Balsam"
+          ],
+          "director": [
+            "Sidney Lumet"
+          ],
+          "description": "Hercule Poirot questions a carriage full of suspects after a passenger is killed on a snowbound train.",
+          "trailers": [
+            {
+              "source": "E-YJjWoanCo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0088930",
+          "type": "movie",
+          "name": "Clue",
+          "poster": "https://images.metahub.space/poster/medium/tt0088930/img",
+          "background": "https://images.metahub.space/background/medium/tt0088930/img",
+          "releaseInfo": "1985",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Mystery"
+          ],
+          "cast": [
+            "Eileen Brennan",
+            "Tim Curry",
+            "Madeline Kahn",
+            "Christopher Lloyd",
+            "Michael McKean"
+          ],
+          "director": [
+            "Jonathan Lynn"
+          ],
+          "description": "Six guests with something to hide gather at a mansion where the host turns up dead.",
+          "trailers": [
+            {
+              "source": "KEXdWfsKZ1k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0033870",
+          "type": "movie",
+          "name": "The Maltese Falcon",
+          "poster": "https://images.metahub.space/poster/medium/tt0033870/img",
+          "background": "https://images.metahub.space/background/medium/tt0033870/img",
+          "releaseInfo": "1941",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Film-Noir"
+          ],
+          "cast": [
+            "Humphrey Bogart",
+            "Mary Astor",
+            "Gladys George",
+            "Peter Lorre",
+            "Barton MacLane"
+          ],
+          "director": [
+            "John Huston"
+          ],
+          "description": "Private eye Sam Spade is drawn into a ruthless hunt for a jewelled statuette.",
+          "trailers": [
+            {
+              "source": "Yv-BPuqhW9U",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0037008",
+          "type": "movie",
+          "name": "Laura",
+          "poster": "https://images.metahub.space/poster/medium/tt0037008/img",
+          "background": "https://images.metahub.space/background/medium/tt0037008/img",
+          "releaseInfo": "1944",
+          "genres": [
+            "Drama",
+            "Film-Noir",
+            "Mystery"
+          ],
+          "cast": [
+            "Gene Tierney",
+            "Dana Andrews",
+            "Clifton Webb",
+            "Vincent Price",
+            "Judith Anderson"
+          ],
+          "director": [
+            "Otto Preminger",
+            "Rouben Mamoulian"
+          ],
+          "description": "A detective investigating the murder of an advertising executive falls for her portrait.",
+          "trailers": [
+            {
+              "source": "KgGtRJY516E",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0041959",
+          "type": "movie",
+          "name": "The Third Man",
+          "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
+          "background": "https://images.metahub.space/background/medium/tt0041959/img",
+          "releaseInfo": "1949",
+          "genres": [
+            "Drama",
+            "Film-Noir",
+            "Mystery"
+          ],
+          "cast": [
+            "Orson Welles",
+            "Joseph Cotten",
+            "Alida Valli",
+            "Trevor Howard"
+          ],
+          "director": [
+            "Carol Reed"
+          ],
+          "description": "In postwar Vienna, a writer looks into the death of an old friend and finds the story does not add up.",
+          "trailers": [
+            {
+              "source": "Y7nwySBGqCo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0166924",
+          "type": "movie",
+          "name": "Mulholland Drive",
+          "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
+          "background": "https://images.metahub.space/background/medium/tt0166924/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Naomi Watts",
+            "Laura Harring",
+            "Justin Theroux",
+            "Jeanne Bates",
+            "Dan Birnbaum"
+          ],
+          "director": [
+            "David Lynch"
+          ],
+          "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood.",
+          "trailers": [
+            {
+              "source": "3oa64ktrwKY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0091605",
+          "type": "movie",
+          "name": "The Name of the Rose",
+          "poster": "https://images.metahub.space/poster/medium/tt0091605/img",
+          "background": "https://images.metahub.space/background/medium/tt0091605/img",
+          "releaseInfo": "1986",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Sean Connery",
+            "Christian Slater",
+            "Helmut Qualtinger",
+            "Elya Baskin",
+            "Michael Lonsdale"
+          ],
+          "director": [
+            "Jean-Jacques Annaud"
+          ],
+          "description": "A Franciscan friar investigates a string of deaths at a medieval abbey.",
+          "trailers": [
+            {
+              "source": "BX2u0cxj-KU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0230600",
+          "type": "movie",
+          "name": "The Others",
+          "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
+          "background": "https://images.metahub.space/background/medium/tt0230600/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Nicole Kidman",
+            "Christopher Eccleston",
+            "Fionnula Flanagan",
+            "Alakina Mann",
+            "James Bentley"
+          ],
+          "director": [
+            "Alejandro Amenábar"
+          ],
+          "description": "In a dark house on Jersey, a mother becomes convinced that her family is not alone.",
+          "trailers": [
+            {
+              "source": "8upnnx2onik",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0280707",
+          "type": "movie",
+          "name": "Gosford Park",
+          "poster": "https://images.metahub.space/poster/medium/tt0280707/img",
+          "background": "https://images.metahub.space/background/medium/tt0280707/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Maggie Smith",
+            "Ryan Phillippe",
+            "Michael Gambon",
+            "Kristin Scott Thomas",
+            "Camilla Rutherford"
+          ],
+          "director": [
+            "Robert Altman"
+          ],
+          "description": "A murder interrupts a weekend shooting party at an English country house in 1932.",
+          "trailers": [
+            {
+              "source": "o0m00hg1PKY",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

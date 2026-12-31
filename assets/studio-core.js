@@ -170,6 +170,13 @@ window.Studio = (() => {
   S.newRowId = (name) => { const ids = new Set(S.profile().state.rows.map((r) => r.i)), b = Q.slug(name); let id = b, n = 2; while (ids.has(id)) id = `${b}-${n++}`; return id; };
   S.rowFromCatalog = (c) => ({ i: c.id, n: c.name, t: c.type, s: [c.id] });
   S.siteRows = () => S.index.catalogs.filter((c) => c.default).map(S.rowFromCatalog);
+  // The owner's own arrangement: loose rows first, then the headings with tiles. A library row may be in both.
+  S.siteLayout = () => {
+    const tiles = Array.isArray(S.index.tiles) ? S.index.tiles : []; if (!tiles.length) return null;
+    const rows = (S.index.loose || []).map(S.cat).filter(Boolean).map(S.rowFromCatalog), gs = {};
+    for (const t of tiles) for (const c of (t.rows || []).map(S.cat).filter(Boolean)) { rows.push({ ...S.rowFromCatalog(c), i: Q.slug(`${t.name} ${c.id}`), g: t.name }); gs[t.name] = t.shape || 'wide'; }
+    return { rows, gs };
+  };
   S.shapeFor = (heading) => (/genre|mood/i.test(heading) ? 'poster' : 'wide');
 
   // First visit: four ready builds, found by what each row is rather than by fixed ids.
@@ -182,8 +189,8 @@ window.Studio = (() => {
       return S.makeProfile(name, { rows: rows.length ? rows : all.slice(0, 5).map(S.rowFromCatalog), gs });
     };
     const inCat = (re) => (c) => re.test(c.category), streaming = inCat(/stream/), genre = inCat(/genre/), series = (c) => c.type === 'series';
-    const profiles = [
-      build('Cinema', ['', (c) => c.type === 'movie' && has(/trending/)(c), 1], ['', (c) => grown(c) && has(/4k/)(c), 1],
+    const site = S.siteLayout(), profiles = [
+      site ? S.makeProfile('Cinema', site) : build('Cinema', ['', (c) => c.type === 'movie' && has(/trending/)(c), 1], ['', (c) => grown(c) && has(/4k/)(c), 1],
         ['Discover', (c) => grown(c) && !streaming(c) && !genre(c) && has(/trending|award|mind|sci-?fi|studio|decade/)(c), 6],
         ['Streaming services', streaming, 8], ['Genres', genre, 12, 'poster']),
       build('Binge', ['', (c) => series(c) && has(/trending/)(c), 1], ['Streaming services', (c) => streaming(c) && series(c), 8], ['', (c) => series(c) && grown(c), 5]),

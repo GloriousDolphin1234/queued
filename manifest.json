@@ -2,7 +2,7 @@
   "id": "io.github.queued",
   "version": "1.0.0",
   "name": "Queued",
-  "description": "Ready-made movie and series rows for Stremio, AIOStreams and Fusion. No account, no server.",
+  "description": "Ready-made movie and series rows for Stremio, AIOStreams, Nuvio and more. No account, no server.",
   "resources": [
     "catalog"
   ],

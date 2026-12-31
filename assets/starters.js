@@ -25,7 +25,7 @@
     series: { rows: ['trending-series', { g: 'Streaming services', of: [cat('streaming', 'series')] }, ['Award-winning dramas', 'emmy-best-drama'], 'sci-fi-series', '4k-showcase-series', 'anime-series'] },
     'film-buff': { rows: ['best-picture-winners', { g: 'Decades', shape: 'square', of: [cat('decades', 'movie')] }, { g: 'Studios', shape: 'square', of: [cat('studios', 'movie')] }, 'mind-bending-movies', ['Mysteries', 'genre-mystery'], ['Crime', 'genre-crime'], ['Westerns', 'genre-western'], ['Documentaries', 'genre-documentary']] },
     everything: { rows: [
-      { g: 'Discover', of: [['Trending films', 'trending-movies'], ['Trending shows', 'trending-series'], ['4K showcase', '4k-showcase-movies'], ['Anime', 'anime-series'], ['Family', 'family-movies'], ['Award winners', 'best-picture-winners']] },
+      { g: 'Discover', of: ['trending-movies', 'trending-series', '4k-showcase-movies', 'best-picture-winners', 'mind-bending-movies', 'anime-series', 'best-of-the-90s', 'family-movies'] },
       { g: 'Streaming services', of: [cat('streaming')] },
       { g: 'Genres', shape: 'poster', of: [cat('genres')] },
       'trending-movies', 'trending-series', 'mind-bending-movies', 'sci-fi-series', 'anime-movies', 'studio-ghibli', 'best-of-the-90s', ['Award-winning dramas', 'emmy-best-drama']] },

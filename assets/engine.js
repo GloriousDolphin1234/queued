@@ -15,11 +15,11 @@
 
   // ---- State: the compact object that travels in a URL ----
   // { v:1, n:name, d:0|1 dedupe, r:minRating, y:[from,to], k:rpdbKey, rows:[Row] }
-  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId], m:[[tt, name, year, 'm'|'s', rating]], g:tile group, o:1 when switched off }
+  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId], m:[[tt, name, year, 'm'|'s', rating]], a:'wide'|'square' shape of its own cards (posters when absent), g:tile group, o:1 when switched off }
   // A switched-off row keeps its settings but is left out of previews, addons and every export.
   // gs: { groupName: 'poster'|'square' } tile shape per group; wide when absent.
-  // Rows sharing a `g` appear as cover tiles under one heading (Genres: Action, Comedy...) in Fusion, Nuvio
-  // collections and the preview. Stremio has no tiles, so groups are left out of addon links (see withoutLayout).
+  // Rows sharing a `g` appear as cover tiles under one heading (Genres: Action, Comedy...) in Nuvio, AIOStreams' own
+  // app, Jellyfin apps (see tilesManifest) and the preview. Stremio has no tiles, so groups are left out of addon links (see withoutLayout).
 
   const list = (x) => (Array.isArray(x) ? x : []);
   const cleanRow = (r) => {
@@ -28,6 +28,7 @@
     const m = list(r.m).filter((x) => Array.isArray(x) && TT.test(x[0]));
     if (m.length) row.m = m.map((x) => [x[0], String(x[1] || ''), x[2] || 0, x[3] === 's' ? 's' : 'm', x[4] || 0]);
     if (r.o) row.o = 1;
+    if (r.a === 'wide' || r.a === 'square') row.a = r.a;
     if (r.g) row.g = String(r.g).trim().slice(0, 40);
     return row;
   };
@@ -91,6 +92,9 @@
   const backgroundFor = (id) => `${METAHUB}/background/medium/${id}/img`;
   const rpdbPoster = (key, id) => `https://api.ratingposterdb.com/${key}/imdb/poster-default/${id}.jpg`;
 
+  // A row's own card shape travels inside its titles: posterShape is part of the Stremio protocol. Wide cards show the backdrop.
+  const shaped = (m, a) => (a === 'wide' ? { ...m, ...(m.background ? { poster: m.background } : {}), posterShape: 'landscape' } : a === 'square' ? { ...m, posterShape: 'square' } : m);
+
   function inlineMeta([id, name, year, t, rating]) {
     const m = { id, type: t === 's' ? 'series' : 'movie', name: name || id, poster: posterFor(id), background: backgroundFor(id) };
     if (year) m.releaseInfo = String(year);
@@ -110,9 +114,9 @@
         if (s.r && !(+m.imdbRating >= s.r)) continue;
         if (s.y) { const y = yearOf(m); if (!y || y < s.y[0] || y > s.y[1]) continue; }
         seen.add(m.id);
-        metas.push(s.k ? { ...m, poster: rpdbPoster(s.k, m.id) } : m);
+        metas.push(shaped(s.k ? { ...m, poster: rpdbPoster(s.k, m.id) } : m, row.a));
       }
-      return { id: row.i, type: row.t, name: row.n, metas };
+      return { id: row.i, type: row.t, name: row.n, ...(row.a ? { shape: row.a } : {}), metas };
     });
   }
 
@@ -130,6 +134,35 @@
     };
   }
 
+  // ---- Tiles for media servers: AIOStreams' own app, and through it every Jellyfin app (Odin, Infuse, Swiftfin...) ----
+  // AIOStreams reads a meta with a `collection` block as a collection with cover art. Each tile group becomes a catalog
+  // of such metas, at <address>/tiles/. Stremio and Nuvio would show them as films that do not play, so never give them this address.
+  const SHAPES = { wide: 'landscape', poster: 'poster', square: 'square' };
+  const tilesId = (title) => `tiles-${slug(title)}-${hash(title)}`;
+  // A row that is one untouched library row uses the picture this site ships; otherwise its first own title.
+  function tileCover(row, aspect, index, site) {
+    const c = site && row.s.length === 1 && !row.m && index && list(index.catalogs).find((x) => x && x.id === row.s[0] && x.cover);
+    return c ? `${site}/covers/${aspect}/${c.id}.jpg` : row.m ? posterFor(row.m[0][0]) : '';
+  }
+  const tileMeta = (row, aspect, cover, items) => ({ id: `queued.${row.i}`, type: 'movie', name: row.n, ...(cover ? { poster: cover } : {}), posterShape: SHAPES[aspect], collection: items ? { items } : {} });
+  function tilesManifest(state, addon, extra) {
+    const m = manifest(state, addon), parts = layout(state);
+    return { ...m, id: `${m.id}.tiles`, resources: ['catalog', { name: 'meta', types: ['movie'], idPrefixes: ['queued.'] }], types: [...new Set([...m.types, 'movie'])], idPrefixes: ['tt', 'queued.'],
+      catalogs: parts.map((p) => (p.kind === 'tiles' ? { type: 'movie', id: tilesId(p.title), name: p.title } : { type: p.row.t, id: p.row.i, name: p.row.n })), ...extra };
+  }
+  // Every file of the tiles address. opts: { covers:{rowId:url}, index, site, manifest: overrides }
+  function tilesFiles(state, sources, addon, opts) {
+    const o = opts || {}, metas = new Map(compile(state, sources).map((r) => [r.id, r.metas]));
+    const files = [{ path: 'tiles/manifest.json', body: tilesManifest(state, addon, o.manifest) }];
+    for (const p of layout(state)) {
+      if (p.kind === 'row') { files.push({ path: `tiles/catalog/${p.row.t}/${p.row.i}.json`, body: { metas: metas.get(p.row.i) } }); continue; }
+      const cover = (r) => (o.covers && o.covers[r.i]) || tileCover(r, p.aspect, o.index, o.site);
+      files.push({ path: `tiles/catalog/movie/${tilesId(p.title)}.json`, body: { metas: p.rows.map((r) => tileMeta(r, p.aspect, cover(r))) } });
+      for (const r of p.rows) files.push({ path: `tiles/meta/movie/queued.${r.i}.json`, body: { meta: tileMeta(r, p.aspect, cover(r), metas.get(r.i)) } });
+    }
+    return files;
+  }
+
   // ---- Fusion widgets v1 ----
   // opts: { manifestUrl, layout:'rows'|'collection', aspect:'poster'|'wide'|'square', covers:{rowId:url}, title }
   // Tile groups always become collection rows. 'collection' also gathers the remaining rows into one.
@@ -145,7 +178,7 @@
     }
     const widgets = parts.map((p) => p.kind === 'tiles' ? tiles(p.title, p.aspect, p.rows)
       : { id: `catalog.${p.row.i}`, type: 'row.classic', title: p.row.n, hideTitle: false, limit: 20, cacheTTL: 3600,
-          presentation: { aspectRatio: aspect, cardStyle: 'medium', badges: { providers: false, ratings: true } }, dataSource: source(p.row) });
+          presentation: { aspectRatio: p.row.a || aspect, cardStyle: 'medium', badges: { providers: false, ratings: true } }, dataSource: source(p.row) });
     return { exportType: 'fusionWidgets', exportVersion: 1, requiredAddons: [url], widgets };
   }
 
@@ -215,7 +248,7 @@
     const s = active(state), f = [...validateManifest(manifest(s, addon))];
     compiled.forEach((r) => {
       if (!r.metas.length) f.push(W(`"${r.name}" is empty after your filters.`));
-      if (r.metas.some((m) => m.type !== r.type)) f.push(W(`"${r.name}" mixes movies and series. Stremio shows it; Fusion may hide the ${r.type === 'movie' ? 'series' : 'movies'}.`));
+      if (r.metas.some((m) => m.type !== r.type)) f.push(W(`"${r.name}" mixes movies and series. Stremio shows it; some apps may hide the ${r.type === 'movie' ? 'series' : 'movies'}.`));
       validateMetas(r.metas).filter((x) => x.level === 'error').slice(0, 3).forEach((x) => f.push(E(`${r.name}: ${x.text}`)));
     });
     // With dedupe on, the Worker reads every earlier row's sources too; otherwise only one row's.
@@ -233,5 +266,5 @@
 
   const installUrl = (url) => url.replace(/^https?:\/\//, 'stremio://');
 
-  return { TT, MAX_SOURCES, cleanState, active, encodeState, decodeState, withoutLayout, layout, compile, manifest, fusionExport, nuvioExport, validateManifest, validateMetas, health, slug, hash, fixedId, yearOf, posterFor, backgroundFor, rpdbPoster, inlineMeta, toInline, installUrl };
+  return { TT, MAX_SOURCES, cleanState, active, encodeState, decodeState, withoutLayout, layout, compile, manifest, tileCover, tilesManifest, tilesFiles, fusionExport, nuvioExport, validateManifest, validateMetas, health, slug, hash, fixedId, yearOf, posterFor, backgroundFor, rpdbPoster, inlineMeta, toInline, installUrl };
 });

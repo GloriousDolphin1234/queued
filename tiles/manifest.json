@@ -1,0 +1,56 @@
+{
+  "id": "io.github.queued.tiles",
+  "version": "1.0.0",
+  "name": "Queued",
+  "description": "Ready-made movie and series rows for Stremio, AIOStreams, Nuvio and more. No account, no server.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "queued."
+      ]
+    }
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt",
+    "queued."
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "trending-movies",
+      "name": "Trending movies"
+    },
+    {
+      "type": "movie",
+      "id": "4k-showcase-movies",
+      "name": "4K showcase movies"
+    },
+    {
+      "type": "movie",
+      "id": "tiles-discover-1xe59f2",
+      "name": "Discover"
+    },
+    {
+      "type": "movie",
+      "id": "tiles-streaming-services-1mnfo6x",
+      "name": "Streaming services"
+    },
+    {
+      "type": "movie",
+      "id": "tiles-genres-s992p5",
+      "name": "Genres"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  }
+}

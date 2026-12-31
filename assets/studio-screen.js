@@ -15,19 +15,19 @@
   }
 
   let screen;
-  const MODES = [['tv', 'TV'], ['mobile', 'Mobile'], ['fusion', 'Fusion']], CARDS = [['poster', 'Posters'], ['landscape', 'Landscape']];
+  const MODES = [['tv', 'TV'], ['mobile', 'Mobile'], ['fusion', 'Tablet']], CARDS = [['poster', 'Posters'], ['landscape', 'Landscape']];
   const set = (k) => (v) => { S.prefs[k] = v; S.savePrefs(); renderScreen(); };
   function renderScreen() {
     const p = S.profile(), { mode, cards } = S.prefs, rows = S.compiled();
     S.seg($('modes'), MODES, mode, set('mode')); S.seg($('cardsSeg'), CARDS, cards, set('cards'));
     $('buildName').textContent = p.name;
     $('buildSum').textContent = rows.length ? `${S.plural(rows.length, 'row')}, ${S.plural(rows.reduce((n, r) => n + r.metas.length, 0), 'title')}` : 'No rows yet';
-    $('modeHint').textContent = { tv: 'Select a title, then use the arrow keys like a remote.', mobile: 'This is how the rows stack on a phone.', fusion: 'Fusion shows rows as widgets and headings as picture tiles.' }[mode];
+    $('modeHint').textContent = { tv: 'Select a title, then use the arrow keys like a remote.', mobile: 'This is how the rows stack on a phone.', fusion: 'Headings show their rows as picture tiles.' }[mode];
     screen = screen || window.QueuedPreview.mount($('device'), { onLamp: light, onSelect() {} });
     const by = new Map(p.state.rows.map((r) => [r.i, r])), gs = p.state.gs || {};
     screen.update({ profileName: p.name, mode, cards, rows: rows.map((r) => {
       const row = by.get(r.id), wait = !r.metas.length && row.s.some((s) => !S.sources[s] && !S.failed.has(s)), aspect = row.g ? gs[row.g] || 'wide' : cards === 'landscape' ? 'wide' : 'poster';
-      return { ...r, metas: wait ? null : r.metas, group: row.g, aspect, sources: row.s, cover: row.g || mode === 'fusion' ? S.coverUrl({ ...S.coverOf(row), shape: aspect }) : '' };
+      return { ...r, metas: wait ? null : r.metas, group: row.g, aspect, sources: row.s, cover: row.g ? S.coverUrl({ ...S.coverOf(row), shape: aspect }) : '' };
     }) });
   }
   S.scrollToRow = (id) => { if (screen) screen.show(id); };

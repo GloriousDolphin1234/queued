@@ -1,0 +1,68 @@
+{
+  "metas": [
+    {
+      "id": "queued.streaming-netflix",
+      "type": "movie",
+      "name": "Netflix",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-netflix.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.streaming-hbo-max",
+      "type": "movie",
+      "name": "HBO Max",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-hbo-max.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.streaming-disney-plus",
+      "type": "movie",
+      "name": "Disney+",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-disney-plus.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.streaming-prime-video",
+      "type": "movie",
+      "name": "Prime Video",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-prime-video.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.streaming-apple-tv",
+      "type": "movie",
+      "name": "Apple TV",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-apple-tv.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.streaming-hulu",
+      "type": "movie",
+      "name": "Hulu",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-hulu.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.streaming-paramount-plus",
+      "type": "movie",
+      "name": "Paramount+",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-paramount-plus.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.streaming-peacock",
+      "type": "movie",
+      "name": "Peacock",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-peacock.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    }
+  ]
+}

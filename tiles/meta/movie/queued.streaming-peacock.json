@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "id": "queued.streaming-peacock",
+    "type": "movie",
+    "name": "Peacock",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-peacock.jpg",
+    "posterShape": "landscape",
+    "collection": {
+      "items": [
+        {
+          "id": "tt14269590",
+          "type": "series",
+          "name": "Poker Face",
+          "poster": "https://images.metahub.space/poster/medium/tt14269590/img",
+          "background": "https://images.metahub.space/background/medium/tt14269590/img",
+          "releaseInfo": "2023–2025",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Natasha Lyonne",
+            "Benjamin Bratt",
+            "Simon Helberg"
+          ],
+          "director": [
+            "Rian Johnson"
+          ],
+          "description": "A woman who can always tell when someone is lying travels the country and keeps running into murders.",
+          "trailers": [
+            {
+              "source": "4x2NzusLAqk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt24053860",
+          "type": "series",
+          "name": "The Day of the Jackal",
+          "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
+          "background": "https://images.metahub.space/background/medium/tt24053860/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Eddie Redmayne",
+            "Lashana Lynch",
+            "Eleanor Matsuura"
+          ],
+          "director": [],
+          "description": "An elusive assassin is hunted across Europe by a British intelligence officer.",
+          "trailers": [
+            {
+              "source": "EUb_04MdnMI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14261112",
+          "type": "series",
+          "name": "Twisted Metal",
+          "poster": "https://images.metahub.space/poster/medium/tt14261112/img",
+          "background": "https://images.metahub.space/background/medium/tt14261112/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "cast": [
+            "Anthony Mackie",
+            "Stephanie Beatriz",
+            "Joe Seanoa"
+          ],
+          "director": [],
+          "description": "A driver with no memory must deliver a package across a wasteland full of killers.",
+          "trailers": [
+            {
+              "source": "5QNZ44zKzjo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9179552",
+          "type": "series",
+          "name": "Dr. Death",
+          "poster": "https://images.metahub.space/poster/medium/tt9179552/img",
+          "background": "https://images.metahub.space/background/medium/tt9179552/img",
+          "releaseInfo": "2021–2023",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Joshua Jackson",
+            "Edgar Ramírez",
+            "Mandy Moore"
+          ],
+          "director": [
+            "Patrick Macmanus"
+          ],
+          "description": "Based on real cases, the story of surgeons whose patients trusted them and paid for it.",
+          "trailers": [
+            {
+              "source": "WUydwrPAY-M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14759574",
+          "type": "series",
+          "name": "Mrs. Davis",
+          "poster": "https://images.metahub.space/poster/medium/tt14759574/img",
+          "background": "https://images.metahub.space/background/medium/tt14759574/img",
+          "releaseInfo": "2023",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Betty Gilpin",
+            "Jake McDorman",
+            "Andy McQueen"
+          ],
+          "director": [],
+          "description": "A nun sets out to destroy a powerful artificial intelligence that everyone else adores.",
+          "trailers": [
+            {
+              "source": "PIOnrEujKl8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14824792",
+          "type": "series",
+          "name": "Ted",
+          "poster": "https://images.metahub.space/poster/medium/tt14824792/img",
+          "background": "https://images.metahub.space/background/medium/tt14824792/img",
+          "releaseInfo": "2024–2026",
+          "genres": [
+            "Comedy"
+          ],
+          "cast": [
+            "Seth MacFarlane",
+            "Max Burkholder",
+            "Alanna Ubach"
+          ],
+          "director": [],
+          "description": "In 1993, a foul-mouthed teddy bear lives with his teenage best friend and his family near Boston.",
+          "trailers": [
+            {
+              "source": "aq2Vt7OvQG0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt12878838",
+          "type": "series",
+          "name": "Bel-Air",
+          "poster": "https://images.metahub.space/poster/medium/tt12878838/img",
+          "background": "https://images.metahub.space/background/medium/tt12878838/img",
+          "releaseInfo": "2022–2025",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Jabari Banks",
+            "Cassandra Freeman",
+            "Jimmy Akingbola"
+          ],
+          "director": [
+            "Andy Borowitz",
+            "Susan Borowitz",
+            "T.J. Brady"
+          ],
+          "description": "A teenager moves from West Philadelphia to his relatives' mansion in a dramatic take on the Fresh Prince.",
+          "trailers": [
+            {
+              "source": "_-_P9DPMuy8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt32159809",
+          "type": "series",
+          "name": "The Paper",
+          "poster": "https://images.metahub.space/poster/medium/tt32159809/img",
+          "background": "https://images.metahub.space/background/medium/tt32159809/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Domhnall Gleeson",
+            "Sabrina Impacciatore",
+            "Chelsea Frei"
+          ],
+          "director": [],
+          "description": "A documentary crew follows a struggling Ohio newspaper and its team of volunteer reporters.",
+          "trailers": [
+            {
+              "source": "c5v4LJJkvUU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31314751",
+          "type": "series",
+          "name": "All Her Fault",
+          "poster": "https://images.metahub.space/poster/medium/tt31314751/img",
+          "background": "https://images.metahub.space/background/medium/tt31314751/img",
+          "releaseInfo": "2025",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Sarah Snook",
+            "Michael Peña",
+            "Dakota Fanning"
+          ],
+          "director": [],
+          "description": "A mother arrives to collect her son from a play date and finds that nobody there knows him.",
+          "trailers": [
+            {
+              "source": "J9y_QvRwu64",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt12661338",
+          "type": "series",
+          "name": "A Friend of the Family",
+          "poster": "https://images.metahub.space/poster/medium/tt12661338/img",
+          "background": "https://images.metahub.space/background/medium/tt12661338/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Biography",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Jake Lacy",
+            "Colin Hanks",
+            "Lio Tipton"
+          ],
+          "director": [
+            "Nick Antosca"
+          ],
+          "description": "The true story of the Broberg family, whose daughter was kidnapped twice by a trusted neighbour.",
+          "trailers": [
+            {
+              "source": "FsOjzWsO5ls",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt19500224",
+          "type": "series",
+          "name": "Based on a True Story",
+          "poster": "https://images.metahub.space/poster/medium/tt19500224/img",
+          "background": "https://images.metahub.space/background/medium/tt19500224/img",
+          "releaseInfo": "2023–2024",
+          "genres": [
+            "Comedy",
+            "Horror"
+          ],
+          "cast": [
+            "Kaley Cuoco",
+            "Chris Messina",
+            "Tom Bateman"
+          ],
+          "director": [],
+          "description": "A couple with money troubles start a podcast with a serial killer.",
+          "trailers": [
+            {
+              "source": "HO4uLABrIuc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14371926",
+          "type": "series",
+          "name": "Apples Never Fall",
+          "poster": "https://images.metahub.space/poster/medium/tt14371926/img",
+          "background": "https://images.metahub.space/background/medium/tt14371926/img",
+          "releaseInfo": "2024",
+          "genres": [
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Annette Bening",
+            "Sam Neill",
+            "Jake Lacy"
+          ],
+          "director": [],
+          "description": "Four grown-up siblings question what they know about their parents when their mother vanishes.",
+          "trailers": [
+            {
+              "source": "O550dhPh-SQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27031263",
+          "type": "series",
+          "name": "Teacup",
+          "poster": "https://images.metahub.space/poster/medium/tt27031263/img",
+          "background": "https://images.metahub.space/background/medium/tt27031263/img",
+          "releaseInfo": "2024",
+          "genres": [
+            "Horror",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "cast": [
+            "Yvonne Strahovski",
+            "Scott Speedman",
+            "Chaske Spencer"
+          ],
+          "director": [],
+          "description": "Neighbours are trapped on a farm in Georgia by a mysterious and deadly threat.",
+          "trailers": [
+            {
+              "source": "TlgFApr-VLA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8332798",
+          "type": "series",
+          "name": "Long Bright River",
+          "poster": "https://images.metahub.space/poster/medium/tt8332798/img",
+          "background": "https://images.metahub.space/background/medium/tt8332798/img",
+          "releaseInfo": "2025",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Amanda Seyfried",
+            "Nicholas Pinnock",
+            "Ashleigh Cummings"
+          ],
+          "director": [],
+          "description": "A Philadelphia police officer searches for her missing sister while a killer targets vulnerable women.",
+          "trailers": [
+            {
+              "source": "1TmXdzid-JA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14452228",
+          "type": "series",
+          "name": "Wolf Like Me",
+          "poster": "https://images.metahub.space/poster/medium/tt14452228/img",
+          "background": "https://images.metahub.space/background/medium/tt14452228/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Isla Fisher",
+            "Josh Gad",
+            "Ariel Donoghue"
+          ],
+          "director": [],
+          "description": "A widower and his daughter meet a woman in Adelaide who is hiding something big.",
+          "trailers": [
+            {
+              "source": "jROlroymMgE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt15557874",
+          "type": "series",
+          "name": "The Traitors",
+          "poster": "https://images.metahub.space/poster/medium/tt15557874/img",
+          "background": "https://images.metahub.space/background/medium/tt15557874/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Game-Show",
+            "Reality-TV"
+          ],
+          "cast": [
+            "Alan Cumming",
+            "John Ritchie",
+            "Kate Chastain"
+          ],
+          "director": [],
+          "description": "Contestants in a Scottish castle try to find the traitors hidden among them.",
+          "trailers": [
+            {
+              "source": "P3rqVPKOKfQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14129378",
+          "type": "series",
+          "name": "Killing It",
+          "poster": "https://images.metahub.space/poster/medium/tt14129378/img",
+          "background": "https://images.metahub.space/background/medium/tt14129378/img",
+          "releaseInfo": "2022–2023",
+          "genres": [
+            "Comedy"
+          ],
+          "cast": [
+            "Craig Robinson",
+            "Claudia O'Doherty",
+            "Rell Battle"
+          ],
+          "director": [],
+          "description": "A down-on-his-luck man enters Florida's python hunting contest in the hope of getting rich.",
+          "trailers": [
+            {
+              "source": "XmOvgKSKokY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt10569934",
+          "type": "series",
+          "name": "Those About to Die",
+          "poster": "https://images.metahub.space/poster/medium/tt10569934/img",
+          "background": "https://images.metahub.space/background/medium/tt10569934/img",
+          "releaseInfo": "2024",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "cast": [
+            "Iwan Rheon",
+            "Sara Martins",
+            "Jojo Macari"
+          ],
+          "director": [],
+          "description": "The corrupt business of chariot racing and gladiator games drives power struggles in ancient Rome.",
+          "trailers": [
+            {
+              "source": "YdHjbI8w9mI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt11058054",
+          "type": "series",
+          "name": "Rutherford Falls",
+          "poster": "https://images.metahub.space/poster/medium/tt11058054/img",
+          "background": "https://images.metahub.space/background/medium/tt11058054/img",
+          "releaseInfo": "2021–2022",
+          "genres": [
+            "Comedy"
+          ],
+          "cast": [
+            "Ed Helms",
+            "Michael Greyeyes",
+            "Jana Schmieding"
+          ],
+          "director": [
+            "Ed Helms",
+            "Sierra Teller Ornelas",
+            "Michael Schur"
+          ],
+          "description": "Two lifelong friends fall out over a statue in a small town beside a Native American reservation.",
+          "trailers": [
+            {
+              "source": "zX3ph5T-yek",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

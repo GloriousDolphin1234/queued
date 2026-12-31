@@ -37,7 +37,7 @@ jobs:
 
       - name: Commit and push when something changed
         run: |
-          git add -A -- catalogs_index.json manifest.json changelog.json tmdb_texts.json catalog
+          git add -A -- catalogs_index.json manifest.json changelog.json tmdb_texts.json catalog tiles
           if git diff --cached --quiet; then
             echo "Nothing changed today."
             exit 0

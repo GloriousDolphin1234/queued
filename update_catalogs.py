@@ -329,6 +329,15 @@ def index_problems(index) -> list[str]:
         source = row.get("source")
         if source is not None and (not isinstance(source, dict) or source.get("kind") not in SOURCES):
             out.append(f"{rid}: source must be null or use cinemeta, tmdb or mdblist")
+    placed = set()
+    for group in [{"name": "loose", "rows": index.get("loose") or []}, *(index.get("tiles") or [])]:
+        if not isinstance(group, dict) or not text(group.get("name")) or not isinstance(group.get("rows"), list) or group.get("shape", "wide") not in ("wide", "poster", "square"):
+            out.append("tiles: each group needs a name, a list of rows, and a shape of wide, poster or square")
+            continue
+        out += [f"tiles: {group['name']} names {i}, which is not in the index" for i in group["rows"] if i not in seen]
+        if group["name"] != "loose":
+            out += [f"tiles: {i} is in two groups" for i in group["rows"] if i in placed]
+            placed.update(group["rows"])
     return out
 
 
@@ -389,11 +398,51 @@ def build_manifest(index: dict) -> dict:
 
 
 def mirrors(index: dict, pool: dict[str, list]) -> dict[Path, str]:
-    return {ROOT / "catalog" / r["type"] / f"{r['id']}.json": dump({"metas": pool[r["id"]]}) for r in index["catalogs"] if r["default"]}
+    """Every generated file: the addresses apps ask for, copied from the rows."""
+    rows = {ROOT / "catalog" / r["type"] / f"{r['id']}.json": dump({"metas": pool[r["id"]]}) for r in index["catalogs"] if r["default"]}
+    return {**rows, **tiles_files(index, pool)}
 
 
 def stale_mirrors(wanted) -> list[Path]:
-    return sorted(p for t in TYPES for p in (ROOT / "catalog" / t).glob("*.json") if p not in wanted)
+    return sorted([p for t in TYPES for p in (ROOT / "catalog" / t).glob("*.json") if p not in wanted]
+                  + [p for p in (ROOT / "tiles").rglob("*.json") if p not in wanted])
+
+
+def tiles_id(name: str) -> str:
+    """tilesId() in assets/engine.js: a readable stem and a 32-bit FNV-1a hash of the name."""
+    plain = "".join(c for c in unicodedata.normalize("NFKD", name.lower()) if not "\u0300" <= c <= "\u036f")
+    stem = re.sub(r"[^a-z0-9]+", "-", plain).lstrip("-")[:48].rstrip("-") or "row"
+    value, raw, digits = 2166136261, name.encode("utf-16-le"), ""
+    for i in range(0, len(raw), 2):
+        value = ((value ^ int.from_bytes(raw[i:i + 2], "little")) * 16777619) & 0xFFFFFFFF
+    while value or not digits:
+        value, rest = divmod(value, 36)
+        digits = "0123456789abcdefghijklmnopqrstuvwxyz"[rest] + digits
+    return f"tiles-{stem}-{digits}"
+
+
+def tiles_files(index: dict, pool: dict[str, list]) -> dict[Path, str]:
+    """The site's own build for AIOStreams' app and Jellyfin apps, as tilesFiles() in assets/engine.js makes it."""
+    groups, rows, out = index.get("tiles") or [], {r["id"]: r for r in index["catalogs"]}, {}
+    if not groups:
+        return out
+    base, folder, site = build_manifest(index), ROOT / "tiles", str(index["addon"].get("site", "")).rstrip("/")
+    catalogs = [{"type": rows[i]["type"], "id": i, "name": rows[i]["name"]} for i in index.get("loose") or []]
+    for c in catalogs:
+        out[folder / "catalog" / c["type"] / f"{c['id']}.json"] = dump({"metas": pool[c["id"]]})
+    for group in groups:
+        shape = group.get("shape", "wide")
+        tiles = [{"id": f"queued.{i}", "type": "movie", "name": rows[i]["name"],
+                  **({"poster": f"{site}/covers/{shape}/{i}.jpg"} if site and rows[i].get("cover") else {}),
+                  "posterShape": {"wide": "landscape"}.get(shape, shape), "collection": {}} for i in group["rows"]]
+        catalogs.append({"type": "movie", "id": tiles_id(group["name"]), "name": group["name"]})
+        out[folder / "catalog" / "movie" / f"{catalogs[-1]['id']}.json"] = dump({"metas": tiles})
+        for i, tile in zip(group["rows"], tiles):
+            out[folder / "meta" / "movie" / f"queued.{i}.json"] = dump({"meta": {**tile, "collection": {"items": pool[i]}}})
+    out[folder / "manifest.json"] = dump({
+        **base, "id": f"{base['id']}.tiles", "resources": ["catalog", {"name": "meta", "types": ["movie"], "idPrefixes": ["queued."]}],
+        "types": list(dict.fromkeys([*(c["type"] for c in catalogs), "movie"])), "idPrefixes": ["tt", "queued."], "catalogs": catalogs})
+    return out
 
 
 # ---------------------------------------------------------------- lists
@@ -758,6 +807,11 @@ def update(offline: bool, only: str | None) -> int:
         if listed != {(r["type"], r["id"]) for r in index["catalogs"] if r["default"]}:
             major, minor, patch = index["addon"]["version"].split(".")
             index["addon"]["version"] = f"{major}.{minor}.{int(patch) + 1}"
+    owner, _, repo = os.environ.get("GITHUB_REPOSITORY", "").partition("/")
+    if repo:  # so a copy of this project points at its own pictures. addon.site wins once it names a custom domain.
+        site = f"https://{owner.lower()}.github.io" + ("" if repo.lower() == f"{owner.lower()}.github.io" else f"/{repo}")
+        if ".github.io" in str(index["addon"].get("site", ".github.io")):
+            index["addon"]["site"] = site
     index["credits"] = {**(index.get("credits") or {}), **CREDITS}
 
     dirty = [write(ROOT / r["path"], dump({"metas": pool[r["id"]]})) for r in index["catalogs"]]

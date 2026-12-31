@@ -83,7 +83,7 @@ textarea.field { resize: vertical; line-height: 1.45; } .plain { display: grid; 
 .step { margin-top: 8px; } .choices { display: grid; gap: 2px; margin: 0 -8px; } .choice { display: flex; gap: 11px; padding: 8px; border-radius: 10px; cursor: pointer; line-height: 1.35; } .choice .hint { display: block; } .choice:hover { background: rgb(255 240 255 / .05); } .choice:has(:checked) { background: rgb(255 240 255 / .1); }
 #changedBox:empty, #hostForm:empty { display: none; }
 .qr { justify-self: center; width: min(100%, 250px); margin: 6px auto 0; text-align: center; } .qr svg { width: 100%; height: auto; border-radius: 12px; background: #fff; fill: #140c1c; stroke: none; } .qr figcaption { margin-top: 8px; }
-#appTabs button { padding-inline: 8px; }
+#appTabs { flex-wrap: wrap; } #appTabs button { padding-inline: 9px; } #appSteps h4 + .stack { margin-top: 0; }
 
 /* ---- Screen ---- */
 .stage { min-width: 0; }

@@ -252,8 +252,7 @@ await test('see all, library, search and ungrouped collections', async () => {
   await page.getByRole('button', { name: 'Home', exact: true }).click();
   assert.equal(await page.locator('.qp-view').isHidden(), true);
   await page.evaluate((rows) => p.update({ rows, mode: 'fusion' }), ROWS);
-  assert.equal(await page.locator('.qp-tiles .qp-tile').count(), 5);
-  await page.locator('.qp-tiles .qp-tile').nth(2).click(); await heroIs(page, 'Spirited Away');
+  assert.equal(await page.locator('.qp-row').count() > 0, true); assert.equal(await page.locator('.qp-tile').count(), 0);
   await page.evaluate(() => p.update({ rows: [] }));
   assert.equal(await page.locator('.qp-view').isHidden(), true);
   assert.deepEqual(page.errors, []);

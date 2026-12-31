@@ -1,0 +1,108 @@
+{
+  "metas": [
+    {
+      "id": "queued.genre-action",
+      "type": "movie",
+      "name": "Action",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-action.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-adventure",
+      "type": "movie",
+      "name": "Adventure",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-adventure.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-animation",
+      "type": "movie",
+      "name": "Animation",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-animation.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-comedy",
+      "type": "movie",
+      "name": "Comedy",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-comedy.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-crime",
+      "type": "movie",
+      "name": "Crime",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-crime.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-drama",
+      "type": "movie",
+      "name": "Drama",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-drama.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-fantasy",
+      "type": "movie",
+      "name": "Fantasy",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-fantasy.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-horror",
+      "type": "movie",
+      "name": "Horror",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-horror.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-mystery",
+      "type": "movie",
+      "name": "Mystery",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-mystery.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-romance",
+      "type": "movie",
+      "name": "Romance",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-romance.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-thriller",
+      "type": "movie",
+      "name": "Thriller",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-thriller.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-documentary",
+      "type": "movie",
+      "name": "Documentary",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-documentary.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    },
+    {
+      "id": "queued.genre-western",
+      "type": "movie",
+      "name": "Western",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-western.jpg",
+      "posterShape": "poster",
+      "collection": {}
+    }
+  ]
+}

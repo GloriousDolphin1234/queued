@@ -164,13 +164,12 @@
     const copy = h('div', 'qp-copy', title, facts, desc, h('div', 'qp-actions', play, find));
     const heroEl = h('section', 'qp-hero', h('div', 'qp-art', layers, falloff), copy);
     heroEl.setAttribute('aria-label', 'Featured title');
-    const tiles = h('div', 'qp-tiles'), list = h('div', 'qp-list'), rowsEl = h('div', 'qp-rows', tiles, list);
+    const list = h('div', 'qp-list'), rowsEl = h('div', 'qp-rows', list);
     const scroll = h('div', 'qp-scroll', heroEl, rowsEl);
     const who = h('span', 'qp-who-name'), face = h('span', 'qp-face'), top = h('div', 'qp-top', who, face);
     face.setAttribute('aria-hidden', 'true');
     const emptyText = h('p'), emptyTitle = h('h2', 'qp-empty-title');
     const empty = h('div', 'qp-empty', emptyTitle, emptyText);
-    const collection = makeSection(); tiles.append(collection.sec);
     // A catalog, a group, the library or search opens over the home
     const back = h('button', 'qp-back', icon(BACK), 'Back'), viewName = h('h2', 'qp-view-name'), search = h('input', 'qp-search');
     const grid = h('div', 'qp-grid'), viewNote = h('p', 'qp-note');
@@ -343,11 +342,6 @@
         const pos = [...sections.values()].map((v) => [v.rail, v.rail.scrollLeft]), y = rowsEl.scrollTop;
         list.replaceChildren(...secs); pos.forEach(([r, x]) => { r.scrollLeft = x; }); rowsEl.scrollTop = y;
       }
-      // Fusion can also show a build without groups as one collection, ahead of its rows.
-      const strip = state.mode === 'fusion' && state.rows.length > 0 && !state.rows.some((r) => r.group);
-      tiles.hidden = !strip;
-      if (strip) { patchSection(collection, { name: 'Collections', rows: state.rows, aspect: state.cards === 'landscape' ? 'wide' : 'poster' }); collection.all.hidden = true; }
-
       const has = state.rows.some((r) => r.metas && r.metas.length);
       el.classList.toggle('qp-is-empty', !has);
       if (!has) {

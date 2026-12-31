@@ -1,0 +1,549 @@
+{
+  "meta": {
+    "id": "queued.streaming-apple-tv",
+    "type": "movie",
+    "name": "Apple TV",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-apple-tv.jpg",
+    "posterShape": "landscape",
+    "collection": {
+      "items": [
+        {
+          "id": "tt11280740",
+          "type": "series",
+          "name": "Severance",
+          "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+          "background": "https://images.metahub.space/background/medium/tt11280740/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Adam Scott",
+            "Britt Lower",
+            "Zach Cherry",
+            "Tramell Tillman"
+          ],
+          "director": [
+            "Dan Erickson"
+          ],
+          "description": "Office workers have their memories surgically divided between work and home.",
+          "trailers": [
+            {
+              "source": "xEQP4VVuyrY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt10986410",
+          "type": "series",
+          "name": "Ted Lasso",
+          "poster": "https://images.metahub.space/poster/medium/tt10986410/img",
+          "background": "https://images.metahub.space/background/medium/tt10986410/img",
+          "releaseInfo": "2020–",
+          "genres": [
+            "Comedy",
+            "Sport"
+          ],
+          "cast": [
+            "Jason Sudeikis",
+            "Hannah Waddingham",
+            "Jeremy Swift"
+          ],
+          "director": [
+            "Jason Sudeikis",
+            "Brendan Hunt",
+            "Joe Kelly"
+          ],
+          "description": "An American football coach is hired to manage an English soccer team.",
+          "trailers": [
+            {
+              "source": "BwPcMIDFVKw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5875444",
+          "type": "series",
+          "name": "Slow Horses",
+          "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
+          "background": "https://images.metahub.space/background/medium/tt5875444/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Gary Oldman",
+            "Jack Lowden",
+            "Kristin Scott Thomas"
+          ],
+          "director": [],
+          "description": "A team of disgraced MI5 agents under a rude and brilliant boss keeps running into real trouble.",
+          "trailers": [
+            {
+              "source": "O9ZJChzPn0U",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14688458",
+          "type": "series",
+          "name": "Silo",
+          "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+          "background": "https://images.metahub.space/background/medium/tt14688458/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Rebecca Ferguson",
+            "Shane McRae",
+            "Common",
+            "Tim Robbins"
+          ],
+          "director": [],
+          "description": "The last ten thousand people on Earth live underground, and no one is allowed to ask why.",
+          "trailers": [
+            {
+              "source": "8ZYhuvIv1pA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt22202452",
+          "type": "series",
+          "name": "Pluribus",
+          "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
+          "background": "https://images.metahub.space/background/medium/tt22202452/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Drama",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Rhea Seehorn",
+            "Karolina Wydra",
+            "Carlos-Manuel Vesga",
+            "Samba Schutte"
+          ],
+          "director": [],
+          "description": "One of the unhappiest people on Earth must save the world from happiness.",
+          "trailers": [
+            {
+              "source": "a6lzvWby9UE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7772588",
+          "type": "series",
+          "name": "For All Mankind",
+          "poster": "https://images.metahub.space/poster/medium/tt7772588/img",
+          "background": "https://images.metahub.space/background/medium/tt7772588/img",
+          "releaseInfo": "2019–2027",
+          "genres": [
+            "Drama",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Joel Kinnaman",
+            "Michael Dorman",
+            "Wrenn Schmidt"
+          ],
+          "director": [
+            "Ronald D. Moore",
+            "Ben Nedivi",
+            "Matt Wolpert"
+          ],
+          "description": "The space race never ends in a history where the Soviets reach the Moon first.",
+          "trailers": [
+            {
+              "source": "HZS9M52Bd_w",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0804484",
+          "type": "series",
+          "name": "Foundation",
+          "poster": "https://images.metahub.space/poster/medium/tt0804484/img",
+          "background": "https://images.metahub.space/background/medium/tt0804484/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Drama",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Lou Llobell",
+            "Jared Harris",
+            "Lee Pace"
+          ],
+          "director": [
+            "David S. Goyer",
+            "Josh Friedman"
+          ],
+          "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
+          "trailers": [
+            {
+              "source": "X4QYV5GTz7c",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7203552",
+          "type": "series",
+          "name": "The Morning Show",
+          "poster": "https://images.metahub.space/poster/medium/tt7203552/img",
+          "background": "https://images.metahub.space/background/medium/tt7203552/img",
+          "releaseInfo": "2019–2027",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Jennifer Aniston",
+            "Reese Witherspoon",
+            "Billy Crudup"
+          ],
+          "director": [
+            "Jay Carson",
+            "Kerry Ehrin"
+          ],
+          "description": "The team behind a breakfast show is thrown into turmoil when a presenter is fired for misconduct.",
+          "trailers": [
+            {
+              "source": "iJjp5p51Cow",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt15677150",
+          "type": "series",
+          "name": "Shrinking",
+          "poster": "https://images.metahub.space/poster/medium/tt15677150/img",
+          "background": "https://images.metahub.space/background/medium/tt15677150/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Jason Segel",
+            "Jessica Williams",
+            "Harrison Ford"
+          ],
+          "director": [
+            "Brett Goldstein",
+            "Bill Lawrence",
+            "Jason Segel"
+          ],
+          "description": "A grieving therapist starts telling his patients exactly what he thinks.",
+          "trailers": [
+            {
+              "source": "YjHfjQDWl1A",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt23649128",
+          "type": "series",
+          "name": "The Studio",
+          "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+          "background": "https://images.metahub.space/background/medium/tt23649128/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Seth Rogen",
+            "Catherine O'Hara",
+            "Ike Barinholtz",
+            "Chase Sui Wonders",
+            "Kathryn Hahn"
+          ],
+          "director": [],
+          "description": "The new head of a Hollywood studio tries to make great films and keep the money flowing.",
+          "trailers": [
+            {
+              "source": "EIQuE7JGXU8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4301160",
+          "type": "series",
+          "name": "Black Bird",
+          "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
+          "background": "https://images.metahub.space/background/medium/tt4301160/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Biography",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Taron Egerton",
+            "Paul Walter Hauser",
+            "Greg Kinnear"
+          ],
+          "director": [
+            "Dennis Lehane"
+          ],
+          "description": "A convict can earn his freedom if he gets a suspected serial killer to confess.",
+          "trailers": [
+            {
+              "source": "aH1FOkJys3Y",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8888462",
+          "type": "series",
+          "name": "Pachinko",
+          "poster": "https://images.metahub.space/poster/medium/tt8888462/img",
+          "background": "https://images.metahub.space/background/medium/tt8888462/img",
+          "releaseInfo": "2022–2024",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Lee Min-ho",
+            "Jin Ha",
+            "Kim Min-ha"
+          ],
+          "director": [],
+          "description": "Four generations of a Korean family search for a home in Korea, Japan and America.",
+          "trailers": [
+            {
+              "source": "O1r5XXJOYNA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt15469618",
+          "type": "series",
+          "name": "Bad Sisters",
+          "poster": "https://images.metahub.space/poster/medium/tt15469618/img",
+          "background": "https://images.metahub.space/background/medium/tt15469618/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Sharon Horgan",
+            "Eve Hewson",
+            "Sarah Greene"
+          ],
+          "director": [],
+          "description": "Five Irish sisters are investigated after the death of one's abusive husband.",
+          "trailers": [
+            {
+              "source": "IZUrhfCl0Xc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt19231492",
+          "type": "series",
+          "name": "Dark Matter",
+          "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
+          "background": "https://images.metahub.space/background/medium/tt19231492/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Drama",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "cast": [
+            "Joel Edgerton",
+            "Jennifer Connelly",
+            "Alice Braga"
+          ],
+          "director": [],
+          "description": "A physicist is abducted into another version of his life and tries to get back to his family.",
+          "trailers": [
+            {
+              "source": "g8p9o-qAdKQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt17677860",
+          "type": "series",
+          "name": "Presumed Innocent",
+          "poster": "https://images.metahub.space/poster/medium/tt17677860/img",
+          "background": "https://images.metahub.space/background/medium/tt17677860/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Jake Gyllenhaal",
+            "Ruth Negga",
+            "Bill Camp"
+          ],
+          "director": [],
+          "description": "A prosecutor becomes the chief suspect in the murder of a colleague he was having an affair with.",
+          "trailers": [
+            {
+              "source": "ZNSY3lMioHs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2640044",
+          "type": "series",
+          "name": "Masters of the Air",
+          "poster": "https://images.metahub.space/poster/medium/tt2640044/img",
+          "background": "https://images.metahub.space/background/medium/tt2640044/img",
+          "releaseInfo": "2024",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ],
+          "cast": [
+            "Callum Turner",
+            "Austin Butler",
+            "Matt Gavan"
+          ],
+          "director": [],
+          "description": "American bomber crews fly deadly daytime missions over Germany in the Second World War.",
+          "trailers": [
+            {
+              "source": "lA-1JCRguZ0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt19854762",
+          "type": "series",
+          "name": "Hijack",
+          "poster": "https://images.metahub.space/poster/medium/tt19854762/img",
+          "background": "https://images.metahub.space/background/medium/tt19854762/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Idris Elba",
+            "Max Beesley",
+            "Christine Adams"
+          ],
+          "director": [],
+          "description": "A skilled negotiator tries to save the passengers when his flight to London is hijacked.",
+          "trailers": [
+            {
+              "source": "WxwKzsklvJo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt15203646",
+          "type": "series",
+          "name": "Bad Monkey",
+          "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+          "background": "https://images.metahub.space/background/medium/tt15203646/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Vince Vaughn",
+            "Natalie Martinez",
+            "L. Scott Caldwell"
+          ],
+          "director": [],
+          "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+          "trailers": [
+            {
+              "source": "RokJ4M2UjNc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8068860",
+          "type": "series",
+          "name": "Servant",
+          "poster": "https://images.metahub.space/poster/medium/tt8068860/img",
+          "background": "https://images.metahub.space/background/medium/tt8068860/img",
+          "releaseInfo": "2019–2023",
+          "genres": [
+            "Drama",
+            "Horror",
+            "Mystery"
+          ],
+          "cast": [
+            "Lauren Ambrose",
+            "Toby Kebbell",
+            "Nell Tiger Free"
+          ],
+          "director": [
+            "Tony Basgallop"
+          ],
+          "description": "A grieving couple hire a mysterious nanny to care for a lifelike doll.",
+          "trailers": [
+            {
+              "source": "N1cOR0sRRIw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt30459041",
+          "type": "series",
+          "name": "Your Friends & Neighbors",
+          "poster": "https://images.metahub.space/poster/medium/tt30459041/img",
+          "background": "https://images.metahub.space/background/medium/tt30459041/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Jon Hamm",
+            "Amanda Peet",
+            "Olivia Munn"
+          ],
+          "director": [],
+          "description": "A fired fund manager starts stealing from his wealthy neighbours.",
+          "trailers": [
+            {
+              "source": "iVRFMd6dEOE",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

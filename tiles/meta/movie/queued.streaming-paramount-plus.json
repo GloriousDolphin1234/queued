@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "id": "queued.streaming-paramount-plus",
+    "type": "movie",
+    "name": "Paramount+",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-paramount-plus.jpg",
+    "posterShape": "landscape",
+    "collection": {
+      "items": [
+        {
+          "id": "tt12327578",
+          "type": "series",
+          "name": "Star Trek: Strange New Worlds",
+          "poster": "https://images.metahub.space/poster/medium/tt12327578/img",
+          "background": "https://images.metahub.space/background/medium/tt12327578/img",
+          "releaseInfo": "2022–2027",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Melissa Navia",
+            "Anson Mount",
+            "Ethan Peck"
+          ],
+          "director": [
+            "Akiva Goldsman",
+            "Alex Kurtzman",
+            "Jenny Lumet"
+          ],
+          "description": "Captain Pike, Spock and Number One explore space in the years before Kirk took command.",
+          "trailers": [
+            {
+              "source": "XL4iCAB6MFo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt16358384",
+          "type": "series",
+          "name": "Tulsa King",
+          "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+          "background": "https://images.metahub.space/background/medium/tt16358384/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Sylvester Stallone",
+            "Andrea Savage",
+            "Martin Starr",
+            "Jay Will"
+          ],
+          "director": [
+            "Taylor Sheridan"
+          ],
+          "description": "After twenty-five years in prison, a New York mobster is sent to build an empire in Oklahoma.",
+          "trailers": [
+            {
+              "source": "aaQSScwZPbA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt14186672",
+          "type": "series",
+          "name": "Landman",
+          "poster": "https://images.metahub.space/poster/medium/tt14186672/img",
+          "background": "https://images.metahub.space/background/medium/tt14186672/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Billy Bob Thornton",
+            "Ali Larter",
+            "Demi Moore",
+            "Jacob Lofland"
+          ],
+          "director": [],
+          "description": "A crisis manager keeps an oil company running in the boomtowns of West Texas.",
+          "trailers": [
+            {
+              "source": "wXzhEhCOlnM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13111078",
+          "type": "series",
+          "name": "Lioness",
+          "poster": "https://images.metahub.space/poster/medium/tt13111078/img",
+          "background": "https://images.metahub.space/background/medium/tt13111078/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "cast": [
+            "Zoe Saldaña",
+            "Laysla De Oliveira",
+            "Dave Annable",
+            "Jill Wagner"
+          ],
+          "director": [
+            "Taylor Sheridan",
+            "Jill Wagner"
+          ],
+          "description": "A CIA programme places a young Marine undercover close to the family of a terrorist target.",
+          "trailers": [
+            {
+              "source": "uEjcXhW7CXo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31510819",
+          "type": "series",
+          "name": "MobLand",
+          "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+          "background": "https://images.metahub.space/background/medium/tt31510819/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Tom Hardy",
+            "Pierce Brosnan",
+            "Paddy Considine"
+          ],
+          "director": [],
+          "description": "A fixer is caught in the middle as two London crime families go to war.",
+          "trailers": [
+            {
+              "source": "qKGgw7Ob5f4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt11712058",
+          "type": "series",
+          "name": "Mayor of Kingstown",
+          "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
+          "background": "https://images.metahub.space/background/medium/tt11712058/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Jeremy Renner",
+            "Hugh Dillon",
+            "Tobi Bamtefa"
+          ],
+          "director": [
+            "Hugh Dillon",
+            "Taylor Sheridan"
+          ],
+          "description": "A power broker keeps the peace in a Michigan town whose main business is prisons.",
+          "trailers": [
+            {
+              "source": "VkQzvwxOp0s",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13991232",
+          "type": "series",
+          "name": "1883",
+          "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
+          "background": "https://images.metahub.space/background/medium/tt13991232/img",
+          "releaseInfo": "2021–2022",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Tim McGraw",
+            "Sam Elliott",
+            "Faith Hill",
+            "Isabel May"
+          ],
+          "director": [
+            "Taylor Sheridan"
+          ],
+          "description": "The Dutton family crosses the Great Plains in search of a new home in the West.",
+          "trailers": [
+            {
+              "source": "Y2Q7Kwz4fU0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt18335752",
+          "type": "series",
+          "name": "1923",
+          "poster": "https://images.metahub.space/poster/medium/tt18335752/img",
+          "background": "https://images.metahub.space/background/medium/tt18335752/img",
+          "releaseInfo": "2022–2025",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Harrison Ford",
+            "Helen Mirren",
+            "Brandon Sklenar"
+          ],
+          "director": [
+            "Taylor Sheridan"
+          ],
+          "description": "The Dutton family defends its Montana ranch against drought, rivals and hard times.",
+          "trailers": [
+            {
+              "source": "7SIXEy4cwiw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13111040",
+          "type": "series",
+          "name": "The Offer",
+          "poster": "https://images.metahub.space/poster/medium/tt13111040/img",
+          "background": "https://images.metahub.space/background/medium/tt13111040/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Biography",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Miles Teller",
+            "Matthew Goode",
+            "Dan Fogler",
+            "Burn Gorman"
+          ],
+          "director": [
+            "Leslie Greif",
+            "Michael Tolkin"
+          ],
+          "description": "Producer Albert S. Ruddy fights the studio, the mob and the clock to make The Godfather.",
+          "trailers": [
+            {
+              "source": "iowLzO9-aew",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5171438",
+          "type": "series",
+          "name": "Star Trek: Discovery",
+          "poster": "https://images.metahub.space/poster/medium/tt5171438/img",
+          "background": "https://images.metahub.space/background/medium/tt5171438/img",
+          "releaseInfo": "2017–2024",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Sonequa Martin-Green",
+            "Doug Jones",
+            "Anthony Rapp",
+            "Mary Wiseman"
+          ],
+          "director": [
+            "Bryan Fuller",
+            "Alex Kurtzman"
+          ],
+          "description": "A Starfleet officer sets out to make amends for her part in starting a war.",
+          "trailers": [
+            {
+              "source": "oWnYtyNKPsA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8806524",
+          "type": "series",
+          "name": "Star Trek: Picard",
+          "poster": "https://images.metahub.space/poster/medium/tt8806524/img",
+          "background": "https://images.metahub.space/background/medium/tt8806524/img",
+          "releaseInfo": "2020–2023",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Patrick Stewart",
+            "Michelle Hurd",
+            "Jeri Ryan"
+          ],
+          "director": [
+            "Kirsten Beyer",
+            "Michael Chabon",
+            "Akiva Goldsman"
+          ],
+          "description": "A retired Admiral Picard is drawn back into space by unfinished business.",
+          "trailers": [
+            {
+              "source": "RZ9lvNHQzLQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9184820",
+          "type": "series",
+          "name": "Star Trek: Lower Decks",
+          "poster": "https://images.metahub.space/poster/medium/tt9184820/img",
+          "background": "https://images.metahub.space/background/medium/tt9184820/img",
+          "releaseInfo": "2020–2024",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Tawny Newsome",
+            "Jack Quaid",
+            "Noël Wells"
+          ],
+          "director": [
+            "Mike McMahan"
+          ],
+          "description": "The support crew on one of Starfleet's least important ships deals with the jobs no one else wants.",
+          "trailers": [
+            {
+              "source": "V3RkBKedKWw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt33043892",
+          "type": "series",
+          "name": "Dexter: Resurrection",
+          "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+          "background": "https://images.metahub.space/background/medium/tt33043892/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Michael C. Hall",
+            "Uma Thurman",
+            "Jack Alcott",
+            "Ntare Guma Mbaho Mwine"
+          ],
+          "director": [
+            "Clyde Phillips"
+          ],
+          "description": "Dexter Morgan survives a gunshot and heads to New York to look for his son.",
+          "trailers": [
+            {
+              "source": "84o1Q6fB20k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5853176",
+          "type": "series",
+          "name": "The Good Fight",
+          "poster": "https://images.metahub.space/poster/medium/tt5853176/img",
+          "background": "https://images.metahub.space/background/medium/tt5853176/img",
+          "releaseInfo": "2017–2022",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Christine Baranski",
+            "Sarah Steele",
+            "Nyambi Nyambi"
+          ],
+          "director": [
+            "Michelle King",
+            "Robert King",
+            "Phil Alden Robinson"
+          ],
+          "description": "Lawyer Diane Lockhart starts again at a new Chicago firm after losing her savings.",
+          "trailers": [
+            {
+              "source": "tBZpCjzc_oM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2934286",
+          "type": "series",
+          "name": "Halo",
+          "poster": "https://images.metahub.space/poster/medium/tt2934286/img",
+          "background": "https://images.metahub.space/background/medium/tt2934286/img",
+          "releaseInfo": "2022–2024",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Pablo Schreiber",
+            "Shabana Azmi",
+            "Natascha McElhone"
+          ],
+          "director": [
+            "Steven Kane",
+            "Kyle Killen"
+          ],
+          "description": "A super soldier leads humanity's fight against an alien alliance known as the Covenant.",
+          "trailers": [
+            {
+              "source": "5KZ3MKraNKY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt21057450",
+          "type": "series",
+          "name": "School Spirits",
+          "poster": "https://images.metahub.space/poster/medium/tt21057450/img",
+          "background": "https://images.metahub.space/background/medium/tt21057450/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Mystery"
+          ],
+          "cast": [
+            "Peyton List",
+            "Kristian Ventura",
+            "Spencer Macpherson"
+          ],
+          "director": [
+            "Megan Trinrud",
+            "Nate Trinrud"
+          ],
+          "description": "A teenager stuck in her high school's afterlife tries to solve her own disappearance.",
+          "trailers": [
+            {
+              "source": "nB2w3OuaP64",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt15399640",
+          "type": "series",
+          "name": "Lawmen: Bass Reeves",
+          "poster": "https://images.metahub.space/poster/medium/tt15399640/img",
+          "background": "https://images.metahub.space/background/medium/tt15399640/img",
+          "releaseInfo": "2023",
+          "genres": [
+            "Biography",
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "David Oyelowo",
+            "Lauren E. Banks",
+            "Demi Singleton"
+          ],
+          "director": [
+            "Chad Feehan"
+          ],
+          "description": "A formerly enslaved man becomes one of the first Black deputy US marshals west of the Mississippi.",
+          "trailers": [
+            {
+              "source": "ehkbn36ohCY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt26656917",
+          "type": "series",
+          "name": "The Agency",
+          "poster": "https://images.metahub.space/poster/medium/tt26656917/img",
+          "background": "https://images.metahub.space/background/medium/tt26656917/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Michael Fassbender",
+            "Jeffrey Wright",
+            "Jodie Turner-Smith"
+          ],
+          "director": [],
+          "description": "A CIA officer called back from years undercover meets the woman he had to leave behind.",
+          "trailers": [
+            {
+              "source": "zv817ouw7qE",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

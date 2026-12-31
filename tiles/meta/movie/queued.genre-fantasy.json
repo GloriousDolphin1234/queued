@@ -1,0 +1,622 @@
+{
+  "meta": {
+    "id": "queued.genre-fantasy",
+    "type": "movie",
+    "name": "Fantasy",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-fantasy.jpg",
+    "posterShape": "poster",
+    "collection": {
+      "items": [
+        {
+          "id": "tt0120737",
+          "type": "movie",
+          "name": "The Lord of the Rings: The Fellowship of the Ring",
+          "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+          "background": "https://images.metahub.space/background/medium/tt0120737/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Elijah Wood",
+            "Ian McKellen",
+            "Orlando Bloom",
+            "Alan Howard"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "A young hobbit inherits a dangerous ring and sets out with eight companions to destroy it.",
+          "trailers": [
+            {
+              "source": "_nZdmwHrcnw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0167261",
+          "type": "movie",
+          "name": "The Lord of the Rings: The Two Towers",
+          "poster": "https://images.metahub.space/poster/medium/tt0167261/img",
+          "background": "https://images.metahub.space/background/medium/tt0167261/img",
+          "releaseInfo": "2002",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Elijah Wood",
+            "Ian McKellen",
+            "Viggo Mortensen"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "The broken fellowship fights on separate fronts as Frodo and Sam are led toward Mordor by Gollum.",
+          "trailers": [
+            {
+              "source": "nuTU5XcZTLA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0167260",
+          "type": "movie",
+          "name": "The Lord of the Rings: The Return of the King",
+          "poster": "https://images.metahub.space/poster/medium/tt0167260/img",
+          "background": "https://images.metahub.space/background/medium/tt0167260/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Elijah Wood",
+            "Viggo Mortensen",
+            "Ian McKellen",
+            "Noel Appleby"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "Frodo and Sam near Mount Doom while their friends make a last stand against Sauron.",
+          "trailers": [
+            {
+              "source": "zckJCxYxn1g",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0457430",
+          "type": "movie",
+          "name": "Pan's Labyrinth",
+          "poster": "https://images.metahub.space/poster/medium/tt0457430/img",
+          "background": "https://images.metahub.space/background/medium/tt0457430/img",
+          "releaseInfo": "2006",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "War"
+          ],
+          "cast": [
+            "Ivana Baquero",
+            "Ariadna Gil",
+            "Sergi López",
+            "Maribel Verdú"
+          ],
+          "director": [
+            "Guillermo del Toro"
+          ],
+          "description": "In Spain in 1944, a girl with a cruel stepfather is given three tasks by a faun.",
+          "trailers": [
+            {
+              "source": "OBGKGm3RYos",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0304141",
+          "type": "movie",
+          "name": "Harry Potter and the Prisoner of Azkaban",
+          "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
+          "background": "https://images.metahub.space/background/medium/tt0304141/img",
+          "releaseInfo": "2004",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "cast": [
+            "Daniel Radcliffe",
+            "Emma Watson",
+            "Rupert Grint"
+          ],
+          "director": [
+            "Alfonso Cuarón"
+          ],
+          "description": "In his third year at Hogwarts, Harry learns that an escaped prisoner may be coming for him.",
+          "trailers": [
+            {
+              "source": "VwErvYgoH70",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0093779",
+          "type": "movie",
+          "name": "The Princess Bride",
+          "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
+          "background": "https://images.metahub.space/background/medium/tt0093779/img",
+          "releaseInfo": "1987",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Family"
+          ],
+          "cast": [
+            "Cary Elwes",
+            "Mandy Patinkin",
+            "Robin Wright"
+          ],
+          "director": [
+            "Rob Reiner"
+          ],
+          "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince.",
+          "trailers": [
+            {
+              "source": "ltpgBg-duQE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0032138",
+          "type": "movie",
+          "name": "The Wizard of Oz",
+          "poster": "https://images.metahub.space/poster/medium/tt0032138/img",
+          "background": "https://images.metahub.space/background/medium/tt0032138/img",
+          "releaseInfo": "1939",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "cast": [
+            "Judy Garland",
+            "Frank Morgan",
+            "Ray Bolger",
+            "Bert Lahr"
+          ],
+          "director": [
+            "Victor Fleming",
+            "George Cukor",
+            "Norman Taurog"
+          ],
+          "description": "A tornado carries a Kansas farm girl to a magical land, and a yellow brick road may lead her home.",
+          "trailers": [
+            {
+              "source": "b_A2twyZevo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5580390",
+          "type": "movie",
+          "name": "The Shape of Water",
+          "poster": "https://images.metahub.space/poster/medium/tt5580390/img",
+          "background": "https://images.metahub.space/background/medium/tt5580390/img",
+          "releaseInfo": "2017",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Romance"
+          ],
+          "cast": [
+            "Sally Hawkins",
+            "Octavia Spencer",
+            "Michael Shannon"
+          ],
+          "director": [
+            "Guillermo del Toro"
+          ],
+          "description": "A mute cleaner in a secret 1960s laboratory falls in love with the creature held there.",
+          "trailers": [
+            {
+              "source": "oRKnlUanptY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0319061",
+          "type": "movie",
+          "name": "Big Fish",
+          "poster": "https://images.metahub.space/poster/medium/tt0319061/img",
+          "background": "https://images.metahub.space/background/medium/tt0319061/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Ewan McGregor",
+            "Albert Finney",
+            "Billy Crudup"
+          ],
+          "director": [
+            "Tim Burton"
+          ],
+          "description": "A son tries to separate fact from fiction in the tall tales of his dying father.",
+          "trailers": [
+            {
+              "source": "T6M-jwyz28U",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0099487",
+          "type": "movie",
+          "name": "Edward Scissorhands",
+          "poster": "https://images.metahub.space/poster/medium/tt0099487/img",
+          "background": "https://images.metahub.space/background/medium/tt0099487/img",
+          "releaseInfo": "1990",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Romance"
+          ],
+          "cast": [
+            "Johnny Depp",
+            "Winona Ryder",
+            "Dianne Wiest"
+          ],
+          "director": [
+            "Tim Burton"
+          ],
+          "description": "A gentle artificial man with scissors for hands is taken in by a suburban family.",
+          "trailers": [
+            {
+              "source": "S8bBjpUBbro",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0486655",
+          "type": "movie",
+          "name": "Stardust",
+          "poster": "https://images.metahub.space/poster/medium/tt0486655/img",
+          "background": "https://images.metahub.space/background/medium/tt0486655/img",
+          "releaseInfo": "2007",
+          "genres": [
+            "Adventure",
+            "Fantasy",
+            "Romance"
+          ],
+          "cast": [
+            "Charlie Cox",
+            "Claire Danes",
+            "Sienna Miller",
+            "Ian McKellen",
+            "Bimbo Hart"
+          ],
+          "director": [
+            "Matthew Vaughn"
+          ],
+          "description": "A young man crosses into a magical realm to fetch a fallen star, who turns out to be a woman.",
+          "trailers": [
+            {
+              "source": "8fsi_QqU5j8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0088323",
+          "type": "movie",
+          "name": "The NeverEnding Story",
+          "poster": "https://images.metahub.space/poster/medium/tt0088323/img",
+          "background": "https://images.metahub.space/background/medium/tt0088323/img",
+          "releaseInfo": "1984",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Family"
+          ],
+          "cast": [
+            "Noah Hathaway",
+            "Barret Oliver",
+            "Tami Stronach",
+            "Gerald McRaney",
+            "Chris Eastman"
+          ],
+          "director": [
+            "Wolfgang Petersen"
+          ],
+          "description": "A bullied boy opens a mysterious book and finds that its fantasy world needs him.",
+          "trailers": [
+            {
+              "source": "ToUgsvlsemo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0091369",
+          "type": "movie",
+          "name": "Labyrinth",
+          "poster": "https://images.metahub.space/poster/medium/tt0091369/img",
+          "background": "https://images.metahub.space/background/medium/tt0091369/img",
+          "releaseInfo": "1986",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "cast": [
+            "David Bowie",
+            "Jennifer Connelly",
+            "Toby Froud",
+            "Shelley Thompson",
+            "Christopher Malcolm"
+          ],
+          "director": [
+            "Jim Henson"
+          ],
+          "description": "A girl has thirteen hours to cross a maze and win her baby brother back from the Goblin King.",
+          "trailers": [
+            {
+              "source": "8bJy0GF2RZ0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0120689",
+          "type": "movie",
+          "name": "The Green Mile",
+          "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
+          "background": "https://images.metahub.space/background/medium/tt0120689/img",
+          "releaseInfo": "1999",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Tom Hanks",
+            "Michael Clarke Duncan",
+            "David Morse"
+          ],
+          "director": [
+            "Frank Darabont"
+          ],
+          "description": "Prison guards on death row discover that a gentle giant awaiting execution has a miraculous gift.",
+          "trailers": [
+            {
+              "source": "Bg7epsq0OIQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0347149",
+          "type": "movie",
+          "name": "Howl's Moving Castle",
+          "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
+          "background": "https://images.metahub.space/background/medium/tt0347149/img",
+          "releaseInfo": "2004",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Family"
+          ],
+          "cast": [
+            "Chieko Baisho",
+            "Takuya Kimura",
+            "Tatsuya Gashûin"
+          ],
+          "director": [
+            "Hayao Miyazaki"
+          ],
+          "description": "A young woman cursed with old age finds refuge in a wizard's walking castle.",
+          "trailers": [
+            {
+              "source": "ARCQf2CEr8k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0363771",
+          "type": "movie",
+          "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+          "poster": "https://images.metahub.space/poster/medium/tt0363771/img",
+          "background": "https://images.metahub.space/background/medium/tt0363771/img",
+          "releaseInfo": "2005",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "cast": [
+            "Tilda Swinton",
+            "Georgie Henley",
+            "William Moseley",
+            "Skandar Keynes",
+            "Anna Popplewell"
+          ],
+          "director": [
+            "Andrew Adamson"
+          ],
+          "description": "Four children walk through a wardrobe into a land frozen by a witch.",
+          "trailers": [
+            {
+              "source": "3mKPrxjwF7A",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0096446",
+          "type": "movie",
+          "name": "Willow",
+          "poster": "https://images.metahub.space/poster/medium/tt0096446/img",
+          "background": "https://images.metahub.space/background/medium/tt0096446/img",
+          "releaseInfo": "1988",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Val Kilmer",
+            "Joanne Whalley",
+            "Warwick Davis",
+            "Jean Marsh"
+          ],
+          "director": [
+            "Ron Howard"
+          ],
+          "description": "A small farmer and aspiring magician must protect a baby from an evil queen.",
+          "trailers": [
+            {
+              "source": "9KhFp9fqrHc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0083791",
+          "type": "movie",
+          "name": "The Dark Crystal",
+          "poster": "https://images.metahub.space/poster/medium/tt0083791/img",
+          "background": "https://images.metahub.space/background/medium/tt0083791/img",
+          "releaseInfo": "1982",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "cast": [
+            "Jim Henson",
+            "Kathryn Mullen",
+            "Frank Oz",
+            "Dave Goelz",
+            "Steve Whitmire"
+          ],
+          "director": [
+            "Jim Henson",
+            "Frank Oz"
+          ],
+          "description": "On a dying planet, a young Gelfling must restore a shattered crystal before the Skeksis rule for ever.",
+          "trailers": [
+            {
+              "source": "P5Dj3jhy7xM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2906216",
+          "type": "movie",
+          "name": "Dungeons & Dragons: Honor Among Thieves",
+          "poster": "https://images.metahub.space/poster/medium/tt2906216/img",
+          "background": "https://images.metahub.space/background/medium/tt2906216/img",
+          "releaseInfo": "2023",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "cast": [
+            "Chris Pine",
+            "Michelle Rodriguez",
+            "Regé-Jean Page",
+            "Justice Smith"
+          ],
+          "director": [
+            "John Francis Daley",
+            "Jonathan Goldstein"
+          ],
+          "description": "A charming thief and a band of misfits set out to steal back a lost relic.",
+          "trailers": [
+            {
+              "source": "9LLOLEBlVIA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0082198",
+          "type": "movie",
+          "name": "Conan the Barbarian",
+          "poster": "https://images.metahub.space/poster/medium/tt0082198/img",
+          "background": "https://images.metahub.space/background/medium/tt0082198/img",
+          "releaseInfo": "1982",
+          "genres": [
+            "Adventure",
+            "Fantasy"
+          ],
+          "cast": [
+            "Arnold Schwarzenegger",
+            "James Earl Jones",
+            "Max von Sydow",
+            "Sandahl Bergman"
+          ],
+          "director": [
+            "John Milius"
+          ],
+          "description": "A warrior raised in slavery seeks revenge on the snake-cult leader who murdered his parents.",
+          "trailers": [
+            {
+              "source": "mwLBes2Gr8E",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0038650",
+          "type": "movie",
+          "name": "It's a Wonderful Life",
+          "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
+          "background": "https://images.metahub.space/background/medium/tt0038650/img",
+          "releaseInfo": "1946",
+          "genres": [
+            "Drama",
+            "Family",
+            "Fantasy"
+          ],
+          "cast": [
+            "James Stewart",
+            "Donna Reed",
+            "Lionel Barrymore",
+            "Thomas Mitchell"
+          ],
+          "director": [
+            "Frank Capra"
+          ],
+          "description": "On Christmas Eve, an angel shows a despairing man what his town would be without him.",
+          "trailers": [
+            {
+              "source": "iLR3gZrU2Xo",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

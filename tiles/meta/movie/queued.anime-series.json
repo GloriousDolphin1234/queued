@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "id": "queued.anime-series",
+    "type": "movie",
+    "name": "Anime series",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/anime-series.jpg",
+    "posterShape": "landscape",
+    "collection": {
+      "items": [
+        {
+          "id": "tt2560140",
+          "type": "series",
+          "name": "Attack on Titan",
+          "poster": "https://images.metahub.space/poster/medium/tt2560140/img",
+          "background": "https://images.metahub.space/background/medium/tt2560140/img",
+          "releaseInfo": "2013–2023",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Jessie James Grelle",
+            "Bryce Papenbrook",
+            "Trina Nishimura",
+            "Yûki Kaji"
+          ],
+          "director": [
+            "Yasuko Kobayashi",
+            "Hiroshi Seko"
+          ],
+          "description": "Behind giant walls, a boy vows to destroy the man-eating titans that attacked his home.",
+          "trailers": [
+            {
+              "source": "HJaUvV9Hwgs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1355642",
+          "type": "series",
+          "name": "Fullmetal Alchemist: Brotherhood",
+          "poster": "https://images.metahub.space/poster/medium/tt1355642/img",
+          "background": "https://images.metahub.space/background/medium/tt1355642/img",
+          "releaseInfo": "2009–2010",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Kent Williams",
+            "Iemasa Kayumi",
+            "Romi Park",
+            "Muriel Hofmann"
+          ],
+          "director": [
+            "Hiromu Arakawa"
+          ],
+          "description": "Two brothers search for the philosopher's stone to restore the bodies they lost to alchemy.",
+          "trailers": [
+            {
+              "source": "RNwNA1M8A94",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0877057",
+          "type": "series",
+          "name": "Death Note",
+          "poster": "https://images.metahub.space/poster/medium/tt0877057/img",
+          "background": "https://images.metahub.space/background/medium/tt0877057/img",
+          "releaseInfo": "2006–2007",
+          "genres": [
+            "Animation",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Mamoru Miyano",
+            "Brad Swaile",
+            "Vincent Tong",
+            "Ryô Naitô"
+          ],
+          "director": [],
+          "description": "A student finds a notebook that kills anyone whose name is written in it.",
+          "trailers": [
+            {
+              "source": "NlJZ-YgAt-c",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0213338",
+          "type": "series",
+          "name": "Cowboy Bebop",
+          "poster": "https://images.metahub.space/poster/medium/tt0213338/img",
+          "background": "https://images.metahub.space/background/medium/tt0213338/img",
+          "releaseInfo": "1998–1999",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Koichi Yamadera",
+            "Unsho Ishizuka",
+            "Megumi Hayashibara",
+            "Isshin Chiba"
+          ],
+          "director": [
+            "Shin'ichirô Watanabe"
+          ],
+          "description": "A crew of bounty hunters drifts through space, short of money and haunted by the past.",
+          "trailers": [
+            {
+              "source": "RI08P5SaJNU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt22248376",
+          "type": "series",
+          "name": "Frieren: Beyond Journey's End",
+          "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+          "background": "https://images.metahub.space/background/medium/tt22248376/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "cast": [
+            "Atsumi Tanezaki",
+            "Kana Ichinose",
+            "Mallorie Rodak",
+            "Jill Harris"
+          ],
+          "director": [
+            "Tsukasa Abe",
+            "Kanehito Yamada"
+          ],
+          "description": "An elf mage who outlives her fellow heroes sets out to understand the people she lost.",
+          "trailers": [
+            {
+              "source": "qgQunxD0qCk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2098220",
+          "type": "series",
+          "name": "Hunter x Hunter",
+          "poster": "https://images.metahub.space/poster/medium/tt2098220/img",
+          "background": "https://images.metahub.space/background/medium/tt2098220/img",
+          "releaseInfo": "2011–2014",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Issei Futamata",
+            "Megumi Han",
+            "Cristina Valenzuela",
+            "Mariya Ise"
+          ],
+          "director": [
+            "Yoshihiro Togashi"
+          ],
+          "description": "A boy sets out to pass a dangerous exam and find the father who left him.",
+          "trailers": [
+            {
+              "source": "d6kBeJjTGnY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9335498",
+          "type": "series",
+          "name": "Demon Slayer: Kimetsu no Yaiba",
+          "poster": "https://images.metahub.space/poster/medium/tt9335498/img",
+          "background": "https://images.metahub.space/background/medium/tt9335498/img",
+          "releaseInfo": "2019–2024",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Natsuki Hanae",
+            "Zach Aguilar",
+            "Abby Trott",
+            "Akari Kitô"
+          ],
+          "director": [
+            "Koyoharu Gotouge"
+          ],
+          "description": "A kind-hearted boy becomes a demon slayer to save the sister who has been turned into a demon.",
+          "trailers": [
+            {
+              "source": "SWAMTXfqer0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt12343534",
+          "type": "series",
+          "name": "Jujutsu Kaisen",
+          "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+          "background": "https://images.metahub.space/background/medium/tt12343534/img",
+          "releaseInfo": "2020–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Jun'ya Enoki",
+            "Adam McArthur",
+            "Yuma Uchida",
+            "Yuichi Nakamura"
+          ],
+          "director": [],
+          "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
+          "trailers": [
+            {
+              "source": "pkKu9hLT-t8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0388629",
+          "type": "series",
+          "name": "One Piece",
+          "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+          "background": "https://images.metahub.space/background/medium/tt0388629/img",
+          "releaseInfo": "1999–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Mayumi Tanaka",
+            "Akemi Okamura",
+            "Kazuya Nakai",
+            "Kappei Yamaguchi"
+          ],
+          "director": [
+            "Eiichirô Oda"
+          ],
+          "description": "A boy with a body like rubber sails with his crew in search of the greatest pirate treasure.",
+          "trailers": [
+            {
+              "source": "1KMcoJBMWE4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1910272",
+          "type": "series",
+          "name": "Steins;Gate",
+          "poster": "https://images.metahub.space/poster/medium/tt1910272/img",
+          "background": "https://images.metahub.space/background/medium/tt1910272/img",
+          "releaseInfo": "2011–2015",
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Mamoru Miyano",
+            "Asami Imai",
+            "Kana Hanazawa",
+            "Ashly Burch"
+          ],
+          "director": [
+            "Chiyomaru Shikura"
+          ],
+          "description": "A self-declared mad scientist finds a way to send messages to the past and pays dearly for it.",
+          "trailers": [
+            {
+              "source": "uMYhjVwp0Fk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0112159",
+          "type": "series",
+          "name": "Neon Genesis Evangelion",
+          "poster": "https://images.metahub.space/poster/medium/tt0112159/img",
+          "background": "https://images.metahub.space/background/medium/tt0112159/img",
+          "releaseInfo": "1995–1996",
+          "genres": [
+            "Animation",
+            "Action",
+            "Drama"
+          ],
+          "cast": [
+            "Megumi Ogata",
+            "Megumi Hayashibara",
+            "Kotono Mitsuishi",
+            "Yuriko Yamaguchi"
+          ],
+          "director": [
+            "Hideaki Anno"
+          ],
+          "description": "Teenagers pilot giant machines against mysterious beings that threaten what is left of humanity.",
+          "trailers": [
+            {
+              "source": "13nSISwxrY4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt10233448",
+          "type": "series",
+          "name": "Vinland Saga",
+          "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
+          "background": "https://images.metahub.space/background/medium/tt10233448/img",
+          "releaseInfo": "2019–2023",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Shinya Takahashi",
+            "Yûto Uemura",
+            "Mike Haimoto",
+            "Hiroki Gotô"
+          ],
+          "director": [],
+          "description": "A young Viking seeks revenge on the man who killed his father.",
+          "trailers": [
+            {
+              "source": "f8JrZ7Q_p-8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0434706",
+          "type": "series",
+          "name": "Monster",
+          "poster": "https://images.metahub.space/poster/medium/tt0434706/img",
+          "background": "https://images.metahub.space/background/medium/tt0434706/img",
+          "releaseInfo": "2004–2005",
+          "genres": [
+            "Animation",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Hidenobu Kiuchi",
+            "Liam O'Brien",
+            "Eiji Hanawa",
+            "Mamiko Noto"
+          ],
+          "director": [
+            "Naoki Urasawa"
+          ],
+          "description": "A brilliant surgeon hunts the killer whose life he once saved.",
+          "trailers": [
+            {
+              "source": "9aS-EgdAq6U",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0994314",
+          "type": "series",
+          "name": "Code Geass: Lelouch of the Rebellion",
+          "poster": "https://images.metahub.space/poster/medium/tt0994314/img",
+          "background": "https://images.metahub.space/background/medium/tt0994314/img",
+          "releaseInfo": "2006–2008",
+          "genres": [
+            "Animation",
+            "Action",
+            "Drama"
+          ],
+          "cast": [
+            "Jun Fukuyama",
+            "Takahiro Sakurai",
+            "Johnny Yong Bosch",
+            "Yukana"
+          ],
+          "director": [
+            "Ichirô Ôkouchi",
+            "Gorô Taniguchi"
+          ],
+          "description": "An exiled prince gains the power to command anyone and leads a rebellion against an empire.",
+          "trailers": [
+            {
+              "source": "Ab9ztHX-DVg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5897304",
+          "type": "series",
+          "name": "Mob Psycho 100",
+          "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+          "background": "https://images.metahub.space/background/medium/tt5897304/img",
+          "releaseInfo": "2016–2022",
+          "genres": [
+            "Animation",
+            "Action",
+            "Comedy"
+          ],
+          "cast": [
+            "Setsuo Ito",
+            "Takahiro Sakurai",
+            "Miyu Irino",
+            "Akio Otsuka"
+          ],
+          "director": [],
+          "description": "A shy schoolboy with enormous psychic power tries to live a normal life.",
+          "trailers": [
+            {
+              "source": "hUKC0fZ6Phw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4508902",
+          "type": "series",
+          "name": "One Punch Man",
+          "poster": "https://images.metahub.space/poster/medium/tt4508902/img",
+          "background": "https://images.metahub.space/background/medium/tt4508902/img",
+          "releaseInfo": "2015–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Comedy"
+          ],
+          "cast": [
+            "Makoto Furukawa",
+            "Kaito Ishikawa",
+            "Max Mittelman",
+            "Zach Aguilar"
+          ],
+          "director": [
+            "Yusuke Murata"
+          ],
+          "description": "A hero who can defeat any enemy with a single punch is terribly bored.",
+          "trailers": [
+            {
+              "source": "Poo5lqoWSGw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13616990",
+          "type": "series",
+          "name": "Chainsaw Man",
+          "poster": "https://images.metahub.space/poster/medium/tt13616990/img",
+          "background": "https://images.metahub.space/background/medium/tt13616990/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Animation",
+            "Action",
+            "Fantasy"
+          ],
+          "cast": [
+            "Kikunosuke Toya",
+            "Ryan Colt Levy",
+            "Tomori Kusunoki"
+          ],
+          "director": [],
+          "description": "A poor young man merges with his chainsaw devil and joins a team of devil hunters.",
+          "trailers": [
+            {
+              "source": "Sv_utkSJhkY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13706018",
+          "type": "series",
+          "name": "Spy x Family",
+          "poster": "https://images.metahub.space/poster/medium/tt13706018/img",
+          "background": "https://images.metahub.space/background/medium/tt13706018/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Comedy"
+          ],
+          "cast": [
+            "Takuya Eguchi",
+            "Saori Hayami",
+            "Atsumi Tanezaki"
+          ],
+          "director": [],
+          "description": "A spy, an assassin and a telepathic child form a pretend family, each hiding a secret.",
+          "trailers": [
+            {
+              "source": "ofXigq9aIpo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0423731",
+          "type": "series",
+          "name": "Samurai Champloo",
+          "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+          "background": "https://images.metahub.space/background/medium/tt0423731/img",
+          "releaseInfo": "2004–2005",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Kazuya Nakai",
+            "Ginpei Sato",
+            "Ayako Kawasumi",
+            "Steve Blum"
+          ],
+          "director": [
+            "Shin'ichirô Watanabe"
+          ],
+          "description": "A waitress and two rival swordsmen search Edo-era Japan for a samurai who smells of sunflowers.",
+          "trailers": [
+            {
+              "source": "W3z0rNxMlrA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0988824",
+          "type": "series",
+          "name": "Naruto: Shippuden",
+          "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
+          "background": "https://images.metahub.space/background/medium/tt0988824/img",
+          "releaseInfo": "2007–2017",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Alexandre Crépet",
+            "Junko Takeuchi",
+            "Maile Flanagan",
+            "Chie Nakamura"
+          ],
+          "director": [
+            "Masashi Kishimoto"
+          ],
+          "description": "Older and stronger, Naruto returns to his village to face a dangerous group and save a lost friend.",
+          "trailers": [
+            {
+              "source": "22R0j8UKRzY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5626028",
+          "type": "series",
+          "name": "My Hero Academia",
+          "poster": "https://images.metahub.space/poster/medium/tt5626028/img",
+          "background": "https://images.metahub.space/background/medium/tt5626028/img",
+          "releaseInfo": "2016–2026",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Daiki Yamashita",
+            "Justin Briner",
+            "Nobuhiko Okamoto"
+          ],
+          "director": [],
+          "description": "A boy born without powers enters a famous school for heroes.",
+          "trailers": [
+            {
+              "source": "broyogKLs2Y",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3398540",
+          "type": "series",
+          "name": "Haikyuu!!",
+          "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
+          "background": "https://images.metahub.space/background/medium/tt3398540/img",
+          "releaseInfo": "2014–2020",
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Ayumu Murase",
+            "Kaito Ishikawa",
+            "Yu Hayashi",
+            "Satoshi Hino"
+          ],
+          "director": [
+            "Haruichi Furudate"
+          ],
+          "description": "A short but determined student joins his school volleyball team and aims for the nationals.",
+          "trailers": [
+            {
+              "source": "KhZG9Uw7PxM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt30217403",
+          "type": "series",
+          "name": "Dandadan",
+          "poster": "https://images.metahub.space/poster/medium/tt30217403/img",
+          "background": "https://images.metahub.space/background/medium/tt30217403/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Shion Wakayama",
+            "Natsuki Hanae",
+            "Abby Trott"
+          ],
+          "director": [],
+          "description": "A girl who believes in ghosts and a boy who believes in aliens find out that they are both right.",
+          "trailers": [
+            {
+              "source": "uXr9Ha9qRHE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt21209876",
+          "type": "series",
+          "name": "Solo Leveling",
+          "poster": "https://images.metahub.space/poster/medium/tt21209876/img",
+          "background": "https://images.metahub.space/background/medium/tt21209876/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Taito Ban",
+            "Aleks Le",
+            "Rebecca Wang",
+            "Makoto Furukawa",
+            "SungWon Cho"
+          ],
+          "director": [
+            "Chugong"
+          ],
+          "description": "The weakest of the monster hunters gains the power to grow stronger without limit.",
+          "trailers": [
+            {
+              "source": "LrNvF8gcJPM",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

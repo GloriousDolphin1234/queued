@@ -1,0 +1,68 @@
+{
+  "metas": [
+    {
+      "id": "queued.trending-movies",
+      "type": "movie",
+      "name": "Trending movies",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/trending-movies.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.trending-series",
+      "type": "movie",
+      "name": "Trending series",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/trending-series.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.4k-showcase-movies",
+      "type": "movie",
+      "name": "4K showcase movies",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/4k-showcase-movies.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.best-picture-winners",
+      "type": "movie",
+      "name": "Best Picture winners",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/best-picture-winners.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.mind-bending-movies",
+      "type": "movie",
+      "name": "Mind-bending movies",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/mind-bending-movies.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.anime-series",
+      "type": "movie",
+      "name": "Anime series",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/anime-series.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.best-of-the-90s",
+      "type": "movie",
+      "name": "Best of the 90s",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/best-of-the-90s.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    },
+    {
+      "id": "queued.family-movies",
+      "type": "movie",
+      "name": "Family movies",
+      "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/family-movies.jpg",
+      "posterShape": "landscape",
+      "collection": {}
+    }
+  ]
+}

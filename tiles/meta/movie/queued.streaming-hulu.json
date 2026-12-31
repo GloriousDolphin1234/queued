@@ -1,0 +1,576 @@
+{
+  "meta": {
+    "id": "queued.streaming-hulu",
+    "type": "movie",
+    "name": "Hulu",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/streaming-hulu.jpg",
+    "posterShape": "landscape",
+    "collection": {
+      "items": [
+        {
+          "id": "tt5834204",
+          "type": "series",
+          "name": "The Handmaid's Tale",
+          "poster": "https://images.metahub.space/poster/medium/tt5834204/img",
+          "background": "https://images.metahub.space/background/medium/tt5834204/img",
+          "releaseInfo": "2017–2025",
+          "genres": [
+            "Drama",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "cast": [
+            "Elisabeth Moss",
+            "Yvonne Strahovski",
+            "Ann Dowd"
+          ],
+          "director": [
+            "Bruce Miller"
+          ],
+          "description": "In a brutal theocracy, a woman forced to bear children for the powerful fights to survive.",
+          "trailers": [
+            {
+              "source": "81PyH5TH-NQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt11691774",
+          "type": "series",
+          "name": "Only Murders in the Building",
+          "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+          "background": "https://images.metahub.space/background/medium/tt11691774/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Steve Martin",
+            "Martin Short",
+            "Selena Gomez",
+            "Michael Cyril Creighton"
+          ],
+          "director": [],
+          "description": "Three neighbours who love true crime start a podcast about a death in their own building.",
+          "trailers": [
+            {
+              "source": "dKyX8rocAB8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9174558",
+          "type": "series",
+          "name": "Dopesick",
+          "poster": "https://images.metahub.space/poster/medium/tt9174558/img",
+          "background": "https://images.metahub.space/background/medium/tt9174558/img",
+          "releaseInfo": "2021",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Michael Keaton",
+            "Peter Sarsgaard",
+            "Michael Stuhlbarg",
+            "Will Poulter"
+          ],
+          "director": [
+            "Danny Strong"
+          ],
+          "description": "A drug company's painkiller fuels an addiction crisis in American towns.",
+          "trailers": [
+            {
+              "source": "EzrLrUG2QVk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt10166622",
+          "type": "series",
+          "name": "The Dropout",
+          "poster": "https://images.metahub.space/poster/medium/tt10166622/img",
+          "background": "https://images.metahub.space/background/medium/tt10166622/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Biography",
+            "Drama"
+          ],
+          "cast": [
+            "Amanda Seyfried",
+            "Naveen Andrews",
+            "Michel Gill"
+          ],
+          "director": [
+            "Elizabeth Meriwether"
+          ],
+          "description": "Elizabeth Holmes builds a blood-testing company on a promise that does not work.",
+          "trailers": [
+            {
+              "source": "W7rlZLw9m10",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2235759",
+          "type": "series",
+          "name": "The Great",
+          "poster": "https://images.metahub.space/poster/medium/tt2235759/img",
+          "background": "https://images.metahub.space/background/medium/tt2235759/img",
+          "releaseInfo": "2020–2023",
+          "genres": [
+            "Biography",
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Elle Fanning",
+            "Phoebe Fox",
+            "Gwilym Lee"
+          ],
+          "director": [
+            "Tony McNamara"
+          ],
+          "description": "Catherine the Great plots to overthrow her terrible husband in a very loose take on Russian history.",
+          "trailers": [
+            {
+              "source": "EZ0miUsNFx8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9059760",
+          "type": "series",
+          "name": "Normal People",
+          "poster": "https://images.metahub.space/poster/medium/tt9059760/img",
+          "background": "https://images.metahub.space/background/medium/tt9059760/img",
+          "releaseInfo": "2020",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "cast": [
+            "Daisy Edgar-Jones",
+            "Paul Mescal",
+            "Desmond Eastwood"
+          ],
+          "director": [],
+          "description": "Two Irish teenagers drift in and out of each other's lives from school to university.",
+          "trailers": [
+            {
+              "source": "UmjBAjsLMms",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27444205",
+          "type": "series",
+          "name": "Paradise",
+          "poster": "https://images.metahub.space/poster/medium/tt27444205/img",
+          "background": "https://images.metahub.space/background/medium/tt27444205/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Action",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Sarah Shahi",
+            "Sterling K. Brown",
+            "Nicole Brydon Bloom"
+          ],
+          "director": [],
+          "description": "A Secret Service agent falls under suspicion when a former president is killed in a quiet community.",
+          "trailers": [
+            {
+              "source": "tCObCpYScdE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2879552",
+          "type": "series",
+          "name": "11.22.63",
+          "poster": "https://images.metahub.space/poster/medium/tt2879552/img",
+          "background": "https://images.metahub.space/background/medium/tt2879552/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Romance"
+          ],
+          "cast": [
+            "James Franco",
+            "Sarah Gadon",
+            "George MacKay"
+          ],
+          "director": [
+            "Bridget Carpenter"
+          ],
+          "description": "A teacher travels back to 1960 to prevent the assassination of John F. Kennedy.",
+          "trailers": [
+            {
+              "source": "0TPoUOvm9s0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt6548228",
+          "type": "series",
+          "name": "Castle Rock",
+          "poster": "https://images.metahub.space/poster/medium/tt6548228/img",
+          "background": "https://images.metahub.space/background/medium/tt6548228/img",
+          "releaseInfo": "2018–2019",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Horror"
+          ],
+          "cast": [
+            "Bill Skarsgård",
+            "André Holland",
+            "Lizzy Caplan"
+          ],
+          "director": [],
+          "description": "A lawyer returns to a cursed Maine town drawn from the stories of Stephen King.",
+          "trailers": [
+            {
+              "source": "Qnevxf_Lop0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8682948",
+          "type": "series",
+          "name": "The Act",
+          "poster": "https://images.metahub.space/poster/medium/tt8682948/img",
+          "background": "https://images.metahub.space/background/medium/tt8682948/img",
+          "releaseInfo": "2019",
+          "genres": [
+            "Biography",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Patricia Arquette",
+            "Joey King",
+            "AnnaSophia Robb"
+          ],
+          "director": [],
+          "description": "A teenager breaks free of the mother who has kept her sick, in a drama based on a true crime.",
+          "trailers": [
+            {
+              "source": "Y_5fqDZCjQo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8089592",
+          "type": "series",
+          "name": "Little Fires Everywhere",
+          "poster": "https://images.metahub.space/poster/medium/tt8089592/img",
+          "background": "https://images.metahub.space/background/medium/tt8089592/img",
+          "releaseInfo": "2020",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Reese Witherspoon",
+            "Kerry Washington",
+            "Rosemarie DeWitt"
+          ],
+          "director": [],
+          "description": "A perfect suburban family is changed by the arrival of an artist and her daughter.",
+          "trailers": [
+            {
+              "source": "hmooazhNyOY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7649694",
+          "type": "series",
+          "name": "Ramy",
+          "poster": "https://images.metahub.space/poster/medium/tt7649694/img",
+          "background": "https://images.metahub.space/background/medium/tt7649694/img",
+          "releaseInfo": "2019–",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "cast": [
+            "Ramy Youssef",
+            "Amr Waked",
+            "Mohammed Amer"
+          ],
+          "director": [
+            "Ari Katcher",
+            "Ryan Welch",
+            "Ramy Youssef"
+          ],
+          "description": "An Egyptian American in New Jersey is torn between his faith, his friends and his desires.",
+          "trailers": [
+            {
+              "source": "m-_U6WfFz6E",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8324422",
+          "type": "series",
+          "name": "PEN15",
+          "poster": "https://images.metahub.space/poster/medium/tt8324422/img",
+          "background": "https://images.metahub.space/background/medium/tt8324422/img",
+          "releaseInfo": "2019–2021",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Maya Erskine",
+            "Anna Konkle",
+            "Melora Walters"
+          ],
+          "director": [],
+          "description": "Two adult comedians play themselves as thirteen-year-old outcasts in the year 2000.",
+          "trailers": [
+            {
+              "source": "Tdt2COuH4Js",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8577458",
+          "type": "series",
+          "name": "High Fidelity",
+          "poster": "https://images.metahub.space/poster/medium/tt8577458/img",
+          "background": "https://images.metahub.space/background/medium/tt8577458/img",
+          "releaseInfo": "2020",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "cast": [
+            "Zoë Kravitz",
+            "Jake Lacy",
+            "Da'Vine Joy Randolph"
+          ],
+          "director": [
+            "Sarah Kucserka",
+            "Veronica West"
+          ],
+          "description": "A Brooklyn record shop owner goes back over her top five heartbreaks.",
+          "trailers": [
+            {
+              "source": "ZALZLLpUkQw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt6474236",
+          "type": "series",
+          "name": "The Looming Tower",
+          "poster": "https://images.metahub.space/poster/medium/tt6474236/img",
+          "background": "https://images.metahub.space/background/medium/tt6474236/img",
+          "releaseInfo": "2018",
+          "genres": [
+            "Drama",
+            "History"
+          ],
+          "cast": [
+            "Jeff Daniels",
+            "Tahar Rahim",
+            "Wrenn Schmidt",
+            "Bill Camp"
+          ],
+          "director": [],
+          "description": "Rivalry between the FBI and the CIA leaves America exposed in the years before 9/11.",
+          "trailers": [
+            {
+              "source": "MtlfxhG561M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5056196",
+          "type": "series",
+          "name": "Catch-22",
+          "poster": "https://images.metahub.space/poster/medium/tt5056196/img",
+          "background": "https://images.metahub.space/background/medium/tt5056196/img",
+          "releaseInfo": "2019",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Drama"
+          ],
+          "cast": [
+            "Christopher Abbott",
+            "Kyle Chandler",
+            "Daniel David Stewart"
+          ],
+          "director": [],
+          "description": "A US airman in wartime Italy looks for any way out of flying more missions.",
+          "trailers": [
+            {
+              "source": "JARn16yojbQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13018148",
+          "type": "series",
+          "name": "Tell Me Lies",
+          "poster": "https://images.metahub.space/poster/medium/tt13018148/img",
+          "background": "https://images.metahub.space/background/medium/tt13018148/img",
+          "releaseInfo": "2022–2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Grace Van Patten",
+            "Jackson White",
+            "Catherine Missal"
+          ],
+          "director": [],
+          "description": "A college romance turns toxic and marks a group of friends for years.",
+          "trailers": [
+            {
+              "source": "NDTn-G9Ys1M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8760932",
+          "type": "series",
+          "name": "Nine Perfect Strangers",
+          "poster": "https://images.metahub.space/poster/medium/tt8760932/img",
+          "background": "https://images.metahub.space/background/medium/tt8760932/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Nicole Kidman",
+            "Melissa McCarthy",
+            "Aras Aydin"
+          ],
+          "director": [
+            "John-Henry Butterworth",
+            "David E. Kelley"
+          ],
+          "description": "Strangers hoping to heal visit a wellness retreat run by a woman with unusual methods.",
+          "trailers": [
+            {
+              "source": "6UcwbRcsBF8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4975856",
+          "type": "series",
+          "name": "Future Man",
+          "poster": "https://images.metahub.space/poster/medium/tt4975856/img",
+          "background": "https://images.metahub.space/background/medium/tt4975856/img",
+          "releaseInfo": "2017–2020",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "cast": [
+            "Eliza Coupe",
+            "Josh Hutcherson",
+            "Derek Wilson",
+            "Glenne Headly"
+          ],
+          "director": [
+            "Evan Goldberg",
+            "Seth Rogen"
+          ],
+          "description": "A janitor who is great at one video game is recruited to save the future.",
+          "trailers": [
+            {
+              "source": "7wgNIKrlYh0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4789576",
+          "type": "series",
+          "name": "The Path",
+          "poster": "https://images.metahub.space/poster/medium/tt4789576/img",
+          "background": "https://images.metahub.space/background/medium/tt4789576/img",
+          "releaseInfo": "2016–2018",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Aaron Paul",
+            "Michelle Monaghan",
+            "Emma Greenwell"
+          ],
+          "director": [],
+          "description": "A man who belongs to a spiritual movement in upstate New York begins to lose his faith.",
+          "trailers": [
+            {
+              "source": "npmxbKBBF1w",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13354972",
+          "type": "series",
+          "name": "Interior Chinatown",
+          "poster": "https://images.metahub.space/poster/medium/tt13354972/img",
+          "background": "https://images.metahub.space/background/medium/tt13354972/img",
+          "releaseInfo": "2024",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Jimmy O. Yang",
+            "Ronny Chieng",
+            "Chloe Bennet"
+          ],
+          "director": [],
+          "description": "A waiter who feels like a background character in his own life uncovers a Chinatown conspiracy.",
+          "trailers": [
+            {
+              "source": "ndzygetBHV0",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

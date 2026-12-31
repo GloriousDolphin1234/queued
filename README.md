@@ -1,6 +1,6 @@
 # Queued
 
-Queued gives you rows of films and series for Stremio, AIOStreams, Nuvio and Fusion. It has two parts:
+Queued gives you rows of films and series for Stremio, AIOStreams, Nuvio and Jellyfin apps such as Odin. It has two parts:
 
 - **An addon** that works as soon as the site is online, with a set of ready-made rows.
 - **A studio**, a web page where you pick, merge, rename, reorder and filter rows, make cover art, and export the result.
@@ -20,10 +20,10 @@ Everything you need in the studio works without an API key and without signing u
 - Make covers in many styles. Rows for streaming services can use the logo of the service.
 - Import a list from MDBList, or a CSV file exported from Letterboxd or IMDb.
 - Share a build as a link, or download a backup file and restore it on another device.
-- Preview the result as a TV, a phone or a Fusion screen.
+- Preview the result as a TV, a phone or a tablet.
 - Install the ready-made rows in your apps.
 
-Cover tiles appear in Fusion and Nuvio. Stremio has no tiles, so there the same rows appear one below the other.
+Cover tiles appear in Nuvio, in AIOStreams' own app and, through AIOStreams, in Jellyfin apps. Stremio has no tiles, so there the same rows appear one below the other.
 
 To export **your own** build as an addon address, the rows need to be served from somewhere. If the owner of the site has set up the [optional Worker](#4-optional-personal-links-with-a-cloudflare-worker), your link is ready and you need no account. Otherwise you publish to your own free GitHub repository, or set up the Worker yourself.
 
@@ -56,7 +56,7 @@ In these steps, `<user>` is your GitHub name and `<repo>` is the name of the rep
 
 ## 2. Use the ready-made addon
 
-There is nothing to set up. Copy `https://<user>.github.io/<repo>/manifest.json` and add it to an app as described in [step 5](#5-add-it-to-your-apps).
+There is nothing to set up. Copy `https://<user>.github.io/<repo>/manifest.json` and add it to an app as described in [step 5](#5-install-it-in-your-apps).
 
 The rows in this addon are the ones marked as default in `catalogs_index.json`. You can change that in the curator.
 
@@ -127,32 +127,51 @@ npx wrangler deploy
 
 Keep the other values that are already in that part.
 
-## 5. Add it to your apps
+## 5. Install it in your apps
 
-Use the address of the ready-made addon, your Worker link, or the address you get after publishing to GitHub. It always ends in `/manifest.json`.
+Every build has two addresses. The **Export** part of the studio shows the right one for each app.
 
-**AIOStreams**
+| Address | Ends in | For |
+| --- | --- | --- |
+| Ordinary address | `/manifest.json` | Stremio, Nuvio, and AIOStreams when you watch in Stremio |
+| Tiles address | `/tiles/manifest.json` | AIOStreams when you watch in its own app or in a Jellyfin app |
+
+Never put the tiles address straight into Stremio or Nuvio. They would show each tile as a broken movie.
+
+### Stremio
+
+Press **Install in Stremio** in the studio, or scan the QR code with your phone. You can also paste the ordinary address into the search field on the Addons page of Stremio. Tiles appear as ordinary rows.
+
+### AIOStreams
 
 1. Open the configure page of your AIOStreams and go to **Addons**.
-2. In the **Marketplace**, choose **Add it by URL**. On older versions, install **Custom** from the Marketplace.
-3. Paste the address in **Manifest URL** and press **Add addon**.
-4. Save your configuration. Reinstall AIOStreams in your app if the new rows do not appear.
+2. Choose **Add by URL**. On older versions, install **Custom** from the Marketplace.
+3. Paste the address in **Manifest URL**: the ordinary address if you watch in Stremio, the tiles address if you watch in the AIOStreams app or a Jellyfin app.
+4. For the tiles address, keep an addon for title details there too, such as AIOMetadata or Cinemeta. Without one, titles open empty.
+5. Save. Reinstall AIOStreams in Stremio if the new rows do not appear.
 
 A shared AIOStreams host can have its own rules about which addresses it accepts.
 
-**Stremio**
+### Odin
 
-Press **Install in Stremio** in the studio, or scan the QR code with your phone. You can also paste the address into the search field on the Addons page of Stremio.
+Odin signs in to a Jellyfin server, and AIOStreams can be that server. You need an AIOStreams configuration, on a public instance or your own.
 
-**Nuvio**
+1. Add the **tiles address** to AIOStreams as described above, with an addon for title details, and save.
+2. In AIOStreams, open **AIOStreams app**, then **Setup**. Under **Connect**, copy the **Address with a sign-in picker**. Treat it like a password.
+3. In Odin, add a Jellyfin server with that address, pick your profile and enter your AIOStreams password.
 
-Open **Settings**, then **Addons**, paste the address and install it.
+This follows the AIOStreams documentation for Jellyfin apps. It has not been tried in Odin itself yet.
 
-**Fusion**
+### Nuvio
 
-1. Add the address to Fusion as an addon.
-2. In the studio, choose **Fusion** and copy or download the JSON.
-3. Import that JSON in the widget settings of Fusion.
+1. Open **Settings**, then **Addons**, paste the ordinary address in **Addon URL** and choose **Install Addon**.
+2. For tiles, download the JSON file from the Nuvio part of the studio and import it under **Collections** in Nuvio.
+
+### More apps
+
+- **Infuse, Swiftfin, Findroid, Streamyfin and Kodi** work the same way as Odin: tiles address in AIOStreams, then sign in to AIOStreams as a Jellyfin server. Some of them draw every tile as a portrait picture.
+- **Any app that takes Stremio addons** uses the ordinary address.
+- **Fusion** is no longer developed. If you still have it, the studio makes a widget file for it under **More apps**. The collection builder in AIOMetadata can import that file too.
 
 ## 6. Change your setup later
 
@@ -214,7 +233,7 @@ To run everything on your own Mac, go to the folder in Terminal, run `python3 -m
 ## 9. Limits
 
 - **A Gist alone cannot be an addon.** A Gist has no folders, and Stremio asks for addresses such as `/catalog/movie/some-row.json`. Together with the Worker, a Gist gives you an address that never changes. Without a Worker, use **Publish to GitHub**, or keep the Gist as a backup.
-- **Rows that mix films and series** work in Stremio. Fusion asks for one type at a time and may hide the other. Make two rows if you use Fusion.
+- **Rows that mix films and series** work in Stremio. Some other apps ask for one type at a time and may hide the other. Make two rows if yours does.
 - **Publishing makes a snapshot.** Rows you published to GitHub stay as they were until you publish again. Worker links read the current rows each time.
 - **Long links.** A Worker link grows with each title you add by hand, and some apps cut very long links. Merging library rows barely adds anything. For large hand-made builds, publish to GitHub.
 - **Cloudflare's free plan** allows 100,000 requests a day, 10 ms of processing and 50 outgoing requests per request. When the daily limit is reached, links stop working until midnight UTC. A build can read at most 45 library rows in a single request. [Current limits](https://developers.cloudflare.com/workers/platform/limits/).
@@ -279,6 +298,6 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 Service logos are trademarks of their owners and are used only to show which service a row is about. Where the logo files come from is listed in `QueuedTiles.CREDITS` in `assets/tiles.js`.
 
-Queued is not affiliated with Stremio, AIOStreams, Nuvio, Fusion, IMDb, TMDB, RPDB, MDBList, Cloudflare or GitHub. Names and pictures belong to their owners.
+Queued is not affiliated with Stremio, AIOStreams, Odin, Nuvio, Jellyfin, Fusion, IMDb, TMDB, RPDB, MDBList, Cloudflare or GitHub. Names and pictures belong to their owners.
 
 The code is available under the [MIT licence](LICENSE). Included third-party files are listed in [THIRD_PARTY.md](THIRD_PARTY.md).

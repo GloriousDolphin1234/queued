@@ -282,3 +282,23 @@ test('OPTIONS, HEAD, other methods and health', async () => {
   assert.equal((await call(path, { method: 'POST' })).status, 405);
   assert.equal((await (await call('/')).json()).ok, true);
 });
+
+test('the tiles address answers every file the engine makes, with covers', async () => {
+  index.catalogs[0].cover = true;
+  const raw = { v: 1, n: 'Tiles', d: 1, gs: { Genres: 'poster' }, rows: [
+    { i: 'loose', n: 'Loose', t: 'movie', s: ['alpha'], a: 'wide' }, { i: 'a', n: 'Alpha', t: 'movie', s: ['alpha'], g: 'Discover' }, { i: 'off', n: 'Off', t: 'movie', s: ['beta'], g: 'Discover', o: 1 },
+    { i: 'b', n: 'Both', t: 'movie', s: ['alpha', 'beta'], g: 'Genres' }, { i: 'c', n: 'Mine', t: 'series', s: [], m: [[tt(5), 'Five', 2001, 's', 0]], g: 'Genres' }, { i: 'g', n: 'Gamma', t: 'series', s: ['gamma'], a: 'square', g: 'Discover' }] };
+  const packed = pack(raw), state = engine.decodeState(packed), all = engine.tilesFiles(state, files, index.addon, { index, site: BASE });
+  assert.equal(all.length, 1 + 1 + 2 + 4);
+  for (const f of all) { const res = await call(`/c/${packed}/${f.path}`); assert.equal(res.status, 200, f.path); assert.deepEqual(await res.json(), plain(f.body), f.path); }
+  assert.equal(all.find((f) => f.path.endsWith('queued.a.json')).body.meta.poster, `${BASE}/covers/wide/alpha.jpg`);
+  // A tile is not also a row there, and the ordinary address knows nothing about tiles.
+  assert.equal((await call(`/c/${packed}/tiles/catalog/movie/a.json`)).status, 404);
+  assert.equal((await call(`/c/${packed}/meta/movie/queued.a.json`)).status, 404);
+  assert.equal((await call(`/c/${packed}/tiles/meta/movie/queued.off.json`)).status, 404);
+  await assertParity(raw);
+  gist = () => Response.json(raw);
+  const m = await (await call(`/g/${GIST}/tiles/manifest.json`)).json();
+  assert.equal(m.id, `${engine.fixedId(index.addon, 'g' + GIST.split('/')[1])}.tiles`);
+  assert.deepEqual(m.catalogs.map((c) => c.name), ['Loose', 'Discover', 'Genres']);
+});

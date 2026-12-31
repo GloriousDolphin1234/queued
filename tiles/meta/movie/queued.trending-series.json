@@ -1,0 +1,641 @@
+{
+  "meta": {
+    "id": "queued.trending-series",
+    "type": "movie",
+    "name": "Trending series",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/wide/trending-series.jpg",
+    "posterShape": "landscape",
+    "collection": {
+      "items": [
+        {
+          "id": "tt13918446",
+          "type": "series",
+          "name": "Harry Potter",
+          "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+          "background": "https://images.metahub.space/background/medium/tt13918446/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Arabella Stanton",
+            "Dominic McLaughlin",
+            "Alastair Stout",
+            "Johnny Flynn"
+          ],
+          "director": [
+            "Francesca Gardiner"
+          ],
+          "description": "A boy who grew up with unkind relatives learns he is a wizard and starts at Hogwarts.",
+          "trailers": [
+            {
+              "source": "SJVmeJaS44s",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt33043892",
+          "type": "series",
+          "name": "Dexter: Resurrection",
+          "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+          "background": "https://images.metahub.space/background/medium/tt33043892/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Michael C. Hall",
+            "Uma Thurman",
+            "Jack Alcott",
+            "Ntare Guma Mbaho Mwine"
+          ],
+          "director": [
+            "Clyde Phillips"
+          ],
+          "description": "Dexter Morgan survives a gunshot and heads to New York to look for his son.",
+          "trailers": [
+            {
+              "source": "84o1Q6fB20k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt26598805",
+          "type": "series",
+          "name": "Nocturne",
+          "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+          "background": "https://images.metahub.space/background/medium/tt26598805/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Liev Schreiber",
+            "Zazie Beetz",
+            "Stephen Graham"
+          ],
+          "director": [],
+          "description": "2026 series with Liev Schreiber and Zazie Beetz.",
+          "trailers": [
+            {
+              "source": "AaEy1f2Dgys",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9813792",
+          "type": "series",
+          "name": "From",
+          "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
+          "background": "https://images.metahub.space/background/medium/tt9813792/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Horror"
+          ],
+          "cast": [
+            "Harold Perrineau",
+            "Catalina Sandino Moreno",
+            "David Alpay",
+            "Elizabeth Saunders"
+          ],
+          "director": [
+            "John Griffin"
+          ],
+          "description": "A town traps everyone who enters it, and creatures come out of the forest at night.",
+          "trailers": [
+            {
+              "source": "pDHqAj4eJcM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8962124",
+          "type": "series",
+          "name": "Emily in Paris",
+          "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
+          "background": "https://images.metahub.space/background/medium/tt8962124/img",
+          "releaseInfo": "2020–2026",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "cast": [
+            "Lily Collins",
+            "Ashley Park",
+            "Lucas Bravo"
+          ],
+          "director": [],
+          "description": "2020 series with Lily Collins and Ashley Park.",
+          "trailers": [
+            {
+              "source": "lptctjAT-Mk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7441658",
+          "type": "series",
+          "name": "Black Clover",
+          "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+          "background": "https://images.metahub.space/background/medium/tt7441658/img",
+          "releaseInfo": "2017–2026",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "cast": [
+            "Gakuto Kajiwara",
+            "Dallas Reid",
+            "Jill Harris"
+          ],
+          "director": [],
+          "description": "2017 series with Gakuto Kajiwara and Dallas Reid.",
+          "trailers": [
+            {
+              "source": "QwNWY6z93O4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt11691774",
+          "type": "series",
+          "name": "Only Murders in the Building",
+          "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+          "background": "https://images.metahub.space/background/medium/tt11691774/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Steve Martin",
+            "Martin Short",
+            "Selena Gomez",
+            "Michael Cyril Creighton"
+          ],
+          "director": [],
+          "description": "Three neighbours who love true crime start a podcast about a death in their own building.",
+          "trailers": [
+            {
+              "source": "dKyX8rocAB8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4687880",
+          "type": "series",
+          "name": "Goliath",
+          "poster": "https://images.metahub.space/poster/medium/tt4687880/img",
+          "background": "https://images.metahub.space/background/medium/tt4687880/img",
+          "releaseInfo": "2016–2021",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Billy Bob Thornton",
+            "Nina Arianda",
+            "Tania Raymonde"
+          ],
+          "director": [],
+          "description": "2016 series with Billy Bob Thornton and Nina Arianda."
+        },
+        {
+          "id": "tt4406178",
+          "type": "series",
+          "name": "The Gilded Age",
+          "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+          "background": "https://images.metahub.space/background/medium/tt4406178/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Carrie Coon",
+            "Morgan Spector",
+            "Louisa Jacobson"
+          ],
+          "director": [],
+          "description": "2022 series with Carrie Coon and Morgan Spector.",
+          "trailers": [
+            {
+              "source": "wKj1cMz3yfI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31510819",
+          "type": "series",
+          "name": "MobLand",
+          "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+          "background": "https://images.metahub.space/background/medium/tt31510819/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Tom Hardy",
+            "Pierce Brosnan",
+            "Paddy Considine"
+          ],
+          "director": [],
+          "description": "A fixer is caught in the middle as two London crime families go to war.",
+          "trailers": [
+            {
+              "source": "qKGgw7Ob5f4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31614143",
+          "type": "series",
+          "name": "The Murder of JonBenét Ramsey",
+          "poster": "https://images.metahub.space/poster/medium/tt31614143/img",
+          "background": "https://images.metahub.space/background/medium/tt31614143/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Melissa McCarthy",
+            "Clive Owen",
+            "Alison Pill"
+          ],
+          "director": [],
+          "description": "2026 series with Melissa McCarthy and Clive Owen.",
+          "trailers": [
+            {
+              "source": "3cSNBmJxHhg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8014982",
+          "type": "series",
+          "name": "The Body",
+          "poster": "https://images.metahub.space/poster/medium/tt8014982/img",
+          "background": "https://images.metahub.space/background/medium/tt8014982/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Drama",
+            "Horror",
+            "Thriller"
+          ],
+          "cast": [
+            "Sara Boustany",
+            "Bella Neuspiel",
+            "Al Sapienza"
+          ],
+          "director": [],
+          "description": "2026 series with Sara Boustany and Bella Neuspiel.",
+          "trailers": [
+            {
+              "source": "wl7uj7n7DoY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0944947",
+          "type": "series",
+          "name": "Game of Thrones",
+          "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+          "background": "https://images.metahub.space/background/medium/tt0944947/img",
+          "releaseInfo": "2011–2019",
+          "genres": [
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Emilia Clarke",
+            "Peter Dinklage",
+            "Kit Harington"
+          ],
+          "director": [],
+          "description": "Noble families fight for the Iron Throne while an ancient threat stirs in the north.",
+          "trailers": [
+            {
+              "source": "KPLWWIOCOOQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt16358384",
+          "type": "series",
+          "name": "Tulsa King",
+          "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+          "background": "https://images.metahub.space/background/medium/tt16358384/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Sylvester Stallone",
+            "Andrea Savage",
+            "Martin Starr",
+            "Jay Will"
+          ],
+          "director": [
+            "Taylor Sheridan"
+          ],
+          "description": "After twenty-five years in prison, a New York mobster is sent to build an empire in Oklahoma.",
+          "trailers": [
+            {
+              "source": "aaQSScwZPbA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt15203646",
+          "type": "series",
+          "name": "Bad Monkey",
+          "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+          "background": "https://images.metahub.space/background/medium/tt15203646/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Vince Vaughn",
+            "Natalie Martinez",
+            "L. Scott Caldwell"
+          ],
+          "director": [],
+          "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+          "trailers": [
+            {
+              "source": "RokJ4M2UjNc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt11041332",
+          "type": "series",
+          "name": "Yellowjackets",
+          "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+          "background": "https://images.metahub.space/background/medium/tt11041332/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Drama",
+            "Horror",
+            "Mystery"
+          ],
+          "cast": [
+            "Melanie Lynskey",
+            "Tawny Cypress",
+            "Sophie Nélisse",
+            "Jasmin Savoy Brown"
+          ],
+          "director": [
+            "Ashley Lyle",
+            "Bart Nickerson"
+          ],
+          "description": "A girls' soccer team survives a plane crash in the wilderness and still lives with it decades later.",
+          "trailers": [
+            {
+              "source": "Axx9Qhct49w",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt36475261",
+          "type": "series",
+          "name": "Pride and Prejudice",
+          "poster": "https://images.metahub.space/poster/medium/tt36475261/img",
+          "background": "https://images.metahub.space/background/medium/tt36475261/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "cast": [
+            "Emma Corrin",
+            "Jack Lowden",
+            "Olivia Colman"
+          ],
+          "director": [],
+          "description": "2026 series with Emma Corrin and Jack Lowden.",
+          "trailers": [
+            {
+              "source": "_A8hp6afV-0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7631058",
+          "type": "series",
+          "name": "The Lord of the Rings: The Rings of Power",
+          "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+          "background": "https://images.metahub.space/background/medium/tt7631058/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Morfydd Clark",
+            "Charlie Vickers",
+            "Robert Aramayo"
+          ],
+          "director": [],
+          "description": "Thousands of years before The Hobbit, evil returns to Middle-earth and the great rings are made.",
+          "trailers": [
+            {
+              "source": "x8UAUAuKNcU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31938062",
+          "type": "series",
+          "name": "The Pitt",
+          "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
+          "background": "https://images.metahub.space/background/medium/tt31938062/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Drama"
+          ],
+          "cast": [
+            "Noah Wyle",
+            "Patrick Ball",
+            "Katherine LaNasa",
+            "Fiona Dourif"
+          ],
+          "director": [
+            "R. Scott Gemmill"
+          ],
+          "description": "Each season follows one gruelling shift in a Pittsburgh emergency room.",
+          "trailers": [
+            {
+              "source": "ufR_08V38sQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31038430",
+          "type": "series",
+          "name": "The Hunting Wives",
+          "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
+          "background": "https://images.metahub.space/background/medium/tt31038430/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "cast": [
+            "Alexandria DeBerry",
+            "Malin Akerman",
+            "George Ferrier"
+          ],
+          "director": [],
+          "description": "2025 series with Alexandria DeBerry and Malin Akerman.",
+          "trailers": [
+            {
+              "source": "uZvZfqiAhdQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13016388",
+          "type": "series",
+          "name": "3 Body Problem",
+          "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+          "background": "https://images.metahub.space/background/medium/tt13016388/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Jovan Adepo",
+            "Liam Cunningham",
+            "Eiza González"
+          ],
+          "director": [],
+          "description": "Scientists discover that a decision made in 1960s China has drawn an alien civilisation toward Earth.",
+          "trailers": [
+            {
+              "source": "SdvzhCL7vIA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1196946",
+          "type": "series",
+          "name": "The Mentalist",
+          "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+          "background": "https://images.metahub.space/background/medium/tt1196946/img",
+          "releaseInfo": "2008–2015",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Simon Baker",
+            "Robin Tunney",
+            "Tim Kang"
+          ],
+          "director": [],
+          "description": "2008 series with Simon Baker and Robin Tunney.",
+          "trailers": [
+            {
+              "source": "nn2Q69pSC_M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5875444",
+          "type": "series",
+          "name": "Slow Horses",
+          "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
+          "background": "https://images.metahub.space/background/medium/tt5875444/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Gary Oldman",
+            "Jack Lowden",
+            "Kristin Scott Thomas"
+          ],
+          "director": [],
+          "description": "A team of disgraced MI5 agents under a rude and brilliant boss keeps running into real trouble.",
+          "trailers": [
+            {
+              "source": "O9ZJChzPn0U",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0903747",
+          "type": "series",
+          "name": "Breaking Bad",
+          "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
+          "background": "https://images.metahub.space/background/medium/tt0903747/img",
+          "releaseInfo": "2008–2013",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "cast": [
+            "Bryan Cranston",
+            "Aaron Paul",
+            "Anna Gunn"
+          ],
+          "director": [],
+          "description": "A chemistry teacher with cancer starts making methamphetamine to provide for his family.",
+          "trailers": [
+            {
+              "source": "VFkjBy2b50Q",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

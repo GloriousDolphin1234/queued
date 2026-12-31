@@ -4,6 +4,8 @@
  *   GET /c/<state>/catalog/<type>/<rowId>.json   (a trailing /skip=0.json is fine, query strings are ignored)
  *   GET /c/<state>/configure                     opens the build in the studio
  *   GET /g/<user>/<gistId>/...                   the same three, for a build kept in a GitHub Gist, so its address never changes
+ *   .../tiles/manifest.json, .../tiles/catalog/..., .../tiles/meta/movie/queued.<rowId>.json
+ *                                                for AIOStreams' own app and Jellyfin apps: tile groups as collections with covers
  * It only ever reads env.CATALOG_BASE, your GitHub Pages address, and queued-build.json in the Gist named by a /g/ address.
  * The compile rules are a copy of assets/engine.js; tests/parity.test.mjs keeps the two equal. */
 const MAX_SOURCES = 45; // Free plan: 50 subrequests per request. The index and the Gist take one each.
@@ -48,7 +50,9 @@ function cleanRow(r) {
   const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => /^[a-z0-9-]+$/.test(x)) };
   const m = list(r.m).filter((x) => Array.isArray(x) && TT.test(x[0]));
   if (m.length) row.m = m.map((x) => [x[0], String(x[1] || ''), x[2] || 0, x[3] === 's' ? 's' : 'm', x[4] || 0]);
-  if (r.o) row.o = 1; // switched off; tile groups (g, gs) are layout only and dropped here
+  if (r.o) row.o = 1; // switched off
+  if (r.a === 'wide' || r.a === 'square') row.a = r.a; // shape of the row's own cards
+  if (r.g) row.g = String(r.g).trim().slice(0, 40); // tile group: layout, only used by /tiles/
   return row;
 }
 function cleanState(s) {
@@ -58,6 +62,7 @@ function cleanState(s) {
   if (Array.isArray(s.y) && (s.y[0] || s.y[1])) out.y = [+s.y[0] || 0, +s.y[1] || 9999];
   if (s.k && /^[\w-]+$/.test(s.k)) out.k = s.k;
   out.rows.forEach((r) => { const stem = r.i.slice(0, 44).replace(/-+$/, ''); let id = r.i, n = 2; while (used.has(id)) id = `${stem}-${n++}`; used.add(r.i = id); });
+  out.rows.forEach((r) => { const a = r.g && s.gs && Object.hasOwn(s.gs, r.g) && s.gs[r.g]; if (a === 'poster' || a === 'square') (out.gs = out.gs || {})[r.g] = a; });
   return out;
 }
 function parseState(text) { // null when it is not a build this Worker understands
@@ -71,6 +76,7 @@ function parseState(text) { // null when it is not a build this Worker understan
 }
 
 // ---- Manifest and rows, as in assets/engine.js ----
+const withoutLayout = ({ gs, ...s }) => ({ ...s, rows: s.rows.map(({ g, ...r }) => r) });
 const manifest = (s, addon, fixed) => ({ // a build in a Gist keeps one id, so an edit is not seen as a new addon
   id: `${addon.id}.${fixed ? `g${hash(fixed)}` : hash(JSON.stringify(s))}`, version: addon.version || '1.0.0',
   name: `${addon.name}: ${s.n}`, description: `${s.rows.length} rows built with ${addon.name}.`,
@@ -79,11 +85,33 @@ const manifest = (s, addon, fixed) => ({ // a build in a Gist keeps one id, so a
   catalogs: s.rows.map((r) => ({ type: r.t, id: r.i, name: r.n })),
   behaviorHints: { configurable: true, configurationRequired: false },
 });
+const SHAPES = { wide: 'landscape', poster: 'poster', square: 'square' };
+const tilesId = (title) => `tiles-${slug(title)}-${hash(title)}`;
+function layout(s) {
+  const groups = new Map(), out = [];
+  for (const row of s.rows) {
+    if (!row.g) { out.push({ row }); continue; }
+    if (!groups.has(row.g)) { const g = { title: row.g, aspect: (s.gs || {})[row.g] || 'wide', rows: [] }; groups.set(row.g, g); out.push(g); }
+    groups.get(row.g).rows.push(row);
+  }
+  return out;
+}
+function tilesManifest(s, addon, fixed) {
+  const m = manifest(withoutLayout(s), addon, fixed);
+  return { ...m, id: `${m.id}.tiles`, resources: ['catalog', { name: 'meta', types: ['movie'], idPrefixes: ['queued.'] }], types: [...new Set([...m.types, 'movie'])], idPrefixes: ['tt', 'queued.'],
+    catalogs: layout(s).map((p) => (p.rows ? { type: 'movie', id: tilesId(p.title), name: p.title } : { type: p.row.t, id: p.row.i, name: p.row.n })) };
+}
+function tileMeta(row, aspect, index, base, items) {
+  const c = row.s.length === 1 && !row.m && index.catalogs.find((x) => x && x.id === row.s[0] && x.cover);
+  const cover = c ? `${base}/covers/${aspect}/${c.id}.jpg` : row.m ? inlineMeta(row.m[0]).poster : '';
+  return { id: `queued.${row.i}`, type: 'movie', name: row.n, ...(cover ? { poster: cover } : {}), posterShape: SHAPES[aspect], collection: items ? { items } : {} };
+}
 function inlineMeta([id, name, year, t, rating]) {
   const art = (kind) => `https://images.metahub.space/${kind}/medium/${id}/img`;
   return { id, type: t === 's' ? 'series' : 'movie', name: name || id, poster: art('poster'), background: art('background'),
     ...(year ? { releaseInfo: String(year) } : {}), ...(rating ? { imdbRating: String(rating) } : {}) };
 }
+const shaped = (m, a) => (a === 'wide' ? { ...m, ...(m.background ? { poster: m.background } : {}), posterShape: 'landscape' } : a === 'square' ? { ...m, posterShape: 'square' } : m);
 function compile(s, rows, sources) { // returns the metas of the last row; earlier rows only feed dedupe
   const seen = new Set();
   let metas;
@@ -93,7 +121,7 @@ function compile(s, rows, sources) { // returns the metas of the last row; earli
       if (seen.has(m.id) || (s.r && !(+m.imdbRating >= s.r))) continue;
       if (s.y) { const y = yearOf(m); if (!y || y < s.y[0] || y > s.y[1]) continue; }
       seen.add(m.id);
-      metas.push(s.k ? { ...m, poster: `https://api.ratingposterdb.com/${s.k}/imdb/poster-default/${m.id}.jpg` } : m);
+      metas.push(shaped(s.k ? { ...m, poster: `https://api.ratingposterdb.com/${s.k}/imdb/poster-default/${m.id}.jpg` } : m, row.a));
     }
   }
   return metas;
@@ -147,26 +175,31 @@ async function handle(request, env) {
   if (!/^https?:\/\/[^\s<>?#]+$/.test(base)) throw new Problem(500, 'Set the CATALOG_BASE variable of this Worker to your GitHub Pages address, for example https://your-name.github.io/queued');
   const path = new URL(request.url).pathname;
   if (path === '/') return json({ ok: true, service: 'Queued edge compiler', catalogBase: base }, 200);
-  const build = route(path), rest = build ? build.rest : '';
+  const build = route(path), tiles = !!build && build.rest.startsWith('tiles/'), rest = build ? build.rest.slice(tiles ? 6 : 0) : '';
   if (/^configure\/?$/.test(rest)) return new Response(null, { status: 302, headers: { ...CORS, location: `${base}/#${build.hash}`, 'cache-control': 'no-store' } });
   const [, type, id, extra] = /^catalog\/([^/]+)\/([^/]+?)(?:\/([^/]*))?\.json$/.exec(rest) || [];
-  if (rest !== 'manifest.json' && !type) throw new Problem(404, 'Nothing here. Addresses look like /c/<build>/manifest.json or /g/<user>/<gist>/manifest.json');
+  const [, tile] = (tiles && /^meta\/movie\/queued\.([a-z0-9-]+)\.json$/.exec(rest)) || [];
+  if (rest !== 'manifest.json' && !type && !tile) throw new Problem(404, 'Nothing here. Addresses look like /c/<build>/manifest.json or /g/<user>/<gist>/manifest.json');
   const state = await build.load();
-  if (!type) return json(manifest(state, (await readIndex(base)).addon, build.fixed), 200, build.maxAge);
+  if (!type && !tile) { const { addon } = await readIndex(base); return json(tiles ? tilesManifest(state, addon, build.fixed) : manifest(withoutLayout(state), addon, build.fixed), 200, build.maxAge); }
 
-  const at = state.rows.findIndex((r) => r.i === id && r.t === type);
+  const last = +new URLSearchParams(extra).get('skip') > 0; // rows have one page
+  const group = tiles && type === 'movie' && layout(state).find((p) => p.rows && tilesId(p.title) === id);
+  if (group) { const index = last || await readIndex(base); return json({ metas: last ? [] : group.rows.map((r) => tileMeta(r, group.aspect, index, base)) }, 200, build.maxAge); }
+  const at = state.rows.findIndex((r) => (tile ? r.g && r.i === tile : r.i === id && r.t === type && !(tiles && r.g)));
   if (at < 0) throw new Problem(404, 'This build has no such row.');
-  if (+new URLSearchParams(extra).get('skip') > 0) return json({ metas: [] }, 200, build.maxAge); // rows have one page
-  const rows = state.rows.slice(state.d ? 0 : at, at + 1);
+  if (last) return json({ metas: [] }, 200, build.maxAge);
+  const rows = state.rows.slice(state.d ? 0 : at, at + 1), row = rows.at(-1);
   const index = await readIndex(base);
   const paths = new Map(index.catalogs.filter((c) => c && SOURCE_PATH.test(c.path)).map((c) => [c.id, c.path]));
   // The row's own sources come first, so a build over the limit loses some dedupe, not the row itself.
-  const wanted = [...new Set([rows.at(-1), ...rows].flatMap((r) => r.s))].filter((x) => paths.has(x)).slice(0, MAX_SOURCES);
+  const wanted = [...new Set([row, ...rows].flatMap((r) => r.s))].filter((x) => paths.has(x)).slice(0, MAX_SOURCES);
   let whole = true;
   const sources = new Map(await Promise.all(wanted.map(async (x) => {
     try { return [x, JSON.parse(await read(`${base}/${paths.get(x)}`, 900)).metas.filter((m) => m && m.id)]; } catch { whole = false; return [x, []]; }
   })));
-  return json({ metas: compile(state, rows, sources) }, 200, whole ? build.maxAge : 60);
+  const metas = compile(state, rows, sources);
+  return json(tile ? { meta: tileMeta(row, (state.gs || {})[row.g] || 'wide', index, base, metas) } : { metas }, 200, whole ? build.maxAge : 60);
 }
 
 export default {

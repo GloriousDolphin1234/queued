@@ -1,0 +1,620 @@
+{
+  "meta": {
+    "id": "queued.genre-adventure",
+    "type": "movie",
+    "name": "Adventure",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-adventure.jpg",
+    "posterShape": "poster",
+    "collection": {
+      "items": [
+        {
+          "id": "tt0082971",
+          "type": "movie",
+          "name": "Raiders of the Lost Ark",
+          "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
+          "background": "https://images.metahub.space/background/medium/tt0082971/img",
+          "releaseInfo": "1981",
+          "genres": [
+            "Adventure"
+          ],
+          "cast": [
+            "Harrison Ford",
+            "Karen Allen",
+            "Paul Freeman",
+            "Ronald Lacey"
+          ],
+          "director": [
+            "Steven Spielberg"
+          ],
+          "description": "Archaeologist Indiana Jones races the Nazis to find the Ark of the Covenant.",
+          "trailers": [
+            {
+              "source": "0xQSIdSRlAk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0097576",
+          "type": "movie",
+          "name": "Indiana Jones and the Last Crusade",
+          "poster": "https://images.metahub.space/poster/medium/tt0097576/img",
+          "background": "https://images.metahub.space/background/medium/tt0097576/img",
+          "releaseInfo": "1989",
+          "genres": [
+            "Adventure"
+          ],
+          "cast": [
+            "Harrison Ford",
+            "Sean Connery",
+            "Alison Doody",
+            "Denholm Elliott"
+          ],
+          "director": [
+            "Steven Spielberg"
+          ],
+          "description": "Indiana Jones searches for his missing father and for the Holy Grail.",
+          "trailers": [
+            {
+              "source": "GRfckj3ETh0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0107290",
+          "type": "movie",
+          "name": "Jurassic Park",
+          "poster": "https://images.metahub.space/poster/medium/tt0107290/img",
+          "background": "https://images.metahub.space/background/medium/tt0107290/img",
+          "releaseInfo": "1993",
+          "genres": [
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Sam Neill",
+            "Laura Dern",
+            "Jeff Goldblum",
+            "Richard Attenborough"
+          ],
+          "director": [
+            "Steven Spielberg"
+          ],
+          "description": "Visitors to an island park of cloned dinosaurs must survive when the fences fail.",
+          "trailers": [
+            {
+              "source": "bx46tthKXmc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0325980",
+          "type": "movie",
+          "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+          "poster": "https://images.metahub.space/poster/medium/tt0325980/img",
+          "background": "https://images.metahub.space/background/medium/tt0325980/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "cast": [
+            "Johnny Depp",
+            "Geoffrey Rush",
+            "Orlando Bloom",
+            "Keira Knightley"
+          ],
+          "director": [
+            "Gore Verbinski"
+          ],
+          "description": "A blacksmith teams up with the eccentric Captain Jack Sparrow to rescue a governor's daughter.",
+          "trailers": [
+            {
+              "source": "-9HT0l9HV4c",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0089218",
+          "type": "movie",
+          "name": "The Goonies",
+          "poster": "https://images.metahub.space/poster/medium/tt0089218/img",
+          "background": "https://images.metahub.space/background/medium/tt0089218/img",
+          "releaseInfo": "1985",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Family"
+          ],
+          "cast": [
+            "Sean Astin",
+            "Josh Brolin",
+            "Jeff Cohen",
+            "Corey Feldman",
+            "Kerri Green"
+          ],
+          "director": [
+            "Richard Donner"
+          ],
+          "description": "A group of friends follow a pirate's map in the hope of saving their homes.",
+          "trailers": [
+            {
+              "source": "lYLAGAwcpSQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0113497",
+          "type": "movie",
+          "name": "Jumanji",
+          "poster": "https://images.metahub.space/poster/medium/tt0113497/img",
+          "background": "https://images.metahub.space/background/medium/tt0113497/img",
+          "releaseInfo": "1995",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Family"
+          ],
+          "cast": [
+            "Robin Williams",
+            "Kirsten Dunst",
+            "Bonnie Hunt",
+            "Jonathan Hyde",
+            "Bradley Pierce"
+          ],
+          "director": [
+            "Joe Johnston"
+          ],
+          "description": "Two children free a man trapped for decades in a board game, along with the jungle inside it.",
+          "trailers": [
+            {
+              "source": "veszTagaXik",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0454876",
+          "type": "movie",
+          "name": "Life of Pi",
+          "poster": "https://images.metahub.space/poster/medium/tt0454876/img",
+          "background": "https://images.metahub.space/background/medium/tt0454876/img",
+          "releaseInfo": "2012",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "cast": [
+            "Suraj Sharma",
+            "Irrfan Khan",
+            "Adil Hussain",
+            "Tabu",
+            "Ayush Tandon"
+          ],
+          "director": [
+            "Ang Lee"
+          ],
+          "description": "After a shipwreck, a teenage boy shares a lifeboat with a Bengal tiger.",
+          "trailers": [
+            {
+              "source": "j9Hjrs6WQ8M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0162222",
+          "type": "movie",
+          "name": "Cast Away",
+          "poster": "https://images.metahub.space/poster/medium/tt0162222/img",
+          "background": "https://images.metahub.space/background/medium/tt0162222/img",
+          "releaseInfo": "2000",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Romance"
+          ],
+          "cast": [
+            "Tom Hanks",
+            "Helen Hunt",
+            "Paul Sanchez"
+          ],
+          "director": [
+            "Robert Zemeckis"
+          ],
+          "description": "A delivery company executive survives a plane crash and must live alone on a desert island.",
+          "trailers": [
+            {
+              "source": "2dZvTscDGek",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0043265",
+          "type": "movie",
+          "name": "The African Queen",
+          "poster": "https://images.metahub.space/poster/medium/tt0043265/img",
+          "background": "https://images.metahub.space/background/medium/tt0043265/img",
+          "releaseInfo": "1951",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Romance"
+          ],
+          "cast": [
+            "Humphrey Bogart",
+            "Katharine Hepburn",
+            "Robert Morley",
+            "Peter Bull",
+            "Theodore Bikel"
+          ],
+          "director": [
+            "John Huston"
+          ],
+          "description": "A gruff riverboat captain and a prim missionary take on a German warship in East Africa.",
+          "trailers": [
+            {
+              "source": "sFVu74-A6kI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3659388",
+          "type": "movie",
+          "name": "The Martian",
+          "poster": "https://images.metahub.space/poster/medium/tt3659388/img",
+          "background": "https://images.metahub.space/background/medium/tt3659388/img",
+          "releaseInfo": "2015",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Sci-Fi"
+          ],
+          "cast": [
+            "Matt Damon",
+            "Jessica Chastain",
+            "Kristen Wiig"
+          ],
+          "director": [
+            "Ridley Scott"
+          ],
+          "description": "Stranded on Mars, an astronaut must grow his own food until a rescue can reach him.",
+          "trailers": [
+            {
+              "source": "ej3ioOneTy8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0311113",
+          "type": "movie",
+          "name": "Master and Commander: The Far Side of the World",
+          "poster": "https://images.metahub.space/poster/medium/tt0311113/img",
+          "background": "https://images.metahub.space/background/medium/tt0311113/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Russell Crowe",
+            "Paul Bettany",
+            "Billy Boyd",
+            "James D'Arcy"
+          ],
+          "director": [
+            "Peter Weir"
+          ],
+          "description": "During the Napoleonic Wars, a British captain pursues a stronger French ship around South America.",
+          "trailers": [
+            {
+              "source": "tHTHCNYiiHk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0073195",
+          "type": "movie",
+          "name": "Jaws",
+          "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
+          "background": "https://images.metahub.space/background/medium/tt0073195/img",
+          "releaseInfo": "1975",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Horror"
+          ],
+          "cast": [
+            "Roy Scheider",
+            "Robert Shaw",
+            "Richard Dreyfuss",
+            "Lorraine Gary"
+          ],
+          "director": [
+            "Steven Spielberg"
+          ],
+          "description": "A police chief, a scientist and a fisherman go after the great white shark terrorising a beach town.",
+          "trailers": [
+            {
+              "source": "N9hzLQUGr34",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0360717",
+          "type": "movie",
+          "name": "King Kong",
+          "poster": "https://images.metahub.space/poster/medium/tt0360717/img",
+          "background": "https://images.metahub.space/background/medium/tt0360717/img",
+          "releaseInfo": "2005",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Romance"
+          ],
+          "cast": [
+            "Naomi Watts",
+            "Jack Black",
+            "Adrien Brody"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "A film crew sails to an uncharted island and finds a giant ape who takes to their leading lady.",
+          "trailers": [
+            {
+              "source": "9extfjDZCts",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0073341",
+          "type": "movie",
+          "name": "The Man Who Would Be King",
+          "poster": "https://images.metahub.space/poster/medium/tt0073341/img",
+          "background": "https://images.metahub.space/background/medium/tt0073341/img",
+          "releaseInfo": "1975",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "War"
+          ],
+          "cast": [
+            "Sean Connery",
+            "Michael Caine",
+            "Christopher Plummer",
+            "Saeed Jaffrey",
+            "Larbi Doghmi"
+          ],
+          "director": [
+            "John Huston"
+          ],
+          "description": "Two former British soldiers set out to make themselves kings of a remote mountain land.",
+          "trailers": [
+            {
+              "source": "pJA9HIPbERk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0076759",
+          "type": "movie",
+          "name": "Star Wars: Episode IV - A New Hope",
+          "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
+          "background": "https://images.metahub.space/background/medium/tt0076759/img",
+          "releaseInfo": "1977",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "cast": [
+            "Mark Hamill",
+            "Harrison Ford",
+            "Carrie Fisher",
+            "Peter Cushing"
+          ],
+          "director": [
+            "George Lucas"
+          ],
+          "description": "A farm boy, a smuggler and an old knight set out to rescue a princess from the Empire.",
+          "trailers": [
+            {
+              "source": "i-vsILeJ8_8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1160419",
+          "type": "movie",
+          "name": "Dune",
+          "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+          "background": "https://images.metahub.space/background/medium/tt1160419/img",
+          "releaseInfo": "2021",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Timothée Chalamet",
+            "Rebecca Ferguson",
+            "Zendaya"
+          ],
+          "director": [
+            "Denis Villeneuve"
+          ],
+          "description": "A young nobleman's family takes control of the desert planet that holds the most valuable substance in space.",
+          "trailers": [
+            {
+              "source": "w0HgHet0sxg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0088011",
+          "type": "movie",
+          "name": "Romancing the Stone",
+          "poster": "https://images.metahub.space/poster/medium/tt0088011/img",
+          "background": "https://images.metahub.space/background/medium/tt0088011/img",
+          "releaseInfo": "1984",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "cast": [
+            "Michael Douglas",
+            "Kathleen Turner",
+            "Danny DeVito",
+            "Zack Norman"
+          ],
+          "director": [
+            "Robert Zemeckis"
+          ],
+          "description": "A shy romance novelist heads to Colombia to save her sister and lands in an adventure of her own.",
+          "trailers": [
+            {
+              "source": "DL40GuLfxA8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0040897",
+          "type": "movie",
+          "name": "The Treasure of the Sierra Madre",
+          "poster": "https://images.metahub.space/poster/medium/tt0040897/img",
+          "background": "https://images.metahub.space/background/medium/tt0040897/img",
+          "releaseInfo": "1948",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Humphrey Bogart",
+            "Walter Huston",
+            "Tim Holt",
+            "Bruce Bennett"
+          ],
+          "director": [
+            "John Huston"
+          ],
+          "description": "Two down-on-their-luck Americans go prospecting for gold in Mexico and learn what greed does to men.",
+          "trailers": [
+            {
+              "source": "1DwXNmorsa0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0029843",
+          "type": "movie",
+          "name": "The Adventures of Robin Hood",
+          "poster": "https://images.metahub.space/poster/medium/tt0029843/img",
+          "background": "https://images.metahub.space/background/medium/tt0029843/img",
+          "releaseInfo": "1938",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Romance"
+          ],
+          "cast": [
+            "Errol Flynn",
+            "Olivia de Havilland",
+            "Basil Rathbone",
+            "Claude Rains"
+          ],
+          "director": [
+            "Michael Curtiz",
+            "William Keighley"
+          ],
+          "description": "An outlawed nobleman robs the rich and fights a usurping prince while King Richard is away.",
+          "trailers": [
+            {
+              "source": "dwzLBwPLB_E",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0120616",
+          "type": "movie",
+          "name": "The Mummy",
+          "poster": "https://images.metahub.space/poster/medium/tt0120616/img",
+          "background": "https://images.metahub.space/background/medium/tt0120616/img",
+          "releaseInfo": "1999",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "cast": [
+            "Brendan Fraser",
+            "Rachel Weisz",
+            "John Hannah",
+            "Arnold Vosloo"
+          ],
+          "director": [
+            "Stephen Sommers"
+          ],
+          "description": "Treasure hunters in 1920s Egypt wake a cursed priest who has been buried for three thousand years.",
+          "trailers": [
+            {
+              "source": "OGOBz4t7OXs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1212428",
+          "type": "movie",
+          "name": "The Lost City of Z",
+          "poster": "https://images.metahub.space/poster/medium/tt1212428/img",
+          "background": "https://images.metahub.space/background/medium/tt1212428/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Adventure",
+            "Biography",
+            "Drama"
+          ],
+          "cast": [
+            "Charlie Hunnam",
+            "Robert Pattinson",
+            "Sienna Miller",
+            "Tom Holland",
+            "Edward Ashley"
+          ],
+          "director": [
+            "James Gray"
+          ],
+          "description": "British explorer Percy Fawcett keeps returning to the Amazon in search of an ancient city.",
+          "trailers": [
+            {
+              "source": "Yixiv6A0BbU",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

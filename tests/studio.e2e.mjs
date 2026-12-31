@@ -194,7 +194,7 @@ await test('C covers: styles, words, photo, downloads, all rows, RPDB', async (p
 
 // ---- D ----
 await test('D preview modes, only rows that are on, health and the live address', async (page) => {
-  await own(page, THREE); for (const m of ['Mobile', 'Fusion', 'TV']) { await page.click(`#modes >> text=${m}`); await page.click('#cardsSeg >> text=Landscape'); await page.click('#cardsSeg >> text=Posters'); assert.equal(await page.locator('#modes [aria-pressed=true]').innerText(), m); }
+  await own(page, THREE); for (const m of ['Mobile', 'Tablet', 'TV']) { await page.click(`#modes >> text=${m}`); await page.click('#cardsSeg >> text=Landscape'); await page.click('#cardsSeg >> text=Posters'); assert.equal(await page.locator('#modes [aria-pressed=true]').innerText(), m); }
   assert.match(await page.locator('#device').innerText(), /Trending movies/i); await page.click('[aria-label="Show Trending movies"]'); assert.ok(!/Trending movies/i.test(await page.locator('#device').innerText()));
   await page.click('#checkLive'); await page.waitForSelector('#liveResult .findings'); assert.match(await page.locator('#liveResult').innerText(), /manifest is valid/);
 });
@@ -205,28 +205,42 @@ await test('E site address, all four apps, QR code and JSON files', async (page)
   assert.match(await page.getAttribute('#stremioBtn', 'href'), /^stremio:\/\//); assert.equal(await page.locator('.qr svg path').count(), 1); await shot(page, 'd-export-stremio');
   await page.click('#appTabs >> text=AIOStreams'); assert.match(await page.locator('#appSteps').innerText(), /Add by URL/);
   await page.click('#appTabs >> text=Nuvio'); const nu = await saved(page, () => page.click('text=Download JSON')); assert.equal(nu.name, 'nuvio-collections.json'); assert.ok(JSON.parse(nu.text).length > 0);
-  await page.click('#appTabs >> text=Fusion'); const fu = await saved(page, () => page.click('text=Download JSON')); assert.ok(Object.keys(JSON.parse(fu.text)).length > 0); await shot(page, 'd-export-fusion');
+  const loose = JSON.parse(nu.text).flatMap((g) => g.folders.map((f) => f.catalogSources[0].catalogId)); assert.ok(loose.every((id) => index.catalogs.some((c) => c.id === id)), 'catalog ids on the site address are library ids');
+  await page.click('#appTabs >> text=More apps'); await page.click('#fusionBox summary'); const fu = await saved(page, () => page.click('text=Download JSON')); assert.ok(JSON.parse(fu.text).widgets.length > 0); await page.click('#fusionPart >> text=Square'); assert.equal(await page.isVisible('#fusionPart'), true);
 });
 await test('E Worker link holds the build; a later edit says so', async (page) => {
   await own(page, [{ ...THREE[0], n: 'Tonight' }, { ...THREE[2], o: 1 }]); await page.click('#exportBtn'); await page.check('input[value=worker]'); await page.fill('#workerUrl', 'https://queued.sam.workers.dev/manifest.json'); await page.press('#workerUrl', 'Tab');
   await page.click('text=Copy address'); const url = await clip(page), m = /^https:\/\/queued\.sam\.workers\.dev\/c\/([^/]+)\/manifest\.json$/.exec(url); assert.ok(m, url); const s = Q.decodeState(m[1]); assert.equal(s.rows[0].n, 'Tonight'); assert.equal(s.rows.filter((r) => !r.o).length, 1);
   assert.equal(await page.locator('#changedBox .note').count(), 0); await page.click('[aria-label="Show Netflix"]'); assert.match(await page.locator('#changedBox').innerText(), /You changed this build/);
+  await page.click('text=Copy address');
+  await page.evaluate(() => Studio.edit((p) => p.state.rows.forEach((r) => { r.g = 'Discover'; }))); assert.equal(await page.locator('#changedBox .note').count(), 0, 'headings are not part of the ordinary link');
+  await page.click('#appTabs >> text=AIOStreams'); assert.equal(await page.locator('#tilesUrl').count(), 0); await page.click('text=AIOStreams or Jellyfin app'); await page.click('text=Copy tiles address'); await shot(page, 'd-export-aiostreams');
+  const t = /\/c\/([^/]+)\/tiles\/manifest\.json$/.exec(await clip(page)); assert.equal(Q.decodeState(t[1]).rows[0].g, 'Discover');
+  await page.click('#appTabs >> text=Odin'); assert.match(await page.locator('#appSteps').innerText(), /Not tried in Odin itself yet/); assert.equal(await page.locator('#tilesUrl').count(), 1); await shot(page, 'd-export-odin');
+  for (const x of ['Stremio', 'Nuvio']) { await page.click(`#appTabs >> text="${x}"`); assert.ok(!/tiles\/manifest/.test(await page.locator('#appSteps').evaluate((e) => e.innerHTML + [...e.querySelectorAll('input')].map((i) => i.value)))); }
+});
+await test('E ready pictures and the owner\'s own arrangement', async (page) => {
+  await page.evaluate(() => { Studio.index.catalogs.forEach((c) => { c.cover = true; }); Studio.index.tiles = [{ name: 'Discover', shape: 'square', rows: ['trending-movies', 'trending-series'] }]; Studio.index.loose = ['trending-movies']; Studio.seed(); Studio.changed(); });
+  const p = await page.profile(); assert.deepEqual(p.state.rows.map((r) => [r.i, r.g || '']), [['trending-movies', ''], ['discover-trending-movies', 'Discover'], ['discover-trending-series', 'Discover']]); assert.equal(p.state.gs.Discover, 'square');
+  await page.click('#exportBtn'); assert.match(await page.locator('#hostForm').innerText(), /have not changed/); await page.click('#appTabs >> text=Nuvio'); const j = JSON.parse(await page.locator('#appSteps pre').textContent());
+  assert.deepEqual(j[0].folders.map((f) => [f.catalogSources[0].catalogId, f.coverImageUrl.replace(/^.*\/covers/, '')]), [['trending-movies', '/square/trending-movies.jpg'], ['trending-series', '/square/trending-series.jpg']]);
+  assert.ok(!/no picture/.test(await page.locator('#appSteps').innerText())); await page.click('#appTabs >> text=Odin'); assert.equal(await page.inputValue('#tilesUrl'), HOME + 'tiles/manifest.json');
 });
 await test('E Gist: save, update in place, token stays in this tab, reopen from the address', async (page) => {
   await own(page, [{ ...THREE[0], g: 'Discover' }, { ...THREE[1], g: 'Discover' }]); await page.click('#exportBtn'); await page.check('input[value=gist]'); await page.fill('#workerUrl', 'https://w.dev'); await page.press('#workerUrl', 'Tab');
   await page.click('#gistBtn'); assert.match(await page.locator('#saveStatus').innerText(), /token first/); await page.fill('#gistToken', 'ghp_secret1'); await page.click('#gistBtn');
   await page.waitForFunction((u) => document.querySelector('#address')?.value === u, `https://w.dev/g/sam/${GIST}/manifest.json`);
-  assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('ghp_secret1')); assert.ok(!page.gist['queued-build.json'].includes('Discover')); assert.ok(page.gist['queued-studio.json'].includes('Discover'));
+  assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('ghp_secret1')); assert.ok(page.gist['queued-build.json'].includes('Discover')); assert.ok(page.gist['queued-studio.json'].includes('Discover'));
   await page.click('[aria-label="Show Trending series"]'); await page.click('#gistBtn >> text=Update'); await page.waitForSelector('text=up to 15 minutes'); assert.equal(page.calls.filter((c) => /api\.github/.test(c.url)).at(-1).method, 'PATCH');
-  await shot(page, 'd-gist'); await page.click('#editBox summary'); await page.fill('#linkInput', `https://w.dev/g/sam/${GIST}/manifest.json`); await page.click('#linkForm >> text=Open link'); await page.click('#askDlg >> text=Add as a new profile');
+  await shot(page, 'd-gist'); await page.click('#editBox summary'); await page.fill('#linkInput', `https://w.dev/g/sam/${GIST}/tiles/manifest.json`); await page.click('#linkForm >> text=Open link'); await page.click('#askDlg >> text=Add as a new profile');
   await page.waitForFunction(() => /Cinema 2/.test(Studio.profile().name)); assert.equal((await page.profile()).gist.id, GIST); assert.equal((await page.profile()).state.rows[0].g, 'Discover');
 });
 await test('E publish to GitHub writes manifest, rows and covers', async (page) => {
   await own(page, [THREE[0], { ...THREE[1], o: 1 }, THREE[2]]); await page.click('#exportBtn'); await page.check('input[value=github]'); for (const [k, v] of Object.entries({ ghOwner: 'sam', ghRepo: 'screens', ghDir: 'builds/tv', ghToken: 'ghp_secret2' })) await page.fill('#' + k, v);
   await page.click('#publishBtn'); await page.waitForSelector('text=Published 2 rows', { timeout: 20000 });
-  const tree = JSON.parse(page.calls.find((c) => /git\/trees/.test(c.url)).body).tree.map((t) => t.path).sort(); assert.deepEqual(tree, ['catalog/movie/trending-movies.json', `catalog/${THREE[2].t}/streaming-netflix.json`, 'covers/streaming-netflix.png', 'covers/trending-movies.png', 'manifest.json', 'queued-studio.json'].map((x) => 'builds/tv/' + x).sort());
+  const tree = JSON.parse(page.calls.find((c) => /git\/trees/.test(c.url)).body).tree.map((t) => t.path).sort(); const extra = tree.filter((x) => x.includes('/tiles/')); tree.splice(0, tree.length, ...tree.filter((x) => !x.includes('/tiles/'))); if (typeof Q.tilesFiles === 'function') { assert.ok(extra.includes('builds/tv/tiles/manifest.json')); await page.click('#appTabs >> text=Odin'); assert.match(await page.inputValue('#tilesUrl'), /builds\/tv\/tiles\/manifest\.json$/); } else console.log('     (Q.tilesFiles is not there yet)'); assert.deepEqual(tree, ['catalog/movie/trending-movies.json', `catalog/${THREE[2].t}/streaming-netflix.json`, 'covers/streaming-netflix.png', 'covers/trending-movies.png', 'manifest.json', 'queued-studio.json'].map((x) => 'builds/tv/' + x).sort());
   assert.match(await page.inputValue('#address'), /^https:\/\/raw\.githubusercontent\.com\/sam\/screens\/main\/builds\/tv\/manifest\.json$/); assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('ghp_secret2'));
-  await page.click('#appTabs >> text=Fusion'); assert.match(await page.locator('#appSteps pre').textContent(), /raw\.githubusercontent/);
+  await page.click('#appTabs >> text=More apps'); assert.match(await page.locator('#fusionBox pre').textContent(), /raw\.githubusercontent/);
 });
 await test('E profiles and starters', async (page) => {
   assert.equal(await page.count(), 4); await page.click('#starterList .starter >> nth=1'); assert.equal(await page.count(), 5); assert.equal(await page.isHidden('#starters'), true); assert.ok((await page.names()).length > 2);

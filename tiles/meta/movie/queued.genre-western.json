@@ -1,0 +1,589 @@
+{
+  "meta": {
+    "id": "queued.genre-western",
+    "type": "movie",
+    "name": "Western",
+    "poster": "https://gloriousdolphin1234.github.io/queued/covers/poster/genre-western.jpg",
+    "posterShape": "poster",
+    "collection": {
+      "items": [
+        {
+          "id": "tt0060196",
+          "type": "movie",
+          "name": "The Good, the Bad and the Ugly",
+          "poster": "https://images.metahub.space/poster/medium/tt0060196/img",
+          "background": "https://images.metahub.space/background/medium/tt0060196/img",
+          "releaseInfo": "1966",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Clint Eastwood",
+            "Eli Wallach",
+            "Lee Van Cleef"
+          ],
+          "director": [
+            "Sergio Leone"
+          ],
+          "description": "Three gunslingers race to find buried gold during the American Civil War.",
+          "trailers": [
+            {
+              "source": "WCnRSl24FPA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0064116",
+          "type": "movie",
+          "name": "Once Upon a Time in the West",
+          "poster": "https://images.metahub.space/poster/medium/tt0064116/img",
+          "background": "https://images.metahub.space/background/medium/tt0064116/img",
+          "releaseInfo": "1968",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Henry Fonda",
+            "Charles Bronson",
+            "Claudia Cardinale",
+            "Jason Robards"
+          ],
+          "director": [
+            "Sergio Leone"
+          ],
+          "description": "A harmonica-playing stranger and a widow stand between a hired killer and a valuable piece of land.",
+          "trailers": [
+            {
+              "source": "Yw-Av9BpC-w",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0105695",
+          "type": "movie",
+          "name": "Unforgiven",
+          "poster": "https://images.metahub.space/poster/medium/tt0105695/img",
+          "background": "https://images.metahub.space/background/medium/tt0105695/img",
+          "releaseInfo": "1992",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Clint Eastwood",
+            "Gene Hackman",
+            "Morgan Freeman",
+            "Richard Harris"
+          ],
+          "director": [
+            "Clint Eastwood"
+          ],
+          "description": "A retired gunslinger takes one last job to support his children.",
+          "trailers": [
+            {
+              "source": "amE57OniG9Y",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1853728",
+          "type": "movie",
+          "name": "Django Unchained",
+          "poster": "https://images.metahub.space/poster/medium/tt1853728/img",
+          "background": "https://images.metahub.space/background/medium/tt1853728/img",
+          "releaseInfo": "2012",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Jamie Foxx",
+            "Christoph Waltz",
+            "Leonardo DiCaprio"
+          ],
+          "director": [
+            "Quentin Tarantino"
+          ],
+          "description": "A freed slave and a German bounty hunter set out to rescue his wife from a Mississippi plantation.",
+          "trailers": [
+            {
+              "source": "_iH0UBYDI4g",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0059578",
+          "type": "movie",
+          "name": "For a Few Dollars More",
+          "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
+          "background": "https://images.metahub.space/background/medium/tt0059578/img",
+          "releaseInfo": "1965",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Clint Eastwood",
+            "Lee Van Cleef",
+            "Gian Maria Volontè",
+            "Mara Krupp"
+          ],
+          "director": [
+            "Sergio Leone"
+          ],
+          "description": "Two bounty hunters form an uneasy partnership to catch the same outlaw.",
+          "trailers": [
+            {
+              "source": "xZm8i5sGlWI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0058461",
+          "type": "movie",
+          "name": "A Fistful of Dollars",
+          "poster": "https://images.metahub.space/poster/medium/tt0058461/img",
+          "background": "https://images.metahub.space/background/medium/tt0058461/img",
+          "releaseInfo": "1964",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Clint Eastwood",
+            "Gian Maria Volontè",
+            "Marianne Koch",
+            "Wolfgang Lukschy"
+          ],
+          "director": [
+            "Sergio Leone"
+          ],
+          "description": "A wandering gunslinger plays two feuding families against each other in a border town.",
+          "trailers": [
+            {
+              "source": "f_oZUWAdEe8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1403865",
+          "type": "movie",
+          "name": "True Grit",
+          "poster": "https://images.metahub.space/poster/medium/tt1403865/img",
+          "background": "https://images.metahub.space/background/medium/tt1403865/img",
+          "releaseInfo": "2010",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Jeff Bridges",
+            "Matt Damon",
+            "Hailee Steinfeld",
+            "Josh Brolin",
+            "Barry Pepper"
+          ],
+          "director": [
+            "Ethan Coen",
+            "Joel Coen"
+          ],
+          "description": "A fourteen-year-old hires a hard-drinking marshal to track down her father's killer.",
+          "trailers": [
+            {
+              "source": "Q5fEgKj9QNs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0108358",
+          "type": "movie",
+          "name": "Tombstone",
+          "poster": "https://images.metahub.space/poster/medium/tt0108358/img",
+          "background": "https://images.metahub.space/background/medium/tt0108358/img",
+          "releaseInfo": "1993",
+          "genres": [
+            "Biography",
+            "Drama",
+            "History"
+          ],
+          "cast": [
+            "Kurt Russell",
+            "Val Kilmer",
+            "Sam Elliott",
+            "Bill Paxton",
+            "Powers Boothe"
+          ],
+          "director": [
+            "George P. Cosmatos"
+          ],
+          "description": "Wyatt Earp hopes for a quiet life in Arizona but ends up at war with a gang of outlaws.",
+          "trailers": [
+            {
+              "source": "XTWYKf5hXIg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0064115",
+          "type": "movie",
+          "name": "Butch Cassidy and the Sundance Kid",
+          "poster": "https://images.metahub.space/poster/medium/tt0064115/img",
+          "background": "https://images.metahub.space/background/medium/tt0064115/img",
+          "releaseInfo": "1969",
+          "genres": [
+            "Adventure",
+            "Biography",
+            "Crime"
+          ],
+          "cast": [
+            "Paul Newman",
+            "Robert Redford",
+            "Katharine Ross",
+            "Strother Martin",
+            "Henry Jones"
+          ],
+          "director": [
+            "George Roy Hill"
+          ],
+          "description": "Two charming outlaws flee to Bolivia with a relentless posse on their trail.",
+          "trailers": [
+            {
+              "source": "YdJW2UxvSFQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0049730",
+          "type": "movie",
+          "name": "The Searchers",
+          "poster": "https://images.metahub.space/poster/medium/tt0049730/img",
+          "background": "https://images.metahub.space/background/medium/tt0049730/img",
+          "releaseInfo": "1956",
+          "genres": [
+            "Adventure",
+            "Western"
+          ],
+          "cast": [
+            "John Wayne",
+            "Jeffrey Hunter",
+            "Vera Miles",
+            "Ward Bond",
+            "Natalie Wood"
+          ],
+          "director": [
+            "John Ford"
+          ],
+          "description": "A Civil War veteran spends years hunting for the niece taken in a raid on his family.",
+          "trailers": [
+            {
+              "source": "pJXgjw_5erE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0044706",
+          "type": "movie",
+          "name": "High Noon",
+          "poster": "https://images.metahub.space/poster/medium/tt0044706/img",
+          "background": "https://images.metahub.space/background/medium/tt0044706/img",
+          "releaseInfo": "1952",
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Western"
+          ],
+          "cast": [
+            "Gary Cooper",
+            "Grace Kelly",
+            "Thomas Mitchell",
+            "Lloyd Bridges",
+            "Katy Jurado"
+          ],
+          "director": [
+            "Fred Zinnemann"
+          ],
+          "description": "A town marshal faces a returning killer alone as the clock runs down and the townsfolk look away.",
+          "trailers": [
+            {
+              "source": "vFRm6xPDLFc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0381849",
+          "type": "movie",
+          "name": "3:10 to Yuma",
+          "poster": "https://images.metahub.space/poster/medium/tt0381849/img",
+          "background": "https://images.metahub.space/background/medium/tt0381849/img",
+          "releaseInfo": "2007",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Russell Crowe",
+            "Christian Bale",
+            "Ben Foster",
+            "Logan Lerman"
+          ],
+          "director": [
+            "James Mangold"
+          ],
+          "description": "A struggling rancher agrees to escort a captured outlaw to the prison train.",
+          "trailers": [
+            {
+              "source": "Kv6apbWxb5M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0099348",
+          "type": "movie",
+          "name": "Dances with Wolves",
+          "poster": "https://images.metahub.space/poster/medium/tt0099348/img",
+          "background": "https://images.metahub.space/background/medium/tt0099348/img",
+          "releaseInfo": "1990",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Kevin Costner",
+            "Mary McDonnell",
+            "Graham Greene"
+          ],
+          "director": [
+            "Kevin Costner"
+          ],
+          "description": "A Union officer posted to the frontier forms a bond with a Lakota community.",
+          "trailers": [
+            {
+              "source": "N4gr-uXUg1M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0054047",
+          "type": "movie",
+          "name": "The Magnificent Seven",
+          "poster": "https://images.metahub.space/poster/medium/tt0054047/img",
+          "background": "https://images.metahub.space/background/medium/tt0054047/img",
+          "releaseInfo": "1960",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Yul Brynner",
+            "Steve McQueen",
+            "Charles Bronson",
+            "Eli Wallach"
+          ],
+          "director": [
+            "John Sturges"
+          ],
+          "description": "Seven gunmen are hired to defend a poor Mexican village from bandits.",
+          "trailers": [
+            {
+              "source": "MAOaEaSgwGQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0443680",
+          "type": "movie",
+          "name": "The Assassination of Jesse James by the Coward Robert Ford",
+          "poster": "https://images.metahub.space/poster/medium/tt0443680/img",
+          "background": "https://images.metahub.space/background/medium/tt0443680/img",
+          "releaseInfo": "2007",
+          "genres": [
+            "Biography",
+            "Crime",
+            "Drama"
+          ],
+          "cast": [
+            "Brad Pitt",
+            "Casey Affleck",
+            "Sam Shepard",
+            "Mary-Louise Parker",
+            "Brooklynn Proulx"
+          ],
+          "director": [
+            "Andrew Dominik"
+          ],
+          "description": "A young admirer joins the gang of outlaw Jesse James and comes to resent his hero.",
+          "trailers": [
+            {
+              "source": "SrGmmitc62Q",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3460252",
+          "type": "movie",
+          "name": "The Hateful Eight",
+          "poster": "https://images.metahub.space/poster/medium/tt3460252/img",
+          "background": "https://images.metahub.space/background/medium/tt3460252/img",
+          "releaseInfo": "2015",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "cast": [
+            "Samuel L. Jackson",
+            "Kurt Russell",
+            "Jennifer Jason Leigh"
+          ],
+          "director": [
+            "Quentin Tarantino"
+          ],
+          "description": "Eight strangers wait out a blizzard in a Wyoming cabin, and not all of them are who they claim to be.",
+          "trailers": [
+            {
+              "source": "GRG7fAPksbg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt6412452",
+          "type": "movie",
+          "name": "The Ballad of Buster Scruggs",
+          "poster": "https://images.metahub.space/poster/medium/tt6412452/img",
+          "background": "https://images.metahub.space/background/medium/tt6412452/img",
+          "releaseInfo": "2018",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Musical"
+          ],
+          "cast": [
+            "Tim Blake Nelson",
+            "Willie Watson",
+            "Clancy Brown"
+          ],
+          "director": [
+            "Ethan Coen",
+            "Joel Coen"
+          ],
+          "description": "Six tales of the American frontier, from a singing gunslinger to a mysterious stagecoach ride.",
+          "trailers": [
+            {
+              "source": "_2PyxzSH1HM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0075029",
+          "type": "movie",
+          "name": "The Outlaw Josey Wales",
+          "poster": "https://images.metahub.space/poster/medium/tt0075029/img",
+          "background": "https://images.metahub.space/background/medium/tt0075029/img",
+          "releaseInfo": "1976",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Clint Eastwood",
+            "Sondra Locke",
+            "Chief Dan George",
+            "Bill McKinney",
+            "John Vernon"
+          ],
+          "director": [
+            "Clint Eastwood"
+          ],
+          "description": "A Missouri farmer turned outlaw heads for Texas, hunted by the men who killed his family.",
+          "trailers": [
+            {
+              "source": "YvXl6Ij-LhQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0046303",
+          "type": "movie",
+          "name": "Shane",
+          "poster": "https://images.metahub.space/poster/medium/tt0046303/img",
+          "background": "https://images.metahub.space/background/medium/tt0046303/img",
+          "releaseInfo": "1953",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "cast": [
+            "Alan Ladd",
+            "Jean Arthur",
+            "Van Heflin",
+            "Brandon De Wilde",
+            "Jack Palance"
+          ],
+          "director": [
+            "George Stevens"
+          ],
+          "description": "A drifter with a gunfighter's past sides with homesteaders against a cattle baron.",
+          "trailers": [
+            {
+              "source": "9R16fkT71dM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0065214",
+          "type": "movie",
+          "name": "The Wild Bunch",
+          "poster": "https://images.metahub.space/poster/medium/tt0065214/img",
+          "background": "https://images.metahub.space/background/medium/tt0065214/img",
+          "releaseInfo": "1969",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "William Holden",
+            "Ernest Borgnine",
+            "Robert Ryan",
+            "Edmond O'Brien"
+          ],
+          "director": [
+            "Sam Peckinpah"
+          ],
+          "description": "Ageing outlaws take one last job on the Mexican border as their world disappears.",
+          "trailers": [
+            {
+              "source": "kdy0t_8mQBw",
+              "type": "Trailer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -68,7 +68,7 @@
       h('h3', null, 'Film data and pictures'), cr.notice && h('p', null, cr.notice, ' ', link('https://www.themoviedb.org', 'Visit themoviedb.org')),
       h('p', null, `Title search uses Cinemeta. Many posters and backdrops load from metahub. ${a.name} does not store them.`),
       logos.length > 0 && h('p', null, 'Service logos come from ', logos, '.'),
-      h('p', null, `Names and logos of streaming services and studios are trademarks of their owners. ${a.name} is not affiliated with them, or with Stremio, AIOStreams, Nuvio or Fusion.`),
+      h('p', null, `Names and logos of streaming services and studios are trademarks of their owners. ${a.name} is not affiliated with them, or with Stremio, AIOStreams, Odin, Nuvio, Jellyfin or any other app named here.`),
       tips.length > 0 && h('p', null, `Support ${a.name}: `, tips.length > 1 ? [tips[0], ' or ', tips[1]] : tips));
     $('aboutDlg').showModal();
   });
