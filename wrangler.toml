@@ -1,0 +1,24 @@
+# The same Worker as worker/wrangler.toml, for a Cloudflare build that starts in the top folder of the repository.
+# Change both files together; tests/parity.test.mjs checks that they agree.
+name = "queued"
+main = "worker/worker.js"
+compatibility_date = "2026-12-01"
+
+# Serves the Worker at https://queued.<your-subdomain>.workers.dev
+workers_dev = true
+preview_urls = false
+
+[vars]
+# In your own copy, change this to your GitHub Pages address. The Worker reads only this address, plus the
+# build file of a Gist when someone uses a /g/<user>/<gist>/ address.
+# With a custom domain on Pages, put that domain here: redirects are not followed.
+CATALOG_BASE = "https://gloriousdolphin1234.github.io/queued"
+
+# Repeat visits are answered from Cloudflare's cache without running the Worker.
+# They still count as requests. Needs Wrangler 4.69 or newer.
+[cache]
+enabled = true
+
+# Logs stay off because a build link can contain a RPDB key.
+[observability]
+enabled = false

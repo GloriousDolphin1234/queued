@@ -302,3 +302,9 @@ test('the tiles address answers every file the engine makes, with covers', async
   assert.equal(m.id, `${engine.fixedId(index.addon, 'g' + GIST.split('/')[1])}.tiles`);
   assert.deepEqual(m.catalogs.map((c) => c.name), ['Loose', 'Discover', 'Genres']);
 });
+
+test('both Wrangler files deploy the same Worker', async () => {
+  const { readFileSync } = await import('node:fs');
+  const [top, own] = ['../wrangler.toml', '../worker/wrangler.toml'].map((p) => { const s = readFileSync(new URL(p, import.meta.url), 'utf8'); return s.slice(s.indexOf('name = ')); });
+  assert.equal(top.replace('"worker/worker.js"', '"worker.js"'), own);
+});
