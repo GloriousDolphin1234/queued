@@ -1,7 +1,7 @@
 /* Studio core: storage, profiles, pool loading, DOM helpers, toasts and undo. All build rules are in engine.js. */
 window.Studio = (() => {
   'use strict';
-  const Q = window.QueuedEngine, S = {};
+  const Q = window.QueuedEngine, S = { step: '' };
   const $ = S.$ = (id) => document.getElementById(id);
 
   // ---- DOM. Text always goes in as text nodes; nothing here parses HTML. ----
@@ -34,16 +34,17 @@ window.Studio = (() => {
     S.h('button', { type: 'button', 'aria-pressed': String(v === value), data: { k: v }, onclick: () => pick(v) }, label)));
   S.link = (href, text) => S.h('a', { href, target: '_blank', rel: 'noopener noreferrer' }, text);
   S.plural = (n, one) => `${n} ${n === 1 ? one : one + 's'}`;
+  S.kindWord = (metas, t) => { const k = new Set(metas.map((m) => m.type)); return k.size > 1 ? 'Movies and series' : S.typeWord([...k][0] || t); };
   S.typeWord = (t) => (t === 'series' ? 'Series' : 'Movies');
   S.debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
   // Posters come from the preview module, which letters the title when an image host fails. Here they sit beside their name.
-  S.art = (meta, wide) => S.h('span', { class: 'art', 'aria-hidden': 'true' }, window.QueuedPreview.poster(meta, { wide }));
+  S.art = (meta, shape, letters) => S.h('span', { class: 'art', 'aria-hidden': 'true' }, window.QueuedPreview.poster(meta, { wide: shape === 'wide', square: shape === 'square', letters }));
 
   // ---- Storage ----
   const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } };
   let warned = false;
   const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { if (!warned) { warned = true; S.toast('This browser is not saving changes. Make a backup under Share before you leave.'); } return false; } };
-  S.prefs = Object.assign({ mode: '', cards: 'poster', host: '', provider: 'gemini', models: {}, worker: '', gh: {}, seen: false, app: 'stremio', way: 'mood' }, read('queued.prefs', {}));
+  S.prefs = Object.assign({ view: 'plain', hinted: false, provider: 'gemini', models: {}, worker: '', gh: {}, seen: false, app: '', way: 'mood' }, read('queued.prefs', {}));
   S.savePrefs = () => write('queued.prefs', S.prefs);
   S.keys = read('queued.keys', {});
   S.setKey = (name, v) => { v = v.trim(); if (v) S.keys[name] = v; else delete S.keys[name]; write('queued.keys', S.keys); };
@@ -91,8 +92,12 @@ window.Studio = (() => {
   // ---- Undo and redo: snapshots of all profiles. Steps with the same key close together count as one. ----
   let past = [], future = [], lastKey = '', lastAt = 0;
   const snap = () => JSON.stringify(S.store);
+  // Apps list a row as movies or series. Unless it was set by hand, that is the kind most of its titles have.
+  S.kindFor = (r) => { const { o, a, g, ...x } = r, l = Q.compile({ v: 1, rows: [x] }, S.sources)[0].metas; return !l.length ? r.t : l.filter((m) => m.type === 'series').length * 2 >= l.length ? 'series' : 'movie'; }; // a tie goes to series: AIOStreams can take series for films in a movies row
+  function retype(p, prev) { for (const r of p.state.rows) if (prev.has(r.i) && prev.get(r.i) !== JSON.stringify([r.s, r.m]) && !(p.kinds || {})[r.i] && r.s.every((s) => S.sources[s])) r.t = S.kindFor(r); }
   S.edit = (fn, undoText, key) => {
-    const before = snap(); fn(S.profile()); S.store.profiles.forEach((p) => S.tidy(p.state));
+    const before = snap(), was = JSON.stringify(S.profile().state); const prev = new Map(S.profile().state.rows.map((r) => [r.i, JSON.stringify([r.s, r.m])])); fn(S.profile()); retype(S.profile(), prev); S.store.profiles.forEach((p) => S.tidy(p.state));
+    S.store.profiles.forEach((p) => { if (p.auto && p.id === S.store.active && JSON.stringify(p.state) !== was) delete p.auto; });
     if (snap() === before) { S.refresh(); return; }
     const joined = key && key === lastKey && Date.now() - lastAt < 1500; lastKey = key || ''; lastAt = Date.now();
     if (!joined) past.push(before);
@@ -105,7 +110,7 @@ window.Studio = (() => {
     to.push(snap()); lastKey = '';
     const now = S.store.profiles; S.store = JSON.parse(b);
     // Where a build was exported to is a fact, not an edit: undo never forgets it.
-    S.store.profiles.forEach((p) => { const c = now.find((x) => x.id === p.id); if (c) for (const k of ['published', 'gist', 'exported', 'dir']) if (c[k]) p[k] = c[k]; else delete p[k]; });
+    S.store.profiles.forEach((p) => { const c = now.find((x) => x.id === p.id); if (c) for (const k of ['published', 'gist', 'exported', 'dir', 'host']) if (c[k]) p[k] = c[k]; else delete p[k]; });
     S.changed(); S.load(S.neededIds()).then(S.refresh); return true;
   }
   S.undo = () => travel(past, future);
@@ -169,6 +174,14 @@ window.Studio = (() => {
 
   S.newRowId = (name) => { const ids = new Set(S.profile().state.rows.map((r) => r.i)), b = Q.slug(name); let id = b, n = 2; while (ids.has(id)) id = `${b}-${n++}`; return id; };
   S.rowFromCatalog = (c) => ({ i: c.id, n: c.name, t: c.type, s: [c.id] });
+  // Where the next row goes: { at: index of a block, group: heading }. The Add sheet sets it.
+  S.spot = {};
+  S.place = (p, row) => {
+    const { at, group } = S.spot, all = S.blocks(p.state);
+    if (group && !row.g) row.g = group;
+    if (at == null || row.g && all.some((b) => b.title === row.g)) { p.state.rows.push(row); return; }
+    all.splice(at, 0, { rows: [row] }); S.spot.at++; p.state.rows = all.flatMap((b) => b.rows);
+  };
   S.siteRows = () => S.index.catalogs.filter((c) => c.default).map(S.rowFromCatalog);
   // The owner's own arrangement: loose rows first, then the headings with tiles. A library row may be in both.
   S.siteLayout = () => {
@@ -179,25 +192,7 @@ window.Studio = (() => {
   };
   S.shapeFor = (heading) => (/genre|mood/i.test(heading) ? 'poster' : 'wide');
 
-  // First visit: four ready builds, found by what each row is rather than by fixed ids.
-  S.seed = () => {
-    const all = S.index.catalogs, text = (c) => `${c.id} ${c.name} ${c.category}`.toLowerCase(), has = (re) => (c) => re.test(text(c));
-    const kid = has(/kid|famil|pixar|ghibli/), ani = has(/anime/), grown = (c) => !kid(c) && !ani(c);
-    const build = (name, ...parts) => { // each part: [heading or '', test, max, shape]
-      const used = new Set(), gs = {}, rows = [];
-      for (const [g, ok, max, shape] of parts) all.filter((c) => !used.has(c.id) && ok(c)).slice(0, max).forEach((c) => { used.add(c.id); rows.push({ ...S.rowFromCatalog(c), ...(g ? { g } : {}) }); if (g && shape) gs[g] = shape; });
-      return S.makeProfile(name, { rows: rows.length ? rows : all.slice(0, 5).map(S.rowFromCatalog), gs });
-    };
-    const inCat = (re) => (c) => re.test(c.category), streaming = inCat(/stream/), genre = inCat(/genre/), series = (c) => c.type === 'series';
-    const site = S.siteLayout(), profiles = [
-      site ? S.makeProfile('Cinema', site) : build('Cinema', ['', (c) => c.type === 'movie' && has(/trending/)(c), 1], ['', (c) => grown(c) && has(/4k/)(c), 1],
-        ['Discover', (c) => grown(c) && !streaming(c) && !genre(c) && has(/trending|award|mind|sci-?fi|studio|decade/)(c), 6],
-        ['Streaming services', streaming, 8], ['Genres', genre, 12, 'poster']),
-      build('Binge', ['', (c) => series(c) && has(/trending/)(c), 1], ['Streaming services', (c) => streaming(c) && series(c), 8], ['', (c) => series(c) && grown(c), 5]),
-      build('Anime', ['', ani, 6]),
-      build('Kids', ['', (c) => kid(c) || has(/disney|animat/)(c), 6]),
-    ];
-    S.store = { active: profiles[0].id, profiles };
-  };
+  // First visit: the site's own arrangement waits behind the start screen. `auto` marks a build nobody has touched.
+  S.seed = () => { const p = S.makeProfile('My build', S.siteLayout() || { rows: S.siteRows().length ? S.siteRows() : S.index.catalogs.slice(0, 6).map(S.rowFromCatalog) }); p.auto = true; S.store = { active: p.id, profiles: [p] }; };
   return S;
 })();

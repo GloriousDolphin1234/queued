@@ -10,9 +10,10 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/theme.css">
 <link rel="stylesheet" href="assets/preview.css">
+<link rel="stylesheet" href="assets/cover-editor.css">
 <link rel="stylesheet" href="assets/studio.css">
 </head>
-<body data-view="screen">
+<body data-step="">
 <svg hidden>
   <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></symbol>
   <symbol id="i-check" viewBox="0 0 20 20"><path d="m4 10.5 4 4 8-9"/></symbol>
@@ -23,57 +24,73 @@
   <symbol id="i-redo" viewBox="0 0 20 20"><path d="m13 4 3.500 3.500L13 11M16 7.500H8.500a4.500 4.500 0 0 0 0 9H12"/></symbol>
   <symbol id="i-grip" viewBox="0 0 20 20"><path d="M7.500 5v.01M12.500 5v.01M7.500 10v.01M12.500 10v.01M7.500 15v.01M12.500 15v.01" stroke-width="2.6"/></symbol>
   <symbol id="i-warn" viewBox="0 0 20 20"><path d="M10 3 2.500 16.500h15zM10 8.500v3.500M10 14.300v.01"/></symbol>
-  <symbol id="i-screen" viewBox="0 0 20 20"><rect x="2.500" y="4" width="15" height="10" rx="1.500"/><path d="M7 17h6"/></symbol>
-  <symbol id="i-queue" viewBox="0 0 20 20"><path d="M3 5.500h14M3 10h14M3 14.500h8"/></symbol>
-  <symbol id="i-library" viewBox="0 0 20 20"><path d="M4 3.500v13M8 3.500v13M11.500 4l4 12.300"/></symbol>
-  <symbol id="i-make" viewBox="0 0 20 20"><path d="M3 5.500h14M3 10h8M3 14.500h6M14.500 9.500v7M11 13h7"/></symbol>
-  <symbol id="i-cover" viewBox="0 0 20 20"><rect x="4.500" y="2.500" width="11" height="15" rx="1.500"/><path d="M7.500 13.500h5M7.500 6l5 4"/></symbol>
-  <symbol id="i-export" viewBox="0 0 20 20"><path d="M10 12.500v-9M6 7l4-4 4 4M3.500 12v4.500h13V12"/></symbol>
+  <symbol id="i-left" viewBox="0 0 20 20"><path d="m12 5-5 5 5 5"/></symbol>
+  <symbol id="i-right" viewBox="0 0 20 20"><path d="m8 5 5 5-5 5"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 20 20"><path d="m4 16 .8-3.300L13.500 4l2.500 2.500-8.700 8.700zM11.700 5.800l2.500 2.500"/></symbol>
+  <symbol id="i-more" viewBox="0 0 20 20"><path d="M4.500 10v.01M10 10v.01M15.500 10v.01" stroke-width="2.800"/></symbol>
 </svg>
-<div class="room" aria-hidden="true"></div>
-
 <header class="top">
-  <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="30" height="30"><span id="appName">Queued</span></a>
-  <div class="profile">
-    <label class="sr-only" for="profileSelect">Profile</label>
-    <select id="profileSelect" class="field"></select>
-    <button class="btn" id="manageProfiles" type="button">Profiles</button>
-  </div>
-  <div class="history">
-    <button class="icon-btn" id="undoBtn" type="button" aria-label="Undo" title="Undo"><svg aria-hidden="true"><use href="#i-undo"/></svg></button>
-    <button class="icon-btn" id="redoBtn" type="button" aria-label="Redo" title="Redo"><svg aria-hidden="true"><use href="#i-redo"/></svg></button>
-  </div>
-  <div class="top-actions">
-    <button class="btn" id="shareBtn" type="button">Share</button>
-    <button class="btn btn-primary" id="exportBtn" type="button">Export</button>
+  <a class="brand" href="./" aria-label="Queued, start"><img src="assets/logo.svg" alt="" width="28" height="28"><span id="appName">Queued</span></a>
+  <nav class="steps-nav" aria-label="Steps">
+    <button type="button" data-step-btn="start"><span class="num">1</span>Start</button>
+    <button type="button" data-step-btn="edit"><span class="num">2</span>Customize</button>
+    <button type="button" data-step-btn="install"><span class="num">3</span>Install</button>
+  </nav>
+  <div class="tools">
+    <span id="history"><button class="icon-btn" id="undoBtn" type="button" aria-label="Undo" title="Undo"><svg aria-hidden="true"><use href="#i-undo"/></svg></button><button class="icon-btn" id="redoBtn" type="button" aria-label="Redo" title="Redo"><svg aria-hidden="true"><use href="#i-redo"/></svg></button></span>
+    <button class="icon-btn" id="moreBtn" type="button" aria-label="More" title="More" aria-expanded="false" aria-controls="moreMenu"><svg aria-hidden="true"><use href="#i-more"/></svg></button>
+    <div id="moreMenu" hidden>
+      <button type="button" data-dlg="profilesDlg">Profiles</button>
+      <button type="button" data-dlg="shareDlg">Share and back up</button>
+      <button type="button" data-dlg="linkDlg">Open an existing setup</button>
+      <button type="button" data-dlg="filtersDlg">Filters</button>
+      <button type="button" data-dlg="healthDlg">Health check</button>
+      <button type="button" data-dlg="aboutDlg">About and credits</button>
+    </div>
   </div>
 </header>
 
-<main class="house">
-  <section class="glass tools" aria-label="Tools">
-    <div class="tabs" role="tablist" aria-label="Tools">
-      <button role="tab" type="button" id="tab-library" aria-controls="library" data-tool="library">Library</button>
-      <button role="tab" type="button" id="tab-make" aria-controls="make" data-tool="make">Make a row</button>
-      <button role="tab" type="button" id="tab-covers" aria-controls="covers" data-tool="covers">Covers</button>
-      <button role="tab" type="button" id="tab-export" aria-controls="export" data-tool="export">Export</button>
+<main>
+  <section id="start" aria-labelledby="startH" hidden>
+    <div class="wall" id="wall" aria-hidden="true"></div>
+    <div class="start-in">
+      <h1 id="startH">Make your home screen yours</h1>
+      <p class="lead">Pick one to begin. You can change everything after.</p>
+      <div id="starters"></div>
+      <p class="or"><button type="button" class="linky" data-plan>Describe what you like</button><button type="button" class="linky" id="startEmpty">Start empty</button></p>
     </div>
+  </section>
 
-    <div class="pane" id="library" role="tabpanel" aria-labelledby="tab-library">
-      <h2 class="pane-title">Library</h2>
-      <div class="lib-find">
-        <label class="sr-only" for="libSearch">Search rows and titles</label>
-        <input id="libSearch" class="field" type="search" placeholder="Rows and titles" autocomplete="off">
-        <label class="sr-only" for="libCat">Category</label>
-        <select id="libCat" class="field"></select>
-      </div>
-      <p class="sr-only" id="libCount" role="status"></p>
-      <div id="libList"></div>
-    </div>
+  <section id="edit" aria-labelledby="buildName" hidden>
+    <div class="edit-head"><h1><button type="button" id="buildName" data-dlg="profilesDlg" title="Rename or switch"></button></h1><div class="seg" id="views" role="group" aria-label="View"></div></div>
+    <p id="tapHint" hidden>Tap anything to change it</p>
+    <div id="canvas"></div>
+    <div id="frame" hidden></div>
+    <div class="next-bar"><button type="button" class="btn btn-primary" id="nextBtn">Install</button></div>
+  </section>
 
-    <div class="pane" id="make" role="tabpanel" aria-labelledby="tab-make" hidden>
-      <h2 class="pane-title">Make a row</h2>
-      <p class="hint">Want every row done at once? <button type="button" class="linky" data-plan>Describe your setup</button></p>
-      <div class="seg" id="makeWays" role="group" aria-label="How to make the row"></div>
+  <section id="install" aria-labelledby="installH" hidden>
+    <h1 id="installH">Where do you watch?</h1>
+    <div id="apps" role="group" aria-labelledby="installH"></div>
+    <div id="installBody"></div>
+  </section>
+</main>
+
+<aside id="panel" aria-labelledby="panelH" hidden>
+  <div id="sheetGrab" aria-hidden="true"></div>
+  <div class="panel-head"><h2 id="panelH" tabindex="-1"></h2><button type="button" class="btn" id="panelDone">Done</button></div>
+  <div id="panelScroll"><div id="panelCover"></div><div id="panelBody" class="stack"></div></div>
+</aside>
+
+<dialog id="addDlg" class="wide-dlg" aria-labelledby="addH">
+  <div class="dlg-head"><h2 id="addH">Add a row</h2><button type="button" class="btn" data-close>Done</button></div>
+  <div class="seg" id="makeWays" role="group" aria-label="Where to add from"></div>
+  <div id="wayLibrary" class="stack">
+    <label class="sr-only" for="libSearch">Search rows and titles</label>
+    <input id="libSearch" class="field" type="search" placeholder="Search rows or a title" autocomplete="off">
+    <div class="chips" id="libCats" role="group" aria-label="Category"></div>
+    <div id="libList" class="stack"></div>
+  </div>
       <div id="wayMood" class="stack">
         <form id="moodForm" class="stack" autocomplete="off">
           <div><label class="label" for="moodText">What do you feel like watching?</label>
@@ -98,7 +115,7 @@
           <textarea id="listText" class="field" rows="4" placeholder="The Conversation (1974)&#10;tt0071360"></textarea>
           <div class="btns"><button type="button" class="btn" id="listTextGo">Import text</button><button type="button" class="btn" id="listFileBtn">Choose a file</button><input type="file" id="listFile" accept=".csv,.txt,.json,.tsv" aria-label="List file" hidden></div></div>
         <details class="more" id="pmdbBox">
-          <summary>Bring lists from PublicMetaDB <span class="hint">(optional)</span></summary>
+          <summary>Connect PublicMetaDB <span class="hint">(optional)</span></summary>
           <div class="stack">
             <p class="hint">If you do not use PublicMetaDB, skip this. To get a key, log in at <a href="https://publicmetadb.com" target="_blank" rel="noopener noreferrer">publicmetadb.com</a>, open Settings, then API, press Create and copy the key. It is shown only once.</p>
             <div><label class="label" for="pmdbKey">PublicMetaDB key</label>
@@ -112,7 +129,7 @@
       <div id="makeError" class="note bad" role="alert" hidden></div>
       <div id="draft" class="draft" hidden></div>
       <details class="more" id="aiBox">
-        <summary>Use your own AI key for ideas beyond the library <span class="hint">(optional)</span></summary>
+        <summary>Connect an AI service for ideas beyond the library <span class="hint">(optional)</span></summary>
         <div class="stack">
           <p class="hint">Uses the mood you typed above. Every title it suggests is looked up in a public film database before you add it.</p>
           <div class="seg" id="aiProviders" role="group" aria-label="AI service"></div>
@@ -130,121 +147,15 @@
           <button type="button" class="btn btn-primary" id="aiGo">Ask AI</button>
         </div>
       </details>
-    </div>
-
-    <div class="pane" id="covers" role="tabpanel" aria-labelledby="tab-covers" hidden>
-      <h2 class="pane-title">Covers</h2>
-      <p class="hint">A cover is the picture for a whole row. You see it when the row is shown as a tile.</p>
-      <div class="stack">
-        <div><label class="label" for="coverRow">Row</label><select id="coverRow" class="field"></select></div>
-        <div id="coverBig" class="cover-big"></div>
-        <div class="cols">
-          <div><label class="label" for="coverTitle">Title</label><input id="coverTitle" class="field" maxlength="60" autocomplete="off"></div>
-          <div><label class="label" for="coverLabel">Small label</label><input id="coverLabel" class="field" maxlength="24" placeholder="French, 4K" autocomplete="off"></div>
-        </div>
-        <div class="themes" id="themes" role="group" aria-label="Cover style"></div>
-        <div id="styleOptions" class="stack"></div>
-        <div class="cols">
-          <div><label class="label" for="coverShape">Shape</label><select id="coverShape" class="field"><option value="poster">Poster</option><option value="wide">Wide</option><option value="square">Square</option></select></div>
-          <div><label class="label" for="coverAccent">Colour</label><div class="with-btn"><input id="coverAccent" class="field swatch" type="color"><button class="btn" type="button" id="coverAccentReset">Reset</button></div></div>
-        </div>
-        <p class="hint" id="shapeHint" hidden>The shape is set for the whole heading in your queue.</p>
-        <div class="btns">
-          <button class="btn btn-primary" id="coverAll" type="button">Use this style on all rows</button>
-          <button class="btn" id="coverSvg" type="button">Download SVG</button>
-          <button class="btn" id="coverPng" type="button">Download PNG</button>
-        </div>
-      </div>
-      <details class="more" id="rpdbBox">
-        <summary>Posters with ratings on them <span class="hint">(optional)</span></summary>
-        <div class="stack">
-          <p class="hint">RPDB draws ratings on every poster. Sign up at <a href="https://ratingposterdb.com" target="_blank" rel="noopener noreferrer">ratingposterdb.com</a>, then paste the key it gives you.</p>
-          <div><label class="label" for="rpdbKey">RPDB key</label>
-            <div class="with-btn"><input id="rpdbKey" class="field" type="password" autocomplete="off" spellcheck="false"><button type="button" class="btn" id="rpdbForget">Forget key</button></div></div>
-          <div id="rpdbCompare"></div>
-          <label class="tick"><input type="checkbox" id="rpdbUse"><span>Use RPDB posters in this build</span></label>
-          <p class="note warn">Your RPDB key becomes part of the address you export. Anyone who has that address can read the key.</p>
-        </div>
-      </details>
-    </div>
-
-    <div class="pane" id="export" role="tabpanel" aria-labelledby="tab-export" hidden>
-      <h2 class="pane-title">Export</h2>
-      <div id="changedBox"></div>
-      <h3 class="step">1. Choose a kind of address</h3>
-      <div class="choices" id="hostChoices" role="radiogroup" aria-label="Kind of address"></div>
-      <div id="hostForm"></div>
-      <h3 class="step">2. Copy the address</h3>
-      <div id="addressBox"></div>
-      <h3 class="step">3. Add it to your app</h3>
-      <div class="seg" id="appTabs" role="group" aria-label="App"></div>
-      <div id="appSteps"></div>
-      <details class="more" id="editBox">
-        <summary>Edit an existing setup</summary>
-        <form id="linkForm" class="stack"><p class="hint">Paste any address made here: a manifest address, a stremio:// link or a studio link. You see what is inside before anything changes.</p>
-          <div><label class="label" for="linkInput">Address or link</label><div class="with-btn"><input id="linkInput" class="field" placeholder="https://…" autocomplete="off"><button class="btn">Open link</button></div></div>
-          <p id="linkError" class="note bad" role="alert" hidden></p></form>
-      </details>
-    </div>
-  </section>
-
-  <section class="stage" id="screen" aria-label="Preview">
-    <section class="starters" id="starters" aria-labelledby="startersH" hidden>
-      <div class="starters-head"><div><h2 id="startersH">Pick a starting point</h2><p class="hint">Or keep the build below. You can change everything later.</p></div>
-        <button type="button" class="btn" data-plan>Describe your setup</button>
-        <button type="button" class="icon-btn" id="startersClose" aria-label="Hide starting points"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
-      <div class="starter-list" id="starterList"></div>
-    </section>
-    <div class="stage-head">
-      <div class="stage-name"><h1 id="buildName"></h1><p class="hint" id="buildSum"></p></div>
-      <div class="stage-ctl">
-        <div class="seg" id="modes" role="group" aria-label="Preview device"></div>
-        <div class="seg" id="cardsSeg" role="group" aria-label="Card shape"></div>
-      </div>
-    </div>
-    <div id="device"></div>
-    <p class="hint" id="modeHint"></p>
-    <div class="under">
-      <section aria-labelledby="filtersH">
-        <h2 id="filtersH">Filters</h2>
-        <div id="filters"></div>
-      </section>
-      <section aria-labelledby="healthH">
-        <h2 id="healthH">Health check</h2>
-        <ul id="healthList" class="findings"></ul>
-        <button type="button" class="btn" id="checkLive">Check the live address</button>
-        <div id="liveResult" role="status"></div>
-      </section>
-    </div>
-    <p class="foot"><button type="button" class="linky" id="aboutBtn">About and credits</button></p>
-  </section>
-
-  <section class="glass queue" id="queue" aria-labelledby="queueH" tabindex="-1">
-    <div class="queue-head"><h2 id="queueH">Your queue</h2><button type="button" class="btn btn-quiet" id="selectBtn">Select rows</button></div>
-    <ol id="queueList"></ol>
-    <div class="queue-bar" id="queueBar" hidden></div>
-  </section>
-</main>
-
-<nav class="dock" aria-label="Sections">
-  <button type="button" data-view-btn="screen"><svg aria-hidden="true"><use href="#i-screen"/></svg>Preview</button>
-  <button type="button" data-view-btn="queue"><svg aria-hidden="true"><use href="#i-queue"/></svg>Queue</button>
-  <button type="button" data-view-btn="library"><svg aria-hidden="true"><use href="#i-library"/></svg>Library</button>
-  <button type="button" data-view-btn="make"><svg aria-hidden="true"><use href="#i-make"/></svg>Make</button>
-  <button type="button" data-view-btn="covers"><svg aria-hidden="true"><use href="#i-cover"/></svg>Covers</button>
-  <button type="button" data-view-btn="export"><svg aria-hidden="true"><use href="#i-export"/></svg>Export</button>
-</nav>
-
+</dialog>
 <dialog id="profilesDlg" aria-labelledby="profilesH">
   <div class="dlg-head"><h2 id="profilesH">Profiles</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
   <p class="hint">Each profile is a separate build. They are saved in this browser only.</p>
   <ul id="profileList"></ul>
   <form id="newProfile" class="with-btn"><label class="sr-only" for="newProfileName">New profile name</label><input id="newProfileName" class="field" placeholder="New profile name" maxlength="60" autocomplete="off"><button class="btn">Create profile</button></form>
-  <div class="sub"><h3>Describe your setup</h3><p class="hint">Say what you like to watch and get a whole set of rows.</p><div class="btns"><button type="button" class="btn" data-plan>Describe your setup</button></div></div>
-  <div class="sub"><h3>New from a starter</h3><div class="starter-list" id="starterList2"></div></div>
 </dialog>
 <dialog id="shareDlg" aria-labelledby="shareH">
-  <div class="dlg-head"><h2 id="shareH">Share</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="dlg-head"><h2 id="shareH">Share and back up</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
   <p id="shareText"></p>
   <div class="with-btn"><label class="sr-only" for="shareLink">Share link</label><input id="shareLink" class="field" readonly><button type="button" class="btn btn-primary" id="shareCopy">Copy link</button><button type="button" class="btn" id="shareNative" hidden>Send link</button></div>
   <p class="hint">The link holds rows, order, headings and filters. It never holds your keys. Covers you styled yourself travel in a backup file instead.</p>
@@ -256,18 +167,35 @@
     <p id="restoreError" class="note bad" role="alert" hidden></p>
   </div>
 </dialog>
-<dialog id="tilesDlg" aria-labelledby="tilesH">
-  <div class="dlg-head"><h2 id="tilesH">Show as tiles</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
-  <p class="hint">Each row stays separate and becomes one picture under a shared heading. Nuvio, the AIOStreams app and Jellyfin apps such as Odin can show the tiles. Stremio shows each one as an ordinary row.</p>
-  <form id="tilesForm" class="stack">
-    <div><label class="label" for="tilesName">Heading</label><input id="tilesName" class="field" maxlength="40" autocomplete="off"></div>
-    <div class="chips" id="tilesIdeas" role="group" aria-label="Heading ideas"></div>
-    <div><p class="label">Tile shape</p><div class="seg" id="tilesShape" role="group" aria-label="Tile shape"></div></div>
-    <button class="btn btn-primary wide">Show as tiles</button>
-  </form>
+<dialog id="linkDlg" aria-labelledby="linkH">
+  <div class="dlg-head"><h2 id="linkH">Open an existing setup</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <form id="linkForm" class="stack"><p class="hint">Paste any address made here: a manifest address, a stremio:// link or a studio link. You see what is inside before anything changes.</p>
+          <div><label class="label" for="linkInput">Address or link</label><div class="with-btn"><input id="linkInput" class="field" placeholder="https://…" autocomplete="off"><button class="btn">Open link</button></div></div>
+          <p id="linkError" class="note bad" role="alert" hidden></p></form>
+</dialog>
+<dialog id="filtersDlg" aria-labelledby="filtersH">
+  <div class="dlg-head"><h2 id="filtersH">Filters</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div id="filters" class="stack"></div>
+      <details class="more" id="rpdbBox">
+        <summary>Connect RPDB for ratings on posters <span class="hint">(optional)</span></summary>
+        <div class="stack">
+          <p class="hint">RPDB draws ratings on every poster. Sign up at <a href="https://ratingposterdb.com" target="_blank" rel="noopener noreferrer">ratingposterdb.com</a>, then paste the key it gives you.</p>
+          <div><label class="label" for="rpdbKey">RPDB key</label>
+            <div class="with-btn"><input id="rpdbKey" class="field" type="password" autocomplete="off" spellcheck="false"><button type="button" class="btn" id="rpdbForget">Forget key</button></div></div>
+          <div id="rpdbCompare"></div>
+          <label class="tick"><input type="checkbox" id="rpdbUse"><span>Use RPDB posters in this build</span></label>
+          <p class="note warn">Your RPDB key becomes part of the address you export. Anyone who has that address can read the key.</p>
+        </div>
+      </details>
+</dialog>
+<dialog id="healthDlg" aria-labelledby="healthH">
+  <div class="dlg-head"><h2 id="healthH">Health check</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <ul id="healthList" class="findings"></ul>
+  <div class="btns"><button type="button" class="btn" id="checkLive">Check the live address</button></div>
+  <div id="liveResult" role="status"></div>
 </dialog>
 <dialog id="planDlg" aria-labelledby="planH">
-  <div class="dlg-head"><h2 id="planH">Describe your setup</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="dlg-head"><h2 id="planH">Describe what you like</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
   <div id="planForm" class="stack">
     <div><label class="label" for="planText">What should your home screen have?</label>
       <textarea id="planText" class="field" rows="4" maxlength="1500" placeholder="Netflix and Disney+ as tiles, 90s thrillers, something for the kids, and no horror"></textarea></div>
@@ -277,7 +205,7 @@
       <div class="btns"><button type="button" class="btn" id="planCopy">Copy prompt</button></div>
       <div><label class="label" for="planAnswer">Answer from the AI</label><textarea id="planAnswer" class="field" rows="4" spellcheck="false"></textarea></div>
       <div class="btns"><button type="button" class="btn" id="planRead">Read the answer</button></div></div></details>
-    <details class="more"><summary>Use your own AI key <span class="hint">(optional)</span></summary><div class="stack"><p class="hint" id="planKeyText"></p><div class="btns"><button type="button" class="btn" id="planAsk">Ask</button></div></div></details>
+    <details class="more"><summary>Connect an AI service <span class="hint">(optional)</span></summary><div class="stack"><p class="hint" id="planKeyText"></p><div class="btns"><button type="button" class="btn" id="planAsk">Ask</button></div></div></details>
     <p id="planStatus" class="hint" role="status"></p>
     <p id="planError" class="note bad" role="alert" hidden></p>
   </div>
@@ -288,6 +216,7 @@
   <div id="aboutBody" class="stack"></div>
 </dialog>
 <dialog id="askDlg" aria-labelledby="askH"><h2 id="askH"></h2><p id="askText"></p><div class="btns" id="askBtns"></div></dialog>
+<p id="say" class="sr-only" aria-live="polite"></p>
 <div id="toasts" role="status" aria-live="polite"></div>
 <noscript><p class="noscript">This studio needs JavaScript. The ready-made addon still works: add this site's manifest.json address to your app.</p></noscript>
 
@@ -296,6 +225,7 @@
 <script src="assets/engine.js"></script>
 <script src="assets/covers.js"></script>
 <script src="assets/tiles.js"></script>
+<script src="assets/cover-editor.js"></script>
 <script src="assets/ai.js"></script>
 <script src="assets/mood.js"></script>
 <script src="assets/plan.js"></script>
@@ -305,8 +235,7 @@
 <script src="assets/preview.js"></script>
 <script src="assets/studio-core.js"></script>
 <script src="assets/drag-sort.js"></script>
-<script src="assets/studio-queue.js"></script>
-<script src="assets/studio-screen.js"></script>
+<script src="assets/studio-edit.js"></script>
 <script src="assets/studio-make.js"></script>
 <script src="assets/studio-plan.js"></script>
 <script src="assets/studio-covers.js"></script>

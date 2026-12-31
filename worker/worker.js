@@ -52,6 +52,7 @@ function cleanRow(r) {
   if (m.length) row.m = m.map((x) => [x[0], String(x[1] || ''), x[2] || 0, x[3] === 's' ? 's' : 'm', x[4] || 0]);
   if (r.o) row.o = 1; // switched off
   if (r.a === 'wide' || r.a === 'square') row.a = r.a; // shape of the row's own cards
+  if (r.x && row.s.length + (row.m ? 1 : 0) > 1) row.x = 1; // a merged row whose sources take turns
   if (r.g) row.g = String(r.g).trim().slice(0, 40); // tile group: layout, only used by /tiles/
   return row;
 }
@@ -103,8 +104,8 @@ function tilesManifest(s, addon, fixed) {
 }
 function tileMeta(row, aspect, index, base, items) {
   const c = row.s.length === 1 && !row.m && index.catalogs.find((x) => x && x.id === row.s[0] && x.cover);
-  const cover = c ? `${base}/covers/${aspect}/${c.id}.jpg` : row.m ? inlineMeta(row.m[0]).poster : '';
-  return { id: `queued.${row.i}`, type: 'movie', name: row.n, ...(cover ? { poster: cover } : {}), posterShape: SHAPES[aspect], collection: items ? { items } : {} };
+  const cover = `${base}/covers/${aspect}/${c ? c.id : `plain-${(parseInt(hash(row.i), 36) % 6) + 1}`}.jpg`; // any other row gets one of six plain covers
+  return { id: `queued.${row.i}`, type: 'movie', name: row.n, poster: cover, posterShape: SHAPES[aspect], collection: items ? { items } : {} };
 }
 function inlineMeta([id, name, year, t, rating]) {
   const art = (kind) => `https://images.metahub.space/${kind}/medium/${id}/img`;
@@ -112,12 +113,13 @@ function inlineMeta([id, name, year, t, rating]) {
     ...(year ? { releaseInfo: String(year) } : {}), ...(rating ? { imdbRating: String(rating) } : {}) };
 }
 const shaped = (m, a) => (a === 'wide' ? { ...m, ...(m.background ? { poster: m.background } : {}), posterShape: 'landscape' } : a === 'square' ? { ...m, posterShape: 'square' } : m);
+const joined = (parts, turns) => (turns ? Array.from({ length: Math.max(0, ...parts.map((p) => p.length)) }, (_, i) => parts.filter((p) => i < p.length).map((p) => p[i])) : parts).flat();
 function compile(s, rows, sources) { // returns the metas of the last row; earlier rows only feed dedupe
   const seenAll = new Set();
   let metas;
   for (const row of rows) {
     const seen = new Set(), all = [];
-    for (const m of [...row.s.flatMap((id) => sources.get(id) || []), ...(row.m || []).map(inlineMeta)]) {
+    for (const m of joined([...row.s.map((id) => sources.get(id) || []), (row.m || []).map(inlineMeta)], row.x)) {
       if (seen.has(m.id) || (s.r && +m.imdbRating < s.r)) continue;
       if (s.y) { const y = yearOf(m); if (!y || y < s.y[0] || y > s.y[1]) continue; }
       seen.add(m.id);

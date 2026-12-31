@@ -25,13 +25,12 @@
   function add() {
     const good = draft.items.filter((x) => x.state === 'ok' && x.on).map((x) => x.meta), n = draft.name.trim() || 'My picks', id = S.newRowId(n), { origin } = draft;
     S.edit((p) => {
-      p.state.rows.push({ i: id, n, t: good.filter((m) => m.type === 'series').length > good.length / 2 ? 'series' : 'movie', s: [], m: good.map(Q.toInline) });
+      S.place(p, { i: id, n, t: good.filter((m) => m.type === 'series').length > good.length / 2 ? 'series' : 'movie', s: [], m: good.map(Q.toInline) });
       if (origin) p.origins = { ...p.origins, [id]: origin };
-      S.sel = id;
     }, `Added ${n}`);
-    draft = null; render(); $('moodText').value = $('listText').value = $('listUrl').value = ''; hits(lastHits, ''); chips(); S.scrollToRow(id);
+    draft = null; render(); $('moodText').value = $('listText').value = $('listUrl').value = ''; hits(lastHits, ''); chips(); $('addDlg').close(); S.open('r:' + id);
   }
-  const showDraft = () => { render(); $('draft').scrollIntoView({ block: 'nearest' }); };
+  const showDraft = () => { render(); $('draft').hidden = false; $('draft').scrollIntoView({ block: 'nearest' }); };
   const titleOf = (x) => (x.title ? (x.year ? `${x.title} (${x.year})` : x.title) : x.tt || `Title ${x.tmdb || ''}`);
   // Fill the draft as answers come in. `start(onItem)` runs the lookup and resolves to the full result list.
   async function lookUp(d, start, signal) {
@@ -46,9 +45,9 @@
   }
 
   // ---- Ways ----
-  const WAYS = [['mood', 'By mood'], ['name', 'By name'], ['list', 'From a list']];
+  const WAYS = [['library', 'Library'], ['mood', 'From a mood'], ['list', 'From a list'], ['name', 'My own titles']];
   function way(v) {
-    S.prefs.way = v; S.savePrefs(); S.seg($('makeWays'), WAYS, v, way);
+    S.seg($('makeWays'), WAYS, v, way); $('wayLibrary').hidden = v !== 'library'; $('draft').hidden = !draft || v === 'library';
     $('wayMood').hidden = v !== 'mood'; $('wayName').hidden = v !== 'name'; $('wayList').hidden = v !== 'list'; $('aiBox').hidden = v !== 'mood'; fail('');
   }
 
@@ -117,14 +116,14 @@
     const b = e.currentTarget, signal = fresh(); b.disabled = true; b.textContent = 'Loading your lists';
     try {
       const lists = await Import.pmdb.lists({ key: S.keys.pmdb, signal });
-      S.fill($('pmdbLists'), lists.length ? [h('p', { class: 'hint' }, 'A row is a copy of the list as it is today. You can refresh it later from your queue.'), h('ul', { class: 'plain' }, lists.map((l) => h('li', null, h('button', { type: 'button', class: 'btn', onclick: async () => {
+      S.fill($('pmdbLists'), lists.length ? [h('p', { class: 'hint' }, 'A row is a copy of the list as it is today. You can refresh it later by tapping the row.'), h('ul', { class: 'plain' }, lists.map((l) => h('li', null, h('button', { type: 'button', class: 'btn', onclick: async () => {
         const sig = fresh(); try { await lookUp({ name: l.name, note: '', busy: true, origin: { pmdb: l.id }, items: [] }, (onItem) => pmdbItems(l.id, sig, onItem), sig); } catch (err) { fail(err.message, err.help); }
       } }, l.count != null ? `${l.name} (${l.count})` : l.name))))] : h('p', { class: 'hint' }, 'You have no lists there yet.'));
     } catch (err) { if (!signal.aborted) fail(err.message, err.help); }
     finally { b.disabled = false; b.textContent = 'Show my lists'; }
   });
   S.refreshPmdb = async (id, btn) => {
-    const o = (S.profile().origins || {})[id], p = S.profile().id; if (!S.keys.pmdb) { S.show('make'); way('list'); $('pmdbBox').open = true; fail('Enter your PublicMetaDB key to refresh this row.'); $('pmdbKey').focus(); return; }
+    const o = (S.profile().origins || {})[id], p = S.profile().id; if (!S.keys.pmdb) { S.openAdd({}); way('list'); $('pmdbBox').open = true; fail('Enter your PublicMetaDB key to refresh this row.'); $('pmdbKey').focus(); return; }
     btn.disabled = true; btn.textContent = 'Refreshing';
     try {
       const got = (await pmdbItems(o.pmdb, undefined)).filter((r) => r.meta).map((r) => Q.toInline(r.meta)); if (!got.length) throw new Error('That list came back empty, so the row was left as it is.');
@@ -168,6 +167,7 @@
     } catch (err) { if (!signal.aborted) fail(err.message || 'The answer could not be read. Try again.'); }
     finally { go.disabled = false; go.textContent = 'Ask AI'; }
   });
-  S.makeFrom = (text) => { S.show('make'); way('mood'); $('moodText').value = text; chips(); $('moodText').focus(); };
-  S.initMake = () => { renderProvider(); chips(); way(WAYS.some(([v]) => v === S.prefs.way) ? S.prefs.way : 'mood'); };
+  S.makeWay = way;
+  S.makeFrom = (text) => { if (!$('addDlg').open) S.openAdd({}); way('mood'); $('moodText').value = text; chips(); $('moodText').focus(); };
+  S.initMake = () => { renderProvider(); chips(); way('library'); };
 })();

@@ -9,11 +9,16 @@ These files are included in this repository. The full licence texts follow.
 | `assets/vendor/qrcode.js` | qrcode-generator 2.0.4 by Kazuhiko Arase, https://github.com/kazuhikoarase/qrcode-generator | MIT |
 | `assets/fonts/anybody.woff2` | Anybody, by the Anybody Project Authors, packaged by Fontsource | SIL Open Font License 1.1 |
 | `assets/fonts/hanken-grotesk.woff2` | Hanken Grotesk, by the Hanken Grotesk Project Authors, packaged by Fontsource | SIL Open Font License 1.1 |
+| `assets/covers.js` (embedded lettering) | Small subsets of Hanken Grotesk, Anybody, Anton, DM Serif Display, Tilt Neon, Shrikhand, Kaushan Script, Space Mono, packaged by Fontsource. Renamed "Queued …" inside the files because they are changed versions | SIL Open Font License 1.1 |
+| `covers-community/grainy/` | Covers by grainy, https://grainy.works/covers/ | Used with the creator's permission, reported by the project owner. Not covered by this project's MIT licence |
+| `covers-community/jeor/` | Anime card collection by Jeor, https://jeor.github.io/Anime/ | Used with the creator's permission, reported by the project owner. Not covered by this project's MIT licence |
 | `assets/tiles.js` (streaming service logos) | Simple Icons, https://github.com/simple-icons/simple-icons | CC0 1.0 |
 | `assets/tiles.js` (Netflix, Hulu, Peacock, Crunchyroll logos) | theSVG, https://github.com/glincker/thesvg | MIT |
 | `assets/tiles.js` (Disney+ and HBO Max logos, resized) | selfh.st/icons, https://github.com/selfhst/icons | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-Service names and logos are trademarks of their owners and are used only to identify the service a row links to. Queued is not affiliated with or endorsed by any of them. The licences above cover the vector files, not the trademarks. The genre scenes and wall textures are original to this project.
+Service names and logos are trademarks of their owners and are used only to identify the service a row links to. Queued is not affiliated with or endorsed by any of them. The licences above cover the vector files, not the trademarks. The genre scenes and wall textures are original to this project. (`assets/scenes/` and the plaster in `assets/tiles.js` are drawn by `tools/bake-plates.mjs`.)
+
+The logos, film stills, actors and characters on grainy's covers, and the anime characters and studio logos on Jeor's cards, belong to their rights holders. If you hold rights to something here and want it removed, please open an issue. What was taken and what was left out is in each folder's `SOURCE.md`.
 
 "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
 
@@ -246,6 +251,17 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ```
+
+## Cover lettering
+
+Each of these is under the SIL Open Font License 1.1, whose text is under Anybody above. Hanken Grotesk and Anybody are listed with their own notices.
+
+- Anton: Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+- DM Serif Display: Copyright 2014-2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries. Copyright 2019 Google LLC.
+- Tilt Neon: Copyright 2019 The Tilt Project Authors (https://github.com/googlefonts/Tilt-Fonts)
+- Shrikhand: Copyright (c) 2015 Jonny Pinhorn (jonpinhorn.typedesign@gmail.com)
+- Kaushan Script: Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2011, Igino Marini. (www.ikern.com|mail@iginomarini.com), with Reserved Font Name Kaushan Script.
+- Space Mono: Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
 
 ## theSVG
 

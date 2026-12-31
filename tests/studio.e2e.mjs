@@ -1,4 +1,4 @@
-// Browser test for the public studio. Run: node tests/studio.e2e.mjs  (SHOTS=/dir also saves screenshots)
+// Browser test for the public studio. Run: node tests/studio.e2e.mjs [part of a name]  (SHOTS=/dir also saves screenshots, JOBS=n sets how many run at once)
 // Every service outside this repo is stubbed, so nothing here proves that the live services answer the same way.
 import { createRequire } from 'node:module';
 import { createServer } from 'node:http';
@@ -15,16 +15,15 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), Q
 const SHOTS = process.env.SHOTS; if (SHOTS) await mkdir(SHOTS, { recursive: true });
 const index = JSON.parse(await readFile(path.join(ROOT, 'catalogs_index.json'), 'utf8'));
 
-// Served from a sub-path, the way GitHub Pages does it. `rated` gives every library title a rating.
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.json': 'application/json' };
-let rated = false;
+// Served from a sub-path, the way GitHub Pages does it. Under /rated/ every library title has a rating.
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.json': 'application/json', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
 const server = createServer(async (req, res) => {
-  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname); if (!p.startsWith('/queued/')) return res.writeHead(404).end();
-  p = path.normalize(p.slice(7)); if (p === '/') p = '/index.html';
-  try { let b = await readFile(path.join(ROOT, p)); if (rated && p.startsWith('/catalog/')) { const j = JSON.parse(b); j.metas.forEach((m, i) => { m.imdbRating = String(6 + (i % 4)); }); b = JSON.stringify(j); } res.writeHead(200, { 'content-type': MIME[path.extname(p)] || 'application/octet-stream' }).end(b); } catch { res.writeHead(404).end(); }
+  const m = /^\/(queued|rated)(\/.*)$/.exec(decodeURIComponent(new URL(req.url, 'http://x').pathname)); if (!m) return res.writeHead(404).end();
+  const p = m[2] === '/' ? '/index.html' : path.normalize(m[2]);
+  try { let b = await readFile(path.join(ROOT, p)); if (m[1] === 'rated' && p.startsWith('/catalog/')) { const j = JSON.parse(b); j.metas.forEach((x, i) => { x.imdbRating = String(6 + (i % 4)); }); b = JSON.stringify(j); } res.writeHead(200, { 'content-type': MIME[path.extname(p)] || 'application/octet-stream' }).end(b); } catch { res.writeHead(404).end(); }
 }).listen(0);
 await new Promise((r) => server.once('listening', r));
-const HOME = `http://127.0.0.1:${server.address().port}/queued/`;
+const ORIGIN = `http://127.0.0.1:${server.address().port}`, HOME = `${ORIGIN}/queued/`;
 
 const scene = (id, tall) => {
   let x = 0; for (const c of id) x = Math.imul(x ^ c.charCodeAt(0), 2654435761) >>> 0; x = (x ^ (x >>> 15)) >>> 0;
@@ -36,12 +35,14 @@ const FILMS = [['tt0113277', 'movie', 'Heat', '1995'], ['tt0240772', 'movie', "O
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
 const GIST = 'a1b2c3d4e5f60718293a4b5c6d7e8f90';
 
-const browser = await playwright.chromium.launch(); let count = 0, total = 0;
-async function open({ hash = '', width = 1440, height = 900, ...o } = {}) {
-  const ctx = await browser.newContext({ viewport: { width, height }, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], ...o }), page = await ctx.newPage();
+const browser = await playwright.chromium.launch();
+async function open({ hash = '', width = 1440, height = 900, at = HOME, ...o } = {}) {
+  const ctx = await browser.newContext({ viewport: { width, height }, acceptDownloads: true, ...o }), page = await ctx.newPage(); page.setDefaultTimeout(10000);
+  // The real clipboard is shared by every page of the browser, so each case gets one of its own.
+  await ctx.addInitScript(() => { Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t) => { window.clip = t; } } }); });
   page.errors = []; page.calls = []; page.gist = {}; page.ai = null;
-  page.on('console', (m) => { if (m.type() === 'error' && !page.allow?.test(m.text())) page.errors.push(m.text()); }); page.on('pageerror', (e) => page.errors.push(String(e.stack || e)));
-  await ctx.route((u) => u.origin !== new URL(HOME).origin && /^https?:$/.test(u.protocol), async (route) => {
+  page.on('console', (m) => { if (m.type() === 'error') page.errors.push(`${m.text()} ${m.location().url || ''}`); }); page.on('pageerror', (e) => page.errors.push(String(e.stack || e)));
+  await ctx.route((u) => u.origin !== ORIGIN && /^https?:$/.test(u.protocol), async (route) => {
     const rq = route.request(), url = new URL(rq.url()), json = (b, status = 200) => route.fulfill({ status, headers: CORS, contentType: 'application/json', body: JSON.stringify(b) });
     if (rq.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: CORS });
     const pic = /\/(poster|background|logo)\/\w+\/(tt\d+)/.exec(url.pathname); if (/metahub/.test(url.host) && pic) return route.fulfill({ headers: CORS, contentType: 'image/svg+xml', body: scene(pic[2], pic[1] === 'poster') });
@@ -62,236 +63,282 @@ async function open({ hash = '', width = 1440, height = 900, ...o } = {}) {
     if (url.host === 'gist.githubusercontent.com') { const f = page.gist[url.pathname.split('/').pop()]; return f ? route.fulfill({ headers: CORS, contentType: 'text/plain', body: f }) : json({}, 404); }
     return route.abort();
   });
-  await page.goto(HOME + hash); await page.waitForSelector('body[data-ready]', { timeout: 30000 });
+  await page.goto(at + hash); await page.waitForSelector('body[data-ready]', { timeout: 30000 });
   page.profile = () => page.evaluate(() => JSON.parse(JSON.stringify(Studio.profile())));
-  page.names = async () => (await page.profile()).state.rows.map((r) => r.n);
+  page.state = async () => (await page.profile()).state;
+  page.names = async () => (await page.state()).rows.map((r) => r.n);
   page.count = () => page.evaluate(() => Studio.store.profiles.length);
-  page.tool = (t) => page.click(width >= 1080 ? `#tab-${t}` : `[data-view-btn=${t}]`);
+  page.stored = () => page.evaluate(() => JSON.stringify({ ...localStorage }));
+  page.clip = () => page.evaluate(() => window.clip);
   page.edges = () => page.evaluate(() => { const w = document.documentElement.clientWidth; return document.documentElement.scrollWidth > w ? [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > w + 1).slice(0, 5).map((e) => e.className || e.id || e.tagName) : []; });
   return page;
 }
 const shot = async (page, name) => { if (SHOTS) { await page.waitForTimeout(900); await page.screenshot({ path: path.join(SHOTS, `${name}.png`) }); } };
-const only = process.argv[2];
-async function test(name, fn, o) {
-  if (only && !name.includes(only)) return; total++; const page = await open(o);
-  try { await fn(page); assert.deepEqual(page.errors, []); count++; console.log(`ok   ${name}`); } catch (e) { process.exitCode = 1; console.log(`FAIL ${name}\n     ${String(e.stack || e).split('\n').slice(0, 14).join('\n     ')}`); if (page.errors.length) console.log(page.errors.slice(0, 3)); if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `fail-${total}.png`) }).catch(() => {}); }
-  await page.context().close();
-}
-const row = (page, name) => page.locator('#queueList .q:not(.group)', { has: page.locator(`strong:text-is("${name}")`) });
-const clip = (page) => page.evaluate(() => navigator.clipboard.readText());
+// Cases only line up here; at the end they run side by side, each in its own browser context.
+const only = process.argv[2], cases = [], test = (name, fn, o) => { if (!only || name.includes(only)) cases.push([name, fn, o]); };
+
 const saved = async (page, act) => { const [d] = await Promise.all([page.waitForEvent('download'), act()]); return { name: d.suggestedFilename(), text: await readFile(await d.path(), 'utf8') }; };
-const own = (page, rows, more = {}) => page.evaluate(([rows, more]) => { Studio.hideStarters(); Studio.edit((p) => { p.state = QueuedEngine.cleanState({ ...more, rows }); p.covers = {}; }); return Studio.load(Studio.neededIds()).then(Studio.refresh); }, [rows, more]);
-const cat = (id) => { const c = index.catalogs.find((x) => x.id === id); return { i: id, n: c.name, t: c.type, s: [id] }; };
-const THREE = [cat('trending-movies'), cat('trending-series'), cat('streaming-netflix')];
+// Put exactly these rows in the build and show them in step 2.
+const own = (page, rows, more = {}) => page.evaluate(async ([rows, more]) => { Studio.edit((p) => { p.state = QueuedEngine.cleanState({ ...more, rows }); p.covers = {}; delete p.auto; }); await Studio.load(Studio.neededIds()); Studio.go('edit'); Studio.refresh(); }, [rows, more]);
+const cat = (id, g) => { const c = index.catalogs.find((x) => x.id === id); return { i: id, n: c.name, t: c.type, s: [id], ...(g ? { g } : {}) }; };
+const THREE = [cat('trending-movies'), cat('trending-series'), cat('streaming-netflix')], APPS = [cat('streaming-netflix', 'Apps'), cat('streaming-hbo-max', 'Apps'), cat('streaming-hulu', 'Apps')];
+const sec = (page, name) => page.locator(`#canvas .sec[aria-label="${name}"]`), tile = (page, id) => page.locator(`#canvas .tile[data-key="r:${id}"]`);
+const edit = (page, name) => sec(page, name).locator('.sec-name').click();
+const part = (page, text) => page.locator('#panelBody summary', { hasText: text }).click();
+const act = (page, text) => page.locator(`#panel button:text-is("${text}")`).click();
+const undoToast = (page) => page.locator('.toast >> text=Undo').last().click();
+const more = async (page, dlg) => { await page.click('#moreBtn'); await page.click(`#moreMenu [data-dlg=${dlg}]`); };
+const app = (page, name) => page.click(`#apps .app:text-is("${name}")`);
+const hostBy = async (page, v) => { const o = page.locator('.hosted > button'); if (await o.getAttribute('aria-expanded') !== 'true') await o.click(); await page.check(`input[name=host][value=${v}]`); };
+const add = async (page, way) => { await page.click('.add-end'); if (way) await page.click(`#makeWays >> text=${way}`); };
+const drag = async (page, from, to, dx = 0, dy = 0) => {
+  const a = await from.boundingBox(), b = await to.boundingBox(), x = a.x + Math.min(100, a.width / 2), y = a.y + Math.min(20, a.height / 2);
+  await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.move(x + Math.sign(dx) * 20, y + Math.sign(dy) * 20, { steps: 4 }); await page.mouse.move(dx ? b.x + b.width / 2 + dx : x, y + dy, { steps: 14 }); await page.waitForTimeout(250); await page.mouse.up(); await page.waitForTimeout(150);
+};
+const PNG = { name: 'a.png', mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64') };
 
-// ---- A ----
-await test('A library: search, titles inside, open, add, remove, undo', async (page) => {
-  await own(page, THREE);
-  const m = JSON.parse(await readFile(path.join(ROOT, index.catalogs.find((c) => c.category === 'anime').path), 'utf8')).metas[0];
-  await page.fill('#libSearch', m.name); await page.waitForFunction(() => /found/.test(document.querySelector('#libCount').textContent));
-  assert.match(await page.locator('#libList').innerText(), new RegExp('Has ' + m.name.replace(/[^\w ]/g, '.')));
-  await page.fill('#libSearch', 'zzzz'); await page.waitForSelector('#libList .empty'); await page.fill('#libSearch', '');
-  await page.waitForSelector('[aria-label="Add HBO Max"]'); await page.click('[aria-label="Add HBO Max"]');
-  assert.deepEqual((await page.names()).slice(-1), ['HBO Max']); await page.click('[aria-label="Remove HBO Max"]'); assert.equal((await page.names()).length, 3);
-  await page.locator('.toast .btn').last().click(); assert.equal((await page.names()).length, 4);
-  await page.click('.lib-main >> nth=0'); assert.ok(await page.locator('.lib-open li').count() > 5);
-  await page.selectOption('#libCat', 'genres'); assert.equal(await page.locator('.lib-group').count(), 1);
-  await page.click('[aria-label="Add Genres as tiles"]'); const p = await page.profile(); assert.ok(p.state.rows.filter((r) => r.g === 'Genres').length > 5); assert.equal(p.state.gs.Genres, 'poster');
-  assert.match(await page.locator('.lib-group').innerText(), /Shown as tiles/);
+// ---- Step 1 ----
+test('start: six starters with their own covers, picking one opens the editor', async (page) => {
+  assert.equal(await page.getAttribute('body', 'data-step'), 'start'); assert.equal(await page.locator('.starter').count(), 6); await shot(page, 'start');
+  assert.equal(await page.locator('#wall .qp-letter').count(), 0, 'no lettering on the wall');
+  const card = await page.locator('.starter[data-id=anime] .peek.tiles img').evaluateAll((l) => l.length); assert.ok(card > 1);
+  await page.click('.starter[data-id=anime]'); assert.equal(await page.getAttribute('body', 'data-step'), 'edit'); assert.equal(await page.textContent('#buildName'), 'Anime fan'); assert.equal(await page.count(), 1, 'an untouched build makes way');
+  assert.ok(!JSON.stringify((await page.profile()).covers).includes('posters'), 'stills of the row are worked out, not stored');
+  const first = await page.evaluate(() => Studio.profile().state.rows.filter((r) => r.g === 'Explore').map((r) => (Studio.coverOf(r).posters || [])[0]).filter(Boolean)); assert.ok(first.length > 1); assert.equal(new Set(first).size, first.length, 'tiles side by side open on different stills');
+  await page.click('[data-step-btn=start]'); await page.click('.starter[data-id=movies]'); assert.equal(await page.count(), 2, 'a chosen build stays'); assert.match(await page.locator('#toasts').innerText(), /still in Profiles/);
+  await page.reload(); await page.waitForSelector('body[data-ready]'); assert.equal(await page.getAttribute('body', 'data-step'), 'edit'); assert.equal(await page.textContent('#buildName'), 'Movie night');
+});
+test('start empty, then add the first row', async (page) => {
+  await page.click('#startEmpty'); await page.waitForSelector('#addDlg[open]'); await page.click('#addDlg [data-close]'); assert.match(await page.textContent('.add-end'), /first row/);
+  await page.click('[data-step-btn=install]'); await app(page, 'Stremio'); assert.match(await page.locator('#installBody').innerText(), /no rows yet/);
 });
 
-await test('A queue: drag, buttons, keys, rename, type, switch, remove, undo and redo', async (page) => {
-  await own(page, THREE);
-  const g = await row(page, 'Netflix').locator('.grip').boundingBox(), first = await row(page, 'Trending movies').boundingBox();
-  await page.mouse.move(g.x + 10, g.y + g.height / 2); await page.mouse.down(); await page.mouse.move(g.x + 10, first.y + 30, { steps: 8 }); await page.waitForTimeout(120); await page.mouse.move(g.x + 10, first.y + 4, { steps: 4 }); await page.waitForTimeout(120); await page.mouse.up();
-  assert.deepEqual(await page.names(), ['Netflix', 'Trending movies', 'Trending series']);
-  await page.click('[aria-label="Move Netflix down"]'); assert.deepEqual(await page.names(), ['Trending movies', 'Netflix', 'Trending series']);
-  await row(page, 'Netflix').locator('.grip').press('ArrowDown'); assert.equal((await page.names())[2], 'Netflix');
-  assert.equal(await page.evaluate(() => document.activeElement.className), 'grip');
-  await row(page, 'Netflix').locator('.q-main').click(); await page.fill('#renameRow', 'My Netflix'); await page.press('#renameRow', 'Enter'); assert.equal((await page.names())[2], 'My Netflix');
-  await page.click('.q-more >> text=Movies'); assert.equal((await page.profile()).state.rows[2].t, 'movie');
-  await page.click('[aria-label="Show Trending series"]'); assert.equal((await page.profile()).state.rows[1].o, 1);
-  assert.equal(await page.locator('#buildSum').innerText().then((t) => /^2 rows/.test(t)), true);
-  await page.click('.q-more >> text=Remove row'); assert.equal((await page.names()).length, 2);
-  await page.click('#undoBtn'); assert.equal((await page.names()).length, 3); await page.click('#redoBtn'); assert.equal((await page.names()).length, 2);
-  await page.click('#queueH'); await page.keyboard.press('Control+z'); assert.equal((await page.names()).length, 3); await page.keyboard.press('Control+Shift+z'); assert.equal((await page.names()).length, 2);
-  await page.reload(); await page.waitForSelector('body[data-ready]'); assert.equal((await page.names()).length, 2);
+// ---- Step 2 ----
+test('add from the library: search, titles inside, add, remove, tiles, a place between rows', async (page) => {
+  await own(page, THREE); const m = JSON.parse(await readFile(path.join(ROOT, index.catalogs.find((c) => c.category === 'anime').path), 'utf8')).metas[0];
+  await add(page); await page.fill('#libSearch', m.name); await page.waitForSelector(`#libList >> text=Has ${m.name}`);
+  await page.fill('#libSearch', 'zzzz'); await page.waitForSelector('#libList >> text=Nothing in the library'); await page.fill('#libSearch', '');
+  await page.click('[aria-label="Add HBO Max"]'); assert.equal((await page.names()).at(-1), 'HBO Max'); await page.click('[aria-label="Remove HBO Max"]'); assert.equal((await page.names()).length, 3);
+  await page.click('#libCats >> text=Genres'); await page.click('#libList >> text=/Add all \\d+ as tiles/'); const s = await page.state(); assert.ok(s.rows.filter((r) => r.g === 'Genres').length > 5); assert.equal(s.gs.Genres, 'poster');
+  await page.locator('.add-here').nth(1).click(); await page.click('[aria-label="Add HBO Max"]'); assert.equal((await page.names())[1], 'HBO Max');
 });
+test('drag rows and tiles with the mouse, move them with keys', async (page) => {
+  await own(page, [...THREE.slice(0, 2), ...APPS]);
+  await drag(page, sec(page, 'Trending movies').locator('.sec-head'), sec(page, 'Trending series'), 0, 50); assert.deepEqual((await page.names()).slice(0, 2), ['Trending series', 'Trending movies']); assert.equal(await page.isVisible('#panel'), false, 'a drag is not a tap');
+  await drag(page, tile(page, 'streaming-netflix'), tile(page, 'streaming-hulu'), 60); assert.deepEqual((await page.names()).slice(2), ['HBO Max', 'Hulu', 'Netflix']);
+  await sec(page, 'Trending movies').locator('.grip').press('ArrowUp'); assert.equal((await page.names())[0], 'Trending movies'); assert.equal(await page.evaluate(() => document.activeElement.className), 'grip');
+  await tile(page, 'streaming-netflix').press('Alt+ArrowLeft'); assert.deepEqual((await page.names()).slice(2), ['HBO Max', 'Netflix', 'Hulu']);
+  await page.click('#undoBtn'); await page.click('#undoBtn'); await page.click('#undoBtn'); assert.deepEqual((await page.names()).slice(0, 3), ['Trending series', 'Trending movies', 'Netflix'], 'one drag is one undo step');
+});
+test('drag with a finger after a short hold, swipe without moving anything', async (page) => {
+  await own(page, THREE); const cdp = await page.context().newCDPSession(page), b = await sec(page, 'Trending movies').locator('.sec-head').boundingBox(), x = b.x + 150, y = b.y + 14, touch = (type, py) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y: py }] });
+  await touch('touchStart', y); await touch('touchMove', y - 30); await touch('touchEnd'); await page.waitForTimeout(100); assert.equal((await page.names())[0], 'Trending movies');
+  const c = await sec(page, 'Trending movies').locator('.sec-head').boundingBox(), y2 = c.y + 14; await touch('touchStart', y2); await page.waitForTimeout(500); for (let i = 1; i <= 12; i++) { await touch('touchMove', y2 + i * 7); await page.waitForTimeout(20); } await page.waitForTimeout(250); await touch('touchEnd'); await page.waitForTimeout(250);
+  assert.notEqual((await page.names())[0], 'Trending movies');
+}, { width: 390, height: 844, hasTouch: true, isMobile: true });
+test('one row: name, its own shape, switch, place, duplicate, reset, remove, undo and redo', async (page) => {
+  await own(page, THREE); const look = () => page.$$eval('.sec.row .rail', (l) => l.map((e) => e.className)); assert.deepEqual(await look(), Array(3).fill('rail poster'));
+  await edit(page, 'Trending series'); await page.fill('#rowName', 'On tonight'); assert.equal((await page.names())[1], 'On tonight');
+  await page.locator('#panel .shapes button', { hasText: 'Wide' }).click(); assert.deepEqual(await look(), ['rail poster', 'rail wide', 'rail poster']); assert.equal((await page.state()).rows[1].a, 'wide');
+  await page.locator('#panel .shapes button', { hasText: 'Square' }).click(); assert.deepEqual(await look(), ['rail poster', 'rail square', 'rail poster']); await shot(page, 'row');
+  await page.click('#panel [role=switch]'); assert.equal((await page.state()).rows[1].o, 1); await page.keyboard.press('Escape'); assert.equal(await page.isVisible('#panel'), false); await page.click('.sec.off .switch'); assert.ok(!(await page.state()).rows[1].o);
+  await edit(page, 'On tonight'); await act(page, 'Up'); assert.equal((await page.names())[0], 'On tonight'); await act(page, 'Duplicate'); assert.deepEqual((await page.names()).slice(0, 2), ['On tonight', 'On tonight copy']);
+  await act(page, 'Reset row'); assert.equal((await page.names())[1], 'Trending series'); await act(page, 'Remove'); assert.equal((await page.names()).length, 3); await undoToast(page); assert.equal((await page.names()).length, 4); await page.click('#redoBtn'); assert.equal((await page.names()).length, 3);
+  await page.keyboard.press('Control+z'); assert.equal((await page.names()).length, 4); await page.keyboard.press('Control+Shift+z'); assert.equal((await page.names()).length, 3);
+});
+test('combine two rows: preview, order, automatic kind, split gives them back', async (page) => {
+  await own(page, THREE); const row = async () => (await page.state()).rows[0], before = JSON.stringify(await page.state());
+  await edit(page, 'Trending movies'); await part(page, 'Where titles come from'); await page.selectOption('#mergeRow', 'r:trending-series'); await page.waitForSelector('#panel >> text=/\\d+ titles together, (no repeats|\\d+ repeats? left out)/'); assert.equal((await page.names()).length, 3, 'nothing changes before Combine');
+  await act(page, 'Combine'); assert.equal((await page.names()).length, 2); assert.deepEqual((await row()).s, ['trending-movies', 'trending-series']); assert.equal((await row()).t, 'series', 'a tie is listed under series');
+  assert.match(await page.locator('#panelBody summary').first().innerText(), /Movies and series/); const kinds = () => page.evaluate(() => Studio.compiled()[0].metas.slice(0, 4).map((m) => m.type).join()); assert.equal(await kinds(), 'movie,movie,movie,movie');
+  await act(page, 'Mixed together'); assert.equal((await row()).x, 1); assert.equal(await kinds(), 'movie,series,movie,series'); await shot(page, 'combined');
+  await part(page, 'Advanced'); await page.selectOption('#rowKind', 'movie'); assert.equal((await row()).t, 'movie'); await page.selectOption('#rowKind', ''); assert.equal((await row()).t, 'series');
+  await part(page, 'Where titles come from'); await act(page, 'Split back into separate rows'); assert.equal(JSON.stringify(await page.state()), before);
+});
+test('titles by hand: add, remove, own list, reset', async (page) => {
+  await own(page, THREE); await edit(page, 'Trending movies'); await page.locator('#panelBody summary').first().click(); const n = +(await page.locator('#panel .count').first().innerText());
+  await page.fill('#addTitle', 'conversation'); await page.click('[aria-label="Add The Conversation"]'); assert.equal((await page.state()).rows[0].m[0][0], 'tt0071360'); assert.equal(+(await page.locator('#panel .count').first().innerText()), n + 1);
+  await page.locator('#panel .titles:not(.found) .icon-btn').first().click(); const r = (await page.state()).rows[0]; assert.deepEqual(r.s, []); assert.equal(r.m.length, n); assert.match(await page.locator('#toasts').innerText(), /stops updating daily/);
+  await act(page, 'Reset row'); assert.deepEqual((await page.state()).rows[0].s, ['trending-movies']);
+});
+test('headings and tiles: make, rename, shape, switch, take out, turn into rows', async (page) => {
+  await own(page, THREE); await edit(page, 'Netflix'); await part(page, 'Show as a tile'); await act(page, 'New heading'); await page.fill('#headName', 'My apps'); let s = await page.state(); assert.deepEqual(s.rows.map((r) => r.g || ''), ['', '', 'My apps']);
+  const q = await page.locator('#panel .shapes button', { hasText: 'Square' }).boundingBox(); await page.mouse.move(q.x + 20, q.y + 20); await page.mouse.down(); await page.waitForTimeout(150); await page.mouse.up(); assert.equal((await page.state()).gs?.['My apps'], 'square', 'a slow click straight after typing a name counts, and for the new name'); await page.fill('#headName', 'Apps'); await page.press('#headName', 'Enter'); s = await page.state(); assert.equal(s.gs.Apps, 'square'); assert.equal(s.gs['My apps'], undefined);
+  await act(page, 'Add a tile'); await page.click('[aria-label="Add HBO Max"]'); await page.click('#addDlg [data-close]'); assert.deepEqual((await page.state()).rows.filter((r) => r.g === 'Apps').map((r) => r.n), ['Netflix', 'HBO Max']); await shot(page, 'heading');
+  await page.click('#panel [aria-label="Show Apps"]'); assert.equal((await page.state()).rows.filter((r) => r.o).length, 2); await page.click('#panel [aria-label="Show Apps"]');
+  await tile(page, 'streaming-netflix').click(); await act(page, 'Make it a row'); assert.equal((await page.state()).rows.filter((r) => r.g).length, 1);
+  await edit(page, 'Apps'); await act(page, 'Turn into rows'); assert.equal((await page.state()).rows.filter((r) => r.g).length, 0);
+});
+test('a tile shows its name below only when the cover does not', async (page) => {
+  await own(page, [cat('genre-action', 'Mixed'), cat('streaming-netflix', 'Mixed'), cat('best-of-the-90s', 'Mixed')]); assert.deepEqual(await page.locator('#canvas .tile .under-name').allTextContents(), ['Action']);
+  await page.evaluate(() => Studio.edit((p) => { p.covers['genre-action'] = { theme: 'scene', scene: 'action', showTitle: true }; })); assert.equal(await page.locator('#canvas .tile .under-name').count(), 0);
+  await page.evaluate(() => Studio.edit((p) => { p.covers = {}; })); for (const v of ['TV', 'Phone']) { await page.click(`#views >> text=${v}`); assert.deepEqual(await page.locator('#frame .qp-tile .qp-under-name').allTextContents(), ['Action'], v); }
+});
+test('filters: no ratings means no rating filter, no repeats, years, clear', async (page) => {
+  await own(page, [cat('trending-movies'), { ...cat('trending-movies'), i: 'twin', n: 'Twin' }], { r: 8 }); await more(page, 'filtersDlg');
+  if (!(await page.evaluate(() => Studio.hasRatings()))) { assert.equal(await page.isDisabled('#minRating'), true); assert.match(await page.locator('#rateNote').innerText(), /no ratings yet/); }
+  await page.check('#dedupe'); assert.equal((await page.state()).d, 1);
+  await page.fill('#yearFrom', '2030'); await page.fill('#yearTo', '2020'); await page.press('#yearTo', 'Tab'); assert.deepEqual((await page.state()).y, [2020, 2030]);
+  await page.click('#filtersDlg >> text=Clear filters'); const s = await page.state(); assert.ok(!s.y && !s.d);
+  await page.fill('#yearTo', '1890'); await page.press('#yearTo', 'Tab'); await page.click('#filtersDlg [data-close]'); assert.match(await sec(page, 'Trending movies').innerText(), /No title here is from/); await sec(page, 'Trending movies').locator('text=Clear filters').click(); assert.ok(!(await page.state()).y);
+});
+test('filters: the rating slider narrows rows when titles have ratings', async (page) => {
+  await own(page, THREE); const n = () => page.evaluate(() => Studio.compiled()[0].metas.length), all = await n(); await more(page, 'filtersDlg');
+  await page.focus('#minRating'); for (let i = 0; i < 16; i++) await page.keyboard.press('ArrowRight'); await page.waitForTimeout(250); assert.equal((await page.state()).r, 8); const left = await n(); assert.ok(left > 0 && left < all);
+  await page.keyboard.press('Escape'); await page.click('#undoBtn'); assert.ok(!(await page.state()).r, 'one drag is one undo step');
+}, { at: `${ORIGIN}/rated/` });
 
-await test('A merge and split keep every title and give the rows back', async (page) => {
-  await own(page, THREE); await page.click('#selectBtn'); await row(page, 'Trending movies').click(); await row(page, 'Netflix').click(); await shot(page, 'd-select');
-  await page.click('text=Merge 2 rows into one'); let p = await page.profile(); assert.equal(p.state.rows.length, 2); assert.deepEqual(p.state.rows[0].s, ['trending-movies', 'streaming-netflix']); assert.equal(p.state.rows[0].n, 'Trending movies and Netflix');
-  await page.click('.q-more >> text=Split row'); assert.deepEqual(await page.names(), ['Trending movies', 'Netflix', 'Trending series']);
-});
-
-await test('A tiles: make, rename, shape, switch, reorder as a block, take out, ungroup', async (page) => {
-  await own(page, [...THREE, cat('streaming-hbo-max')]); await page.click('#selectBtn'); await row(page, 'Netflix').click(); await row(page, 'HBO Max').click(); await page.click('#queueBar >> text=Show as tiles');
-  await page.fill('#tilesName', 'My apps'); await shot(page, 'd-tiles'); await page.click('#tilesForm >> button.wide');
-  let s = (await page.profile()).state; assert.deepEqual(s.rows.filter((r) => r.g === 'My apps').map((r) => r.n), ['Netflix', 'HBO Max']);
-  await page.click('.q-more >> text=Square'); assert.equal((await page.profile()).state.gs['My apps'], 'square');
-  await page.fill('#renameGroup', 'Apps'); await page.press('#renameGroup', 'Enter'); s = (await page.profile()).state; assert.equal(s.gs.Apps, 'square'); assert.equal(s.gs['My apps'], undefined);
-  await page.click('[aria-label="Move Apps up"]'); assert.deepEqual(await page.names(), ['Trending movies', 'Netflix', 'HBO Max', 'Trending series']);
-  await page.click('[aria-label="Show Apps"]'); assert.equal((await page.profile()).state.rows.filter((r) => r.o).length, 2); await page.click('[aria-label="Show Apps"]');
-  await row(page, 'Netflix').locator('.q-main').click(); await page.click('text=Take out of tiles'); assert.equal((await page.profile()).state.rows.filter((r) => r.g).length, 1);
-  await page.click('.group .q-main >> nth=0'); await page.click('.q-more >> text=Ungroup'); assert.equal((await page.profile()).state.rows.filter((r) => r.g).length, 0);
-});
-
-await test('A filters: no ratings means no rating filter, dedupe and years work', async (page) => {
-  await own(page, [cat('trending-movies'), { ...cat('trending-movies'), i: 'twin', n: 'Twin' }], { r: 8 });
-  if (await page.evaluate(() => Studio.hasRatings())) return; // the library has gained ratings
-  assert.equal(await page.isDisabled('#minRating'), true); assert.match(await page.locator('#rateNote').innerText(), /no ratings yet/);
-  assert.ok(await page.evaluate(() => Studio.compiled().every((r) => r.metas.length > 0)));
-  await page.check('#dedupe'); assert.equal(await page.evaluate(() => Studio.compiled()[1].metas.length), 24);
-  await page.fill('#yearFrom', '2030'); await page.fill('#yearTo', '2020'); await page.press('#yearTo', 'Tab'); assert.deepEqual((await page.profile()).state.y, [2020, 2030]);
-  await page.click('text=Clear filters'); const s = (await page.profile()).state; assert.ok(!s.y && !s.d);
-});
-rated = true;
-await test('A filters: the rating slider narrows rows when titles have ratings', async (page) => {
-  await own(page, THREE); const all = await page.evaluate(() => Studio.compiled()[0].metas.length);
-  await page.focus('#minRating'); for (let i = 0; i < 16; i++) await page.keyboard.press('ArrowRight'); await page.waitForTimeout(250);
-  assert.equal((await page.profile()).state.r, 8); const left = await page.evaluate(() => Studio.compiled()[0].metas.length); assert.ok(left > 0 && left < all); assert.match(await row(page, 'Trending movies').innerText(), new RegExp(`${left} of ${all}`));
-  await page.click('#undoBtn'); assert.ok(!(await page.profile()).state.r, 'one drag is one undo step');
-});
-rated = false;
-
-// ---- B ----
-await test('B mood without a key, nothing leaves the page', async (page) => {
-  await own(page, THREE); await page.tool('make'); await page.click('#moodGo'); assert.match(await page.locator('#makeError').innerText(), /Type a mood/);
-  await page.click('#moodIdeas .chip >> nth=0'); await page.waitForSelector('#draft .picks li'); const n = await page.locator('#draft .picks li').count(); assert.ok(n > 3);
+test('a row from a mood, without a key, and nothing leaves the page', async (page) => {
+  await own(page, THREE); await add(page, 'From a mood'); await page.click('#moodGo'); assert.match(await page.locator('#makeError').innerText(), /Type a mood/);
+  await page.click('#moodIdeas .chip >> nth=0'); await page.waitForSelector('#draft .picks li'); const n = await page.locator('#draft .picks li').count(); assert.ok(n > 3); assert.equal(await page.locator('#aiBox').getAttribute('open'), null);
   await page.locator('#draft .picks input').first().uncheck(); await page.fill('#draftName', 'Rainy night'); await page.click(`text=Add row with ${n - 1} titles`);
-  const r = (await page.profile()).state.rows.at(-1); assert.equal(r.n, 'Rainy night'); assert.equal(r.m.length, n - 1); assert.deepEqual(page.calls, []);
-  assert.equal(await page.locator('#aiBox').getAttribute('open'), null);
+  const r = (await page.state()).rows.at(-1); assert.equal(r.n, 'Rainy night'); assert.equal(r.m.length, n - 1); assert.deepEqual(page.calls, []);
 });
-await test('B by name and from a list', async (page) => {
-  await own(page, THREE); await page.tool('make'); await page.click('#makeWays >> text=By name'); await page.fill('#titleText', 'heat'); await page.click('[aria-label="Add Heat"]'); await page.click('text=Add row with 1 title');
-  assert.equal((await page.profile()).state.rows.at(-1).m[0][0], 'tt0113277');
-  await page.click('#makeWays >> text=From a list'); await page.fill('#listText', 'Heat (1995)\nThe Conversation (1974)\nNo Such Film At All (1901)'); await page.click('#listTextGo');
-  await page.waitForSelector('text=Found 2 of 3 titles'); await shot(page, 'd-list'); await page.click('text=Add row with 2 titles'); assert.equal((await page.profile()).state.rows.at(-1).m.length, 2);
-  await page.setInputFiles('#listFile', { name: 'watchlist.csv', mimeType: 'text/csv', buffer: Buffer.from('Date,Name,Year,Letterboxd URI\n2024-01-01,Heat,1995,x\n') }); await page.waitForSelector('text=Add row with 1 title');
-  await page.fill('#listUrl', 'not a link'); await page.click('#listGo'); assert.ok((await page.locator('#makeError').innerText()).length > 10);
+test('a row by name, from pasted text and from a file', async (page) => {
+  await own(page, THREE); await add(page, 'My own titles'); await page.fill('#titleText', 'heat'); await page.click('#titleHits [aria-label="Add Heat"]'); await page.click('text=Add row with 1 title'); assert.equal((await page.state()).rows.at(-1).m[0][0], 'tt0113277');
+  await add(page, 'From a list'); await page.fill('#listText', 'Heat (1995)\nThe Conversation (1974)\nNo Such Film At All (1901)'); await page.click('#listTextGo'); await page.waitForSelector('text=Found 2 of 3 titles'); await page.click('text=Add row with 2 titles'); assert.equal((await page.state()).rows.at(-1).m.length, 2);
+  await add(page, 'From a list'); await page.setInputFiles('#listFile', { name: 'watchlist.csv', mimeType: 'text/csv', buffer: Buffer.from('Date,Name,Year,Letterboxd URI\n2024-01-01,Heat,1995,x\n') }); await page.waitForSelector('text=Add row with 1 title');
+  await page.fill('#listUrl', 'not a link'); await page.click('#listGo'); await page.waitForSelector('#makeError:not([hidden])');
 });
-await test('B AI with a stubbed answer; the key goes only to its own service', async (page) => {
-  await own(page, THREE); await page.tool('make'); await page.click('#aiBox summary'); await page.fill('#moodText', 'heists'); await page.click('#aiGo'); assert.match(await page.locator('#makeError').innerText(), /key first/);
+test('a row from an AI service; the key goes only there and is never in the build', async (page) => {
+  await own(page, THREE); await add(page, 'From a mood'); await page.click('#aiBox summary'); await page.fill('#moodText', 'heists'); await page.click('#aiGo'); assert.match(await page.locator('#makeError').innerText(), /key first/);
   page.ai = JSON.stringify({ name: 'One last job', titles: [{ title: 'Heat', year: 1995, type: 'movie' }, { title: "Ocean's Eleven", year: 2001, type: 'movie' }, { title: 'Imaginary Heist', year: 2003, type: 'movie' }] });
-  await page.fill('#aiKey', 'test-key-123'); await page.click('#aiGo'); await page.waitForSelector('text=Found 2 of 3 titles'); await page.click('text=Add row with 2 titles');
-  assert.equal((await page.names()).at(-1), 'One last job'); assert.ok(!JSON.stringify(await page.evaluate(() => localStorage['queued.profiles'])).includes('test-key-123'));
-  assert.ok(page.calls.every((c) => !(c.url + c.body).includes('test-key-123'))); await page.click('#aiForget'); assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('test-key-123'));
+  await page.fill('#aiKey', 'test-key-123'); await page.click('#aiGo'); await page.waitForSelector('text=Found 2 of 3 titles'); await page.click('text=Add row with 2 titles'); assert.equal((await page.names()).at(-1), 'One last job');
+  assert.ok(!(await page.evaluate(() => localStorage['queued.profiles'])).includes('test-key-123')); assert.ok(page.calls.every((c) => !(c.url + c.body).includes('test-key-123')));
+  await add(page, 'From a mood'); if (!(await page.isVisible('#aiForget'))) await page.click('#aiBox summary'); await page.click('#aiForget'); assert.ok(!(await page.stored()).includes('test-key-123'));
 });
 
-// ---- C ----
-await test('C covers: styles, words, photo, downloads, all rows, RPDB', async (page) => {
-  await own(page, THREE); await page.tool('covers'); assert.ok(await page.locator('.theme').count() >= 16);
-  assert.equal(await page.evaluate(() => [...document.querySelectorAll('.theme img')].every((i) => i.src.startsWith('data:image/svg')) && Promise.all([...document.querySelectorAll('.theme img')].map((i) => i.decode())).then(() => true)), true);
-  await page.click('.theme[data-k=neon]'); await page.fill('#coverTitle', 'Tonight'); await page.fill('#coverLabel', 'French'); await page.waitForTimeout(300); const c = (await page.profile()).covers['trending-movies']; assert.deepEqual([c.theme, c.title, c.label], ['neon', 'Tonight', 'French']);
-  const svg = await saved(page, () => page.click('#coverSvg')); assert.match(svg.text, /^<svg/); const png = await saved(page, () => page.click('#coverPng')); assert.equal(png.name, 'trending-movies.png'); assert.match(png.text, /PNG/);
-  await page.selectOption('#coverShape', 'wide'); await shot(page, 'd-covers-wide'); await page.click('#coverAll'); assert.equal((await page.profile()).covers['streaming-netflix'].theme, 'neon');
-  await page.click('.theme[data-k=photo]'); await page.setInputFiles('#covers input[type=file]', { name: 'a.png', mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64') });
-  await page.waitForFunction(() => /^data:image\/jpeg/.test(Studio.profile().covers['trending-movies'].photo || ''));
-  await page.click('.theme[data-k=service]'); await page.selectOption('#coverService', 'hulu'); assert.equal((await page.profile()).covers['trending-movies'].service, 'hulu');
-  await page.click('#rpdbBox summary'); await page.fill('#rpdbKey', 't0-free-rpdb'); await page.waitForSelector('.compare figure'); await page.check('#rpdbUse');
-  assert.ok(await page.evaluate(() => Studio.compiled()[0].metas[0].poster.includes('ratingposterdb.com/t0-free-rpdb')));
+// ---- Covers, in the real editor ----
+test('covers: a style, words, the same style everywhere, reset', async (page) => {
+  await own(page, APPS); const covers = async () => (await page.profile()).covers; await tile(page, 'streaming-hbo-max').click(); await page.waitForSelector('#panelCover .ce-strip .ce-tile'); await shot(page, 'cover-editor');
+  assert.equal(await page.locator('#panelCover .ce-strip').first().locator('[aria-pressed=true]').count(), 1, 'the style in use is marked');
+  await page.click('#panelCover [data-style=mesh]'); assert.equal((await covers())['streaming-hbo-max'].theme, 'mesh'); assert.match(await tile(page, 'streaming-hbo-max').locator('img').getAttribute('src'), /^(blob|data):/);
+  await page.evaluate(() => Studio.edit((p) => { p.covers['streaming-hulu'] = { theme: 'grain', title: 'My Hulu' }; })); await act(page, 'Use this style on every tile in Apps');
+  let c = await covers(); assert.deepEqual(APPS.map((r) => c[r.i].theme), ['mesh', 'mesh', 'mesh']); assert.equal(c['streaming-hulu'].title, 'My Hulu', 'words stay with their own tile');
+  await page.click('#panelCover >> text=Reset cover'); c = await covers(); assert.equal(c['streaming-hbo-max'], undefined); await undoToast(page); assert.equal((await covers())['streaming-hbo-max'].theme, 'mesh');
+});
+test('covers: a community cover, and a whole set at once', async (page) => {
+  await own(page, APPS); const covers = async () => (await page.profile()).covers; await tile(page, 'streaming-netflix').click(); await page.click('#panelCover .ce-seg >> text=Community'); await page.waitForSelector('#panelCover [data-ref]'); await shot(page, 'cover-community');
+  const pick = page.locator('#panelCover [data-ref]').first(), ref = await pick.getAttribute('data-ref'); await pick.click(); assert.equal((await covers())['streaming-netflix'].community, ref); assert.equal(await page.locator('#panel >> text=Use this style on').count(), 0, 'one picture is not a style for every tile');
+  await page.waitForFunction(() => /covers-community|^blob:|^data:/.test(document.querySelector('.tile[data-key="r:streaming-netflix"] img').src));
+  await page.locator('#panelCover .ce-by button').first().click(); const c = await covers(); assert.ok(Object.keys(c).length >= 2, 'the set covers more than one tile'); assert.ok(Object.values(c).every((x) => x.community)); await undoToast(page); assert.equal(Object.keys(await covers()).length, 1);
+});
+test('covers: your own picture stays on its own tile and is refused when there is no room', async (page) => {
+  await own(page, APPS); await tile(page, 'streaming-netflix').click(); await page.click('#panelCover [data-style=photo]').catch(() => {}); if (!(await page.locator('#panelCover input[type=file]').count())) { await page.click('#panelCover [data-style=mesh]'); await page.click('#panelCover .ce-fine summary'); }
+  await page.setInputFiles('#panelCover input[type=file]', PNG); const held = () => page.evaluate(() => { const c = Studio.profile().covers['streaming-netflix'] || {}; return c.picture || c.photo || ''; }); await page.waitForFunction(() => { const c = Studio.profile().covers['streaming-netflix'] || {}; return /^data:image/.test(c.picture || c.photo || ''); });
+  await act(page, 'Use this style on everything'); const c = (await page.profile()).covers; assert.ok(!c['streaming-hulu'].picture && !c['streaming-hulu'].photo); const was = await held();
+  await page.evaluate(() => { Studio.fits = () => false; }); await page.setInputFiles('#panelCover input[type=file]', { ...PNG, buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64') }); await page.waitForSelector('.toast >> text=no room left'); assert.equal(await held(), was);
+});
+test('RPDB posters are optional and the key can be forgotten', async (page) => {
+  await own(page, THREE); await more(page, 'filtersDlg'); await page.click('#rpdbBox summary'); await page.fill('#rpdbKey', 't0-free-rpdb'); await page.waitForSelector('.compare figure'); await page.check('#rpdbUse');
+  assert.ok(await page.evaluate(() => Studio.compiled()[0].metas[0].poster.includes('ratingposterdb.com/t0-free-rpdb'))); await page.click('#rpdbForget'); assert.ok(!(await page.stored()).includes('t0-free-rpdb'));
 });
 
-// ---- D ----
-await test('D preview modes, only rows that are on, health and the live address', async (page) => {
-  await own(page, THREE); for (const m of ['Mobile', 'Tablet', 'TV']) { await page.click(`#modes >> text=${m}`); await page.click('#cardsSeg >> text=Landscape'); await page.click('#cardsSeg >> text=Posters'); assert.equal(await page.locator('#modes [aria-pressed=true]').innerText(), m); }
-  assert.match(await page.locator('#device').innerText(), /Trending movies/i); await page.click('[aria-label="Show Trending movies"]'); assert.ok(!/Trending movies/i.test(await page.locator('#device').innerText()));
-  await page.click('#checkLive'); await page.waitForSelector('#liveResult .findings'); assert.match(await page.locator('#liveResult').innerText(), /manifest is valid/);
+test('TV and phone: only rows that are on, hovering changes nothing', async (page) => {
+  await own(page, [THREE[0], { ...THREE[1], o: 1 }, THREE[2]]);
+  for (const v of ['TV', 'Phone']) {
+    await page.click(`#views >> text=${v}`); await page.waitForTimeout(700); const t = await page.locator('#frame').innerText(); assert.match(t, /Trending movies/); assert.ok(!/Trending series/.test(t)); await shot(page, `view-${v}`);
+    const still = () => page.evaluate(() => JSON.stringify([document.querySelector('#frame .qp-title').innerHTML, ...[...document.querySelectorAll('#frame .qp-card')].slice(0, 6).map((c) => { const r = c.getBoundingClientRect(); return [r.x, r.y, r.width, r.height]; })])), before = await still(); await page.locator('#frame .qp-card').nth(2).hover(); await page.waitForTimeout(500); assert.equal(await still(), before);
+  }
+  await page.click('#views >> text=Edit'); const box = () => sec(page, 'Trending movies').locator('.rail').boundingBox(), a = await box(); await sec(page, 'Trending movies').locator('.art').nth(1).hover(); await page.waitForTimeout(300); assert.deepEqual(await box(), a);
 });
 
-// ---- E ----
-await test('E site address, all four apps, QR code and JSON files', async (page) => {
-  await page.click('#startersClose'); await page.click('#exportBtn'); await page.click('text=Copy address'); assert.equal(await clip(page), HOME + 'manifest.json');
-  assert.match(await page.getAttribute('#stremioBtn', 'href'), /^stremio:\/\//); assert.equal(await page.locator('.qr svg path').count(), 1); await shot(page, 'd-export-stremio');
-  await page.click('#appTabs >> text=AIOStreams'); assert.match(await page.locator('#appSteps').innerText(), /Add by URL/);
-  await page.click('#appTabs >> text=Nuvio'); const nu = await saved(page, () => page.click('text=Download JSON')); assert.equal(nu.name, 'nuvio-collections.json'); assert.ok(JSON.parse(nu.text).length > 0);
-  const loose = JSON.parse(nu.text).flatMap((g) => g.folders.map((f) => f.catalogSources[0].catalogId)); assert.ok(loose.every((id) => index.catalogs.some((c) => c.id === id)), 'catalog ids on the site address are library ids');
-  await page.click('#appTabs >> text=More apps'); await page.click('#fusionBox summary'); const fu = await saved(page, () => page.click('text=Download JSON')); assert.ok(JSON.parse(fu.text).widgets.length > 0); await page.click('#fusionPart >> text=Square'); assert.equal(await page.isVisible('#fusionPart'), true);
+// ---- Step 3 ----
+const steps = (page) => page.locator('#appSteps');
+const noTiles = async (page) => { for (const x of ['Stremio', 'Nuvio']) { await app(page, x); assert.ok(!/tiles\/manifest/.test(await steps(page).evaluate((e) => e.innerHTML + [...e.querySelectorAll('input')].map((i) => i.value))), `${x} never gets the tiles address`); } };
+test('install the ready-made rows: every app gets the right address', async (page) => {
+  await page.click('.starter[data-id=everything]'); await page.click('#nextBtn'); assert.equal(await page.locator('#apps .app').count(), 5); assert.equal(await page.locator('#installBody *').count(), 0, 'one question first');
+  await app(page, 'Stremio'); assert.match(await page.getAttribute('#stremioBtn', 'href'), /^stremio:\/\/.*\/queued\/manifest\.json$/); assert.equal(await page.locator('.qr svg path').count(), 1); await page.click('text=Stremio did not open?'); await act2(page, 'Copy address'); assert.equal(await page.clip(), HOME + 'manifest.json'); await shot(page, 'install-stremio');
+  await app(page, 'AIOStreams'); await page.click('text=AIOStreams or a Jellyfin app'); assert.equal(await page.inputValue('#tilesUrl'), HOME + 'tiles/manifest.json'); assert.match(await steps(page).innerText(), /Keep AIOMetadata installed/);
+  await app(page, 'Odin'); assert.equal(await page.inputValue('#tilesUrl'), HOME + 'tiles/manifest.json'); assert.match(await steps(page).innerText(), /Not tried in Odin itself yet/); await shot(page, 'install-odin');
+  await app(page, 'Nuvio'); const nu = await saved(page, () => page.click('text=Download tiles file')); assert.equal(nu.name, 'nuvio-collections.json'); const folders = JSON.parse(nu.text).flatMap((g) => g.folders); assert.ok(folders.length > 0); assert.ok(folders.every((f) => index.catalogs.some((c) => c.id === f.catalogSources[0].catalogId)), 'catalog ids on the site address are library ids');
+  await app(page, 'Another app'); assert.equal(await page.inputValue('#address'), HOME + 'manifest.json'); await page.click('#fusionBox summary'); assert.ok(JSON.parse((await saved(page, () => page.click('text=Download JSON'))).text).widgets.length > 0); await noTiles(page);
+  await page.click('text=Not working?'); await page.click('#appSteps >> text=Check the live address'); await page.waitForSelector('#appSteps .findings'); assert.match(await page.locator('#appSteps .findings').innerText(), /manifest is valid/);
 });
-await test('E Worker link holds the build; a later edit says so', async (page) => {
-  await own(page, [{ ...THREE[0], n: 'Tonight' }, { ...THREE[2], o: 1 }]); await page.click('#exportBtn'); await page.check('input[value=worker]'); await page.fill('#workerUrl', 'https://queued.sam.workers.dev/manifest.json'); await page.press('#workerUrl', 'Tab');
-  await page.click('text=Copy address'); const url = await clip(page), m = /^https:\/\/queued\.sam\.workers\.dev\/c\/([^/]+)\/manifest\.json$/.exec(url); assert.ok(m, url); const s = Q.decodeState(m[1]); assert.equal(s.rows[0].n, 'Tonight'); assert.equal(s.rows.filter((r) => !r.o).length, 1);
-  assert.equal(await page.locator('#changedBox .note').count(), 0); await page.click('[aria-label="Show Netflix"]'); assert.match(await page.locator('#changedBox').innerText(), /You changed this build/);
-  await page.click('text=Copy address');
-  await page.evaluate(() => Studio.edit((p) => p.state.rows.forEach((r) => { r.g = 'Discover'; }))); assert.equal(await page.locator('#changedBox .note').count(), 0, 'headings are not part of the ordinary link');
-  await page.click('#appTabs >> text=AIOStreams'); assert.equal(await page.locator('#tilesUrl').count(), 0); await page.click('text=AIOStreams or Jellyfin app'); await page.click('text=Copy tiles address'); await shot(page, 'd-export-aiostreams');
-  const t = /\/c\/([^/]+)\/tiles\/manifest\.json$/.exec(await clip(page)); assert.equal(Q.decodeState(t[1]).rows[0].g, 'Discover');
-  await page.click('#appTabs >> text=Odin'); assert.match(await page.locator('#appSteps').innerText(), /Not tried in Odin itself yet/); assert.equal(await page.locator('#tilesUrl').count(), 1); await shot(page, 'd-export-odin');
-  for (const x of ['Stremio', 'Nuvio']) { await page.click(`#appTabs >> text="${x}"`); assert.ok(!/tiles\/manifest/.test(await page.locator('#appSteps').evaluate((e) => e.innerHTML + [...e.querySelectorAll('input')].map((i) => i.value)))); }
+const act2 = (page, text) => page.locator(`#installBody button:text-is("${text}")`).click();
+test('install your own build through a Worker link; a later edit says so', async (page) => {
+  await own(page, [{ ...THREE[0], n: 'Tonight' }, { ...THREE[2], o: 1 }]); await page.click('#nextBtn'); await app(page, 'Another app'); assert.match(await page.locator('#installBody').innerText(), /needs a home/); await page.click('text=Use a Cloudflare Worker'); await page.fill('#workerUrl', 'https://queued.sam.workers.dev/manifest.json'); await page.press('#workerUrl', 'Tab');
+  await act2(page, 'Copy address'); const url = await page.clip(), m = /^https:\/\/queued\.sam\.workers\.dev\/c\/([^/]+)\/manifest\.json$/.exec(url); assert.ok(m, url); const s = Q.decodeState(m[1]); assert.equal(s.rows[0].n, 'Tonight'); assert.equal(s.rows.filter((r) => !r.o).length, 1);
+  const warned = async () => /You changed this build/.test(await page.locator('#installBody').innerText()); assert.equal(await warned(), false);
+  const change = (g) => page.evaluate((g) => Studio.edit((p) => p.state.rows.forEach((r) => { if (g) r.g = g; else delete r.o; })), g); await change('Discover'); assert.equal(await warned(), false, 'headings are not part of the ordinary link'); await change(''); assert.equal(await warned(), true); await act2(page, 'Copy address'); assert.equal(await warned(), false);
+  await app(page, 'Odin'); await act2(page, 'Copy tiles address'); const t = /\/c\/([^/]+)\/tiles\/manifest\.json$/.exec(await page.clip()); assert.equal(Q.decodeState(t[1]).rows[0].g, 'Discover'); await noTiles(page);
 });
-await test('E ready pictures and the owner\'s own arrangement', async (page) => {
-  await page.evaluate(() => { Studio.index.catalogs.forEach((c) => { c.cover = true; }); Studio.index.tiles = [{ name: 'Discover', shape: 'square', rows: ['trending-movies', 'trending-series'] }]; Studio.index.loose = ['trending-movies']; Studio.seed(); Studio.changed(); });
-  const p = await page.profile(); assert.deepEqual(p.state.rows.map((r) => [r.i, r.g || '']), [['trending-movies', ''], ['discover-trending-movies', 'Discover'], ['discover-trending-series', 'Discover']]); assert.equal(p.state.gs.Discover, 'square');
-  await page.click('#exportBtn'); assert.match(await page.locator('#hostForm').innerText(), /have not changed/); await page.click('#appTabs >> text=Nuvio'); const j = JSON.parse(await page.locator('#appSteps pre').textContent());
-  assert.deepEqual(j[0].folders.map((f) => [f.catalogSources[0].catalogId, f.coverImageUrl.replace(/^.*\/covers/, '')]), [['trending-movies', '/square/trending-movies.jpg'], ['trending-series', '/square/trending-series.jpg']]);
-  assert.ok(!/no picture/.test(await page.locator('#appSteps').innerText())); await page.click('#appTabs >> text=Odin'); assert.equal(await page.inputValue('#tilesUrl'), HOME + 'tiles/manifest.json');
+test('install through a Gist: save, update in place, token stays in this tab, open it again', async (page) => {
+  await own(page, [cat('trending-movies', 'Discover'), cat('trending-series', 'Discover')]); await page.click('#nextBtn'); await app(page, 'Another app'); await page.click('text=Use a Cloudflare Worker'); await page.fill('#workerUrl', 'https://w.dev'); await page.press('#workerUrl', 'Tab'); await hostBy(page, 'gist');
+  await page.click('#gistBtn'); assert.match(await page.locator('#saveStatus').innerText(), /token first/); await page.fill('#gistToken', 'ghp_secret1'); await page.click('#gistBtn'); await page.waitForFunction((u) => document.querySelector('#address')?.value === u, `https://w.dev/g/sam/${GIST}/manifest.json`);
+  assert.ok(!(await page.stored()).includes('ghp_secret1')); assert.ok(page.gist['queued-build.json'].includes('Discover')); assert.ok(page.gist['queued-studio.json'].includes('Discover'));
+  await page.evaluate(() => Studio.edit((p) => { p.state.rows[1].o = 1; })); await page.click('#gistBtn >> text=Update'); await page.waitForFunction(() => /Updated/.test(document.querySelector('#toasts').textContent)); assert.equal(page.calls.filter((c) => /api\.github/.test(c.url)).at(-1).method, 'PATCH');
+  await more(page, 'linkDlg'); await page.fill('#linkInput', `https://w.dev/g/sam/${GIST}/tiles/manifest.json`); await page.click('#linkForm >> text=Open link'); await page.click('#askDlg >> text=Add as a new profile'); await page.waitForFunction(() => Studio.store.profiles.length === 2); const p = await page.profile(); assert.equal(p.gist.id, GIST); assert.equal(p.state.rows[0].g, 'Discover');
 });
-await test('E Gist: save, update in place, token stays in this tab, reopen from the address', async (page) => {
-  await own(page, [{ ...THREE[0], g: 'Discover' }, { ...THREE[1], g: 'Discover' }]); await page.click('#exportBtn'); await page.check('input[value=gist]'); await page.fill('#workerUrl', 'https://w.dev'); await page.press('#workerUrl', 'Tab');
-  await page.click('#gistBtn'); assert.match(await page.locator('#saveStatus').innerText(), /token first/); await page.fill('#gistToken', 'ghp_secret1'); await page.click('#gistBtn');
-  await page.waitForFunction((u) => document.querySelector('#address')?.value === u, `https://w.dev/g/sam/${GIST}/manifest.json`);
-  assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('ghp_secret1')); assert.ok(page.gist['queued-build.json'].includes('Discover')); assert.ok(page.gist['queued-studio.json'].includes('Discover'));
-  await page.click('[aria-label="Show Trending series"]'); await page.click('#gistBtn >> text=Update'); await page.waitForSelector('text=up to 15 minutes'); assert.equal(page.calls.filter((c) => /api\.github/.test(c.url)).at(-1).method, 'PATCH');
-  await shot(page, 'd-gist'); await page.click('#editBox summary'); await page.fill('#linkInput', `https://w.dev/g/sam/${GIST}/tiles/manifest.json`); await page.click('#linkForm >> text=Open link'); await page.click('#askDlg >> text=Add as a new profile');
-  await page.waitForFunction(() => /Cinema 2/.test(Studio.profile().name)); assert.equal((await page.profile()).gist.id, GIST); assert.equal((await page.profile()).state.rows[0].g, 'Discover');
+test('install from GitHub: writes manifest, rows, tiles and covers', async (page) => {
+  await own(page, [THREE[0], { ...THREE[1], o: 1 }, THREE[2]]); await page.click('#nextBtn'); await app(page, 'Another app'); await page.click('.way >> text=Save it on GitHub'); for (const [k, v] of Object.entries({ ghOwner: 'sam', ghRepo: 'screens', ghDir: 'builds/tv', ghToken: 'ghp_secret2' })) { await page.fill('#' + k, v); await page.press('#' + k, 'Tab'); }
+  await page.click('#publishBtn'); await page.waitForFunction(() => document.querySelector('#address')?.value.startsWith('https://raw.')); const tree = JSON.parse(page.calls.find((c) => /git\/trees/.test(c.url)).body).tree.map((t) => t.path);
+  assert.deepEqual(tree.filter((x) => !x.includes('/tiles/')).sort(), ['catalog/movie/trending-movies.json', `catalog/${THREE[2].t}/streaming-netflix.json`, 'covers/streaming-netflix.png', 'covers/trending-movies.png', 'manifest.json', 'queued-studio.json'].map((x) => 'builds/tv/' + x).sort()); assert.ok(tree.includes('builds/tv/tiles/manifest.json'));
+  assert.equal(await page.inputValue('#address'), 'https://raw.githubusercontent.com/sam/screens/main/builds/tv/manifest.json'); assert.match(await page.inputValue('#tilesUrl'), /builds\/tv\/tiles\/manifest\.json$/); assert.ok(!(await page.stored()).includes('ghp_secret2')); assert.ok(page.calls.every((c) => !(c.url + c.body).includes('ghp_secret2')));
+  await noTiles(page);
 });
-await test('E publish to GitHub writes manifest, rows and covers', async (page) => {
-  await own(page, [THREE[0], { ...THREE[1], o: 1 }, THREE[2]]); await page.click('#exportBtn'); await page.check('input[value=github]'); for (const [k, v] of Object.entries({ ghOwner: 'sam', ghRepo: 'screens', ghDir: 'builds/tv', ghToken: 'ghp_secret2' })) await page.fill('#' + k, v);
-  await page.click('#publishBtn'); await page.waitForSelector('text=Published 2 rows', { timeout: 20000 });
-  const tree = JSON.parse(page.calls.find((c) => /git\/trees/.test(c.url)).body).tree.map((t) => t.path).sort(); const extra = tree.filter((x) => x.includes('/tiles/')); tree.splice(0, tree.length, ...tree.filter((x) => !x.includes('/tiles/'))); if (typeof Q.tilesFiles === 'function') { assert.ok(extra.includes('builds/tv/tiles/manifest.json')); await page.click('#appTabs >> text=Odin'); assert.match(await page.inputValue('#tilesUrl'), /builds\/tv\/tiles\/manifest\.json$/); } else console.log('     (Q.tilesFiles is not there yet)'); assert.deepEqual(tree, ['catalog/movie/trending-movies.json', `catalog/${THREE[2].t}/streaming-netflix.json`, 'covers/streaming-netflix.png', 'covers/trending-movies.png', 'manifest.json', 'queued-studio.json'].map((x) => 'builds/tv/' + x).sort());
-  assert.match(await page.inputValue('#address'), /^https:\/\/raw\.githubusercontent\.com\/sam\/screens\/main\/builds\/tv\/manifest\.json$/); assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('ghp_secret2'));
-  await page.click('#appTabs >> text=More apps'); assert.match(await page.locator('#fusionBox pre').textContent(), /raw\.githubusercontent/);
+
+// ---- More menu ----
+test('profiles: create, rename, duplicate, delete, undo, switch', async (page) => {
+  await own(page, THREE); await more(page, 'profilesDlg'); await page.fill('#newProfileName', 'Sunday'); await page.press('#newProfileName', 'Enter'); assert.equal((await page.profile()).name, 'Sunday'); await shot(page, 'profiles');
+  await page.click('[aria-label="Duplicate Sunday"]'); await page.click('[aria-label="Delete Sunday copy"]'); await page.locator('dialog .toast >> text=Undo').last().click(); assert.equal(await page.count(), 3);
+  await page.click('[aria-label="Open My build"]'); assert.equal(await page.textContent('#buildName'), 'My build'); assert.equal(await page.locator('#canvas .sec').count(), 3);
 });
-await test('E profiles and starters', async (page) => {
-  assert.equal(await page.count(), 4); await page.click('#starterList .starter >> nth=1'); assert.equal(await page.count(), 5); assert.equal(await page.isHidden('#starters'), true); assert.ok((await page.names()).length > 2);
-  await page.click('#manageProfiles'); await shot(page, 'd-profiles'); await page.fill('#newProfileName', 'Sunday'); await page.press('#newProfileName', 'Enter'); assert.equal((await page.profile()).name, 'Sunday');
-  await page.click('[aria-label="Duplicate Sunday"]'); await page.click('[aria-label="Delete Sunday copy"]'); await page.locator('dialog .toast >> text=Undo').last().click(); assert.equal(await page.count(), 7);
-  await page.click('#profilesDlg [data-close]'); assert.match(await page.locator('#queueList').innerText(), /queue is empty/); await page.selectOption('#profileSelect', { label: 'Kids' }); assert.equal((await page.profile()).name, 'Kids');
-});
-await test('E share link without keys, back up and restore', async (page) => {
-  await own(page, THREE); await page.evaluate(() => { Studio.setKey('rpdb', 'rpdb-secret'); Studio.setKey('pmdb', 'pmdb-secret'); Studio.edit((p) => { p.rpdb = true; }); });
-  await page.click('#shareBtn'); await page.click('#shareCopy'); const url = await clip(page); assert.equal(Q.decodeState(url.split('#b=')[1]).k, undefined); await shot(page, 'd-share');
+test('share link holds no keys; back up and restore bring covers along', async (page) => {
+  await own(page, APPS); await page.evaluate(() => { Studio.setKey('rpdb', 'rpdb-secret'); Studio.setKey('pmdb', 'pmdb-secret'); Studio.edit((p) => { p.rpdb = true; p.covers['streaming-hulu'] = { theme: 'mesh', title: 'My Hulu', size: 120 }; }); });
+  await more(page, 'shareDlg'); await page.click('#shareCopy'); assert.equal(Q.decodeState((await page.clip()).split('#b=')[1]).k, undefined);
   let b = await saved(page, () => page.click('#backupBtn')); assert.ok(!/secret/.test(b.text)); await page.check('#backupKeys'); b = await saved(page, () => page.click('#backupBtn')); assert.ok(b.text.includes('rpdb-secret') && !b.text.includes('pmdb-secret'));
   await page.setInputFiles('#restoreFile', { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('nope') }); await page.waitForSelector('#restoreError:not([hidden])');
-  await page.setInputFiles('#restoreFile', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(b.text) }); await page.waitForFunction(() => Studio.store.profiles.length === 8);
+  await page.setInputFiles('#restoreFile', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(b.text) }); await page.waitForFunction(() => Studio.store.profiles.length === 2); const c = (await page.profile()).covers['streaming-hulu']; assert.deepEqual([c.theme, c.title, c.size], ['mesh', 'My Hulu', 120]);
 });
 const shared = Q.encodeState({ v: 1, n: 'From a friend', k: 'their-key', rows: [THREE[2]] });
-await test('E a shared link asks before anything changes', async (page) => {
-  await page.waitForSelector('#askDlg[open]'); assert.match(await page.locator('#askDlg').innerText(), /From a friend[\s\S]*1 row[\s\S]*key, which is left out/); assert.equal(await page.count(), 4); await page.click('#askDlg >> text=Cancel'); assert.equal(await page.count(), 4);
-  await page.evaluate((h) => { location.hash = h; }, '#b=' + shared); await page.click('#askDlg >> text=Add as a new profile'); await page.waitForFunction(() => Studio.profile().name === 'From a friend'); assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('their-key'));
+test('a shared link asks before anything changes', async (page) => {
+  await page.waitForSelector('#askDlg[open]'); assert.match(await page.locator('#askDlg').innerText(), /From a friend[\s\S]*1 row[\s\S]*key, which is left out/); await page.click('#askDlg >> text=Cancel'); assert.equal(await page.count(), 1); assert.equal((await page.profile()).name, 'My build');
+  await page.evaluate((h) => { location.hash = h; }, '#b=' + shared); await page.click('#askDlg >> text=Add as a new profile'); await page.waitForFunction(() => Studio.profile().name === 'From a friend'); assert.equal(await page.count(), 2); assert.ok(!(await page.stored()).includes('their-key'));
 }, { hash: '#b=' + shared });
-await test('E a damaged link explains itself', async (page) => { await page.waitForSelector('#askDlg[open]'); assert.match(await page.locator('#askDlg').innerText(), /damaged or cut off/); assert.equal(await page.count(), 4); }, { hash: '#b=N4Ig__broken' });
+test('a damaged link explains itself', async (page) => { await page.waitForSelector('#askDlg[open]'); assert.match(await page.locator('#askDlg').innerText(), /damaged or cut off/); assert.equal(await page.count(), 1); }, { hash: '#b=N4Ig__broken' });
 
-// ---- Whole setup ----
-await test('describe your setup from the library, review, add, replace, undo', async (page) => {
-  await page.click('#starters [data-plan]'); await page.click('#planLocal'); assert.match(await page.locator('#planError').innerText(), /Describe/); await shot(page, 'd-plan');
-  await page.fill('#planText', 'Netflix and Disney+ as tiles, 90s thrillers, something for the kids, no horror'); await page.click('#planLocal'); await page.waitForSelector('#planAdd'); assert.equal(await page.count(), 4); await shot(page, 'd-plan-review');
-  await page.click('#planAdd'); assert.equal(await page.count(), 5); assert.ok((await page.names()).includes('Netflix')); assert.deepEqual(page.calls, []);
-  await page.selectOption('#profileSelect', { label: 'Kids' }); const old = await page.names(); await page.tool('make'); await page.click('#make [data-plan]'); await page.click('#planLocal'); await page.click('#planReplace'); assert.notDeepEqual(await page.names(), old); assert.equal((await page.profile()).name, 'Kids');
-  await page.locator('.toast >> text=Undo').last().click(); assert.deepEqual(await page.names(), old);
+test('describe what you like: review first, then use, replace and undo', async (page) => {
+  await page.click('#start [data-plan]'); await page.click('#planLocal'); assert.match(await page.locator('#planError').innerText(), /Describe/);
+  await page.fill('#planText', 'Netflix and Disney+ as tiles, 90s thrillers, something for the kids, no horror'); await page.click('#planLocal'); await page.waitForSelector('#planAdd'); assert.equal((await page.profile()).name, 'My build', 'nothing changes during the review'); await shot(page, 'plan');
+  await page.click('#planAdd'); const old = await page.names(); assert.ok(old.includes('Netflix')); assert.deepEqual(page.calls, []);
+  await page.click('[data-step-btn=start]'); await page.click('#start [data-plan]'); await page.fill('#planText', 'Anime'); await page.click('#planLocal'); await page.click('#planReplace'); assert.notDeepEqual(await page.names(), old); await undoToast(page); assert.deepEqual(await page.names(), old);
 });
-await test('describe your setup through an AI chat and with a key', async (page) => {
+test('describe what you like through an AI chat and with a key', async (page) => {
   const answer = '```json\n' + JSON.stringify({ name: 'Crime nights', rows: [{ name: 'Trending', type: 'movie', library: ['trending-movies', 'made-up'] }, { name: 'One last job', type: 'movie', titles: [{ title: 'Heat', year: 1995 }, { title: 'Imaginary Heist', year: 2003 }] }] }) + '\n```';
-  await page.click('#starters [data-plan]'); await page.fill('#planText', 'Crime'); await page.click('text=Use any AI chat'); await page.click('#planCopy'); assert.match(await clip(page), /Crime[\s\S]*JSON/);
+  await page.click('#start [data-plan]'); await page.fill('#planText', 'Crime'); await page.click('text=Use any AI chat'); await page.click('#planCopy'); assert.match(await page.clip(), /Crime[\s\S]*JSON/);
   await page.fill('#planAnswer', 'Sorry, I cannot.'); await page.click('#planRead'); await page.waitForSelector('#planError:not([hidden])');
   await page.fill('#planAnswer', answer); await page.click('#planRead'); await page.waitForSelector('#planAdd'); const t = await page.locator('#planReview').innerText(); assert.match(t, /2 rows/); assert.match(t, /1 title not found/); assert.match(t, /does not exist here/);
-  await page.click('#planReview >> text=Back'); await page.click('#planDlg >> text=Use your own AI key'); await page.click('#planAsk'); assert.equal(await page.isVisible('#aiKey'), true); await page.fill('#aiKey', 'k-1');
-  page.ai = answer; await page.click('#make [data-plan]'); await page.click('#planAsk'); await page.waitForSelector('#planAdd'); await page.click('#planAdd'); assert.equal((await page.profile()).name, 'Crime nights');
+  await page.evaluate(() => Studio.setKey('gemini', 'k-1')); page.ai = answer; await page.click('#planDlg [data-close]'); await page.click('#start [data-plan]'); await page.click('#planDlg >> text=Connect an AI service'); await page.click('#planAsk'); await page.waitForSelector('#planAdd'); await page.click('#planAdd'); assert.equal((await page.profile()).name, 'Crime nights');
 });
 
 // ---- Whole page ----
-await test('about, keyboard tabs, hostile text, labels', async (page) => {
-  await page.click('#aboutBtn'); const t = await page.locator('#aboutDlg').innerText(); assert.ok(t.includes(index.credits.notice)); assert.match(t, /Simple Icons/); assert.match(t, /not affiliated/); await shot(page, 'd-about'); await page.keyboard.press('Escape');
-  await page.focus('#tab-library'); await page.keyboard.press('ArrowRight'); assert.equal(await page.evaluate(() => document.activeElement.id), 'tab-make');
-  await own(page, [{ ...THREE[0], n: '<img src=x onerror=alert(1)>' }]); assert.equal(await page.locator('#queueList img[src=x]').count(), 0);
-  for (const v of ['library', 'make', 'covers', 'export']) { await page.tool(v); const bad = await page.evaluate(() => [...document.querySelectorAll('button, input:not([hidden]), select, textarea')].filter((e) => e.offsetParent && !(e.textContent.trim() || e.getAttribute('aria-label') || (e.labels && e.labels.length))).map((e) => e.outerHTML.slice(0, 90))); assert.deepEqual(bad, [], v); }
+test('about, menu keys, hostile text, labels', async (page) => {
+  await page.focus('#moreBtn'); await page.keyboard.press('Enter'); await page.keyboard.press('ArrowUp'); assert.equal(await page.evaluate(() => document.activeElement.dataset.dlg), 'aboutDlg'); await page.keyboard.press('Enter');
+  const t = await page.locator('#aboutDlg').innerText(); assert.ok(t.includes(index.credits.notice)); assert.match(t, /not affiliated/); for (const c of await page.evaluate(() => QueuedTiles.CREATORS.map((x) => x.name))) assert.ok(t.includes(c), c); await page.keyboard.press('Escape');
+  await own(page, [{ ...THREE[0], n: '<img src=x onerror=alert(1)>' }, ...APPS]); assert.equal(await page.locator('#canvas img[src=x]').count(), 0);
+  const unlabelled = async (where) => assert.deepEqual(await page.evaluate(() => [...document.querySelectorAll('button, input:not([hidden]), select, textarea')].filter((e) => e.offsetParent && !e.closest('[aria-hidden=true]') && e.getAttribute('aria-hidden') !== 'true' && !(e.textContent.trim() || e.getAttribute('aria-label') || (e.labels && e.labels.length))).map((e) => e.outerHTML.slice(0, 90))), [], where);
+  await unlabelled('canvas'); await tile(page, 'streaming-hulu').click(); await page.waitForSelector('#panelCover .ce-tile'); await unlabelled('tile'); await edit(page, 'Apps'); await unlabelled('heading'); await page.click('#panelDone'); await page.click('#nextBtn'); await app(page, 'Another app'); await unlabelled('install');
   assert.equal(await page.evaluate(() => { const ids = [...document.querySelectorAll('[id]')].map((e) => e.id); return ids.length - new Set(ids).size; }), 0);
 });
-for (const [name, width, height] of [['d', 1440, 900], ['laptop', 1100, 720], ['tablet', 820, 1100], ['m', 390, 844]]) await test(`nothing runs off the side at ${width} wide`, async (page) => {
-  assert.deepEqual(await page.edges(), []); await shot(page, `${name}-first`); if (width < 1080) await page.click('#starters [aria-label]'); else await page.click('#startersClose');
-  await shot(page, `${name}-screen`); for (const v of width < 1080 ? ['queue', 'library', 'make', 'covers', 'export'] : ['library', 'make', 'covers', 'export']) { await page.tool(v); if (v === 'make') { await page.click('#moodIdeas .chip >> nth=1'); await page.waitForSelector('#draft li'); } if (v === 'queue') await page.click('.group .q-main >> nth=1'); assert.deepEqual(await page.edges(), [], v); await shot(page, `${name}-${v}`); }
-  for (const [open, dlg] of [['#shareBtn', '#shareDlg'], ['#manageProfiles', '#profilesDlg']]) { await page.click(open); assert.deepEqual(await page.evaluate((d) => { const e = document.querySelector(d); return e.scrollWidth > e.clientWidth + 1 ? [...e.querySelectorAll('*')].filter((x) => x.getBoundingClientRect().right > e.getBoundingClientRect().right).slice(0, 4).map((x) => x.className || x.id) : []; }, dlg), [], dlg); await shot(page, `${name}-${dlg.slice(1)}`); await page.keyboard.press('Escape'); }
-}, { width, height, ...(width < 1080 ? { deviceScaleFactor: 2, hasTouch: true, isMobile: true } : {}) });
-await test('reduced motion', async (page) => { assert.ok(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--lamp').trim().length > 4)); }, { reducedMotion: 'reduce' });
+for (const [name, width, height] of [['computer', 1440, 900], ['laptop', 1100, 720], ['tablet', 820, 1100], ['phone', 390, 844]]) test(`nothing runs off the side at ${width} wide`, async (page) => {
+  const fits = async (what) => { assert.deepEqual(await page.edges(), [], what); await shot(page, `${name}-${what}`); }; await fits('start'); await page.click('.starter[data-id=everything]'); await fits('edit');
+  await edit(page, 'Trending movies'); await part(page, 'Where titles come from'); await fits('row'); await page.click('#panelDone'); await page.locator('#canvas .tile').first().click(); await page.waitForSelector('#panelCover .ce-tile'); await fits('tile'); await page.click('#panelDone');
+  for (const v of ['TV', 'Phone', 'Edit']) { await page.click(`#views >> text=${v}`); await fits(v); }
+  const inside = async (dlg) => { assert.deepEqual(await page.evaluate((d) => { const e = document.querySelector(d); return e.scrollWidth > e.clientWidth + 1 ? [...e.querySelectorAll('*')].filter((x) => x.getBoundingClientRect().right > e.getBoundingClientRect().right).slice(0, 4).map((x) => x.className || x.id) : []; }, dlg), [], dlg); await shot(page, `${name}-${dlg.slice(1)}`); };
+  await add(page); await inside('#addDlg'); await page.click('#makeWays >> text=From a mood'); await page.click('#moodIdeas .chip >> nth=1'); await page.waitForSelector('#draft li'); await inside('#addDlg'); await page.click('#addDlg [data-close]');
+  for (const d of ['profilesDlg', 'shareDlg', 'linkDlg', 'filtersDlg', 'healthDlg', 'aboutDlg']) { await more(page, d); await inside('#' + d); await page.click(`#${d} [data-close]`); }
+  await page.click('#nextBtn'); for (const a of ['Stremio', 'Nuvio', 'AIOStreams', 'Odin', 'Another app']) { await app(page, a); await fits(a); }
+}, { width, height, ...(width < 900 ? { deviceScaleFactor: 2, hasTouch: true, isMobile: true } : {}) });
+test('calm: with reduced motion nothing drifts', async (page) => { assert.equal(await page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running').length), 0); }, { reducedMotion: 'reduce' });
 
-await browser.close(); server.close(); console.log(`${count} of ${total} passed`);
+let count = 0; const total = cases.length, started = Date.now();
+await Promise.all(Array.from({ length: Number(process.env.JOBS) || 6 }, async () => {
+  for (let c; (c = cases.shift());) {
+    const [name, fn, o] = c; let page;
+    try { page = await open(o); await fn(page); assert.deepEqual(page.errors, []); count++; console.log(`ok   ${name}`); }
+    catch (e) { process.exitCode = 1; console.log(`FAIL ${name}\n     ${String(e.stack || e).split('\n').slice(0, 14).join('\n     ')}`); if (page && page.errors.length) console.log(page.errors.slice(0, 3)); if (SHOTS && page) await page.screenshot({ path: path.join(SHOTS, `fail-${name.replace(/\W+/g, '-').slice(0, 50)}.png`) }).catch(() => {}); }
+    if (page) await page.context().close();
+  }
+}));
+await browser.close(); server.close(); console.log(`${count} of ${total} passed in ${Math.round((Date.now() - started) / 1000)} s`);

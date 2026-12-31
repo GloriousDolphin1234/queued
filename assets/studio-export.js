@@ -6,7 +6,10 @@
   const base = () => location.href.split(/[?#]/)[0], siteUrl = () => new URL('manifest.json', base()).href;
   const cleanUrl = (u) => { u = String(u || '').trim(); if (!u) return ''; if (!/^https?:\/\//i.test(u)) u = 'https://' + u; try { const x = new URL(u); return (x.origin + x.pathname.replace(/\/(c|g)\/.*$/, '').replace(/(\/tiles)?\/manifest\.json$/, '')).replace(/\/+$/, ''); } catch { return ''; } };
   const worker = () => cleanUrl(S.prefs.worker || S.index.addon.worker);
-  const host = () => S.prefs.host || (worker() ? 'worker' : 'site');
+  // Where this build lives. The visitor's own choice first, then a place it already has, then whatever needs no set-up.
+  const ready = (p) => { const b = siteBuild(p); return b.same || b.sameTiles; };
+  const host = (p = S.profile()) => p.host || (p.published ? 'github' : p.gist && worker() ? 'gist' : ready(p) ? 'site' : worker() ? 'worker' : 'none');
+  const setHost = (v) => { const p = S.profile(); if (v) p.host = v; else delete p.host; status = null; S.changed(); };
   // `at` worker: the ordinary link, which has no headings in it. Everything else depends on the headings too.
   const mark = (p, at) => Q.hash(JSON.stringify([at === 'worker' ? Q.withoutLayout(S.state(p)) : S.state(p), at === 'github' && p.covers]));
   const keep = (id, fn) => { const p = S.store.profiles.find((x) => x.id === id); if (p) { fn(p); S.changed(); } }; // undo may have swapped the object while we waited
@@ -15,7 +18,8 @@
   // Stremio and Nuvio must never get the tiles address: they would show each tile as a broken movie.
   const pair = (at, base) => ({ host: at, url: base && `${base}/manifest.json`, tiles: base && `${base}/tiles/manifest.json` });
   S.address = (p = S.profile()) => {
-    const at = host(), w = worker();
+    const at = host(p), w = worker();
+    if (at === 'none') return { host: at, url: '', tiles: '' };
     if (at === 'worker') return { host: at, url: w && `${w}/c/${Q.encodeState(Q.withoutLayout(S.state(p)))}/manifest.json`, tiles: w && `${w}/c/${Q.encodeState(S.state(p))}/tiles/manifest.json` };
     if (at === 'gist') return pair(at, w && p.gist ? `${w}/g/${p.gist.owner}/${p.gist.id}` : '');
     if (at === 'github') { const a = pair(at, p.published ? p.published.baseUrl : ''); return a.url && !p.published.tiles ? { ...a, tiles: '' } : a; }
@@ -28,8 +32,8 @@
   function siteBuild(p = S.profile()) {
     const st = S.state(p), ids = new Set(S.siteRows().map((r) => r.i)), rows = Q.active(st).rows, ok = rows.filter((r) => r.s.length === 1 && !r.m && ids.has(r.s[0]) && S.cat(r.s[0]).type === r.t);
     const state = Q.cleanState({ ...st, d: 0, r: 0, y: null, rows: ok.map((r) => ({ ...r, i: r.s[0] })) });
-    const same = !st.d && !st.r && !st.y && !st.k && JSON.stringify(rows.map((r) => [r.i, r.n])) === JSON.stringify(S.siteRows().map((r) => [r.i, r.n]));
-    const look = (l) => JSON.stringify(l.map((r) => [r.s, r.n, r.t, r.g || '', !!r.m])), own = S.siteLayout(), plain = !st.d && !st.r && !st.y && !st.k;
+    const same = !st.d && !st.r && !st.y && !st.k && JSON.stringify(rows.map((r) => [r.a ? '' : r.i, r.n])) === JSON.stringify(S.siteRows().map((r) => [r.i, r.n]));
+    const look = (l) => JSON.stringify(l.map((r) => [r.s, r.n, r.t, r.g || '', !!r.m, r.a || ''])), own = S.siteLayout(), plain = !st.d && !st.r && !st.y && !st.k;
     const sameTiles = !!own && plain && look(rows) === look(own.rows) && JSON.stringify(st.gs || {}) === JSON.stringify(Q.cleanState(own).gs || {});
     return { state, left: rows.length - ok.length, same, sameTiles, src: new Map(state.rows.map((r) => [r.i, r.s[0]])) };
   }
@@ -38,25 +42,26 @@
   const field = (id, label, value, on, more) => h('div', null, h('label', { class: 'label', for: id }, label), h('input', { id, class: 'field', value, autocomplete: 'off', spellcheck: 'false', data: { k: id }, onchange: (e) => on(e.target.value.trim()), ...more }));
   const note = (level, ...x) => h('p', { class: `note ${level}` }, x);
 
+  // ---- Step 3: one question, then the steps for that app ----
+  const APPS = [['stremio', 'Stremio'], ['nuvio', 'Nuvio'], ['aiostreams', 'AIOStreams'], ['odin', 'Odin'], ['more', 'Another app']];
+  let hosting = false;
+  const HOSTS = [['site', 'This site', 'The ready-made rows as they are. Nothing to set up.'], ['github', 'Your GitHub', 'Free. The address never changes, and your own covers come along.'], ['worker', 'A link', 'Free with a Cloudflare Worker. The build sits inside the address, so an edit makes a new one.'], ['gist', 'A fixed link', 'Free with a Cloudflare Worker and a GitHub Gist. The address never changes.']];
+  const formFor = (at, p) => (at === 'worker' ? workerForm() : at === 'gist' ? gistForm(p) : at === 'github' ? githubForm(p) : at === 'site' && !ready(p) ? note('warn', 'This address carries the ready-made rows of this site, not your changes.') : null);
   function render() {
-    if ($('export').hidden) return;
-    const at = host(), p = S.profile();
-    S.fill($('changedBox'), changedSince(p, at) && h('div', { class: 'note warn' }, h('p', null, h('strong', null, 'You changed this build since you last exported it. '),
-      at === 'worker' ? 'Its link is new too. Copy the new address and use it to replace the old one in your app.' : at === 'gist' ? 'Press Update below. Your address stays the same.' : 'Press Publish to GitHub below. Your address stays the same.')));
-    S.fill($('hostChoices'), [
-      ['site', 'This site', 'The ready-made rows. Nothing to set up.'],
-      ['worker', 'Link', 'Your own build, held inside the address. An edit makes a new address.'],
-      ['gist', 'Fixed link', 'An address that never changes. Edits reach your app through a GitHub Gist.'],
-      ['github', 'GitHub', 'An address that never changes, with your cover pictures. No Worker needed.'],
-    ].map(([v, t, d]) => h('label', { class: 'choice' }, h('input', { type: 'radio', name: 'host', value: v, checked: at === v, data: { k: 'h' + v }, onchange: () => { S.prefs.host = v; S.savePrefs(); status = null; S.refresh(); } }), h('span', null, h('strong', null, t), h('span', { class: 'hint' }, d)))));
-    S.fill($('hostForm'), at === 'site' ? siteForm() : at === 'worker' ? workerForm() : at === 'gist' ? gistForm(p) : githubForm(p));
-    addressBox(p, at); steps();
+    if (S.step !== 'install') return;
+    const p = S.profile(), at = host(p), a = S.address(p), app = APPS.some(([v]) => v === S.prefs.app) ? S.prefs.app : '';
+    S.fill($('apps'), APPS.map(([v, t]) => h('button', { type: 'button', class: 'app', 'aria-pressed': String(v === app), data: { k: v }, onclick: () => { S.prefs.app = v; S.savePrefs(); render(); if (innerWidth < 900) $('installBody').scrollIntoView({ block: 'start', behavior: 'smooth' }); } }, t)));
+    $('apps').classList.toggle('chosen', !!app); if (!app) return S.fill($('installBody'));
+    if (!Q.active(p.state).rows.length) return S.fill($('installBody'), h('p', null, 'Your home screen has no rows yet.'), btn('Add a row', () => { S.go('edit'); S.openAdd({}); }, 'btn-primary'));
+    const fresh = a.url && !changedSince(p, at);
+    const place = at === 'none' ? needsPlace() : !a.url || at === 'gist' || at === 'github' ? h('section', { class: 'stack' }, h('h2', null, { github: 'Save it on GitHub', worker: 'Connect your Worker', gist: 'Save a fixed link' }[at]), formFor(at, p)) : null;
+    S.fill($('installBody'), changedSince(p, at) && note('warn', h('strong', null, 'You changed this build since you installed it. '), at === 'worker' ? 'Its address is new too. Copy it again and replace the old one in your app.' : at === 'gist' ? 'Press Update. Your address stays the same.' : 'Press Publish to GitHub. Your address stays the same.'),
+      place && !fresh && place, a.url && h('section', { class: 'stack', id: 'appSteps' }, steps(app, a)),
+      at !== 'none' && h('div', { class: 'hosted' }, h('button', { type: 'button', class: 'linky', 'aria-expanded': String(hosting), data: { k: 'hosting' }, onclick: () => { hosting = !hosting; render(); } }, 'Change how it is hosted'), hosting && h('div', { class: 'stack' }, h('div', { class: 'choices', role: 'radiogroup', 'aria-label': 'Where the build lives' }, HOSTS.map(([v, t, d]) => h('label', { class: 'choice' }, h('input', { type: 'radio', name: 'host', value: v, checked: at === v, data: { k: 'h' + v }, onchange: () => setHost(v) }), h('span', null, h('strong', null, t), h('span', { class: 'hint' }, d))))), place && fresh ? place : !place ? formFor(at, p) : null)));
   }
-  function siteForm() {
-    const b = siteBuild(); if (b.same) return note('ok', 'This address carries exactly the rows in your queue.');
-    if (b.sameTiles) return note('ok', 'You have not changed the ready-made build, so this address is all you need.');
-    return note('warn', 'This address carries the ready-made rows of this site, not the changes in your queue. ', worker() ? 'Choose Link to export your own build. There is nothing to set up.' : 'Your own build needs one extra step: a free Cloudflare Worker for a link, or a free GitHub account.');
-  }
+  const needsPlace = () => h('section', { class: 'stack' }, h('h2', null, 'Your build needs a home'), h('p', null, 'You made this one yourself, so apps need an address where it lives. Both ways are free, and you do this once.'),
+    h('div', { class: 'ways' }, h('button', { type: 'button', class: 'way', data: { k: 'wg' }, onclick: () => setHost('github') }, h('strong', null, 'Save it on GitHub'), h('span', { class: 'hint' }, 'Needs a free GitHub account.')), h('button', { type: 'button', class: 'way', data: { k: 'ww' }, onclick: () => setHost('worker') }, h('strong', null, 'Use a Cloudflare Worker'), h('span', { class: 'hint' }, 'Needs a free Cloudflare account. After that every build gets a link at once.'))),
+    h('p', { class: 'hint' }, 'In a hurry? ', h('button', { type: 'button', class: 'linky', onclick: () => setHost('site') }, 'Install the ready-made rows'), ' without your changes.'));
   const repoGuess = () => { const m = /^([^.]+)\.github\.io$/.exec(location.hostname); return m ? { owner: m[1], repo: location.pathname.split('/')[1] || `${m[1]}.github.io` } : {}; };
   const guide = () => { const g = repoGuess(); return g.owner ? link(`https://github.com/${g.owner}/${g.repo}#readme`, 'the project README') : 'the project README'; };
   function workerField() {
@@ -66,7 +71,7 @@
   }
   const workerForm = () => h('div', { class: 'stack' }, workerField());
   const tokenField = (id, name) => h('div', null, h('label', { class: 'label', for: id }, 'GitHub token'), h('input', { id, class: 'field', type: 'password', autocomplete: 'off', spellcheck: 'false', value: token.get(name), data: { k: id }, oninput: (e) => token.set(name, e.target.value.trim()) }));
-  const keyWarning = (p) => p.rpdb && S.keys.rpdb && note('bad', 'Your RPDB key will be readable in the saved files. Turn RPDB off under Covers to leave it out.');
+  const keyWarning = (p) => p.rpdb && S.keys.rpdb && note('bad', 'Your RPDB key will be readable in the saved files. Turn RPDB off under Filters to leave it out.');
 
   // Status of the running save. Updated in place: a full redraw on every step would interrupt typing.
   let status = null, busy = false;
@@ -121,17 +126,12 @@
     } catch (e) { busy = false; status = { level: 'bad', text: e.message || 'Publishing failed. Try again.' }; render(); }
   }
 
-  function addressBox(p, at) {
-    const a = S.address(p);
-    if (!a.url) return S.fill($('addressBox'), h('p', { class: 'hint' }, at === 'github' ? 'Your address appears here after you publish.' : at === 'gist' ? 'Your address appears here after you save.' : 'Your address appears here once the Worker address is filled in.'));
-    const out = h('div', { role: 'status' });
-    S.fill($('addressBox'), h('div', { class: 'stack' }, h('label', { class: 'sr-only', for: 'address' }, 'Address'), h('input', { id: 'address', class: 'field', readonly: true, value: a.url, data: { k: 'address' }, onfocus: (e) => e.target.select() }),
-      a.url.length > 8000 && note('warn', `This address is ${a.url.length} characters long and some apps cut long ones. Fixed link and GitHub give a short one.`),
-      h('div', { class: 'btns' }, btn('Copy address', async () => { if (await S.copy(a.url, 'Copied the address')) exported(); }, 'btn-primary'), btn('Check the live address', (e) => S.checkLive(out, e.currentTarget))), out));
-  }
+  const long = (u) => u.length > 8000 && note('warn', `This address is ${u.length} characters long and some apps cut long ones. Your GitHub or a fixed link gives a short one.`);
+  const copyBox = (id, label, url, kind, name) => h('div', null, h('label', { class: 'label', for: id }, label), h('div', { class: 'copy' }, h('input', { id, class: 'field', readonly: true, value: url, data: { k: id }, onfocus: (e) => e.target.select() }), btn(name, async () => { if (await S.copy(url, name.replace('Copy', 'Copied'))) exported(kind); }, 'btn-primary')), long(url));
+  const address = (a) => copyBox('address', 'Address', a.url, 'worker', 'Copy address');
+  const live = () => { const out = h('div', { role: 'status' }); return h('details', { class: 'more' }, h('summary', null, 'Not working?'), h('div', { class: 'stack' }, h('p', { class: 'hint' }, 'This asks the address for its rows, the way an app does.'), h('div', { class: 'btns' }, btn('Check the live address', (e) => S.checkLive(out, e.currentTarget))), out)); };
 
   // ---- Apps ----
-  const APPS = [['stremio', 'Stremio'], ['aiostreams', 'AIOStreams'], ['odin', 'Odin'], ['nuvio', 'Nuvio'], ['more', 'More apps']];
   function qr(text) {
     let q; try { q = window.qrcode(0, 'L'); q.addData(text, 'Byte'); q.make(); } catch { return note('warn', 'This address is too long for a QR code. Fixed link and GitHub give a short address.'); }
     const n = q.getModuleCount(), ns = 'http://www.w3.org/2000/svg', s = document.createElementNS(ns, 'svg'), path = document.createElementNS(ns, 'path'); let d = '';
@@ -142,40 +142,32 @@
   }
   const list = (...x) => h('ol', { class: 'steps' }, x.map((y) => h('li', null, y)));
   const groups = () => Q.layout(S.state()).filter((b) => b.kind === 'tiles');
-  function steps() {
-    const app = APPS.some(([v]) => v === S.prefs.app) ? S.prefs.app : 'more', a = S.address(), box = $('appSteps'), http = !/^https:/.test(a.url || 'https:') && note('warn', 'This page runs on a local address. Other apps need the https address of your published site.');
-    S.seg($('appTabs'), APPS, app, (v) => { S.prefs.app = v; S.savePrefs(); steps(); });
-    if (!a.url) return S.fill(box, h('p', { class: 'hint' }, 'Finish step 1 to get an address.'));
-    const flat = groups().length > 0 && a.host !== 'site' && h('p', { class: 'hint' }, 'This app has no tiles, so each tile in your build shows as an ordinary row.');
-    if (app === 'stremio') S.fill(box, http, h('div', { class: 'stack' }, h('a', { class: 'btn btn-primary', href: Q.installUrl(a.url), id: 'stremioBtn', onclick: exported }, 'Install in Stremio'), h('p', { class: 'hint' }, 'If nothing opens, paste the address in the search field of the Addons page in Stremio.'), flat, h('p', { class: 'hint' }, 'After you add or rename rows, Stremio may need you to remove and install the addon again. Titles inside rows update by themselves.'), qr(Q.installUrl(a.url))));
-    else if (app === 'aiostreams') aiostreams(box, a, http, flat); else if (app === 'odin') odin(box, a, http); else if (app === 'nuvio') nuvio(box, a, http); else more(box, a, http);
+  function steps(app, a) {
+    const http = !/^https:/.test(a.url) && note('warn', 'This page runs on a local address. Other apps need the https address of your published site.'), flat = groups().length > 0 && h('p', { class: 'hint' }, 'Stremio has no tiles. Each tile becomes an ordinary row there.');
+    const body = app === 'stremio' ? [h('a', { class: 'btn btn-primary huge', href: Q.installUrl(a.url), id: 'stremioBtn', onclick: () => exported() }, 'Install in Stremio'), flat, qr(Q.installUrl(a.url)), h('details', { class: 'more' }, h('summary', null, 'Stremio did not open?'), h('div', { class: 'stack' }, h('p', { class: 'hint' }, 'Copy the address and paste it in the search field of the Addons page in Stremio.'), address(a), h('p', { class: 'hint' }, 'Changed your rows later? Remove the addon in Stremio and install it again.')))]
+      : app === 'aiostreams' ? aiostreams(a, flat) : app === 'odin' ? odin(a) : app === 'nuvio' ? nuvio(a) : more(a);
+    return [h('h2', null, { stremio: 'Stremio', nuvio: 'Nuvio', aiostreams: 'AIOStreams', odin: 'Odin', more: 'Another app' }[app]), http, body, live()].flat(2).filter(Boolean);
   }
 
   // ---- AIOStreams, and the Jellyfin apps that sign in to it ----
   const ADD = 'In AIOStreams, open the configure page and go to Addons. Choose Add by URL and paste the address in Manifest URL. On older versions, install Custom from the Marketplace and paste it there.';
-  const META = 'Keep an addon for title details there too, such as AIOMetadata or Cinemeta. Without one, titles open empty.';
+  const META = 'Keep AIOMetadata installed there. It opens titles with their seasons and episodes. In its settings, turn off its own catalogs you do not want, so rows are not doubled. If you do not have it, Cinemeta works too.';
   const CONNECT = 'In AIOStreams, open AIOStreams app, then Setup. Under Connect, copy the Address with a sign-in picker.';
   const SECRET = 'Treat that sign-in address like a password and use it only on your own devices.';
   function tilesAddress(a) {
-    if (!a.tiles) return note('warn', a.host === 'github' ? 'Press Publish to GitHub once more in step 1 to get the address with tiles.' : 'This site has no address with tiles yet. Choose another kind of address in step 1.');
-    return [h('div', null, h('label', { class: 'label', for: 'tilesUrl' }, 'Address with tiles'), h('div', { class: 'with-btn' }, h('input', { id: 'tilesUrl', class: 'field', readonly: true, value: a.tiles, data: { k: 'tilesUrl' }, onfocus: (e) => e.target.select() }), btn('Copy tiles address', async () => { if (await S.copy(a.tiles, 'Copied the tiles address')) exported('tiles'); }, 'btn-primary'))),
-      h('p', { class: 'hint' }, 'Use this one instead of the address in step 2. It is only for AIOStreams. In Stremio or Nuvio the tiles would show up as broken movies.'),
-      a.host !== 'site' && !groups().length && note('', 'Your build has no tiles yet. Press Select rows in your queue, tick some rows and choose Show as tiles.')];
+    if (!a.tiles) return [note('warn', a.host === 'github' ? 'This build was saved before tiles were possible. Open Change how it is hosted and publish once more.' : 'This site has no address with tiles yet.')];
+    return [copyBox('tilesUrl', 'Address with tiles', a.tiles, 'tiles', 'Copy tiles address'), h('p', { class: 'hint' }, 'Only for AIOStreams. In Stremio or Nuvio its tiles would show up as broken movies.')];
   }
-  function aiostreams(box, a, http, flat) {
-    const app = S.prefs.watch === 'jellyfin', seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Where you watch' });
-    S.seg(seg, [['stremio', 'Stremio'], ['jellyfin', 'AIOStreams or Jellyfin app']], app ? 'jellyfin' : 'stremio', (v) => { S.prefs.watch = v; S.savePrefs(); steps(); });
-    S.fill(box, http, h('div', { class: 'stack' }, h('div', null, h('p', { class: 'label' }, 'Where do you watch?'), seg),
-      app ? [...[tilesAddress(a)].flat(), list('Copy the tiles address.', ADD, META, 'Save, then reload your app.')] : [list('Copy the address in step 2.', ADD, 'Save. If your app does not show the rows, reinstall AIOStreams in it.'), flat]));
+  function aiostreams(a, flat) {
+    const app = S.prefs.watch === 'jellyfin', seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Which app do you open?' });
+    S.seg(seg, [['stremio', 'Stremio'], ['jellyfin', 'AIOStreams or a Jellyfin app']], app ? 'jellyfin' : 'stremio', (v) => { S.prefs.watch = v; S.savePrefs(); render(); });
+    return [h('div', null, h('p', { class: 'label' }, 'Which app do you open to watch?'), seg), ...(app ? [...tilesAddress(a), list('Copy the tiles address.', ADD, META, 'Save, then reload your app.')] : [address(a), list('Copy the address.', ADD, 'Save. If your app does not show the rows, reinstall AIOStreams in it.'), flat])];
   }
-  const odin = (box, a, http) => S.fill(box, http, h('div', { class: 'stack' }, h('p', { class: 'hint' }, 'Odin signs in to a Jellyfin server, and AIOStreams can be that server. You need an AIOStreams configuration, on a public instance or your own.'), ...[tilesAddress(a)].flat(),
-    list('Copy the tiles address.', ADD, META + ' Then press Save.', CONNECT, 'In Odin, add a Jellyfin server with that address. Pick your profile and enter your AIOStreams password.'), h('p', { class: 'hint' }, SECRET), note('', 'Not tried in Odin itself yet.')));
-  function more(box, a, http) {
-    S.fill(box, http, h('div', { class: 'stack' }, h('h4', null, 'Jellyfin apps'), h('p', { class: 'hint' }, 'Infuse, Swiftfin, Findroid, Streamyfin and Kodi sign in through AIOStreams.'), ...[tilesAddress(a)].flat(),
-      list('Copy the tiles address.', ADD, META + ' Then press Save.', CONNECT, 'In your app, add a Jellyfin server with that address. Pick your profile and enter your AIOStreams password.'), h('p', { class: 'hint' }, SECRET + ' Some apps show tiles in their own way, for example always as portrait pictures.'),
-      h('h4', null, 'Apps that take Stremio addons'), h('p', { class: 'hint' }, 'Paste the address from step 2.'),
-      h('details', { class: 'more', id: 'fusionBox', open: moreOpen, ontoggle: (e) => { moreOpen = e.currentTarget.open; } }, h('summary', null, 'Fusion file (older app)'), h('div', { class: 'stack', id: 'fusionPart' }, fusion()))));
-  }
+  const odin = (a) => [h('p', null, 'Odin gets its rows through AIOStreams, so you need an AIOStreams configuration.'), ...tilesAddress(a),
+    list('Copy the tiles address.', ADD, META + ' Then press Save.', CONNECT, 'In Odin, add a Jellyfin server with that address. Pick your profile and enter your AIOStreams password.'), h('p', { class: 'hint' }, SECRET), note('', 'Not tried in Odin itself yet.')];
+  const more = (a) => [h('h3', null, 'Apps that take Stremio addons'), address(a), h('h3', null, 'Infuse, Swiftfin, Findroid, Streamyfin and Kodi'), h('p', null, 'These sign in through AIOStreams.'), ...tilesAddress(a),
+    list('Copy the tiles address.', ADD, META + ' Then press Save.', CONNECT, 'In your app, add a Jellyfin server with that address. Pick your profile and enter your AIOStreams password.'), h('p', { class: 'hint' }, SECRET),
+    h('details', { class: 'more', id: 'fusionBox', open: moreOpen, ontoggle: (e) => { moreOpen = e.currentTarget.open; } }, h('summary', null, 'Fusion file (older app)'), h('div', { class: 'stack', id: 'fusionPart' }, fusion()))];
 
   let moreOpen = false, siteMan = null; // the id apps know this site's addon by
   function layoutFiles(p = S.profile()) {
@@ -192,19 +184,19 @@
       fusion: real(Q.fusionExport(state, { manifestUrl: a.url, layout: f.layout, aspect: f.aspect, covers, title: p.name })), nuvio: real(Q.nuvioExport(state, S.index.addon, { manifestUrl: a.url, covers, addonId })) };
   }
   const jsonBox = (text, name) => [h('div', { class: 'btns' }, btn('Copy JSON', async () => { if (await S.copy(text, 'Copied the JSON')) exported(); }), btn('Download JSON', () => { S.download(name, text, 'application/json'); exported(); S.toast('Downloaded the JSON'); })), h('details', { class: 'more' }, h('summary', null, 'See the JSON'), h('pre', { tabindex: '0' }, text))];
-  const leftOut = (n) => n > 0 && note('warn', `${S.plural(n, 'row')} of your build ${n === 1 ? 'is' : 'are'} not in this site’s address and ${n === 1 ? 'was' : 'were'} left out. Choose another kind of address in step 1 to include everything.`);
-  const noPictures = (app) => note('warn', `Some tiles have no picture on a public address yet. Publish to GitHub in step 1 to include them. Until then ${app} shows those with only their name.`);
-  const readyMade = () => h('p', { class: 'hint' }, 'This file uses the ready-made pictures. To use the covers you styled yourself, publish to GitHub in step 1.');
-  function nuvio(box, a, http) {
+  const leftOut = (n) => n > 0 && note('warn', `${S.plural(n, 'row')} of your build ${n === 1 ? 'is' : 'are'} not in this site’s address and ${n === 1 ? 'was' : 'were'} left out. Change how it is hosted to include everything.`);
+  const noPictures = (app) => note('warn', `Some tiles have no picture on a public address yet. Save your build on GitHub to include them. Until then ${app} shows those with only their name.`);
+  const readyMade = () => h('p', { class: 'hint' }, 'This file uses the ready-made pictures. To use the covers you styled yourself, save your build on GitHub.');
+  function nuvio(a) {
     const j = layoutFiles();
-    S.fill(box, http, h('div', { class: 'stack' }, list('Copy the address above.', 'In Nuvio, open Settings and then Addons.', 'Paste the address in Addon URL and choose Install Addon.'),
-      j.nuvio.length > 0 && [h('h4', null, 'Tiles as Nuvio collections'), h('p', { class: 'hint' }, 'After installing the address, import this file under Collections in Nuvio to get your headings with tiles.'), leftOut(j.left), j.bare && noPictures('Nuvio'), j.drawn && readyMade(), jsonBox(JSON.stringify(j.nuvio, null, 2), 'nuvio-collections.json')].flat(), qr(a.url)));
+    return [address(a), list('Copy the address.', 'In Nuvio, open Settings and then Addons.', 'Paste it in Addon URL and choose Install Addon.'),
+      j.nuvio.length > 0 && h('div', { class: 'stack' }, h('h3', null, 'Then add your tiles'), h('p', null, 'Save this file and import it under Collections in Nuvio.'), leftOut(j.left), j.bare && noPictures('Nuvio'), j.drawn && readyMade(), h('div', { class: 'btns' }, btn('Download tiles file', () => { S.download('nuvio-collections.json', JSON.stringify(j.nuvio, null, 2), 'application/json'); exported(); S.toast('Downloaded the tiles file'); }), btn('Copy it instead', async () => { if (await S.copy(JSON.stringify(j.nuvio, null, 2), 'Copied the tiles')) exported(); })))];
   }
   function fusion() {
     const j = layoutFiles(), set = (k) => (v) => S.edit((q) => { q.fusion = { ...j.f, [k]: v }; }), mixed = S.compiled().filter((r) => r.metas.some((m) => m.type !== r.type));
     const lay = h('div', { class: 'seg', role: 'group', 'aria-label': 'Layout for loose rows' }), asp = h('div', { class: 'seg', role: 'group', 'aria-label': 'Card shape' });
     S.seg(lay, [['rows', 'A widget for each row'], ['collection', 'One collection']], j.f.layout, set('layout')); S.seg(asp, [['poster', 'Poster'], ['wide', 'Wide'], ['square', 'Square']], j.f.aspect, set('aspect'));
-    return [h('p', { class: 'hint' }, 'Fusion is no longer developed. If you still have it, install the address from step 2 and import this file in its widget settings. The collection builder in AIOMetadata can import it too.'), h('div', null, h('p', { class: 'label' }, 'Rows without a heading'), lay), asp,
+    return [h('p', { class: 'hint' }, 'Fusion is no longer developed. If you still have it, install the address above and import this file in its widget settings. The collection builder in AIOMetadata can import it too.'), h('div', null, h('p', { class: 'label' }, 'Rows without a heading'), lay), asp,
       leftOut(j.left), (j.bare || (j.f.layout === 'collection' && j.bareLoose)) && noPictures('Fusion'), j.drawn && readyMade(),
       mixed.length > 0 && note('warn', `${mixed.map((r) => r.name).join(', ')}: ${mixed.length === 1 ? 'this row mixes' : 'these rows mix'} movies and series, and Fusion may hide some of them.`), ...jsonBox(JSON.stringify(j.fusion, null, 2), 'fusion-widgets.json')];
   }
@@ -236,14 +228,14 @@
     if (!what) return false;
     const link2 = gist && { ...gist };
     if (what === 'add') { const p = S.makeProfile(S.uniqueName(s.n), s); await S.addProfile(p); if (link2) keep(p.id, (q) => { q.gist = { ...link2, mark: mark(q, 'gist') }; }); S.toast(`Added ${p.name}`); }
-    else { S.edit(() => { const p = S.store.profiles.find((x) => x.id === match.id); p.name = s.n; p.state = s; delete p.parts; delete p.origins; S.store.active = p.id; S.sel = null; }, `Replaced ${match.name}`); if (link2) keep(match.id, (q) => { q.gist = { ...link2, mark: mark(q, 'gist') }; }); await S.load(S.neededIds()); S.refresh(); }
-    return true;
+    else { S.edit(() => { const p = S.store.profiles.find((x) => x.id === match.id); p.name = s.n; p.state = s; delete p.from; delete p.origins; delete p.auto; S.store.active = p.id; S.sel = null; }, `Replaced ${match.name}`); if (link2) keep(match.id, (q) => { q.gist = { ...link2, mark: mark(q, 'gist') }; }); await S.load(S.neededIds()); S.refresh(); }
+    document.querySelectorAll('dialog[open]').forEach((d) => d.close()); S.go('edit'); return true;
   };
   $('linkForm').addEventListener('submit', async (e) => { e.preventDefault(); const er = $('linkError'); er.hidden = true; try { if (await S.openLink($('linkInput').value)) $('linkInput').value = ''; } catch (err) { er.textContent = err.message; er.hidden = false; } });
 
   // ---- Share and backup ----
   const shareUrl = () => `${base()}#b=${Q.encodeState(S.state(S.profile(), false))}`;
-  $('shareBtn').addEventListener('click', () => { const p = S.profile(); $('shareText').textContent = `Anyone with this link can open a copy of ${p.name}. Your own build does not change.`; $('shareLink').value = shareUrl(); $('shareNative').hidden = !navigator.share; $('restoreError').hidden = true; $('shareDlg').showModal(); });
+  S.renderShare = () => { const p = S.profile(); $('shareText').textContent = `Anyone with this link can open a copy of ${p.name}. Your own build does not change.`; $('shareLink').value = shareUrl(); $('shareNative').hidden = !navigator.share; $('restoreError').hidden = true; };
   $('shareCopy').addEventListener('click', () => S.copy(shareUrl(), 'Copied the link'));
   $('shareNative').addEventListener('click', async () => { try { await navigator.share({ title: `${S.index.addon.name}: ${S.profile().name}`, url: shareUrl() }); } catch (e) { if (e.name !== 'AbortError') S.toast('Sending did not work here. Copy the link instead.'); } });
   const KEYS = ['gemini', 'groq', 'openrouter', 'tmdb', 'rpdb']; // the PublicMetaDB key and GitHub tokens are never written to a file
@@ -252,12 +244,12 @@
     S.download('queued-backup.json', JSON.stringify(data, null, 1), 'application/json'); S.toast('Backed up all profiles');
   });
   $('restoreBtn').addEventListener('click', () => $('restoreFile').click());
-  $('restoreFile').addEventListener('change', async (e) => { const f = e.target.files[0], er = $('restoreError'); e.target.value = ''; er.hidden = true; if (!f) return; try { const n = await S.restore(await f.text()); S.toast(`Restored ${S.plural(n, 'profile')}`); $('shareDlg').close(); } catch (err) { er.textContent = err.message; er.hidden = false; } });
+  $('restoreFile').addEventListener('change', async (e) => { const f = e.target.files[0], er = $('restoreError'); e.target.value = ''; er.hidden = true; if (!f) return; try { const n = await S.restore(await f.text()); S.toast(`Restored ${S.plural(n, 'profile')}`); $('shareDlg').close(); S.go('edit'); } catch (err) { er.textContent = err.message; er.hidden = false; } });
   S.restore = async (text) => {
     let j; try { j = JSON.parse(text); } catch { throw new Error('This file is not a backup from this studio.'); }
     if (!j || !Array.isArray(j.profiles) || !j.profiles.length) throw new Error('This file is not a backup from this studio.');
     const str = (v, n) => (typeof v === 'string' ? v.slice(0, n) : undefined), hex = (v) => (/^#[0-9a-f]{3,6}$/i.test(v) ? v : undefined);
-    const cover = (c) => { const o = { theme: str(c.theme, 40), title: str(c.title, 60), label: str(c.label, 24), service: str(c.service, 40), scene: str(c.scene, 40), accent: hex(c.accent), shape: ['poster', 'wide', 'square'].includes(c.shape) ? c.shape : undefined, photo: /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(c.photo) ? c.photo : undefined, tint: Array.isArray(c.tint) && c.tint.length === 2 && c.tint.every(hex) ? c.tint : undefined, showTitle: typeof c.showTitle === 'boolean' ? c.showTitle : undefined }; return JSON.parse(JSON.stringify(o)); };
+    const cover = (c) => { const more = Object.fromEntries((window.QueuedTiles.FIELDS || []).filter(([k, ok]) => c[k] !== undefined && ok(c[k])).map(([k]) => [k, c[k]])), o = { theme: str(c.theme, 40), title: str(c.title, 60), label: str(c.label, 24), service: str(c.service, 40), scene: str(c.scene, 40), accent: hex(c.accent), shape: ['poster', 'wide', 'square'].includes(c.shape) ? c.shape : undefined, photo: /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(c.photo) ? c.photo : undefined, tint: Array.isArray(c.tint) && c.tint.length === 2 && c.tint.every(hex) ? c.tint : undefined, showTitle: typeof c.showTitle === 'boolean' ? c.showTitle : undefined, ...more }; return JSON.parse(JSON.stringify(o)); };
     const made = [];
     S.edit(() => {
       for (const p of j.profiles) {

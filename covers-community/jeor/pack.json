@@ -1,0 +1,1276 @@
+{
+ "creator": "Jeor",
+ "link": "https://jeor.github.io/Anime/",
+ "license": "Used with the creator's permission, reported by the project owner",
+ "items": [
+  {
+   "id": "action",
+   "name": "Action",
+   "kind": "Genres",
+   "file": "action.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-action",
+    "action"
+   ]
+  },
+  {
+   "id": "adventure",
+   "name": "Adventure",
+   "kind": "Genres",
+   "file": "adventure.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-adventure",
+    "adventure"
+   ]
+  },
+  {
+   "id": "avant-garde",
+   "name": "Avant garde",
+   "kind": "Genres",
+   "file": "avant-garde.wide.webp",
+   "shape": "wide",
+   "match": [
+    "avant garde"
+   ]
+  },
+  {
+   "id": "award-winning",
+   "name": "Award winning",
+   "kind": "Genres",
+   "file": "award-winning.wide.webp",
+   "shape": "wide",
+   "match": [
+    "award winning",
+    "awards",
+    "winners"
+   ]
+  },
+  {
+   "id": "boys-love",
+   "name": "Boys love",
+   "kind": "Genres",
+   "file": "boys-love.wide.webp",
+   "shape": "wide",
+   "match": [
+    "boys love"
+   ]
+  },
+  {
+   "id": "comedy",
+   "name": "Comedy",
+   "kind": "Genres",
+   "file": "comedy.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-comedy",
+    "comedy"
+   ]
+  },
+  {
+   "id": "drama",
+   "name": "Drama",
+   "kind": "Genres",
+   "file": "drama.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-drama",
+    "drama"
+   ]
+  },
+  {
+   "id": "fantasy",
+   "name": "Fantasy",
+   "kind": "Genres",
+   "file": "fantasy.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-fantasy",
+    "fantasy"
+   ]
+  },
+  {
+   "id": "girls-love",
+   "name": "Girls love",
+   "kind": "Genres",
+   "file": "girls-love.wide.webp",
+   "shape": "wide",
+   "match": [
+    "girls love"
+   ]
+  },
+  {
+   "id": "gourmet",
+   "name": "Gourmet",
+   "kind": "Genres",
+   "file": "gourmet.wide.webp",
+   "shape": "wide",
+   "match": [
+    "gourmet"
+   ]
+  },
+  {
+   "id": "horror",
+   "name": "Horror",
+   "kind": "Genres",
+   "file": "horror.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-horror",
+    "horror"
+   ]
+  },
+  {
+   "id": "mystery",
+   "name": "Mystery",
+   "kind": "Genres",
+   "file": "mystery.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-mystery",
+    "mystery"
+   ]
+  },
+  {
+   "id": "romance",
+   "name": "Romance",
+   "kind": "Genres",
+   "file": "romance.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-romance",
+    "romance",
+    "romantic"
+   ]
+  },
+  {
+   "id": "sci-fi",
+   "name": "Sci-Fi",
+   "kind": "Genres",
+   "file": "sci-fi.wide.webp",
+   "shape": "wide",
+   "match": [
+    "sci-fi-series",
+    "sci fi",
+    "science fiction"
+   ]
+  },
+  {
+   "id": "slice-of-life",
+   "name": "Slice of life",
+   "kind": "Genres",
+   "file": "slice-of-life.wide.webp",
+   "shape": "wide",
+   "match": [
+    "slice of life"
+   ]
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "kind": "Genres",
+   "file": "sports.wide.webp",
+   "shape": "wide",
+   "match": [
+    "sports"
+   ]
+  },
+  {
+   "id": "supernatural",
+   "name": "Supernatural",
+   "kind": "Genres",
+   "file": "supernatural.wide.webp",
+   "shape": "wide",
+   "match": [
+    "supernatural"
+   ]
+  },
+  {
+   "id": "suspense",
+   "name": "Suspense",
+   "kind": "Genres",
+   "file": "suspense.wide.webp",
+   "shape": "wide",
+   "match": [
+    "genre-thriller",
+    "suspense",
+    "thriller"
+   ]
+  },
+  {
+   "id": "adult-cast",
+   "name": "Adult cast",
+   "kind": "Themes",
+   "file": "adult-cast.wide.webp",
+   "shape": "wide",
+   "match": [
+    "adult cast"
+   ]
+  },
+  {
+   "id": "anthropomorphic",
+   "name": "Anthropomorphic",
+   "kind": "Themes",
+   "file": "anthropomorphic.wide.webp",
+   "shape": "wide",
+   "match": [
+    "anthropomorphic"
+   ]
+  },
+  {
+   "id": "cgdct",
+   "name": "CGDCT",
+   "kind": "Themes",
+   "file": "cgdct.wide.webp",
+   "shape": "wide",
+   "match": [
+    "cgdct"
+   ]
+  },
+  {
+   "id": "childcare",
+   "name": "Childcare",
+   "kind": "Themes",
+   "file": "childcare.wide.webp",
+   "shape": "wide",
+   "match": [
+    "childcare"
+   ]
+  },
+  {
+   "id": "combat-sports",
+   "name": "Combat sports",
+   "kind": "Themes",
+   "file": "combat-sports.wide.webp",
+   "shape": "wide",
+   "match": [
+    "combat sports"
+   ]
+  },
+  {
+   "id": "crossdressing",
+   "name": "Crossdressing",
+   "kind": "Themes",
+   "file": "crossdressing.wide.webp",
+   "shape": "wide",
+   "match": [
+    "crossdressing"
+   ]
+  },
+  {
+   "id": "delinquents",
+   "name": "Delinquents",
+   "kind": "Themes",
+   "file": "delinquents.wide.webp",
+   "shape": "wide",
+   "match": [
+    "delinquents"
+   ]
+  },
+  {
+   "id": "detective",
+   "name": "Detective",
+   "kind": "Themes",
+   "file": "detective.wide.webp",
+   "shape": "wide",
+   "match": [
+    "detective",
+    "crime",
+    "genre-crime"
+   ]
+  },
+  {
+   "id": "educational",
+   "name": "Educational",
+   "kind": "Themes",
+   "file": "educational.wide.webp",
+   "shape": "wide",
+   "match": [
+    "educational"
+   ]
+  },
+  {
+   "id": "gag-humor",
+   "name": "Gag humor",
+   "kind": "Themes",
+   "file": "gag-humor.wide.webp",
+   "shape": "wide",
+   "match": [
+    "gag humor"
+   ]
+  },
+  {
+   "id": "gore",
+   "name": "Gore",
+   "kind": "Themes",
+   "file": "gore.wide.webp",
+   "shape": "wide",
+   "match": [
+    "gore"
+   ]
+  },
+  {
+   "id": "harem",
+   "name": "Harem",
+   "kind": "Themes",
+   "file": "harem.wide.webp",
+   "shape": "wide",
+   "match": [
+    "harem"
+   ]
+  },
+  {
+   "id": "high-stakes-game",
+   "name": "High stakes game",
+   "kind": "Themes",
+   "file": "high-stakes-game.wide.webp",
+   "shape": "wide",
+   "match": [
+    "high stakes game"
+   ]
+  },
+  {
+   "id": "historical",
+   "name": "Historical",
+   "kind": "Themes",
+   "file": "historical.wide.webp",
+   "shape": "wide",
+   "match": [
+    "historical",
+    "history"
+   ]
+  },
+  {
+   "id": "idols-female",
+   "name": "Idols (female)",
+   "kind": "Themes",
+   "file": "idols-female.wide.webp",
+   "shape": "wide",
+   "match": [
+    "idols female"
+   ]
+  },
+  {
+   "id": "idols-male",
+   "name": "Idols (male)",
+   "kind": "Themes",
+   "file": "idols-male.wide.webp",
+   "shape": "wide",
+   "match": [
+    "idols male"
+   ]
+  },
+  {
+   "id": "isekai",
+   "name": "Isekai",
+   "kind": "Themes",
+   "file": "isekai.wide.webp",
+   "shape": "wide",
+   "match": [
+    "isekai"
+   ]
+  },
+  {
+   "id": "iyashikei",
+   "name": "Iyashikei",
+   "kind": "Themes",
+   "file": "iyashikei.wide.webp",
+   "shape": "wide",
+   "match": [
+    "iyashikei"
+   ]
+  },
+  {
+   "id": "love-polygon",
+   "name": "Love polygon",
+   "kind": "Themes",
+   "file": "love-polygon.wide.webp",
+   "shape": "wide",
+   "match": [
+    "love polygon"
+   ]
+  },
+  {
+   "id": "love-status-quo",
+   "name": "Love status quo",
+   "kind": "Themes",
+   "file": "love-status-quo.wide.webp",
+   "shape": "wide",
+   "match": [
+    "love status quo"
+   ]
+  },
+  {
+   "id": "magical-sex-shift",
+   "name": "Magical sex shift",
+   "kind": "Themes",
+   "file": "magical-sex-shift.wide.webp",
+   "shape": "wide",
+   "match": [
+    "magical sex shift"
+   ]
+  },
+  {
+   "id": "mahou-shoujo",
+   "name": "Mahou shoujo",
+   "kind": "Themes",
+   "file": "mahou-shoujo.wide.webp",
+   "shape": "wide",
+   "match": [
+    "mahou shoujo"
+   ]
+  },
+  {
+   "id": "martial-arts",
+   "name": "Martial arts",
+   "kind": "Themes",
+   "file": "martial-arts.wide.webp",
+   "shape": "wide",
+   "match": [
+    "martial arts"
+   ]
+  },
+  {
+   "id": "mecha",
+   "name": "Mecha",
+   "kind": "Themes",
+   "file": "mecha.wide.webp",
+   "shape": "wide",
+   "match": [
+    "mecha"
+   ]
+  },
+  {
+   "id": "medical",
+   "name": "Medical",
+   "kind": "Themes",
+   "file": "medical.wide.webp",
+   "shape": "wide",
+   "match": [
+    "medical"
+   ]
+  },
+  {
+   "id": "military",
+   "name": "Military",
+   "kind": "Themes",
+   "file": "military.wide.webp",
+   "shape": "wide",
+   "match": [
+    "military",
+    "war"
+   ]
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "kind": "Themes",
+   "file": "music.wide.webp",
+   "shape": "wide",
+   "match": [
+    "music"
+   ]
+  },
+  {
+   "id": "mythology",
+   "name": "Mythology",
+   "kind": "Themes",
+   "file": "mythology.wide.webp",
+   "shape": "wide",
+   "match": [
+    "mythology"
+   ]
+  },
+  {
+   "id": "organized-crime",
+   "name": "Organized crime",
+   "kind": "Themes",
+   "file": "organized-crime.wide.webp",
+   "shape": "wide",
+   "match": [
+    "organized crime",
+    "mafia"
+   ]
+  },
+  {
+   "id": "otaku-culture",
+   "name": "Otaku culture",
+   "kind": "Themes",
+   "file": "otaku-culture.wide.webp",
+   "shape": "wide",
+   "match": [
+    "otaku culture"
+   ]
+  },
+  {
+   "id": "parody",
+   "name": "Parody",
+   "kind": "Themes",
+   "file": "parody.wide.webp",
+   "shape": "wide",
+   "match": [
+    "parody"
+   ]
+  },
+  {
+   "id": "performing-arts",
+   "name": "Performing arts",
+   "kind": "Themes",
+   "file": "performing-arts.wide.webp",
+   "shape": "wide",
+   "match": [
+    "performing arts"
+   ]
+  },
+  {
+   "id": "pets",
+   "name": "Pets",
+   "kind": "Themes",
+   "file": "pets.wide.webp",
+   "shape": "wide",
+   "match": [
+    "pets"
+   ]
+  },
+  {
+   "id": "psychological",
+   "name": "Psychological",
+   "kind": "Themes",
+   "file": "psychological.wide.webp",
+   "shape": "wide",
+   "match": [
+    "psychological",
+    "mind-bending-movies"
+   ]
+  },
+  {
+   "id": "racing",
+   "name": "Racing",
+   "kind": "Themes",
+   "file": "racing.wide.webp",
+   "shape": "wide",
+   "match": [
+    "racing"
+   ]
+  },
+  {
+   "id": "reincarnation",
+   "name": "Reincarnation",
+   "kind": "Themes",
+   "file": "reincarnation.wide.webp",
+   "shape": "wide",
+   "match": [
+    "reincarnation"
+   ]
+  },
+  {
+   "id": "reverse-harem",
+   "name": "Reverse harem",
+   "kind": "Themes",
+   "file": "reverse-harem.wide.webp",
+   "shape": "wide",
+   "match": [
+    "reverse harem"
+   ]
+  },
+  {
+   "id": "samurai",
+   "name": "Samurai",
+   "kind": "Themes",
+   "file": "samurai.wide.webp",
+   "shape": "wide",
+   "match": [
+    "samurai"
+   ]
+  },
+  {
+   "id": "school",
+   "name": "School",
+   "kind": "Themes",
+   "file": "school.wide.webp",
+   "shape": "wide",
+   "match": [
+    "school"
+   ]
+  },
+  {
+   "id": "showbiz",
+   "name": "Showbiz",
+   "kind": "Themes",
+   "file": "showbiz.wide.webp",
+   "shape": "wide",
+   "match": [
+    "showbiz"
+   ]
+  },
+  {
+   "id": "space",
+   "name": "Space",
+   "kind": "Themes",
+   "file": "space.wide.webp",
+   "shape": "wide",
+   "match": [
+    "space"
+   ]
+  },
+  {
+   "id": "strategy-game",
+   "name": "Strategy game",
+   "kind": "Themes",
+   "file": "strategy-game.wide.webp",
+   "shape": "wide",
+   "match": [
+    "strategy game"
+   ]
+  },
+  {
+   "id": "super-power",
+   "name": "Super power",
+   "kind": "Themes",
+   "file": "super-power.wide.webp",
+   "shape": "wide",
+   "match": [
+    "super power"
+   ]
+  },
+  {
+   "id": "survival",
+   "name": "Survival",
+   "kind": "Themes",
+   "file": "survival.wide.webp",
+   "shape": "wide",
+   "match": [
+    "survival"
+   ]
+  },
+  {
+   "id": "team-sports",
+   "name": "Team sports",
+   "kind": "Themes",
+   "file": "team-sports.wide.webp",
+   "shape": "wide",
+   "match": [
+    "team sports"
+   ]
+  },
+  {
+   "id": "time-travel",
+   "name": "Time travel",
+   "kind": "Themes",
+   "file": "time-travel.wide.webp",
+   "shape": "wide",
+   "match": [
+    "time travel"
+   ]
+  },
+  {
+   "id": "urban-fantasy",
+   "name": "Urban fantasy",
+   "kind": "Themes",
+   "file": "urban-fantasy.wide.webp",
+   "shape": "wide",
+   "match": [
+    "urban fantasy"
+   ]
+  },
+  {
+   "id": "vampire",
+   "name": "Vampire",
+   "kind": "Themes",
+   "file": "vampire.wide.webp",
+   "shape": "wide",
+   "match": [
+    "vampire"
+   ]
+  },
+  {
+   "id": "video-game",
+   "name": "Video game",
+   "kind": "Themes",
+   "file": "video-game.wide.webp",
+   "shape": "wide",
+   "match": [
+    "video game"
+   ]
+  },
+  {
+   "id": "villainess",
+   "name": "Villainess",
+   "kind": "Themes",
+   "file": "villainess.wide.webp",
+   "shape": "wide",
+   "match": [
+    "villainess"
+   ]
+  },
+  {
+   "id": "visual-arts",
+   "name": "Visual arts",
+   "kind": "Themes",
+   "file": "visual-arts.wide.webp",
+   "shape": "wide",
+   "match": [
+    "visual arts"
+   ]
+  },
+  {
+   "id": "workplace",
+   "name": "Workplace",
+   "kind": "Themes",
+   "file": "workplace.wide.webp",
+   "shape": "wide",
+   "match": [
+    "workplace"
+   ]
+  },
+  {
+   "id": "josei",
+   "name": "Josei",
+   "kind": "Themes",
+   "file": "josei.wide.webp",
+   "shape": "wide",
+   "match": [
+    "josei"
+   ]
+  },
+  {
+   "id": "kids",
+   "name": "Kids",
+   "kind": "Themes",
+   "file": "kids.wide.webp",
+   "shape": "wide",
+   "match": [
+    "kids-series",
+    "kids",
+    "family-movies"
+   ]
+  },
+  {
+   "id": "seinen",
+   "name": "Seinen",
+   "kind": "Themes",
+   "file": "seinen.wide.webp",
+   "shape": "wide",
+   "match": [
+    "seinen"
+   ]
+  },
+  {
+   "id": "shoujo",
+   "name": "Shoujo",
+   "kind": "Themes",
+   "file": "shoujo.wide.webp",
+   "shape": "wide",
+   "match": [
+    "shoujo"
+   ]
+  },
+  {
+   "id": "shounen",
+   "name": "Shounen",
+   "kind": "Themes",
+   "file": "shounen.wide.webp",
+   "shape": "wide",
+   "match": [
+    "shounen"
+   ]
+  },
+  {
+   "id": "1960s",
+   "name": "1960s",
+   "kind": "Decades",
+   "file": "1960s.wide.webp",
+   "shape": "wide",
+   "match": [
+    "60s",
+    "1960s"
+   ]
+  },
+  {
+   "id": "1970s",
+   "name": "1970s",
+   "kind": "Decades",
+   "file": "1970s.wide.webp",
+   "shape": "wide",
+   "match": [
+    "70s",
+    "1970s"
+   ]
+  },
+  {
+   "id": "1980s",
+   "name": "1980s",
+   "kind": "Decades",
+   "file": "1980s.wide.webp",
+   "shape": "wide",
+   "match": [
+    "80s",
+    "1980s",
+    "best-of-the-80s"
+   ]
+  },
+  {
+   "id": "1990s",
+   "name": "1990s",
+   "kind": "Decades",
+   "file": "1990s.wide.webp",
+   "shape": "wide",
+   "match": [
+    "90s",
+    "1990s",
+    "best-of-the-90s"
+   ]
+  },
+  {
+   "id": "2000s",
+   "name": "2000s",
+   "kind": "Decades",
+   "file": "2000s.wide.webp",
+   "shape": "wide",
+   "match": [
+    "00s",
+    "2000s"
+   ]
+  },
+  {
+   "id": "2010s",
+   "name": "2010s",
+   "kind": "Decades",
+   "file": "2010s.wide.webp",
+   "shape": "wide",
+   "match": [
+    "10s",
+    "2010s"
+   ]
+  },
+  {
+   "id": "2020s",
+   "name": "2020s",
+   "kind": "Decades",
+   "file": "2020s.wide.webp",
+   "shape": "wide",
+   "match": [
+    "20s",
+    "2020s"
+   ]
+  },
+  {
+   "id": "trending",
+   "name": "Trending",
+   "kind": "Discover",
+   "file": "trending.wide.webp",
+   "shape": "wide",
+   "match": [
+    "trending",
+    "anime-series"
+   ]
+  },
+  {
+   "id": "popular",
+   "name": "Popular",
+   "kind": "Discover",
+   "file": "popular.wide.webp",
+   "shape": "wide",
+   "match": [
+    "popular",
+    "anime-movies"
+   ]
+  },
+  {
+   "id": "watchlist",
+   "name": "Watchlist",
+   "kind": "Discover",
+   "file": "watchlist.wide.webp",
+   "shape": "wide",
+   "match": [
+    "watchlist",
+    "watch list",
+    "my list"
+   ]
+  },
+  {
+   "id": "upcoming",
+   "name": "Upcoming",
+   "kind": "Discover",
+   "file": "upcoming.wide.webp",
+   "shape": "wide",
+   "match": [
+    "upcoming",
+    "coming soon"
+   ]
+  },
+  {
+   "id": "1960s-2",
+   "name": "1960s 2",
+   "kind": "Decades",
+   "file": "1960s-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "60s",
+    "1960s"
+   ]
+  },
+  {
+   "id": "1970s-2",
+   "name": "1970s 2",
+   "kind": "Decades",
+   "file": "1970s-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "70s",
+    "1970s"
+   ]
+  },
+  {
+   "id": "1980s-2",
+   "name": "1980s 2",
+   "kind": "Decades",
+   "file": "1980s-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "80s",
+    "1980s",
+    "best-of-the-80s"
+   ]
+  },
+  {
+   "id": "1990s-2",
+   "name": "1990s 2",
+   "kind": "Decades",
+   "file": "1990s-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "90s",
+    "1990s",
+    "best-of-the-90s"
+   ]
+  },
+  {
+   "id": "2000s-2",
+   "name": "2000s 2",
+   "kind": "Decades",
+   "file": "2000s-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "00s",
+    "2000s"
+   ]
+  },
+  {
+   "id": "2010s-2",
+   "name": "2010s 2",
+   "kind": "Decades",
+   "file": "2010s-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "10s",
+    "2010s"
+   ]
+  },
+  {
+   "id": "2020s-2",
+   "name": "2020s 2",
+   "kind": "Decades",
+   "file": "2020s-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "20s",
+    "2020s"
+   ]
+  },
+  {
+   "id": "trending-2",
+   "name": "Trending 2",
+   "kind": "Discover",
+   "file": "trending-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "trending",
+    "anime-series"
+   ]
+  },
+  {
+   "id": "popular-2",
+   "name": "Popular 2",
+   "kind": "Discover",
+   "file": "popular-2.wide.webp",
+   "shape": "wide",
+   "match": [
+    "popular",
+    "anime-movies"
+   ]
+  },
+  {
+   "id": "studio-ghibli",
+   "name": "Studio Ghibli",
+   "kind": "Studios",
+   "file": "studio-ghibli.wide.webp",
+   "shape": "wide",
+   "match": [
+    "studio-ghibli",
+    "ghibli"
+   ]
+  },
+  {
+   "id": "studio-kyoto-animation",
+   "name": "Kyoto Animation",
+   "kind": "Studios",
+   "file": "studio-kyoto-animation.wide.webp",
+   "shape": "wide",
+   "match": [
+    "kyoto animation"
+   ]
+  },
+  {
+   "id": "studio-madhouse",
+   "name": "Madhouse",
+   "kind": "Studios",
+   "file": "studio-madhouse.wide.webp",
+   "shape": "wide",
+   "match": [
+    "madhouse"
+   ]
+  },
+  {
+   "id": "studio-bones",
+   "name": "Bones",
+   "kind": "Studios",
+   "file": "studio-bones.wide.webp",
+   "shape": "wide",
+   "match": [
+    "bones"
+   ]
+  },
+  {
+   "id": "studio-ufotable",
+   "name": "ufotable",
+   "kind": "Studios",
+   "file": "studio-ufotable.wide.webp",
+   "shape": "wide",
+   "match": [
+    "ufotable"
+   ]
+  },
+  {
+   "id": "studio-wit-studio",
+   "name": "WIT Studio",
+   "kind": "Studios",
+   "file": "studio-wit-studio.wide.webp",
+   "shape": "wide",
+   "match": [
+    "wit studio"
+   ]
+  },
+  {
+   "id": "studio-mappa",
+   "name": "MAPPA",
+   "kind": "Studios",
+   "file": "studio-mappa.wide.webp",
+   "shape": "wide",
+   "match": [
+    "mappa"
+   ]
+  },
+  {
+   "id": "studio-production-ig",
+   "name": "Production I.G",
+   "kind": "Studios",
+   "file": "studio-production-ig.wide.webp",
+   "shape": "wide",
+   "match": [
+    "production ig"
+   ]
+  },
+  {
+   "id": "studio-sunrise",
+   "name": "Sunrise",
+   "kind": "Studios",
+   "file": "studio-sunrise.wide.webp",
+   "shape": "wide",
+   "match": [
+    "sunrise"
+   ]
+  },
+  {
+   "id": "studio-trigger",
+   "name": "Trigger",
+   "kind": "Studios",
+   "file": "studio-trigger.wide.webp",
+   "shape": "wide",
+   "match": [
+    "trigger"
+   ]
+  },
+  {
+   "id": "studio-science-saru",
+   "name": "Science SARU",
+   "kind": "Studios",
+   "file": "studio-science-saru.wide.webp",
+   "shape": "wide",
+   "match": [
+    "science saru"
+   ]
+  },
+  {
+   "id": "studio-cloverworks",
+   "name": "CloverWorks",
+   "kind": "Studios",
+   "file": "studio-cloverworks.wide.webp",
+   "shape": "wide",
+   "match": [
+    "cloverworks"
+   ]
+  },
+  {
+   "id": "studio-a-1-pictures",
+   "name": "A-1 Pictures",
+   "kind": "Studios",
+   "file": "studio-a-1-pictures.wide.webp",
+   "shape": "wide",
+   "match": [
+    "a-1 pictures"
+   ]
+  },
+  {
+   "id": "studio-shaft",
+   "name": "Shaft",
+   "kind": "Studios",
+   "file": "studio-shaft.wide.webp",
+   "shape": "wide",
+   "match": [
+    "shaft"
+   ]
+  },
+  {
+   "id": "studio-toei-animation",
+   "name": "Toei Animation",
+   "kind": "Studios",
+   "file": "studio-toei-animation.wide.webp",
+   "shape": "wide",
+   "match": [
+    "toei animation"
+   ]
+  },
+  {
+   "id": "studio-pierrot",
+   "name": "Pierrot",
+   "kind": "Studios",
+   "file": "studio-pierrot.wide.webp",
+   "shape": "wide",
+   "match": [
+    "pierrot"
+   ]
+  },
+  {
+   "id": "studio-white-fox",
+   "name": "White Fox",
+   "kind": "Studios",
+   "file": "studio-white-fox.wide.webp",
+   "shape": "wide",
+   "match": [
+    "white fox"
+   ]
+  },
+  {
+   "id": "studio-david-production",
+   "name": "David Production",
+   "kind": "Studios",
+   "file": "studio-david-production.wide.webp",
+   "shape": "wide",
+   "match": [
+    "david production"
+   ]
+  },
+  {
+   "id": "studio-orange",
+   "name": "Orange",
+   "kind": "Studios",
+   "file": "studio-orange.wide.webp",
+   "shape": "wide",
+   "match": [
+    "orange"
+   ]
+  },
+  {
+   "id": "studio-tms-entertainment",
+   "name": "TMS Entertainment",
+   "kind": "Studios",
+   "file": "studio-tms-entertainment.wide.webp",
+   "shape": "wide",
+   "match": [
+    "tms entertainment"
+   ]
+  },
+  {
+   "id": "studio-pa-works",
+   "name": "P.A. Works",
+   "kind": "Studios",
+   "file": "studio-pa-works.wide.webp",
+   "shape": "wide",
+   "match": [
+    "pa works"
+   ]
+  },
+  {
+   "id": "studio-bandai-namco-pictures",
+   "name": "Bandai Namco Pictures",
+   "kind": "Studios",
+   "file": "studio-bandai-namco-pictures.wide.webp",
+   "shape": "wide",
+   "match": [
+    "bandai namco pictures"
+   ]
+  },
+  {
+   "id": "studio-gainax",
+   "name": "Gainax",
+   "kind": "Studios",
+   "file": "studio-gainax.wide.webp",
+   "shape": "wide",
+   "match": [
+    "gainax"
+   ]
+  },
+  {
+   "id": "studio-deen",
+   "name": "Studio Deen",
+   "kind": "Studios",
+   "file": "studio-deen.wide.webp",
+   "shape": "wide",
+   "match": [
+    "studio deen"
+   ]
+  },
+  {
+   "id": "studio-kadokawa",
+   "name": "Kadokawa",
+   "kind": "Studios",
+   "file": "studio-kadokawa.wide.webp",
+   "shape": "wide",
+   "match": [
+    "kadokawa"
+   ]
+  },
+  {
+   "id": "studio-crunchyroll",
+   "name": "Crunchyroll",
+   "kind": "Studios",
+   "file": "studio-crunchyroll.wide.webp",
+   "shape": "wide",
+   "match": [
+    "crunchyroll"
+   ]
+  },
+  {
+   "id": "studio-funimation",
+   "name": "Funimation",
+   "kind": "Studios",
+   "file": "studio-funimation.wide.webp",
+   "shape": "wide",
+   "match": [
+    "funimation"
+   ]
+  }
+ ]
+}

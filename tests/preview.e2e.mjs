@@ -84,14 +84,14 @@ async function open(width, images = 'ok') {
 const settle = (page, ms = 950) => page.waitForTimeout(ms);
 const shot = (page, name) => SHOTS && page.screenshot({ path: path.join(SHOTS, `preview-${name}.png`), fullPage: true });
 const heroIs = (page, name) => page.waitForFunction((n) => document.querySelector('.qp-title').textContent === n, name, { timeout: 2500 });
-let count = 0;
-async function test(name, fn) { try { await fn(); count++; console.log('ok   ' + name); } catch (e) { console.error('FAIL ' + name + '\n' + e.stack); process.exitCode = 1; } }
+// Cases only line up here; at the end they run side by side, each in its own page.
+const only = process.argv[2], cases = [], test = (name, fn) => { if (!only || name.includes(only)) cases.push([name, fn]); };
 
-await test('no overflow in any mode, card kind or width, with the lamp lit', async () => {
+test('no overflow in any mode, card kind or width, with the lamp lit', async () => {
   for (const [label, width] of [['wide', 1100], ['mid', 700], ['narrow', 340]]) {
     const page = await open(width);
-    for (const mode of ['tv', 'mobile', 'fusion']) for (const cards of ['poster', 'landscape']) {
-      await page.evaluate(([rows, mode, cards]) => p.update({ rows, mode, cards, profileName: 'Cinema' }), [ROWS, mode, cards]);
+    for (const mode of ['tv', 'mobile']) for (const cards of ['poster', 'wide']) {
+      await page.evaluate(([rows, mode, cards]) => p.update({ rows, mode }), [ROWS.map((r) => ({ ...r, shape: cards })), mode]);
       await settle(page);
       const o = await page.evaluate(() => {
         const s = document.querySelector('.qp-screen').getBoundingClientRect(), bad = [];
@@ -110,9 +110,9 @@ await test('no overflow in any mode, card kind or width, with the lamp lit', asy
   }
 });
 
-await test('keyboard, hover, select and the card cap', async () => {
+test('keyboard, hover, select and the card cap', async () => {
   const page = await open(1100);
-  await page.evaluate((rows) => p.update({ rows, mode: 'tv', cards: 'poster', profileName: 'Cinema' }), ROWS);
+  await page.evaluate((rows) => p.update({ rows, mode: 'tv' }), ROWS);
   await heroIs(page, 'Dune');
   assert.equal(await page.locator('.qp-list .qp-row').last().locator('.qp-card').count(), 20);
   assert.equal(await page.locator('.qp-card[tabindex="0"]').count(), 1);
@@ -139,20 +139,20 @@ await test('keyboard, hover, select and the card cap', async () => {
   await page.close();
 });
 
-await test('long titles fit above the button', async () => {
+test('long titles fit above the button', async () => {
   for (const [label, width] of [['wide', 1100], ['narrow', 340]]) {
     const page = await open(width);
-    for (const mode of ['tv', 'mobile', 'fusion']) {
-      await page.evaluate(([rows, mode]) => p.update({ rows: [{ ...rows[0], metas: rows[0].metas.slice(7) }], mode, profileName: 'Cinema' }), [ROWS, mode]);
+    for (const mode of ['tv', 'mobile']) {
+      await page.evaluate(([rows, mode]) => p.update({ rows: [{ ...rows[0], metas: rows[0].metas.slice(7) }], mode }), [ROWS, mode]);
       await settle(page); await shot(page, `${mode}-long-title-${label}`);
-      const gap = await page.evaluate(() => document.querySelector('.qp-title').getBoundingClientRect().top - document.querySelector(document.querySelector('.qp-fusion') ? '.qp-hero' : '.qp-screen').getBoundingClientRect().top);
+      const gap = await page.evaluate(() => document.querySelector('.qp-title').getBoundingClientRect().top - document.querySelector('.qp-screen').getBoundingClientRect().top);
       assert.ok(gap >= 3, `${mode} ${width}: title starts ${gap}px from the top`);
     }
     await page.close();
   }
 });
 
-await test('updates patch, keep place and focus', async () => {
+test('updates patch, keep place and focus', async () => {
   const page = await open(1100);
   await page.evaluate((rows) => { window.rows = rows; p.update({ rows, mode: 'tv' }); }, ROWS);
   await page.locator('.qp-card[tabindex="0"]').focus();
@@ -169,7 +169,7 @@ await test('updates patch, keep place and focus', async () => {
   await page.close();
 });
 
-await test('trailer dialog uses the no-cookie player, otherwise links to a search', async () => {
+test('trailer dialog uses the no-cookie player, otherwise links to a search', async () => {
   const page = await open(1100);
   await page.evaluate((rows) => p.update({ rows, mode: 'tv' }), ROWS);
   await page.getByRole('button', { name: 'Play trailer' }).click();
@@ -191,12 +191,12 @@ const GROUPED = [
   tile('d90', 'The nineties', 'Decades', 'square', 3), tile('d00', 'The noughties', 'Decades', 'square', 4),
   { ...ROWS[2], cover: '' },
 ];
-await test('groups become tile rows, a tile opens its catalog, Back returns to it', async () => {
+test('groups become tile rows, a tile opens its catalog, Back returns to it', async () => {
   for (const [label, width] of [['wide', 1100], ['narrow', 340]]) {
     const page = await open(width);
     await page.addScriptTag({ url: '/assets/covers.js' }).catch(() => {}); await page.addScriptTag({ url: '/assets/tiles.js' }).catch(() => {});
-    for (const mode of ['tv', 'mobile', 'fusion']) {
-      await page.evaluate(([rows, mode]) => p.update({ rows, mode, cards: 'poster', profileName: 'Cinema' }), [GROUPED, mode]);
+    for (const mode of ['tv', 'mobile']) {
+      await page.evaluate(([rows, mode]) => p.update({ rows, mode }), [GROUPED, mode]);
       assert.deepEqual(await page.locator('.qp-list .qp-row-name').allTextContents(), ['Mind-bending science fiction', 'Discover', 'Streaming Services', 'Genres', 'Decades', 'Animated worlds']);
       assert.deepEqual(await page.locator('.qp-list .qp-row').nth(1).locator('.qp-under-name').allTextContents(), ['Watchlist', 'Trending Movies', 'New this week', 'Late addition']);
       await page.evaluate(() => p.show('watch')); await heroIs(page, 'Blade Runner 2049'); await settle(page);
@@ -224,7 +224,24 @@ await test('groups become tile rows, a tile opens its catalog, Back returns to i
   }
 });
 
-await test('tiles without a cover take one from QueuedTiles', async () => {
+test('a tile whose cover carries its name gets no second one below', async () => {
+  const page = await open(1100);
+  await page.evaluate((rows) => p.update({ rows: rows.map((r, i) => ({ ...r, carries: i === 1 })), mode: 'tv' }), GROUPED);
+  assert.deepEqual(await page.locator('.qp-list .qp-row').nth(1).locator('.qp-under-name').allTextContents(), ['Trending Movies', 'New this week', 'Late addition']);
+  await page.close();
+});
+
+test('cards can wait for their picture instead of showing lettering', async () => {
+  for (const images of ['ok', 'fail']) {
+    const page = await open(1100, images);
+    await page.evaluate((m) => { for (const letters of ['late', 'never']) { const e = QueuedPreview.poster(m, { letters }); e.id = letters; e.style.width = '150px'; document.body.prepend(e); window[letters] = e.querySelector('.qp-letter'); } }, films[0]);
+    assert.deepEqual(await page.evaluate(() => [window.late, window.never]), [null, null], 'plain at first');
+    await page.waitForFunction((x) => document.querySelector(x === 'ok' ? '#late.qp-has-img' : '#late .qp-letter'), images);
+    assert.equal(await page.locator('#never .qp-letter').count(), 0); await page.close();
+  }
+});
+
+test('tiles without a cover take one from QueuedTiles', async () => {
   const page = await open(1100);
   const src = await page.evaluate((rows) => {
     window.asked = []; window.QueuedTiles = { suggest: (x) => { asked.push(x); return { theme: 't' }; }, render: (c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 9"><title>${c.shape}</title></svg>` };
@@ -238,9 +255,9 @@ await test('tiles without a cover take one from QueuedTiles', async () => {
   await page.close();
 });
 
-await test('see all, library, search and ungrouped collections', async () => {
+test('see all, library, search and ungrouped collections', async () => {
   const page = await open(1100);
-  await page.evaluate((rows) => p.update({ rows, mode: 'mobile', profileName: 'Cinema' }), GROUPED);
+  await page.evaluate((rows) => p.update({ rows, mode: 'mobile' }), GROUPED);
   await page.getByRole('button', { name: 'See all in Genres' }).click();
   assert.equal(await page.locator('.qp-grid .qp-tile').count(), 4);
   await page.locator('.qp-grid .qp-tile').nth(1).click();
@@ -255,7 +272,7 @@ await test('see all, library, search and ungrouped collections', async () => {
   assert.deepEqual(await page.locator('.qp-grid .qp-under-name').allTextContents(), ['Spirited Away']);
   await page.getByRole('button', { name: 'Home', exact: true }).click();
   assert.equal(await page.locator('.qp-view').isHidden(), true);
-  await page.evaluate((rows) => p.update({ rows, mode: 'fusion' }), ROWS);
+  await page.evaluate((rows) => p.update({ rows, mode: 'tv' }), ROWS);
   assert.equal(await page.locator('.qp-row').count() > 0, true); assert.equal(await page.locator('.qp-tile').count(), 0);
   await page.evaluate(() => p.update({ rows: [] }));
   assert.equal(await page.locator('.qp-view').isHidden(), true);
@@ -263,11 +280,11 @@ await test('see all, library, search and ungrouped collections', async () => {
   await page.close();
 });
 
-await test('every image failing still looks deliberate and lights the room', async () => {
+test('every image failing still looks deliberate and lights the room', async () => {
   for (const [label, width] of [['wide', 1100], ['narrow', 340]]) {
     const page = await open(width, 'fail');
-    for (const mode of ['tv', 'mobile', 'fusion']) {
-      await page.evaluate(([rows, mode]) => p.update({ rows, mode, cards: mode === 'fusion' ? 'landscape' : 'poster', profileName: 'Cinema' }), [ROWS.map((r) => ({ ...r, cover: undefined })), mode]);
+    for (const mode of ['tv', 'mobile']) {
+      await page.evaluate(([rows, mode]) => p.update({ rows, mode }), [ROWS.map((r) => ({ ...r, cover: undefined })), mode]);
       await settle(page); await shot(page, `${mode}-no-images-${label}`);
     }
     assert.ok(await page.evaluate(() => lamps.length >= 1));
@@ -277,7 +294,7 @@ await test('every image failing still looks deliberate and lights the room', asy
   }
 });
 
-await test('pictures without CORS still show, with a light derived from the id', async () => {
+test('pictures without CORS still show, with a light derived from the id', async () => {
   const page = await open(1100, 'nocors');
   await page.evaluate((rows) => p.update({ rows, mode: 'tv' }), ROWS);
   await page.waitForSelector('img.qp-backdrop.qp-in');
@@ -285,7 +302,7 @@ await test('pictures without CORS still show, with a light derived from the id',
   await page.close();
 });
 
-await test('empty builds, hostile text and destroy', async () => {
+test('empty builds, hostile text and destroy', async () => {
   const page = await open(1100);
   await shot(page, 'empty-wide');
   assert.match(await page.locator('.qp-empty').innerText(), /Add a row/);
@@ -300,5 +317,9 @@ await test('empty builds, hostile text and destroy', async () => {
   await page.close();
 });
 
+let count = 0; const total = cases.length, started = Date.now();
+await Promise.all(Array.from({ length: Number(process.env.JOBS) || 4 }, async () => {
+  for (let c; (c = cases.shift());) { try { await c[1](); count++; console.log('ok   ' + c[0]); } catch (e) { console.error('FAIL ' + c[0] + '\n' + e.stack); process.exitCode = 1; } }
+}));
 await browser.close(); server.close();
-console.log(`${count} of 11 passed`);
+console.log(`${count} of ${total} passed in ${Math.round((Date.now() - started) / 1000)} s`);

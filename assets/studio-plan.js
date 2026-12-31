@@ -10,7 +10,7 @@
   function form() {
     made = null; fail(''); $('planForm').hidden = false; $('planReview').hidden = true; $('planH').textContent = 'Describe your setup';
     const p = prov(), key = S.keys[p.id];
-    $('planKeyText').textContent = key ? `Uses the ${p.name} key you saved under Make a row.` : 'You have not saved a key. Add one under Make a row, or use one of the ways above, which need no key.';
+    $('planKeyText').textContent = key ? `Uses the ${p.name} key you saved.` : 'You have not connected one yet. The ways above need no key.';
     $('planAsk').textContent = key ? `Ask ${p.name}` : 'Add a key';
   }
   S.openPlan = () => { document.querySelectorAll('dialog[open]').forEach((d) => d.close()); form(); dlg.showModal(); wish.focus(); };
@@ -45,7 +45,7 @@
   async function review(b) {
     const state = Q.cleanState(b.state); await S.load([...new Set(state.rows.flatMap((r) => r.s))]);
     made = { ...b, state };
-    const count = new Map(Q.compile(state, S.sources).map((r) => [r.id, r.metas.length])), line = (r) => h('li', null, h('span', null, r.n), h('span', { class: 'hint' }, `${S.typeWord(r.t)}, ${S.plural(count.get(r.i) || 0, 'title')}`));
+    const count = new Map(Q.compile(state, S.sources).map((r) => [r.id, r.metas])), line = (r) => h('li', null, h('span', null, r.n), h('span', { class: 'hint' }, `${S.kindWord(count.get(r.i) || [], r.t)}, ${S.plural((count.get(r.i) || []).length, 'title')}`));
     const miss = b.missing || [], act = S.profile();
     const filters = [state.d && 'each title only once', state.r && `rated ${state.r} or higher`, state.y && (state.y[1] === 9999 ? `from ${state.y[0]}` : state.y[0] ? `from ${state.y[0]} to ${state.y[1]}` : `up to ${state.y[1]}`)].filter(Boolean);
     $('planH').textContent = 'Review your setup';
@@ -54,15 +54,16 @@
       h('ul', { class: 'plan-rows' }, S.blocks(state).map((x) => (x.kind === 'row' ? line(x.rows[0]) : h('li', { class: 'plan-group' }, h('h3', null, x.title), h('p', { class: 'hint' }, 'Shown as tiles'), h('ul', null, x.rows.map(line)))))),
       (b.notes || []).length > 0 && h('div', { class: 'note' }, b.notes.map((n) => h('p', null, n))),
       miss.length > 0 && h('details', { class: 'more' }, h('summary', null, `${S.plural(miss.length, 'title')} not found`), h('ul', { class: 'plain hint' }, miss.map((m) => h('li', null, `${m.title}${m.year ? ` (${m.year})` : ''}, for ${m.row}`)))),
-      h('div', { class: 'btns' }, h('button', { type: 'button', class: 'btn btn-primary', id: 'planAdd', onclick: () => use(false) }, 'Add as a new profile'), h('button', { type: 'button', class: 'btn', id: 'planReplace', onclick: () => use(true) }, `Replace ${act.name}`), h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => { form(); wish.focus(); } }, 'Back')));
+      h('div', { class: 'btns' }, h('button', { type: 'button', class: 'btn btn-primary', id: 'planAdd', onclick: () => use(false) }, 'Use this setup'), !act.auto && h('button', { type: 'button', class: 'btn', id: 'planReplace', onclick: () => use(true) }, `Replace ${act.name}`), h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => { form(); wish.focus(); } }, 'Back')));
     $('planForm').hidden = true; $('planReview').hidden = false; dlg.scrollTop = 0; $('planReview').focus();
   }
   function use(replace) {
+    if (S.profile().auto) return S.start(made.state.n, made.state, made.covers, () => dlg.close());
     const { state, covers } = made, before = S.profile();
     if (replace) {
-      S.edit((p) => { p.state = { ...Q.cleanState({ ...state, n: p.name }) }; p.covers = { ...covers }; delete p.parts; delete p.origins; S.sel = null; }, `Replaced ${before.name}`);
+      S.edit((p) => { p.state = { ...Q.cleanState({ ...state, n: p.name }) }; p.covers = { ...covers }; delete p.from; delete p.auto; delete p.origins; S.sel = null; }, `Replaced ${before.name}`);
       S.load(S.neededIds()).then(S.refresh);
     } else { S.addProfile(S.makeProfile(S.uniqueName(state.n), state, covers)); S.toast(`Added ${S.profile().name}`); }
-    dlg.close(); S.hideStarters(); if (!matchMedia('(min-width: 1080px)').matches) S.show('screen');
+    dlg.close(); S.go('edit');
   }
 })();

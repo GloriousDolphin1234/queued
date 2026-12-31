@@ -2,9 +2,9 @@
  * Classic script, no dependencies, needs assets/preview.css next to it.
  *
  *   const p = QueuedPreview.mount(el, { onLamp([r,g,b],[r,g,b]), onSelect(meta,rowId) })
- *   p.update({ rows:[{id,type,name,metas,cover}], profileName, mode, cards })   every key is optional
- *   p.setMode('tv' | 'mobile' | 'fusion');  p.show(rowId);  p.destroy()
- *   QueuedPreview.poster(meta, { wide })  ->  element
+ *   p.update({ rows:[{id,type,name,metas,cover,shape}], mode })   every key is optional; shape is a row's own: 'wide' | 'square', posters when absent; carries: true = the tile's cover shows the name itself
+ *   p.setMode('tv' | 'mobile');  p.show(rowId);  p.destroy()
+ *   QueuedPreview.poster(meta, { wide, square, letters })  ->  element. letters: 'late' = a plain card until the picture loads, lettered only if it fails; 'never' = always plain
  *
  * Rows with the same `group` become one row of cover tiles (`aspect` 'wide' | 'poster' | 'square'); a tile opens its catalog.
  * Without a `cover`, tiles use window.QueuedTiles when it is loaded, else a lettered tile.
@@ -13,7 +13,7 @@
   'use strict';
 
   const MAX_CARDS = 20, MAX_GRID = 100;
-  const MODES = ['tv', 'mobile', 'fusion'];
+  const MODES = ['tv', 'mobile'];
   const YT = /^[\w-]{11}$/;
 
   // ---- DOM helpers. Text always goes in as text nodes. ----
@@ -135,26 +135,26 @@
     return f;
   }
   function art(url, onfail) {
-    const img = h('img', 'qp-img');
+    const img = h('img', 'qp-img'), fail = () => { img.remove(); if (onfail) onfail(); };
     img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.draggable = false;
-    img.addEventListener('load', () => img.parentNode && (img.naturalWidth > 1 ? img.parentNode.classList.add('qp-has-img') : img.remove()));
-    img.addEventListener('error', () => { img.remove(); if (onfail) onfail(); });
+    img.addEventListener('load', () => img.parentNode && (img.naturalWidth > 1 ? img.parentNode.classList.add('qp-has-img') : fail()));
+    img.addEventListener('error', fail);
     img.src = url;
     return img;
   }
   function poster(meta, opts) {
-    const wide = !!(opts && opts.wide), m = meta || {}, e = h('span', wide ? 'qp-poster qp-wide' : 'qp-poster');
+    const wide = !!(opts && opts.wide), m = meta || {}, e = h('span', wide ? 'qp-poster qp-wide' : opts && opts.square ? 'qp-poster qp-square' : 'qp-poster');
     e.setAttribute('role', 'img'); e.setAttribute('aria-label', String(m.name || 'Untitled'));
-    e.append(lettered(m.id || m.name, m.name, yearText(m), wide));
-    const url = imageUrl(wide ? m.background : m.poster);
-    if (url) { e.append(art(url)); if (wide) e.append(h('span', 'qp-cap', String(m.name || ''))); }
+    const url = imageUrl(wide ? m.background : m.poster), when = opts && opts.letters, letter = () => e.prepend(lettered(m.id || m.name, m.name, yearText(m), wide));
+    if (!when || (when === 'late' && !url)) letter();
+    if (url) e.append(art(url, when === 'late' ? letter : null));
     return e;
   }
 
   // ---- The mounted preview ----
   function mount(host, opts) {
     const cb = opts || {}, lamps = new Map(), sections = new Map(), covers = new Map(), lastCard = new WeakMap();
-    let state = { rows: [], profileName: '', mode: 'tv', cards: 'poster' };
+    let state = { rows: [], mode: 'tv' };
     let hero = null, heroRow = null, heroToken = 0, hoverTimer = 0, active = null, dead = false, stack = [], opener = null;
 
     const layers = h('div', 'qp-layers'), falloff = h('div', 'qp-falloff');
@@ -166,8 +166,6 @@
     heroEl.setAttribute('aria-label', 'Featured title');
     const list = h('div', 'qp-list'), rowsEl = h('div', 'qp-rows', list);
     const scroll = h('div', 'qp-scroll', heroEl, rowsEl);
-    const who = h('span', 'qp-who-name'), face = h('span', 'qp-face'), top = h('div', 'qp-top', who, face);
-    face.setAttribute('aria-hidden', 'true');
     const emptyText = h('p'), emptyTitle = h('h2', 'qp-empty-title');
     const empty = h('div', 'qp-empty', emptyTitle, emptyText);
     // A catalog, a group, the library or search opens over the home
@@ -178,7 +176,7 @@
     const tab = (label, d) => { const b = h('button', 'qp-tab', icon(d), h('span', null, label)); b.type = 'button'; return b; };
     const tabs = { home: tab('Home', HOME), library: tab('Library', SHELF), search: tab('Search', FIND) };
     const bar = h('nav', 'qp-bar', ...Object.values(tabs)); bar.setAttribute('aria-label', 'Preview navigation');
-    const screen = h('div', 'qp-screen', scroll, view, top, bar, h('div', 'qp-edge'), empty);
+    const screen = h('div', 'qp-screen', scroll, view, bar, empty);
     const device = h('div', 'qp-device', screen), stage = h('div', 'qp-stage', h('div', 'qp-spill'), device);
     const player = h('div', 'qp-player'), dialogName = h('h2', 'qp-dialog-name'), close = h('button', 'qp-close', icon(CROSS));
     close.type = 'button'; close.setAttribute('aria-label', 'Close trailer');
@@ -191,6 +189,7 @@
     function lamp(pair) {
       if (dead) return;
       el.style.setProperty('--qp-a', `rgb(${pair[0].join(' ')})`); el.style.setProperty('--qp-b', `rgb(${pair[1].join(' ')})`);
+      el.style.setProperty('--qp-f', [18, 12, 25].map((v, i) => Math.round(v * 0.9 + pair[0][i] * 0.07)).join(' ')); // the page takes a breath of the picture's colour
       if (cb.onLamp) cb.onLamp(pair[0], pair[1]);
     }
     function load(url, cors) {
@@ -231,8 +230,24 @@
     }
 
     // ---- Hero ----
+    // The title's own logo when there is one, else its name. The name waits a moment for the logo, so the two never flash.
+    let titleOf = '';
+    function writeTitle(m) {
+      const name = String(m.name || 'Untitled'); if (titleOf === m.id + name) return; titleOf = m.id + name;
+      const mine = titleOf, text = () => { if (titleOf === mine) { title.replaceChildren(name); title.classList.remove('qp-wait'); } };
+      title.replaceChildren(name); title.classList.remove('qp-wait'); if (!/^tt\d+$/.test(m.id)) return;
+      title.classList.add('qp-wait');
+      const late = setTimeout(text, 1200);
+      const url = `https://images.metahub.space/logo/medium/${m.id}/img`, show = (img) => { clearTimeout(late); if (titleOf !== mine) return; if (tooDark(img)) return text(); img.className = ''; img.alt = name; title.replaceChildren(img); title.classList.remove('qp-wait'); };
+      load(url, true).catch(() => load(url)).then(show, () => { clearTimeout(late); text(); }); // some pictures come without the header that lets us look at them
+    }
+    function tooDark(img) { // a black logo would vanish on the dark page
+      const c = document.createElement('canvas'), x = c.getContext('2d'); c.width = 80; c.height = 31; let n = 0, sum = 0;
+      try { x.drawImage(img, 0, 0, 80, 31); const d = x.getImageData(0, 0, 80, 31).data; for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 100) { n++; sum += 0.21 * d[i] + 0.72 * d[i + 1] + 0.07 * d[i + 2]; } } catch (e) { return false; }
+      return !n || sum / n < 90;
+    }
     function writeHero(m) {
-      setTitle(title, m.name, 100, 25, 3, 0.8, state.mode === 'mobile' ? 62 : 30);
+      writeTitle(m);
       const rating = parseFloat(m.imdbRating), bits = [];
       if (yearText(m)) bits.push(h('span', 'qp-year', yearText(m)));
       if (rating > 0) { const r = h('span', 'qp-rating', icon(STAR), rating.toFixed(1)); r.setAttribute('aria-label', `Rated ${rating.toFixed(1)} on IMDb`); r.setAttribute('role', 'img'); bits.push(r); }
@@ -255,9 +270,9 @@
     }
 
     // ---- Cards and tiles ----
-    function makeCard(m, wide) {
+    function makeCard(m, shape) {
       const under = h('span', 'qp-under', h('span', 'qp-under-name', String(m.name || 'Untitled')), yearText(m) ? h('span', 'qp-under-year', yearText(m)) : null);
-      const b = h('button', 'qp-card', poster(m, { wide }), under);
+      const b = h('button', 'qp-card', poster(m, { wide: shape === 'wide', square: shape === 'square' }), under);
       b.type = 'button'; b.tabIndex = -1; b.setAttribute('aria-label', yearText(m) ? `${m.name}, ${yearText(m)}` : String(m.name || 'Untitled'));
       return b;
     }
@@ -277,17 +292,17 @@
     function makeTile(r, aspect) {
       const name = r.name || 'Untitled row', cover = coverFor(r, aspect), pic = h('span', `qp-poster ${SHAPE[aspect]}`, lettered(r.id, name, '', aspect === 'wide'));
       if (cover) pic.append(art(cover));
-      const b = h('button', 'qp-card qp-tile', pic, h('span', 'qp-under', h('span', 'qp-under-name', name)));
+      const b = h('button', 'qp-card qp-tile', pic, r.carries ? null : h('span', 'qp-under', h('span', 'qp-under-name', name)));
       b.type = 'button'; b.tabIndex = -1; b.setAttribute('aria-label', `Open ${name}`);
       return b;
     }
     const titleItems = (r, limit) => (r.metas || []).slice(0, limit).map((m) => {
-      const wide = state.cards === 'landscape';
-      return { key: ['t', r.id, m.id, m.name, m.releaseInfo, wide ? m.background : m.poster, wide].join('|'), make: () => makeCard(m, wide), data: { meta: m, rowId: r.id } };
+      const shape = aspectOf({ aspect: r.shape || 'poster' });
+      return { key: ['t', r.id, m.id, m.name, m.releaseInfo, shape === 'wide' ? m.background : m.poster, shape].join('|'), make: () => makeCard(m, shape), data: { meta: m, rowId: r.id } };
     });
     const tileItems = (rows, aspect) => rows.map((r) => {
       const a = aspect || aspectOf(r);
-      return { key: ['c', r.id, r.name, r.cover, a, !!root.QueuedTiles, r.group].join('|'), make: () => makeTile(r, a), data: { tile: r.id, rowId: r.id } };
+      return { key: ['c', r.id, r.name, r.cover, a, !!root.QueuedTiles, r.group, r.carries].join('|'), make: () => makeTile(r, a), data: { tile: r.id, rowId: r.id } };
     });
     // Fill a box with items, reusing every card that did not change. True when something moved.
     function fill(box, items) {
@@ -321,15 +336,15 @@
     function patchSection(v, b) {
       if (v.name.textContent !== b.name) { v.name.textContent = b.name; v.sec.setAttribute('aria-label', b.name); v.all.setAttribute('aria-label', `See all in ${b.name}`); }
       v.all._open = b.row ? { row: b.row.id } : { group: b.rows[0].group };
+      v.rail.dataset.shape = b.row ? b.row.shape || 'poster' : '';
       fill(v.rail, b.row ? titleItems(b.row, MAX_CARDS) : tileItems(b.rows, b.aspect));
-      const some = v.rail.children.length > 0, text = some ? '' : b.row.metas ? (b.row.empty || 'This row has no titles yet.') : 'Loading titles';
+      const some = v.rail.children.length > 0, text = some ? '' : b.row.metas && b.row.empty ? b.row.empty : b.row.metas ? 'Nothing here yet. Add titles to this row, or loosen the rating and year filters.' : 'Loading titles';
       v.rail.hidden = v.all.hidden = !some; v.note.hidden = some;
       if (v.note.textContent !== text) v.note.textContent = text;
     }
     function draw() {
       const focused = el.contains(document.activeElement) ? document.activeElement : null;
-      el.className = `qp qp-${state.mode} qp-cards-${state.cards}${scroll.scrollTop > 30 ? ' qp-scrolled' : ''}`;
-      who.textContent = state.profileName || ''; face.textContent = ([...(state.profileName || '')][0] || ''); top.hidden = !state.profileName;
+      el.className = `qp qp-${state.mode}`;
 
       const list_ = blocks(), ids = new Set(list_.map((b) => b.id));
       for (const [id, v] of sections) if (!ids.has(id)) { v.sec.remove(); sections.delete(id); }
@@ -374,7 +389,7 @@
       const name = row ? row.name || 'Untitled row' : s.group || (s.library ? 'Library' : 'Search');
       viewName.textContent = name; view.setAttribute('aria-label', name);
       back.hidden = !!(s.library || s.search); search.hidden = !s.search;
-      let items, none = 'This row has no titles yet.';
+      let items, none = 'Nothing here yet. Add titles to this row, or loosen the rating and year filters.';
       if (row) { items = titleItems(row, MAX_GRID); if (!row.metas) none = 'Loading titles'; }
       else if (s.group) items = tileItems(state.rows.filter((r) => r.group === s.group));
       else if (s.library) items = tileItems(state.rows, 'wide');
@@ -494,12 +509,14 @@
       }
       if (next) { e.preventDefault(); goTo(next); }
     }
+    // Hovering changes nothing but an outline (CSS). Focus and click choose the title on the big screen.
     let drag = null, dragged = false;
     function onMove(e) {
       if (drag) {
         const d = e.clientX - drag.x;
         if (!dragged && Math.abs(d) > 6) { dragged = true; drag.rail.classList.add('qp-dragging'); }
         if (dragged) drag.rail.scrollLeft = drag.left - d;
+        return;
       }
     }
     function onDown(e) {
@@ -533,7 +550,6 @@
     });
     screen.addEventListener('pointermove', onMove);
     screen.addEventListener('pointerdown', onDown);
-    scroll.addEventListener('scroll', () => el.classList.toggle('qp-scrolled', scroll.scrollTop > 30), { passive: true });
     screen.addEventListener('dragstart', (e) => e.preventDefault());
     root.addEventListener('pointerup', onUp); root.addEventListener('pointercancel', onUp);
     screen.addEventListener('click', onClick);
@@ -551,9 +567,7 @@
       if (dead) return;
       const n = next || {}, clean = {};
       if (n.rows) clean.rows = n.rows;
-      if (n.profileName != null) clean.profileName = String(n.profileName);
       if (MODES.includes(n.mode)) clean.mode = n.mode;
-      if (n.cards) clean.cards = n.cards === 'landscape' ? 'landscape' : 'poster';
       const moved = clean.mode && clean.mode !== state.mode;
       state = { ...state, ...clean };
       if (moved) stack = [];

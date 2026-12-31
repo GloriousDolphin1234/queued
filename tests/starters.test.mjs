@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { existsSync, readFileSync } from 'node:fs';
-const require = createRequire(import.meta.url), S = require('../assets/starters.js'), Q = require('../assets/engine.js');
+const require = createRequire(import.meta.url), S = require('../assets/starters.js'), Q = require('../assets/engine.js'), T = require('../assets/tiles.js');
 
 const c = (category, id, type = 'movie', x) => ({ id, name: id, type, category, count: 20, ...x });
 const FIX = { catalogs: [c('trending', 'trending-movies', 'movie', { default: true }), c('trending', 'trending-series', 'series'), c('streaming', 'streaming-netflix', 'series'), c('streaming', 'streaming-new-thing', 'movie'), c('genres', 'genre-action'), c('genres', 'genre-comedy'),
@@ -15,10 +15,10 @@ for (const [label, index] of [['fixture', FIX], ['strange index', strange], ['re
   assert.ok(S.LIST.length >= 6);
   for (const s of S.LIST) {
     const { state, covers } = S.build(s.id, index), at = s.id;
-    assert.ok(s.name && s.blurb && s.coverRow); assert.ok(state.rows.length, at); assert.deepEqual(state, Q.cleanState(state)); assert.deepEqual(covers, {});
+    assert.ok(s.name && s.blurb && s.coverRow); assert.ok(state.rows.length, at); assert.deepEqual(state, Q.cleanState(state)); for (const [id, c] of Object.entries(covers)) { assert.ok(state.rows.some((r) => r.i === id)); assert.deepEqual(T.tidy(c), c, `${at}: cover of ${id}`); }
     assert.deepEqual(Q.decodeState(Q.encodeState(state)), state);
     assert.equal(new Set(state.rows.map((r) => r.i)).size, state.rows.length);
-    for (const r of state.rows) { assert.ok(r.s.length); for (const id of r.s) { assert.ok(known.has(id), `${at}: ${id}`); assert.equal(r.t, known.get(id).type); } }
+    for (const r of state.rows) { assert.ok(r.s.length || r.m); for (const id of r.s) { assert.ok(known.has(id), `${at}: ${id}`); assert.equal(r.t, known.get(id).type); } }
     for (const g of Object.keys(state.gs || {})) assert.ok(state.rows.some((r) => r.g === g));
   }
 });
@@ -44,4 +44,8 @@ test('with the real pool no starter has an empty row or a health problem', { ski
     rows.forEach((r) => assert.ok(r.metas.length >= 8, `${s.id}: ${r.name} has ${r.metas.length}`));
     assert.deepEqual(Q.health(state, rows, REAL.addon).filter((f) => f.level === 'error'), []);
   }
+});
+test('hand-picked titles are in the library under the same id and kind', { skip: !REAL }, () => {
+  const all = new Map(REAL.catalogs.flatMap((x) => JSON.parse(readFileSync(new URL(`../${x.path}`, import.meta.url))).metas).map((m) => [m.id, m]));
+  for (const s of S.LIST) for (const r of S.build(s.id, REAL).state.rows) for (const [id, name, , kind] of r.m || []) { assert.equal(all.get(id)?.name, name); assert.equal(all.get(id).type, kind === 's' ? 'series' : 'movie'); }
 });

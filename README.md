@@ -3,29 +3,47 @@
 Queued gives you rows of films and series for Stremio, AIOStreams, Nuvio and Jellyfin apps such as Odin. It has two parts:
 
 - **An addon** that works as soon as the site is online, with a set of ready-made rows.
-- **A studio**, a web page where you pick, merge, rename, reorder and filter rows, make cover art, and export the result.
+- **A studio**, a web page where you make your own home screen in three steps and install it in your apps.
 
 It runs for free on GitHub Pages. There is no server, no database and no login. Queued only provides lists of titles. It does not provide streams.
 
+## Make your home screen
+
+Open the studio and follow the three steps at the top. You can go back and forth between them at any time, and everything is saved in your browser as you go.
+
+### Step 1: Start
+
+Pick one of the ready-made setups, such as Movie night, Series binge or Everything. You can change all of it afterwards. You can also press **Describe what you like** and write it in your own words, or press **Start empty**.
+
+### Step 2: Customize
+
+You see your home screen. **Tap anything to change it.** One panel opens with the options for the thing you tapped.
+
+| To do this | Do that |
+| --- | --- |
+| Change the order | Drag a row by its heading, or drag a tile. On a phone, hold for a moment first. With a keyboard, use the arrow keys on the handle. |
+| Add a row | Press **Add a row**, or **Add** between two rows. Choose from the library, describe a mood, bring a list, or search for your own titles. |
+| Rename, reshape or switch off a row | Tap its heading. Each row has its own shape: poster, wide or square. A row that is switched off keeps its settings and is left out of your apps. |
+| Add or remove titles | Tap the row, then open the list of titles. A row you change by hand stops updating daily. **Reset row** brings the original back. |
+| Combine two rows | Tap the row, open **Where titles come from** and choose the other row. You see how many titles you get before you press **Combine**. Play them one after the other or mixed together, and split them again whenever you want. |
+| Use tiles | A tile is one picture that opens a whole row, for example Netflix under Streaming services. Tap a row and open **Show as a tile**. |
+| Change a cover | Tap a tile. Pick a style, change its words and colours, use your own picture, or choose a cover made by the community. **Use this style on everything** gives all tiles the same look. |
+| See the result | Press **TV** or **Phone** above your rows. |
+| Go back | Press **Undo**. |
+
+The menu with the three dots has the rest: profiles for more than one home screen, a link to share, backups, filters for years, ratings and repeats, and a health check.
+
+### Step 3: Install
+
+Choose the app you watch in. You get the steps and the right address for that app. [Step 5 below](#5-install-it-in-your-apps) has the same steps in more detail.
+
 ## No keys, no accounts
 
-Everything you need in the studio works without an API key and without signing up:
-
-- Browse the rows, merge them, rename them, drag them into order, and filter by year, or by rating if the site has ratings.
-- Describe a mood. The studio matches it against the titles in its own library and makes a row.
-- Add titles by name, one at a time.
-- Start from a starter setup and change it, instead of beginning with an empty page.
-- Switch any row off without deleting it. It keeps its settings and is left out of your apps until you switch it on again.
-- Group rows as **cover tiles** under one heading, for example Genres with a tile for Action and one for Comedy.
-- Make covers in many styles. Rows for streaming services can use the logo of the service.
-- Import a list from MDBList, or a CSV file exported from Letterboxd or IMDb.
-- Share a build as a link, or download a backup file and restore it on another device.
-- Preview the result as a TV, a phone or a tablet.
-- Install the ready-made rows in your apps.
+Everything in the three steps above works without an API key and without signing up. That includes the library, moods, adding titles by name, covers, sharing and backups. Lists can come from MDBList, or from a CSV file exported from Letterboxd or IMDb.
 
 Cover tiles appear in Nuvio, in AIOStreams' own app and, through AIOStreams, in Jellyfin apps. Stremio has no tiles, so there the same rows appear one below the other.
 
-To export **your own** build as an addon address, the rows need to be served from somewhere. If the owner of the site has set up the [optional Worker](#4-optional-personal-links-with-a-cloudflare-worker), your link is ready and you need no account. Otherwise you publish to your own free GitHub repository, or set up the Worker yourself.
+The setup called Everything is what this site already serves, so it installs at once. **Your own** build needs a place where apps can read it. If the owner of the site has set up the [optional Worker](#4-optional-personal-links-with-a-cloudflare-worker), your link is ready and you need no account. Otherwise you publish to your own free GitHub repository, or set up the Worker yourself.
 
 ### Optional extras
 
@@ -118,7 +136,7 @@ npx wrangler deploy
 
 ### Tell the studio about it
 
-- **Only for you:** open the export part of the studio, choose **Worker link** and paste the address in **Worker address**.
+- **Only for you:** go to **Install** in the studio and choose your app. Press **Use a Cloudflare Worker**, or **Change how it is hosted** and then **A link**. Paste the address in **Worker address**.
 - **For every visitor:** open `catalogs_index.json` and add the address to the `addon` part, then commit the change:
 
 ```json
@@ -129,7 +147,7 @@ Keep the other values that are already in that part.
 
 ## 5. Install it in your apps
 
-Every build has two addresses. The **Export** part of the studio shows the right one for each app.
+Every build has two addresses. **Install** in the studio shows the right one for each app.
 
 | Address | Ends in | For |
 | --- | --- | --- |
@@ -147,7 +165,7 @@ Press **Install in Stremio** in the studio, or scan the QR code with your phone.
 1. Open the configure page of your AIOStreams and go to **Addons**.
 2. Choose **Add by URL**. On older versions, install **Custom** from the Marketplace.
 3. Paste the address in **Manifest URL**: the ordinary address if you watch in Stremio, the tiles address if you watch in the AIOStreams app or a Jellyfin app.
-4. For the tiles address, keep an addon for title details there too, such as AIOMetadata or Cinemeta. Without one, titles open empty.
+4. For the tiles address, keep **AIOMetadata** installed in AIOStreams. Queued only sends lists, and AIOMetadata opens each title with its seasons and episodes. In its settings, turn off its own catalogs that you do not want, so rows are not doubled. If you do not have it, Cinemeta works too. Without either, titles open empty.
 5. Save. Reinstall AIOStreams in Stremio if the new rows do not appear.
 
 A shared AIOStreams host can have its own rules about which addresses it accepts.
@@ -156,7 +174,7 @@ A shared AIOStreams host can have its own rules about which addresses it accepts
 
 Odin signs in to a Jellyfin server, and AIOStreams can be that server. You need an AIOStreams configuration, on a public instance or your own.
 
-1. Add the **tiles address** to AIOStreams as described above, with an addon for title details, and save.
+1. Add the **tiles address** to AIOStreams as described above, with AIOMetadata kept installed, and save.
 2. In AIOStreams, open **AIOStreams app**, then **Setup**. Under **Connect**, copy the **Address with a sign-in picker**. Treat it like a password.
 3. In Odin, add a Jellyfin server with that address, pick your profile and enter your AIOStreams password.
 
@@ -165,30 +183,30 @@ This follows the AIOStreams documentation for Jellyfin apps. It has not been tri
 ### Nuvio
 
 1. Open **Settings**, then **Addons**, paste the ordinary address in **Addon URL** and choose **Install Addon**.
-2. For tiles, download the JSON file from the Nuvio part of the studio and import it under **Collections** in Nuvio.
+2. For tiles, choose Nuvio under **Install** in the studio, press **Download tiles file** and import that file under **Collections** in Nuvio.
 
 ### More apps
 
 - **Infuse, Swiftfin, Findroid, Streamyfin and Kodi** work the same way as Odin: tiles address in AIOStreams, then sign in to AIOStreams as a Jellyfin server. Some of them draw every tile as a portrait picture.
 - **Any app that takes Stremio addons** uses the ordinary address.
-- **Fusion** is no longer developed. If you still have it, the studio makes a widget file for it under **More apps**. The collection builder in AIOMetadata can import that file too.
+- **Fusion** is no longer developed. If you still have it, the studio makes a widget file for it under **Another app**. The collection builder in AIOMetadata can import that file too.
 
 ## 6. Change your setup later
 
-You can always come back, switch rows on or off, reorder them and export again. What happens to the address depends on how you exported:
+You can always come back, switch rows on or off, and reorder them. When something you installed has changed, **Install** tells you what to do. It depends on where your build lives:
 
-| How you exported | After you change something |
+| Where it lives | After you change something |
 | --- | --- |
-| Worker link | You get a **new link**, because the build is inside the link. Remove the old addon from your app and add the new link. |
-| Worker with a Gist | The address **stays the same**. Save to the same Gist and your apps see the change within about 15 minutes. |
-| Publish to GitHub | The address **stays the same**. Publish again to the same folder. |
+| A link (Worker) | You get a **new link**, because the build is inside the link. Remove the old addon from your app and add the new link. |
+| A fixed link (Worker and Gist) | The address **stays the same**. Save to the same Gist and your apps see the change within about 15 minutes. |
+| Your GitHub | The address **stays the same**. Publish again to the same folder. |
 
 If you expect to change things often, use one of the last two. Both need a free GitHub account, but whoever installs your address does not.
 
 **Set up an address that never changes, with the Worker and a Gist**
 
 1. The Worker from [step 4](#4-optional-personal-links-with-a-cloudflare-worker) must be running.
-2. In the studio, save your build to a Gist. You need a GitHub token that is allowed to write Gists. The studio links to the right page.
+2. In the studio, go to **Install**, press **Change how it is hosted**, choose **A fixed link** and save. You need a GitHub token that is allowed to write Gists. The studio links to the right page.
 3. Use the address the studio shows. It looks like `https://queued.<name>.workers.dev/g/<user>/<gist id>/manifest.json`.
 4. To change the build, edit it in the studio and save to the same Gist.
 
@@ -232,8 +250,8 @@ To run everything on your own Mac, go to the folder in Terminal, run `python3 -m
 
 ## 9. Limits
 
-- **A Gist alone cannot be an addon.** A Gist has no folders, and Stremio asks for addresses such as `/catalog/movie/some-row.json`. Together with the Worker, a Gist gives you an address that never changes. Without a Worker, use **Publish to GitHub**, or keep the Gist as a backup.
-- **Rows that mix films and series** work in Stremio. Some other apps ask for one type at a time and may hide the other. Make two rows if yours does.
+- **A Gist alone cannot be an addon.** A Gist has no folders, and Stremio asks for addresses such as `/catalog/movie/some-row.json`. Together with the Worker, a Gist gives you an address that never changes. Without a Worker, save your build on GitHub instead.
+- **Rows that mix films and series** are listed under the kind most titles have, and under series when it is even. Some apps keep movies and series on separate pages, so you find the row on one of them. To choose yourself, tap the row and open **Advanced**. If your app hides some titles, split the row in two.
 - **Publishing makes a snapshot.** Rows you published to GitHub stay as they were until you publish again. Worker links read the current rows each time.
 - **Long links.** A Worker link grows with each title you add by hand, and some apps cut very long links. Merging library rows barely adds anything. For large hand-made builds, publish to GitHub.
 - **Cloudflare's free plan** allows 100,000 requests a day, 10 ms of processing and 50 outgoing requests per request. When the daily limit is reached, links stop working until midnight UTC. A build can read at most 45 library rows in a single request. [Current limits](https://developers.cloudflare.com/workers/platform/limits/).
@@ -275,6 +293,13 @@ There is nothing to build or install. To run the tests you need Node.js 22 or ne
 ```sh
 npm test
 python3 update_catalogs.py --check
+```
+
+The browser tests need [Playwright](https://playwright.dev) with Chromium. Each takes about a minute or less:
+
+```sh
+node tests/studio.e2e.mjs
+node tests/preview.e2e.mjs
 ```
 
 ## Accepting tips

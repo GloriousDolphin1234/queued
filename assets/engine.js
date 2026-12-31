@@ -15,7 +15,7 @@
 
   // ---- State: the compact object that travels in a URL ----
   // { v:1, n:name, d:0|1 dedupe, r:minRating, y:[from,to], k:rpdbKey, rows:[Row] }
-  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId], m:[[tt, name, year, 'm'|'s', rating]], a:'wide'|'square' shape of its own cards (posters when absent), g:tile group, o:1 when switched off }
+  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId], m:[[tt, name, year, 'm'|'s', rating]], a:'wide'|'square' shape of its own cards (posters when absent), x:1 when its sources take turns (one after the other when absent), g:tile group, o:1 when switched off }
   // A switched-off row keeps its settings but is left out of previews, addons and every export.
   // gs: { groupName: 'poster'|'square' } tile shape per group; wide when absent.
   // Rows sharing a `g` appear as cover tiles under one heading (Genres: Action, Comedy...) in Nuvio, AIOStreams' own
@@ -29,6 +29,7 @@
     if (m.length) row.m = m.map((x) => [x[0], String(x[1] || ''), x[2] || 0, x[3] === 's' ? 's' : 'm', x[4] || 0]);
     if (r.o) row.o = 1;
     if (r.a === 'wide' || r.a === 'square') row.a = r.a;
+    if (r.x && row.s.length + (row.m ? 1 : 0) > 1) row.x = 1;
     if (r.g) row.g = String(r.g).trim().slice(0, 40);
     return row;
   };
@@ -107,11 +108,13 @@
   // A title without a year fails an active year filter. One without a rating passes the rating filter: nothing is known
   // against it. With dedupe on, a row that would lose more than half its titles to earlier rows keeps them all, so a row
   // is never emptied by its twin.
+  // The titles of a merged row: one source after the other, or taking turns (first of each, second of each...).
+  const joined = (parts, turns) => (turns ? Array.from({ length: Math.max(0, ...parts.map((p) => p.length)) }, (_, i) => parts.filter((p) => i < p.length).map((p) => p[i])) : parts).flat();
   function compile(state, sources) {
     const s = active(state), seenAll = new Set();
     return s.rows.map((row) => {
       const seen = new Set(), all = [];
-      for (const m of [...row.s.flatMap((id) => (Object.hasOwn(sources, id) ? sources[id] : null) || []), ...(row.m || []).map(inlineMeta)]) {
+      for (const m of joined([...row.s.map((id) => (Object.hasOwn(sources, id) ? sources[id] : null) || []), (row.m || []).map(inlineMeta)], row.x)) {
         if (seen.has(m.id)) continue;
         if (s.r && +m.imdbRating < s.r) continue;
         if (s.y) { const y = yearOf(m); if (!y || y < s.y[0] || y > s.y[1]) continue; }
@@ -143,10 +146,10 @@
   // of such metas, at <address>/tiles/. Stremio and Nuvio would show them as films that do not play, so never give them this address.
   const SHAPES = { wide: 'landscape', poster: 'poster', square: 'square' };
   const tilesId = (title) => `tiles-${slug(title)}-${hash(title)}`;
-  // A row that is one untouched library row uses the picture this site ships; otherwise its first own title.
+  // A row that is one untouched library row uses the picture this site ships; any other gets one of six plain ones without words.
   function tileCover(row, aspect, index, site) {
     const c = site && row.s.length === 1 && !row.m && index && list(index.catalogs).find((x) => x && x.id === row.s[0] && x.cover);
-    return c ? `${site}/covers/${aspect}/${c.id}.jpg` : row.m ? posterFor(row.m[0][0]) : '';
+    return site ? `${site}/covers/${aspect}/${c ? c.id : `plain-${(parseInt(hash(row.i), 36) % 6) + 1}`}.jpg` : row.m ? posterFor(row.m[0][0]) : '';
   }
   const tileMeta = (row, aspect, cover, items) => ({ id: `queued.${row.i}`, type: 'movie', name: row.n, ...(cover ? { poster: cover } : {}), posterShape: SHAPES[aspect], collection: items ? { items } : {} });
   function tilesManifest(state, addon, extra) {
