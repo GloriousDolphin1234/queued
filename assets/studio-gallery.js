@@ -8,7 +8,7 @@
   const hint = (r) => T.suggest({ name: r.n, sources: r.s, group: r.g });
 
   // ---- What can be picked: { id, name, cover(row, place, total) } ----
-  const themes = () => Y.LIST.map((t) => ({ id: 't-' + t.id, name: t.name, words: `theme ${t.note}`, cover: (r, i, n) => { const { posters, shape, seed, ...c } = Y.coverFor(t.id, { id: r.i, name: r.n, s: r.s, g: r.g }, i, n, { defaults: hint(r), shape: S.coverOf(r).shape }); return c; } }));
+  const themes = () => Y.LIST.map((t) => ({ id: 't-' + t.id, name: t.name, words: `theme ${t.note}`, cover: (r, i, n) => { const { posters, shape, seed, title, ...c } = Y.coverFor(t.id, { id: r.i, name: r.n, s: r.s, g: r.g }, i, n, { defaults: hint(r), shape: S.coverOf(r).shape }); return c; } }));
   const fits = (id, r) => { const d = hint(r); return id === 'photo' ? false : id === 'service' ? !!d.service : id === 'scene' ? !!d.scene : true; };
   const styles = () => [...T.STYLES, ...C.THEMES].filter((s) => targets().some((r) => fits(s.id, r))).map((s) => ({ id: 's-' + s.id, name: s.name, words: 'style queued', cover: (r) => {
     if (!fits(s.id, r)) return null; const d = hint(r); return { theme: s.id, ...(d.service && s.id !== 'scene' ? { service: d.service, showTitle: false } : { showTitle: true }), ...(s.id === 'scene' ? { scene: d.scene } : {}) };

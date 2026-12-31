@@ -256,7 +256,7 @@ test('covers: See all reaches every cover, for one tile or the whole heading', a
   assert.deepEqual(want.filter((x) => !all.includes(x)), [], 'every community cover and theme can be reached'); await shot(page, 'covers-all');
   await page.fill('#coversSearch', 'ghibli'); await page.waitForFunction(() => { const l = document.querySelectorAll('.cg-card'); return l.length > 0 && l.length < 20; }); await page.locator('.cg-card').first().click(); assert.ok((await covers())['streaming-netflix'].community);
   await page.click('#coversTabs >> text=Your photo'); await page.setInputFiles('#cgFile', PNG); await page.waitForFunction(() => /^data:image/.test((Studio.profile().covers['streaming-netflix'] || {}).picture || ''));
-  await page.fill('#coversSearch', ''); await page.click('.cg-all'); await page.click('#coversTabs >> text=Themes'); await page.click('.cg-card[data-k=cgt-neon]'); const c = await covers(); assert.equal(Object.keys(c).length, n); assert.ok(Object.values(c).every((x) => x.theme === 'tube' && !x.picture)); assert.equal(await page.getAttribute('.cg-card[data-k=cgt-neon]', 'aria-pressed'), 'true');
+  await page.fill('#coversSearch', ''); await page.click('.cg-all'); await page.click('#coversTabs >> text=Themes'); await page.click('.cg-card[data-k=cgt-neon]'); const c = await covers(); assert.equal(Object.keys(c).length, n); assert.ok(Object.values(c).every((x) => x.theme === 'tube' && !x.picture && !x.title), 'a renamed cover keeps its name in step'); assert.equal(await page.getAttribute('.cg-card[data-k=cgt-neon]', 'aria-pressed'), 'true');
   await undoToast(page); assert.ok((await covers())['streaming-netflix'].picture);
 });
 test('RPDB posters are optional and the key can be forgotten', async (page) => {
