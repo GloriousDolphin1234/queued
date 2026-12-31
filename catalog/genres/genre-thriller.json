@@ -1,0 +1,529 @@
+{
+  "metas": [
+    {
+      "id": "tt0114369",
+      "type": "movie",
+      "name": "Se7en",
+      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
+      "background": "https://images.metahub.space/background/medium/tt0114369/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Kevin Spacey",
+        "Andrew Kevin Walker"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "Two detectives track a killer who bases his murders on the seven deadly sins."
+    },
+    {
+      "id": "tt0102926",
+      "type": "movie",
+      "name": "The Silence of the Lambs",
+      "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
+      "background": "https://images.metahub.space/background/medium/tt0102926/img",
+      "releaseInfo": "1991",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "cast": [
+        "Jodie Foster",
+        "Anthony Hopkins",
+        "Scott Glenn",
+        "Ted Levine"
+      ],
+      "director": [
+        "Jonathan Demme"
+      ],
+      "description": "An FBI trainee seeks the help of an imprisoned cannibal to catch another killer."
+    },
+    {
+      "id": "tt2872718",
+      "type": "movie",
+      "name": "Nightcrawler",
+      "poster": "https://images.metahub.space/poster/medium/tt2872718/img",
+      "background": "https://images.metahub.space/background/medium/tt2872718/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Jake Gyllenhaal",
+        "Rene Russo",
+        "Bill Paxton",
+        "Riz Ahmed",
+        "Michael Papajohn"
+      ],
+      "director": [
+        "Dan Gilroy"
+      ],
+      "description": "A drifter in Los Angeles finds work filming crime scenes and stops caring about the line."
+    },
+    {
+      "id": "tt3397884",
+      "type": "movie",
+      "name": "Sicario",
+      "poster": "https://images.metahub.space/poster/medium/tt3397884/img",
+      "background": "https://images.metahub.space/background/medium/tt3397884/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Emily Blunt",
+        "Josh Brolin",
+        "Benicio Del Toro"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "An FBI agent joins a secretive task force in the drug war along the US and Mexico border.",
+      "trailers": [
+        {
+          "source": "Yfhu5JIxnZc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0053125",
+      "type": "movie",
+      "name": "North by Northwest",
+      "poster": "https://images.metahub.space/poster/medium/tt0053125/img",
+      "background": "https://images.metahub.space/background/medium/tt0053125/img",
+      "releaseInfo": "1959",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Cary Grant",
+        "Eva Marie Saint",
+        "James Mason",
+        "Jessie Royce Landis"
+      ],
+      "director": [
+        "Alfred Hitchcock"
+      ],
+      "description": "Mistaken for a spy, an advertising man is chased across America by foreign agents."
+    },
+    {
+      "id": "tt0947798",
+      "type": "movie",
+      "name": "Black Swan",
+      "poster": "https://images.metahub.space/poster/medium/tt0947798/img",
+      "background": "https://images.metahub.space/background/medium/tt0947798/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Natalie Portman",
+        "Mila Kunis",
+        "Vincent Cassel",
+        "Winona Ryder",
+        "Barbara Hershey"
+      ],
+      "director": [
+        "Darren Aronofsky"
+      ],
+      "description": "A ballerina cast in Swan Lake begins to unravel under the pressure to be perfect."
+    },
+    {
+      "id": "tt5727208",
+      "type": "movie",
+      "name": "Uncut Gems",
+      "poster": "https://images.metahub.space/poster/medium/tt5727208/img",
+      "background": "https://images.metahub.space/background/medium/tt5727208/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Adam Sandler",
+        "Julia Fox",
+        "Idina Menzel",
+        "Mesfin Lamengo",
+        "Sun Zhi Hua-Hilton"
+      ],
+      "director": [
+        "Benny Safdie",
+        "Josh Safdie"
+      ],
+      "description": "A New York jeweller with a gambling habit bets everything on a rare opal."
+    },
+    {
+      "id": "tt0106977",
+      "type": "movie",
+      "name": "The Fugitive",
+      "poster": "https://images.metahub.space/poster/medium/tt0106977/img",
+      "background": "https://images.metahub.space/background/medium/tt0106977/img",
+      "releaseInfo": "1993",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Harrison Ford",
+        "Tommy Lee Jones",
+        "Sela Ward",
+        "Julianne Moore"
+      ],
+      "director": [
+        "Andrew Davis"
+      ],
+      "description": "Wrongly convicted of killing his wife, a doctor escapes and hunts for the real murderer."
+    },
+    {
+      "id": "tt0364569",
+      "type": "movie",
+      "name": "Oldboy",
+      "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
+      "background": "https://images.metahub.space/background/medium/tt0364569/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Choi Min-sik",
+        "Yoo Ji-tae",
+        "Kang Hye-jeong"
+      ],
+      "director": [
+        "Park Chan-wook"
+      ],
+      "description": "Released after fifteen years of unexplained captivity, a man has five days to find out why.",
+      "trailers": [
+        {
+          "source": "tAaBkFChaRg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0100157",
+      "type": "movie",
+      "name": "Misery",
+      "poster": "https://images.metahub.space/poster/medium/tt0100157/img",
+      "background": "https://images.metahub.space/background/medium/tt0100157/img",
+      "releaseInfo": "1990",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "James Caan",
+        "Kathy Bates",
+        "Richard Farnsworth",
+        "Frances Sternhagen",
+        "Lauren Bacall"
+      ],
+      "director": [
+        "Rob Reiner"
+      ],
+      "description": "A novelist is rescued from a car crash by a fan who has no plans to let him leave."
+    },
+    {
+      "id": "tt0780504",
+      "type": "movie",
+      "name": "Drive",
+      "poster": "https://images.metahub.space/poster/medium/tt0780504/img",
+      "background": "https://images.metahub.space/background/medium/tt0780504/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Carey Mulligan",
+        "Bryan Cranston",
+        "Albert Brooks"
+      ],
+      "director": [
+        "Nicolas Winding Refn"
+      ],
+      "description": "A stunt driver who works nights as a getaway driver tries to protect his neighbour."
+    },
+    {
+      "id": "tt0134119",
+      "type": "movie",
+      "name": "The Talented Mr. Ripley",
+      "poster": "https://images.metahub.space/poster/medium/tt0134119/img",
+      "background": "https://images.metahub.space/background/medium/tt0134119/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Gwyneth Paltrow",
+        "Jude Law",
+        "Cate Blanchett",
+        "Philip Seymour Hoffman"
+      ],
+      "director": [
+        "Anthony Minghella"
+      ],
+      "description": "Sent to Italy to bring home a rich man's son, a young con artist decides to take his life for himself."
+    },
+    {
+      "id": "tt0369339",
+      "type": "movie",
+      "name": "Collateral",
+      "poster": "https://images.metahub.space/poster/medium/tt0369339/img",
+      "background": "https://images.metahub.space/background/medium/tt0369339/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Jamie Foxx",
+        "Jada Pinkett Smith",
+        "Mark Ruffalo"
+      ],
+      "director": [
+        "Michael Mann"
+      ],
+      "description": "A Los Angeles cab driver finds out that his passenger is a hitman with five stops to make."
+    },
+    {
+      "id": "tt1024648",
+      "type": "movie",
+      "name": "Argo",
+      "poster": "https://images.metahub.space/poster/medium/tt1024648/img",
+      "background": "https://images.metahub.space/background/medium/tt1024648/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Ben Affleck",
+        "Bryan Cranston",
+        "John Goodman"
+      ],
+      "director": [
+        "Ben Affleck"
+      ],
+      "description": "In 1980, a CIA officer poses as a film producer to get six Americans out of Iran."
+    },
+    {
+      "id": "tt0258000",
+      "type": "movie",
+      "name": "Panic Room",
+      "poster": "https://images.metahub.space/poster/medium/tt0258000/img",
+      "background": "https://images.metahub.space/background/medium/tt0258000/img",
+      "releaseInfo": "2002",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Jodie Foster",
+        "Kristen Stewart",
+        "Forest Whitaker",
+        "Dwight Yoakam",
+        "Jared Leto"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "A mother and daughter hide in their secure room while three burglars search the house."
+    },
+    {
+      "id": "tt0093010",
+      "type": "movie",
+      "name": "Fatal Attraction",
+      "poster": "https://images.metahub.space/poster/medium/tt0093010/img",
+      "background": "https://images.metahub.space/background/medium/tt0093010/img",
+      "releaseInfo": "1987",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Michael Douglas",
+        "Glenn Close",
+        "Anne Archer",
+        "Ellen Latzen",
+        "Stuart Pankin"
+      ],
+      "director": [
+        "Adrian Lyne"
+      ],
+      "description": "A married man's brief affair turns dangerous when the woman refuses to be ignored."
+    },
+    {
+      "id": "tt0130827",
+      "type": "movie",
+      "name": "Run Lola Run",
+      "poster": "https://images.metahub.space/poster/medium/tt0130827/img",
+      "background": "https://images.metahub.space/background/medium/tt0130827/img",
+      "releaseInfo": "1998",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "cast": [
+        "Franka Potente",
+        "Moritz Bleibtreu",
+        "Herbert Knaup",
+        "Nina Petri"
+      ],
+      "director": [
+        "Tom Tykwer"
+      ],
+      "description": "A woman has twenty minutes to find 100,000 marks and save her boyfriend, and gets three tries."
+    },
+    {
+      "id": "tt1535109",
+      "type": "movie",
+      "name": "Captain Phillips",
+      "poster": "https://images.metahub.space/poster/medium/tt1535109/img",
+      "background": "https://images.metahub.space/background/medium/tt1535109/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Biography",
+        "Crime"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Barkhad Abdi",
+        "Barkhad Abdirahman",
+        "Catherine Keener"
+      ],
+      "director": [
+        "Paul Greengrass"
+      ],
+      "description": "A cargo ship captain is taken hostage by Somali pirates in 2009."
+    },
+    {
+      "id": "tt4062536",
+      "type": "movie",
+      "name": "Green Room",
+      "poster": "https://images.metahub.space/poster/medium/tt4062536/img",
+      "background": "https://images.metahub.space/background/medium/tt4062536/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "cast": [
+        "Anton Yelchin",
+        "Imogen Poots",
+        "Alia Shawkat",
+        "Patrick Stewart",
+        "Joe Cole"
+      ],
+      "director": [
+        "Jeremy Saulnier"
+      ],
+      "description": "A punk band is trapped at a neo-Nazi club after witnessing a murder."
+    },
+    {
+      "id": "tt0119174",
+      "type": "movie",
+      "name": "The Game",
+      "poster": "https://images.metahub.space/poster/medium/tt0119174/img",
+      "background": "https://images.metahub.space/background/medium/tt0119174/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Michael Douglas",
+        "Deborah Kara Unger",
+        "Sean Penn"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "A wealthy banker's birthday gift is a game that takes over his whole life."
+    },
+    {
+      "id": "tt1375666",
+      "type": "movie",
+      "name": "Inception",
+      "poster": "https://images.metahub.space/poster/medium/tt1375666/img",
+      "background": "https://images.metahub.space/background/medium/tt1375666/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page",
+        "Tom Hardy"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "A thief who steals secrets from dreams is hired to plant an idea instead.",
+      "trailers": [
+        {
+          "source": "cdx31ak4KbQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0101540",
+      "type": "movie",
+      "name": "Cape Fear",
+      "poster": "https://images.metahub.space/poster/medium/tt0101540/img",
+      "background": "https://images.metahub.space/background/medium/tt0101540/img",
+      "releaseInfo": "1991",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Nick Nolte",
+        "Jessica Lange",
+        "Juliette Lewis",
+        "Joe Don Baker"
+      ],
+      "director": [
+        "Martin Scorsese"
+      ],
+      "description": "A convict released from prison terrorises the lawyer he blames for his sentence."
+    }
+  ]
+}

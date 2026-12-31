@@ -1,0 +1,605 @@
+{
+  "metas": [
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "background": "https://images.metahub.space/background/medium/tt4574334/img",
+      "releaseInfo": "2016–2025",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "cast": [
+        "Millie Bobby Brown",
+        "Finn Wolfhard",
+        "Winona Ryder",
+        "David Harbour"
+      ],
+      "director": [
+        "Matt Duffer",
+        "Ross Duffer"
+      ],
+      "description": "When a boy vanishes in a small Indiana town, his friends find a girl with strange powers.",
+      "trailers": [
+        {
+          "source": "mnd7sFt5c3A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10919420",
+      "type": "series",
+      "name": "Squid Game",
+      "poster": "https://images.metahub.space/poster/medium/tt10919420/img",
+      "background": "https://images.metahub.space/background/medium/tt10919420/img",
+      "releaseInfo": "2021–2025",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Lee Jung-jae",
+        "Park Hae-soo",
+        "Nandito Hidayattullah Putra"
+      ],
+      "director": [
+        "Hwang Dong-hyuk"
+      ],
+      "description": "Hundreds of people in debt play deadly versions of children's games for a huge cash prize.",
+      "trailers": [
+        {
+          "source": "oqxAJKy0ii4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4786824",
+      "type": "series",
+      "name": "The Crown",
+      "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+      "background": "https://images.metahub.space/background/medium/tt4786824/img",
+      "releaseInfo": "2016–2023",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Claire Foy",
+        "Olivia Colman",
+        "Imelda Staunton",
+        "Matt Smith"
+      ],
+      "director": [
+        "Peter Morgan"
+      ],
+      "description": "The reign of Queen Elizabeth II, from her wedding to the early 21st century.",
+      "trailers": [
+        {
+          "source": "JWtnJjn6ng0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "background": "https://images.metahub.space/background/medium/tt5753856/img",
+      "releaseInfo": "2017–2020",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Louis Hofmann",
+        "Karoline Eichhorn",
+        "Lisa Vicari",
+        "Maja Schöne"
+      ],
+      "director": [
+        "Baran bo Odar",
+        "Jantje Friese"
+      ],
+      "description": "Missing children in a German town expose the secrets of four families across time.",
+      "trailers": [
+        {
+          "source": "ESEUoa-mz2c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5290382",
+      "type": "series",
+      "name": "Mindhunter",
+      "poster": "https://images.metahub.space/poster/medium/tt5290382/img",
+      "background": "https://images.metahub.space/background/medium/tt5290382/img",
+      "releaseInfo": "2017–2019",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Jonathan Groff",
+        "Holt McCallany",
+        "Anna Torv",
+        "Sonny Valicenti"
+      ],
+      "director": [
+        "Joe Penhall"
+      ],
+      "description": "In the late 1970s, two FBI agents interview serial killers to learn how they think.",
+      "trailers": [
+        {
+          "source": "CYl14aLjkg0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5071412",
+      "type": "series",
+      "name": "Ozark",
+      "poster": "https://images.metahub.space/poster/medium/tt5071412/img",
+      "background": "https://images.metahub.space/background/medium/tt5071412/img",
+      "releaseInfo": "2017–2022",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Jason Bateman",
+        "Laura Linney",
+        "Sofia Hublitz"
+      ],
+      "director": [
+        "Bill Dubuque",
+        "Mark Williams"
+      ],
+      "description": "A financial adviser moves his family to Missouri to launder money for a drug cartel.",
+      "trailers": [
+        {
+          "source": "HphTNp1zajs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8740790",
+      "type": "series",
+      "name": "Bridgerton",
+      "poster": "https://images.metahub.space/poster/medium/tt8740790/img",
+      "background": "https://images.metahub.space/background/medium/tt8740790/img",
+      "releaseInfo": "2020–",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Nicola Coughlan",
+        "Luke Thompson",
+        "Jonathan Bailey"
+      ],
+      "director": [
+        "Chris Van Dusen"
+      ],
+      "description": "The Bridgerton siblings look for love in the high society of Regency London.",
+      "trailers": [
+        {
+          "source": "sIsKen3y-mU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10048342",
+      "type": "series",
+      "name": "The Queen's Gambit",
+      "poster": "https://images.metahub.space/poster/medium/tt10048342/img",
+      "background": "https://images.metahub.space/background/medium/tt10048342/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Anya Taylor-Joy",
+        "Chloe Pirrie",
+        "Bill Camp",
+        "Marielle Heller"
+      ],
+      "director": [
+        "Scott Frank",
+        "Allan Scott"
+      ],
+      "description": "An orphan with a genius for chess fights addiction on her way to the top.",
+      "trailers": [
+        {
+          "source": "FU854_5itOk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31806037",
+      "type": "series",
+      "name": "Adolescence",
+      "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+      "background": "https://images.metahub.space/background/medium/tt31806037/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Stephen Graham",
+        "Owen Cooper",
+        "Ashley Walters"
+      ],
+      "director": [
+        "Stephen Graham",
+        "Jack Thorne"
+      ],
+      "description": "A family's world falls apart when their thirteen-year-old is arrested for the murder of a classmate.",
+      "trailers": [
+        {
+          "source": "uQ0EGrda6uU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11126994",
+      "type": "series",
+      "name": "Arcane",
+      "poster": "https://images.metahub.space/poster/medium/tt11126994/img",
+      "background": "https://images.metahub.space/background/medium/tt11126994/img",
+      "releaseInfo": "2021–2024",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Kevin Alejandro",
+        "Hailee Steinfeld",
+        "Ella Purnell",
+        "Katie Leung"
+      ],
+      "director": [],
+      "description": "Two sisters end up on opposite sides of a conflict between a rich city and its undercity.",
+      "trailers": [
+        {
+          "source": "W4gLFBNGgiY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14403178",
+      "type": "series",
+      "name": "Beef",
+      "poster": "https://images.metahub.space/poster/medium/tt14403178/img",
+      "background": "https://images.metahub.space/background/medium/tt14403178/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Steven Yeun",
+        "Ali Wong",
+        "Joseph Lee"
+      ],
+      "director": [
+        "Lee Sung Jin"
+      ],
+      "description": "A road rage incident between two strangers grows into a feud that takes over their lives."
+    },
+    {
+      "id": "tt6763664",
+      "type": "series",
+      "name": "The Haunting of Hill House",
+      "poster": "https://images.metahub.space/poster/medium/tt6763664/img",
+      "background": "https://images.metahub.space/background/medium/tt6763664/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Michiel Huisman",
+        "Carla Gugino",
+        "Henry Thomas",
+        "Elizabeth Reaser"
+      ],
+      "director": [
+        "Mike Flanagan"
+      ],
+      "description": "Five siblings are still haunted by the house they lived in as children.",
+      "trailers": [
+        {
+          "source": "cctNrhq0saw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13443470",
+      "type": "series",
+      "name": "Wednesday",
+      "poster": "https://images.metahub.space/poster/medium/tt13443470/img",
+      "background": "https://images.metahub.space/background/medium/tt13443470/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Fantasy"
+      ],
+      "cast": [
+        "Jenna Ortega",
+        "Hunter Doohan",
+        "Percy Hynes White"
+      ],
+      "director": [
+        "Alfred Gough",
+        "Miles Millar"
+      ],
+      "description": "Wednesday Addams investigates a series of killings at her new school for outcasts.",
+      "trailers": [
+        {
+          "source": "SoTmSuThMKc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2707408",
+      "type": "series",
+      "name": "Narcos",
+      "poster": "https://images.metahub.space/poster/medium/tt2707408/img",
+      "background": "https://images.metahub.space/background/medium/tt2707408/img",
+      "releaseInfo": "2015–2017",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Pedro Pascal",
+        "Wagner Moura",
+        "Boyd Holbrook",
+        "Alberto Ammann"
+      ],
+      "director": [
+        "Carlo Bernard",
+        "Chris Brancato",
+        "Doug Miro"
+      ],
+      "description": "DEA agents hunt Pablo Escobar and the cartels that follow him.",
+      "trailers": [
+        {
+          "source": "RNWAKZzgbp4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1856010",
+      "type": "series",
+      "name": "House of Cards",
+      "poster": "https://images.metahub.space/poster/medium/tt1856010/img",
+      "background": "https://images.metahub.space/background/medium/tt1856010/img",
+      "releaseInfo": "2013–2018",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Kevin Spacey",
+        "Michel Gill",
+        "Robin Wright",
+        "Michael Kelly"
+      ],
+      "director": [
+        "Beau Willimon"
+      ],
+      "description": "A ruthless congressman and his wife stop at nothing to gain power in Washington.",
+      "trailers": [
+        {
+          "source": "8QnMmpfKWvo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2372162",
+      "type": "series",
+      "name": "Orange Is the New Black",
+      "poster": "https://images.metahub.space/poster/medium/tt2372162/img",
+      "background": "https://images.metahub.space/background/medium/tt2372162/img",
+      "releaseInfo": "2013–2019",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Taylor Schilling",
+        "Danielle Brooks",
+        "Taryn Manning"
+      ],
+      "director": [],
+      "description": "A woman from a comfortable background adjusts to life in a women's prison.",
+      "trailers": [
+        {
+          "source": "vY0qzXi5oJg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5180504",
+      "type": "series",
+      "name": "The Witcher",
+      "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
+      "background": "https://images.metahub.space/background/medium/tt5180504/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Freya Allan",
+        "Henry Cavill",
+        "Anya Chalotra"
+      ],
+      "director": [
+        "Tomek Baginski"
+      ],
+      "description": "A monster hunter, a sorceress and a princess with a dangerous gift are tied together by destiny.",
+      "trailers": [
+        {
+          "source": "eb90gqGYP9c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3398228",
+      "type": "series",
+      "name": "BoJack Horseman",
+      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "background": "https://images.metahub.space/background/medium/tt3398228/img",
+      "releaseInfo": "2014–2020",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Will Arnett",
+        "Amy Sedaris",
+        "Alison Brie",
+        "Aaron Paul"
+      ],
+      "director": [
+        "Raphael Bob-Waksberg"
+      ],
+      "description": "A washed-up sitcom star who happens to be a horse tries to become a better person.",
+      "trailers": [
+        {
+          "source": "QxIXxrUQKYw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13649112",
+      "type": "series",
+      "name": "Baby Reindeer",
+      "poster": "https://images.metahub.space/poster/medium/tt13649112/img",
+      "background": "https://images.metahub.space/background/medium/tt13649112/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Richard Gadd",
+        "Jessica Gunning",
+        "Nava Mau"
+      ],
+      "director": [
+        "Richard Gadd"
+      ],
+      "description": "A struggling comedian shows kindness to a lonely woman, and she begins to stalk him."
+    },
+    {
+      "id": "tt13016388",
+      "type": "series",
+      "name": "3 Body Problem",
+      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+      "background": "https://images.metahub.space/background/medium/tt13016388/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Sea Shimooka",
+        "Jovan Adepo",
+        "Liam Cunningham",
+        "Eiza González"
+      ],
+      "director": [],
+      "description": "Scientists discover that a decision made in 1960s China has drawn an alien civilisation toward Earth.",
+      "trailers": [
+        {
+          "source": "5lj99Uz1d50",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt17491088",
+      "type": "series",
+      "name": "The Diplomat",
+      "poster": "https://images.metahub.space/poster/medium/tt17491088/img",
+      "background": "https://images.metahub.space/background/medium/tt17491088/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Keri Russell",
+        "Rufus Sewell",
+        "Ali Ahn",
+        "Ato Essandoh"
+      ],
+      "director": [
+        "Debora Cahn"
+      ],
+      "description": "A career diplomat becomes US ambassador to Britain in the middle of a crisis."
+    },
+    {
+      "id": "tt7909970",
+      "type": "series",
+      "name": "Unbelievable",
+      "poster": "https://images.metahub.space/poster/medium/tt7909970/img",
+      "background": "https://images.metahub.space/background/medium/tt7909970/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Kaitlyn Dever",
+        "Toni Collette",
+        "Merritt Wever"
+      ],
+      "director": [
+        "Susannah Grant",
+        "Michael Chabon",
+        "Ayelet Waldman"
+      ],
+      "description": "Two detectives follow a trail of attacks linked to a teenager who was accused of lying."
+    }
+  ]
+}

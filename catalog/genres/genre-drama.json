@@ -1,0 +1,534 @@
+{
+  "metas": [
+    {
+      "id": "tt0111161",
+      "type": "movie",
+      "name": "The Shawshank Redemption",
+      "poster": "https://images.metahub.space/poster/medium/tt0111161/img",
+      "background": "https://images.metahub.space/background/medium/tt0111161/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Tim Robbins",
+        "Morgan Freeman",
+        "Bob Gunton",
+        "William Sadler"
+      ],
+      "director": [
+        "Frank Darabont"
+      ],
+      "description": "A banker sentenced to life for murder finds friendship and quiet hope inside a brutal prison.",
+      "trailers": [
+        {
+          "source": "PLl99DlL6b4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0108052",
+      "type": "movie",
+      "name": "Schindler's List",
+      "poster": "https://images.metahub.space/poster/medium/tt0108052/img",
+      "background": "https://images.metahub.space/background/medium/tt0108052/img",
+      "releaseInfo": "1993",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Liam Neeson",
+        "Ralph Fiennes",
+        "Ben Kingsley",
+        "Caroline Goodall"
+      ],
+      "director": [
+        "Steven Spielberg"
+      ],
+      "description": "A German businessman saves more than a thousand Jews from the Holocaust by employing them in his factory."
+    },
+    {
+      "id": "tt0109830",
+      "type": "movie",
+      "name": "Forrest Gump",
+      "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
+      "background": "https://images.metahub.space/background/medium/tt0109830/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise",
+        "Rebecca Williams"
+      ],
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "description": "A kind man with a low IQ drifts through decades of American history, always thinking of his childhood love.",
+      "trailers": [
+        {
+          "source": "0jKUpBmYO1Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0050083",
+      "type": "movie",
+      "name": "12 Angry Men",
+      "poster": "https://images.metahub.space/poster/medium/tt0050083/img",
+      "background": "https://images.metahub.space/background/medium/tt0050083/img",
+      "releaseInfo": "1957",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Henry Fonda",
+        "Lee J. Cobb",
+        "Martin Balsam",
+        "John Fiedler"
+      ],
+      "director": [
+        "Sidney Lumet"
+      ],
+      "description": "One juror asks eleven others to take a second look at a murder case that seems settled."
+    },
+    {
+      "id": "tt0073486",
+      "type": "movie",
+      "name": "One Flew Over the Cuckoo's Nest",
+      "poster": "https://images.metahub.space/poster/medium/tt0073486/img",
+      "background": "https://images.metahub.space/background/medium/tt0073486/img",
+      "releaseInfo": "1975",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Jack Nicholson",
+        "Louise Fletcher",
+        "Michael Berryman",
+        "Peter Brocco"
+      ],
+      "director": [
+        "Miloš Forman"
+      ],
+      "description": "A rebellious patient shakes up a mental hospital ward ruled by a controlling nurse."
+    },
+    {
+      "id": "tt0469494",
+      "type": "movie",
+      "name": "There Will Be Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt0469494/img",
+      "background": "https://images.metahub.space/background/medium/tt0469494/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Daniel Day-Lewis",
+        "Paul Dano",
+        "Ciarán Hinds",
+        "Martin Stringer"
+      ],
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "description": "An oil prospector's hunger for wealth sets him against a young preacher."
+    },
+    {
+      "id": "tt2582802",
+      "type": "movie",
+      "name": "Whiplash",
+      "poster": "https://images.metahub.space/poster/medium/tt2582802/img",
+      "background": "https://images.metahub.space/background/medium/tt2582802/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "cast": [
+        "Miles Teller",
+        "J.K. Simmons",
+        "Melissa Benoist",
+        "Paul Reiser"
+      ],
+      "director": [
+        "Damien Chazelle"
+      ],
+      "description": "A young drummer is pushed to breaking point by a ruthless teacher.",
+      "trailers": [
+        {
+          "source": "Q7kZy3T6vRM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0119217",
+      "type": "movie",
+      "name": "Good Will Hunting",
+      "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
+      "background": "https://images.metahub.space/background/medium/tt0119217/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Robin Williams",
+        "Matt Damon",
+        "Ben Affleck"
+      ],
+      "director": [
+        "Gus Van Sant"
+      ],
+      "description": "A janitor with a gift for mathematics gets help from a therapist to face his past.",
+      "trailers": [
+        {
+          "source": "_X0XUBOcsxI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4034228",
+      "type": "movie",
+      "name": "Manchester by the Sea",
+      "poster": "https://images.metahub.space/poster/medium/tt4034228/img",
+      "background": "https://images.metahub.space/background/medium/tt4034228/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Casey Affleck",
+        "Michelle Williams",
+        "Kyle Chandler",
+        "Lucas Hedges",
+        "Ivy O'Brien"
+      ],
+      "director": [
+        "Kenneth Lonergan"
+      ],
+      "description": "A withdrawn janitor returns to his home town to care for his teenage nephew."
+    },
+    {
+      "id": "tt6751668",
+      "type": "movie",
+      "name": "Parasite",
+      "poster": "https://images.metahub.space/poster/medium/tt6751668/img",
+      "background": "https://images.metahub.space/background/medium/tt6751668/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Song Kang-ho",
+        "Lee Sun-kyun",
+        "Cho Yeo-jeong"
+      ],
+      "director": [
+        "Bong Joon Ho"
+      ],
+      "description": "The members of a poor family talk their way into working for a rich one.",
+      "trailers": [
+        {
+          "source": "bM9QabAojCg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0120689",
+      "type": "movie",
+      "name": "The Green Mile",
+      "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
+      "background": "https://images.metahub.space/background/medium/tt0120689/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Michael Clarke Duncan",
+        "David Morse"
+      ],
+      "director": [
+        "Frank Darabont"
+      ],
+      "description": "Prison guards on death row discover that a gentle giant awaiting execution has a miraculous gift.",
+      "trailers": [
+        {
+          "source": "Bg7epsq0OIQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0075314",
+      "type": "movie",
+      "name": "Taxi Driver",
+      "poster": "https://images.metahub.space/poster/medium/tt0075314/img",
+      "background": "https://images.metahub.space/background/medium/tt0075314/img",
+      "releaseInfo": "1976",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Jodie Foster",
+        "Cybill Shepherd",
+        "Diahnne Abbott"
+      ],
+      "director": [
+        "Martin Scorsese"
+      ],
+      "description": "A lonely veteran driving a cab through night-time New York slides toward violence."
+    },
+    {
+      "id": "tt7653254",
+      "type": "movie",
+      "name": "Marriage Story",
+      "poster": "https://images.metahub.space/poster/medium/tt7653254/img",
+      "background": "https://images.metahub.space/background/medium/tt7653254/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Julia Greer"
+      ],
+      "director": [
+        "Noah Baumbach"
+      ],
+      "description": "A theatre director and an actress go through a painful divorce while raising their son."
+    },
+    {
+      "id": "tt1285016",
+      "type": "movie",
+      "name": "The Social Network",
+      "poster": "https://images.metahub.space/poster/medium/tt1285016/img",
+      "background": "https://images.metahub.space/background/medium/tt1285016/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "cast": [
+        "Jesse Eisenberg",
+        "Andrew Garfield",
+        "Justin Timberlake"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "Mark Zuckerberg creates Facebook and ends up in court with his closest friend.",
+      "trailers": [
+        {
+          "source": "rBCNU0XT9GY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3170832",
+      "type": "movie",
+      "name": "Room",
+      "poster": "https://images.metahub.space/poster/medium/tt3170832/img",
+      "background": "https://images.metahub.space/background/medium/tt3170832/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Brie Larson",
+        "Jacob Tremblay",
+        "Sean Bridgers",
+        "Wendy Crewson"
+      ],
+      "director": [
+        "Lenny Abrahamson"
+      ],
+      "description": "A young mother and her five-year-old son live as captives in a single small room."
+    },
+    {
+      "id": "tt4975722",
+      "type": "movie",
+      "name": "Moonlight",
+      "poster": "https://images.metahub.space/poster/medium/tt4975722/img",
+      "background": "https://images.metahub.space/background/medium/tt4975722/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Mahershala Ali",
+        "Naomie Harris",
+        "Trevante Rhodes",
+        "Alex R. Hibbert",
+        "Shariff Earp"
+      ],
+      "director": [
+        "Barry Jenkins"
+      ],
+      "description": "Three chapters follow a young Black man growing up in Miami and coming to terms with who he is."
+    },
+    {
+      "id": "tt0056592",
+      "type": "movie",
+      "name": "To Kill a Mockingbird",
+      "poster": "https://images.metahub.space/poster/medium/tt0056592/img",
+      "background": "https://images.metahub.space/background/medium/tt0056592/img",
+      "releaseInfo": "1962",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Gregory Peck",
+        "John Megna",
+        "Frank Overton",
+        "Rosemary Murphy"
+      ],
+      "director": [
+        "Robert Mulligan"
+      ],
+      "description": "In the Depression-era South, a lawyer defends a Black man falsely accused of rape as his children look on."
+    },
+    {
+      "id": "tt0180093",
+      "type": "movie",
+      "name": "Requiem for a Dream",
+      "poster": "https://images.metahub.space/poster/medium/tt0180093/img",
+      "background": "https://images.metahub.space/background/medium/tt0180093/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Ellen Burstyn",
+        "Jared Leto",
+        "Jennifer Connelly"
+      ],
+      "director": [
+        "Darren Aronofsky"
+      ],
+      "description": "Four people in Coney Island watch their dreams be swallowed by addiction.",
+      "trailers": [
+        {
+          "source": "NEKjZSTo0Uk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0169547",
+      "type": "movie",
+      "name": "American Beauty",
+      "poster": "https://images.metahub.space/poster/medium/tt0169547/img",
+      "background": "https://images.metahub.space/background/medium/tt0169547/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Kevin Spacey",
+        "Annette Bening",
+        "Thora Birch",
+        "Wes Bentley"
+      ],
+      "director": [
+        "Sam Mendes"
+      ],
+      "description": "A suburban father in a midlife crisis becomes fixated on his daughter's friend."
+    },
+    {
+      "id": "tt10272386",
+      "type": "movie",
+      "name": "The Father",
+      "poster": "https://images.metahub.space/poster/medium/tt10272386/img",
+      "background": "https://images.metahub.space/background/medium/tt10272386/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Anthony Hopkins",
+        "Olivia Colman",
+        "Mark Gatiss",
+        "Olivia Williams"
+      ],
+      "director": [
+        "Florian Zeller"
+      ],
+      "description": "An elderly man refuses help from his daughter as his grip on time and place slips."
+    },
+    {
+      "id": "tt15398776",
+      "type": "movie",
+      "name": "Oppenheimer",
+      "poster": "https://images.metahub.space/poster/medium/tt15398776/img",
+      "background": "https://images.metahub.space/background/medium/tt15398776/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Cillian Murphy",
+        "Emily Blunt",
+        "Matt Damon",
+        "Robert Downey Jr."
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "Physicist J. Robert Oppenheimer leads the race to build the atomic bomb and faces what it means.",
+      "trailers": [
+        {
+          "source": "qiuSBWVdgLI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0097165",
+      "type": "movie",
+      "name": "Dead Poets Society",
+      "poster": "https://images.metahub.space/poster/medium/tt0097165/img",
+      "background": "https://images.metahub.space/background/medium/tt0097165/img",
+      "releaseInfo": "1989",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Robin Williams",
+        "Robert Sean Leonard",
+        "Ethan Hawke",
+        "Josh Charles"
+      ],
+      "director": [
+        "Peter Weir"
+      ],
+      "description": "An unusual English teacher encourages the boys of a strict school to think for themselves."
+    }
+  ]
+}

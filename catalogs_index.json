@@ -1,0 +1,490 @@
+{
+  "schema": 1,
+  "addon": {
+    "id": "io.github.queued",
+    "name": "Queued",
+    "version": "1.0.0",
+    "support": {
+      "kofi": "",
+      "githubSponsors": ""
+    },
+    "description": "Ready-made movie and series rows for Stremio, AIOStreams and Fusion. No account, no server."
+  },
+  "credits": {
+    "ratings": "TMDB",
+    "notice": "This product uses the TMDB API but is not endorsed or certified by TMDB."
+  },
+  "updated": "2026-12-31T01:49:15Z",
+  "categories": [
+    {
+      "id": "trending",
+      "name": "Trending"
+    },
+    {
+      "id": "4k-showcase",
+      "name": "4K Showcase"
+    },
+    {
+      "id": "streaming",
+      "name": "Streaming"
+    },
+    {
+      "id": "genres",
+      "name": "Genres"
+    },
+    {
+      "id": "anime",
+      "name": "Anime"
+    },
+    {
+      "id": "sci-fi",
+      "name": "Sci-Fi & Mind-Bending"
+    },
+    {
+      "id": "studios",
+      "name": "Studios"
+    },
+    {
+      "id": "decades",
+      "name": "Decades"
+    },
+    {
+      "id": "awards",
+      "name": "Awards"
+    },
+    {
+      "id": "kids-family",
+      "name": "Kids & Family"
+    }
+  ],
+  "catalogs": [
+    {
+      "id": "trending-movies",
+      "name": "Trending movies",
+      "type": "movie",
+      "category": "trending",
+      "path": "catalog/trending/trending-movies.json",
+      "count": 24,
+      "description": "Movies people are watching now, refreshed daily.",
+      "default": true,
+      "source": {
+        "kind": "cinemeta",
+        "type": "movie",
+        "catalog": "top",
+        "limit": 24
+      }
+    },
+    {
+      "id": "trending-series",
+      "name": "Trending series",
+      "type": "series",
+      "category": "trending",
+      "path": "catalog/trending/trending-series.json",
+      "count": 24,
+      "description": "Series people are watching now, refreshed daily.",
+      "default": true,
+      "source": {
+        "kind": "cinemeta",
+        "type": "series",
+        "catalog": "top",
+        "limit": 24
+      }
+    },
+    {
+      "id": "4k-showcase-movies",
+      "name": "4K showcase movies",
+      "type": "movie",
+      "category": "4k-showcase",
+      "path": "catalog/4k-showcase/4k-showcase-movies.json",
+      "count": 23,
+      "description": "Movies worth seeing in 4K, picked for photography, scale and sound.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "4k-showcase-series",
+      "name": "4K showcase series",
+      "type": "series",
+      "category": "4k-showcase",
+      "path": "catalog/4k-showcase/4k-showcase-series.json",
+      "count": 22,
+      "description": "Series released in 4K, from nature films to big-budget fantasy.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "streaming-netflix",
+      "name": "Netflix",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-netflix.json",
+      "count": 22,
+      "description": "Netflix originals: series made for Netflix.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "streaming-hbo-max",
+      "name": "HBO Max",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-hbo-max.json",
+      "count": 22,
+      "description": "HBO and HBO Max originals: series made for the channel or its streaming service.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "streaming-disney-plus",
+      "name": "Disney+",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-disney-plus.json",
+      "count": 20,
+      "description": "Disney+ originals: series made for Disney+, mostly Star Wars and Marvel.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "streaming-prime-video",
+      "name": "Prime Video",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-prime-video.json",
+      "count": 21,
+      "description": "Prime Video originals: series made for Amazon.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "streaming-apple-tv",
+      "name": "Apple TV",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-apple-tv.json",
+      "count": 20,
+      "description": "Apple TV originals: series made for Apple TV.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "streaming-hulu",
+      "name": "Hulu",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-hulu.json",
+      "count": 21,
+      "description": "Hulu originals: series made for or with Hulu.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "streaming-paramount-plus",
+      "name": "Paramount+",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-paramount-plus.json",
+      "count": 18,
+      "description": "Paramount+ originals, including shows from when it was CBS All Access.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "streaming-peacock",
+      "name": "Peacock",
+      "type": "series",
+      "category": "streaming",
+      "path": "catalog/streaming/streaming-peacock.json",
+      "count": 19,
+      "description": "Peacock originals: series made for or with Peacock.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-action",
+      "name": "Action",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-action.json",
+      "count": 21,
+      "description": "Action movies with set pieces worth rewatching.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "genre-adventure",
+      "name": "Adventure",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-adventure.json",
+      "count": 21,
+      "description": "Adventure movies: quests, treasure and long journeys.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-animation",
+      "name": "Animation",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-animation.json",
+      "count": 22,
+      "description": "Animated movies from around the world.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-comedy",
+      "name": "Comedy",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-comedy.json",
+      "count": 22,
+      "description": "Comedy movies from Some Like It Hot to The Holdovers.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "genre-crime",
+      "name": "Crime",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-crime.json",
+      "count": 22,
+      "description": "Crime movies: gangsters, heists and the people chasing them.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-drama",
+      "name": "Drama",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-drama.json",
+      "count": 22,
+      "description": "Drama movies with big performances and lasting stories.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-fantasy",
+      "name": "Fantasy",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-fantasy.json",
+      "count": 21,
+      "description": "Fantasy movies: magic, myth and other lands.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-horror",
+      "name": "Horror",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-horror.json",
+      "count": 22,
+      "description": "Horror movies, from classics to recent hits.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "genre-mystery",
+      "name": "Mystery",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-mystery.json",
+      "count": 22,
+      "description": "Mystery movies that keep you guessing.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-romance",
+      "name": "Romance",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-romance.json",
+      "count": 22,
+      "description": "Romance movies, happy endings not guaranteed.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-thriller",
+      "name": "Thriller",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-thriller.json",
+      "count": 22,
+      "description": "Thriller movies that tighten the screws.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "genre-documentary",
+      "name": "Documentary",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-documentary.json",
+      "count": 20,
+      "description": "Documentary movies on music, nature, crime and history.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "genre-western",
+      "name": "Western",
+      "type": "movie",
+      "category": "genres",
+      "path": "catalog/genres/genre-western.json",
+      "count": 20,
+      "description": "Western movies, from classics to modern takes.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "anime-series",
+      "name": "Anime series",
+      "type": "series",
+      "category": "anime",
+      "path": "catalog/anime/anime-series.json",
+      "count": 24,
+      "description": "Well-loved anime series, old and new.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "anime-movies",
+      "name": "Anime movies",
+      "type": "movie",
+      "category": "anime",
+      "path": "catalog/anime/anime-movies.json",
+      "count": 24,
+      "description": "Japanese animated movies from Akira to The Boy and the Heron.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "mind-bending-movies",
+      "name": "Mind-bending movies",
+      "type": "movie",
+      "category": "sci-fi",
+      "path": "catalog/sci-fi/mind-bending-movies.json",
+      "count": 24,
+      "description": "Movies that play with time, memory and what is real.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "sci-fi-series",
+      "name": "Sci-fi series",
+      "type": "series",
+      "category": "sci-fi",
+      "path": "catalog/sci-fi/sci-fi-series.json",
+      "count": 24,
+      "description": "Space, strange science and other worlds.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "a24",
+      "name": "A24",
+      "type": "movie",
+      "category": "studios",
+      "path": "catalog/studios/a24.json",
+      "count": 24,
+      "description": "Movies released by A24.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "pixar",
+      "name": "Pixar",
+      "type": "movie",
+      "category": "studios",
+      "path": "catalog/studios/pixar.json",
+      "count": 23,
+      "description": "Feature films from Pixar.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "studio-ghibli",
+      "name": "Studio Ghibli",
+      "type": "movie",
+      "category": "studios",
+      "path": "catalog/studios/studio-ghibli.json",
+      "count": 21,
+      "description": "Feature films from Studio Ghibli.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "best-of-the-80s",
+      "name": "Best of the 80s",
+      "type": "movie",
+      "category": "decades",
+      "path": "catalog/decades/best-of-the-80s.json",
+      "count": 24,
+      "description": "Standout movies released from 1980 to 1989.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "best-of-the-90s",
+      "name": "Best of the 90s",
+      "type": "movie",
+      "category": "decades",
+      "path": "catalog/decades/best-of-the-90s.json",
+      "count": 24,
+      "description": "Standout movies released from 1990 to 1999.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "best-picture-winners",
+      "name": "Best Picture winners",
+      "type": "movie",
+      "category": "awards",
+      "path": "catalog/awards/best-picture-winners.json",
+      "count": 24,
+      "description": "Winners of the Academy Award for Best Picture, newest first.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "emmy-best-drama",
+      "name": "Emmy winners: best drama",
+      "type": "series",
+      "category": "awards",
+      "path": "catalog/awards/emmy-best-drama.json",
+      "count": 22,
+      "description": "Winners of the Emmy for Outstanding Drama Series, from Hill Street Blues to The Pitt.",
+      "default": false,
+      "source": null
+    },
+    {
+      "id": "family-movies",
+      "name": "Family movies",
+      "type": "movie",
+      "category": "kids-family",
+      "path": "catalog/kids-family/family-movies.json",
+      "count": 24,
+      "description": "Movies for children and adults to watch together.",
+      "default": true,
+      "source": null
+    },
+    {
+      "id": "kids-series",
+      "name": "Kids series",
+      "type": "series",
+      "category": "kids-family",
+      "path": "catalog/kids-family/kids-series.json",
+      "count": 22,
+      "description": "Series for younger viewers, most of them animated.",
+      "default": false,
+      "source": null
+    }
+  ]
+}

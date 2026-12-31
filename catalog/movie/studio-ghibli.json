@@ -1,0 +1,503 @@
+{
+  "metas": [
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+      "background": "https://images.metahub.space/background/medium/tt0245429/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "cast": [
+        "Miyu Irino",
+        "Rumi Hiiragi",
+        "Mari Natsuki",
+        "Takashi Naitô"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A girl must work in a bathhouse for spirits to free her parents, who have been turned into pigs.",
+      "trailers": [
+        {
+          "source": "GAp2_0JJskk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
+      "background": "https://images.metahub.space/background/medium/tt0096283/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "cast": [
+        "Hitoshi Takagi",
+        "Noriko Hidaka",
+        "Chika Sakamoto",
+        "Shigesato Itoi"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "Two sisters move to the countryside and befriend the gentle spirits of the forest."
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+      "background": "https://images.metahub.space/background/medium/tt0119698/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "cast": [
+        "Yôji Matsuda",
+        "Yuriko Ishida",
+        "Yûko Tanaka",
+        "Kaoru Kobayashi"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A cursed prince is caught in a war between a mining town and the gods of the forest."
+    },
+    {
+      "id": "tt0347149",
+      "type": "movie",
+      "name": "Howl's Moving Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
+      "background": "https://images.metahub.space/background/medium/tt0347149/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "cast": [
+        "Chieko Baishō",
+        "Takuya Kimura",
+        "Tatsuya Gashûin",
+        "Akihiro Miwa"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A young woman cursed with old age finds refuge in a wizard's walking castle.",
+      "trailers": [
+        {
+          "source": "ARCQf2CEr8k",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0097814",
+      "type": "movie",
+      "name": "Kiki's Delivery Service",
+      "poster": "https://images.metahub.space/poster/medium/tt0097814/img",
+      "background": "https://images.metahub.space/background/medium/tt0097814/img",
+      "releaseInfo": "1989",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "cast": [
+        "Minami Takayama",
+        "Rei Sakuma",
+        "Mieko Nobusawa"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A thirteen-year-old witch moves to a seaside city and starts a flying delivery service."
+    },
+    {
+      "id": "tt0092067",
+      "type": "movie",
+      "name": "Castle in the Sky",
+      "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
+      "background": "https://images.metahub.space/background/medium/tt0092067/img",
+      "releaseInfo": "1986",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family"
+      ],
+      "cast": [
+        "Mayumi Tanaka",
+        "Keiko Yokozawa",
+        "Kotoe Hatsui"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A girl with a glowing crystal and a young engineer search for a legendary floating city."
+    },
+    {
+      "id": "tt0095327",
+      "type": "movie",
+      "name": "Grave of the Fireflies",
+      "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+      "background": "https://images.metahub.space/background/medium/tt0095327/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Animation",
+        "Drama",
+        "War"
+      ],
+      "cast": [
+        "Tsutomu Tatsumi",
+        "Ayano Shiraishi",
+        "Akemi Yamaguchi",
+        "Yoshiko Shinohara"
+      ],
+      "director": [
+        "Isao Takahata"
+      ],
+      "description": "A teenage boy and his little sister struggle to survive in Japan at the end of the Second World War."
+    },
+    {
+      "id": "tt2013293",
+      "type": "movie",
+      "name": "The Wind Rises",
+      "poster": "https://images.metahub.space/poster/medium/tt2013293/img",
+      "background": "https://images.metahub.space/background/medium/tt2013293/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Biography",
+        "Drama"
+      ],
+      "cast": [
+        "Hideaki Anno",
+        "Hidetoshi Nishijima",
+        "Miori Takimoto"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A dreamer becomes the designer of the aircraft that Japan will use in the Second World War."
+    },
+    {
+      "id": "tt0113824",
+      "type": "movie",
+      "name": "Whisper of the Heart",
+      "poster": "https://images.metahub.space/poster/medium/tt0113824/img",
+      "background": "https://images.metahub.space/background/medium/tt0113824/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Yoko Honna",
+        "Issei Takahashi",
+        "Takashi Tachibana",
+        "Shigeru Muroi",
+        "Shigeru Tsuyuguchi"
+      ],
+      "director": [
+        "Yoshifumi Kondô"
+      ],
+      "description": "A bookish girl discovers that the same boy has borrowed every library book before her."
+    },
+    {
+      "id": "tt0104652",
+      "type": "movie",
+      "name": "Porco Rosso",
+      "poster": "https://images.metahub.space/poster/medium/tt0104652/img",
+      "background": "https://images.metahub.space/background/medium/tt0104652/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Shûichirô Moriyama",
+        "Tokiko Katô",
+        "Bunshi Katsura VI"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A pilot cursed with the face of a pig fights sky pirates over the Adriatic between the wars."
+    },
+    {
+      "id": "tt0876563",
+      "type": "movie",
+      "name": "Ponyo",
+      "poster": "https://images.metahub.space/poster/medium/tt0876563/img",
+      "background": "https://images.metahub.space/background/medium/tt0876563/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Tomoko Yamaguchi",
+        "Kazushige Nagashima",
+        "Yûki Amami"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A five-year-old boy befriends a goldfish who wants to become a girl."
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "The Tale of The Princess Kaguya",
+      "poster": "https://images.metahub.space/poster/medium/tt2576852/img",
+      "background": "https://images.metahub.space/background/medium/tt2576852/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Chloë Grace Moretz",
+        "James Caan",
+        "Mary Steenburgen",
+        "James Marsden",
+        "Aki Asakura"
+      ],
+      "director": [
+        "Isao Takahata"
+      ],
+      "description": "A tiny girl found inside a bamboo stalk grows into a noble lady against her own wishes."
+    },
+    {
+      "id": "tt1568921",
+      "type": "movie",
+      "name": "The Secret World of Arrietty",
+      "poster": "https://images.metahub.space/poster/medium/tt1568921/img",
+      "background": "https://images.metahub.space/background/medium/tt1568921/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Mirai Shida",
+        "Ryûnosuke Kamiki",
+        "Tatsuya Fujiwara"
+      ],
+      "director": [
+        "Hiromasa Yonebayashi"
+      ],
+      "description": "A family of tiny people who live under the floorboards is discovered by a human boy."
+    },
+    {
+      "id": "tt3398268",
+      "type": "movie",
+      "name": "When Marnie Was There",
+      "poster": "https://images.metahub.space/poster/medium/tt3398268/img",
+      "background": "https://images.metahub.space/background/medium/tt3398268/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Sara Takatsuki",
+        "Kasumi Arimura",
+        "Nanako Matsushima",
+        "Susumu Terajima",
+        "Toshie Negishi"
+      ],
+      "director": [
+        "Hiromasa Yonebayashi"
+      ],
+      "description": "A lonely girl sent to the seaside befriends a mysterious blonde girl in an old mansion."
+    },
+    {
+      "id": "tt0102587",
+      "type": "movie",
+      "name": "Only Yesterday",
+      "poster": "https://images.metahub.space/poster/medium/tt0102587/img",
+      "background": "https://images.metahub.space/background/medium/tt0102587/img",
+      "releaseInfo": "1991",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Miki Imai",
+        "Toshirô Yanagiba",
+        "Yoko Honna",
+        "Mayumi Izuka",
+        "Mei Oshitani"
+      ],
+      "director": [
+        "Isao Takahata"
+      ],
+      "description": "On a trip to the countryside, a Tokyo office worker looks back on being ten years old."
+    },
+    {
+      "id": "tt0347618",
+      "type": "movie",
+      "name": "The Cat Returns",
+      "poster": "https://images.metahub.space/poster/medium/tt0347618/img",
+      "background": "https://images.metahub.space/background/medium/tt0347618/img",
+      "releaseInfo": "2002",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Chizuru Ikewaki",
+        "Yoshihiko Hakamada",
+        "Aki Maeda",
+        "Takayuki Yamada",
+        "Hitomi Satô"
+      ],
+      "director": [
+        "Hiroyuki Morita"
+      ],
+      "description": "A girl who saves a cat is invited to the Cat Kingdom and may never be allowed to leave."
+    },
+    {
+      "id": "tt1798188",
+      "type": "movie",
+      "name": "From Up on Poppy Hill",
+      "poster": "https://images.metahub.space/poster/medium/tt1798188/img",
+      "background": "https://images.metahub.space/background/medium/tt1798188/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Sarah Bolger",
+        "Chris Noth",
+        "Anton Yelchin",
+        "Christina Hendricks",
+        "Masami Nagasawa"
+      ],
+      "director": [
+        "Gorô Miyazaki"
+      ],
+      "description": "In 1963 Yokohama, two students try to save their school clubhouse and uncover a family secret."
+    },
+    {
+      "id": "tt0110008",
+      "type": "movie",
+      "name": "Pom Poko",
+      "poster": "https://images.metahub.space/poster/medium/tt0110008/img",
+      "background": "https://images.metahub.space/background/medium/tt0110008/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Shinchô Kokontei",
+        "Makoto Nonomura",
+        "Yuriko Ishida",
+        "Norihei Miki",
+        "Nijiko Kiyokawa"
+      ],
+      "director": [
+        "Isao Takahata"
+      ],
+      "description": "Shape-shifting raccoon dogs fight to save their forest from Tokyo's growing suburbs."
+    },
+    {
+      "id": "tt0206013",
+      "type": "movie",
+      "name": "My Neighbors the Yamadas",
+      "poster": "https://images.metahub.space/poster/medium/tt0206013/img",
+      "background": "https://images.metahub.space/background/medium/tt0206013/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Yukiji Asaoka",
+        "Tôru Masuoka",
+        "Masako Araki",
+        "Hayato Isohata",
+        "Naomi Uno"
+      ],
+      "director": [
+        "Isao Takahata"
+      ],
+      "description": "Short comic sketches follow the everyday life of a slightly chaotic Japanese family."
+    },
+    {
+      "id": "tt0495596",
+      "type": "movie",
+      "name": "Tales from Earthsea",
+      "poster": "https://images.metahub.space/poster/medium/tt0495596/img",
+      "background": "https://images.metahub.space/background/medium/tt0495596/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Fantasy"
+      ],
+      "cast": [
+        "Timothy Dalton",
+        "Willem Dafoe",
+        "Mariska Hargitay",
+        "Jun'ichi Okada",
+        "Aoi Teshima"
+      ],
+      "director": [
+        "Gorô Miyazaki"
+      ],
+      "description": "A prince on the run meets a wise wizard as magic drains from the world."
+    },
+    {
+      "id": "tt6587046",
+      "type": "movie",
+      "name": "The Boy and the Heron",
+      "poster": "https://images.metahub.space/poster/medium/tt6587046/img",
+      "background": "https://images.metahub.space/background/medium/tt6587046/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Soma Santoki",
+        "Masaki Suda",
+        "Kô Shibasaki",
+        "Aimyon",
+        "Yoshino Kimura"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "Grieving for his mother, a boy follows a talking heron into another world."
+    }
+  ]
+}

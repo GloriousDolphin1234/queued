@@ -1,0 +1,537 @@
+{
+  "metas": [
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
+      "background": "https://images.metahub.space/background/medium/tt31938062/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Noah Wyle",
+        "Patrick Ball",
+        "Katherine LaNasa",
+        "Fiona Dourif"
+      ],
+      "director": [
+        "R. Scott Gemmill"
+      ],
+      "description": "Each season follows one gruelling shift in a Pittsburgh emergency room.",
+      "trailers": [
+        {
+          "source": "ufR_08V38sQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2788316",
+      "type": "series",
+      "name": "Shōgun",
+      "poster": "https://images.metahub.space/poster/medium/tt2788316/img",
+      "background": "https://images.metahub.space/background/medium/tt2788316/img",
+      "releaseInfo": "2024–2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Cosmo Jarvis",
+        "Hiroyuki Sanada",
+        "Anna Sawai",
+        "Tadanobu Asano"
+      ],
+      "director": [
+        "Rachel Kondo",
+        "Justin Marks"
+      ],
+      "description": "An English sailor shipwrecked in feudal Japan becomes part of a powerful lord's fight for survival.",
+      "trailers": [
+        {
+          "source": "wPL80Xqc_f4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7660850",
+      "type": "series",
+      "name": "Succession",
+      "poster": "https://images.metahub.space/poster/medium/tt7660850/img",
+      "background": "https://images.metahub.space/background/medium/tt7660850/img",
+      "releaseInfo": "2018–2023",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Nicholas Braun",
+        "Brian Cox",
+        "Kieran Culkin",
+        "Peter Friedman"
+      ],
+      "director": [
+        "Jesse Armstrong"
+      ],
+      "description": "The children of a media tycoon fight each other for control of the family company.",
+      "trailers": [
+        {
+          "source": "OzYxJV_rmE8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4786824",
+      "type": "series",
+      "name": "The Crown",
+      "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+      "background": "https://images.metahub.space/background/medium/tt4786824/img",
+      "releaseInfo": "2016–2023",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Claire Foy",
+        "Olivia Colman",
+        "Imelda Staunton",
+        "Matt Smith"
+      ],
+      "director": [
+        "Peter Morgan"
+      ],
+      "description": "The reign of Queen Elizabeth II, from her wedding to the early 21st century.",
+      "trailers": [
+        {
+          "source": "JWtnJjn6ng0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+      "background": "https://images.metahub.space/background/medium/tt0944947/img",
+      "releaseInfo": "2011–2019",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Emilia Clarke",
+        "Peter Dinklage",
+        "Kit Harington",
+        "Lena Headey"
+      ],
+      "director": [
+        "David Benioff",
+        "D.B. Weiss"
+      ],
+      "description": "Noble families fight for the Iron Throne while an ancient threat stirs in the north.",
+      "trailers": [
+        {
+          "source": "KPLWWIOCOOQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5834204",
+      "type": "series",
+      "name": "The Handmaid's Tale",
+      "poster": "https://images.metahub.space/poster/medium/tt5834204/img",
+      "background": "https://images.metahub.space/background/medium/tt5834204/img",
+      "releaseInfo": "2017–2025",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Elisabeth Moss",
+        "Max Minghella",
+        "Amanda Brugel",
+        "Yvonne Strahovski"
+      ],
+      "director": [
+        "Bruce Miller"
+      ],
+      "description": "In a brutal theocracy, a woman forced to bear children for the powerful fights to survive.",
+      "trailers": [
+        {
+          "source": "XIpUWQpvGXg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0903747",
+      "type": "series",
+      "name": "Breaking Bad",
+      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
+      "background": "https://images.metahub.space/background/medium/tt0903747/img",
+      "releaseInfo": "2008–2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Bryan Cranston",
+        "Aaron Paul",
+        "Anna Gunn",
+        "Dean Norris"
+      ],
+      "director": [
+        "Vince Gilligan"
+      ],
+      "description": "A chemistry teacher with cancer starts making methamphetamine to provide for his family.",
+      "trailers": [
+        {
+          "source": "VFkjBy2b50Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1796960",
+      "type": "series",
+      "name": "Homeland",
+      "poster": "https://images.metahub.space/poster/medium/tt1796960/img",
+      "background": "https://images.metahub.space/background/medium/tt1796960/img",
+      "releaseInfo": "2011–2020",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Claire Danes",
+        "Mandy Patinkin",
+        "Rupert Friend",
+        "F. Murray Abraham"
+      ],
+      "director": [
+        "Alex Gansa",
+        "Howard Gordon"
+      ],
+      "description": "A CIA officer suspects that a rescued American marine has been turned by al-Qaeda."
+    },
+    {
+      "id": "tt0804503",
+      "type": "series",
+      "name": "Mad Men",
+      "poster": "https://images.metahub.space/poster/medium/tt0804503/img",
+      "background": "https://images.metahub.space/background/medium/tt0804503/img",
+      "releaseInfo": "2007–2015",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Jon Hamm",
+        "Elisabeth Moss",
+        "Vincent Kartheiser",
+        "January Jones"
+      ],
+      "director": [
+        "Matthew Weiner"
+      ],
+      "description": "A gifted advertising man with a hidden past sells the American dream in the 1960s.",
+      "trailers": [
+        {
+          "source": "m7NChV93LBw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0141842",
+      "type": "series",
+      "name": "The Sopranos",
+      "poster": "https://images.metahub.space/poster/medium/tt0141842/img",
+      "background": "https://images.metahub.space/background/medium/tt0141842/img",
+      "releaseInfo": "1999–2007",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "James Gandolfini",
+        "Lorraine Bracco",
+        "Edie Falco",
+        "Michael Imperioli"
+      ],
+      "director": [
+        "David Chase"
+      ],
+      "description": "A New Jersey mob boss starts seeing a therapist as his two families pull him apart.",
+      "trailers": [
+        {
+          "source": "Q8cBFvpqmH0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0285331",
+      "type": "series",
+      "name": "24",
+      "poster": "https://images.metahub.space/poster/medium/tt0285331/img",
+      "background": "https://images.metahub.space/background/medium/tt0285331/img",
+      "releaseInfo": "2001–2010",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Kiefer Sutherland"
+      ],
+      "director": [],
+      "description": "Agent Jack Bauer races to stop terrorist plots in seasons that each cover a single day."
+    },
+    {
+      "id": "tt0411008",
+      "type": "series",
+      "name": "Lost",
+      "poster": "https://images.metahub.space/poster/medium/tt0411008/img",
+      "background": "https://images.metahub.space/background/medium/tt0411008/img",
+      "releaseInfo": "2004–2010",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Naveen Andrews",
+        "Matthew Fox",
+        "Jorge Garcia",
+        "Josh Holloway"
+      ],
+      "director": [
+        "J.J. Abrams",
+        "Damon Lindelof",
+        "Jeffrey Lieber"
+      ],
+      "description": "The survivors of a plane crash find that their island is full of secrets.",
+      "trailers": [
+        {
+          "source": "KTu8iDynwNc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0200276",
+      "type": "series",
+      "name": "The West Wing",
+      "poster": "https://images.metahub.space/poster/medium/tt0200276/img",
+      "background": "https://images.metahub.space/background/medium/tt0200276/img",
+      "releaseInfo": "1999–2006",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Martin Sheen",
+        "Rob Lowe",
+        "Allison Janney",
+        "John Spencer"
+      ],
+      "director": [
+        "Aaron Sorkin"
+      ],
+      "description": "A US president and his senior staff handle politics and crises in the White House."
+    },
+    {
+      "id": "tt0118437",
+      "type": "series",
+      "name": "The Practice",
+      "poster": "https://images.metahub.space/poster/medium/tt0118437/img",
+      "background": "https://images.metahub.space/background/medium/tt0118437/img",
+      "releaseInfo": "1997–2004",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Steve Harris",
+        "Camryn Manheim",
+        "Michael Badalucco",
+        "Dylan McDermott"
+      ],
+      "director": [],
+      "description": "Lawyers at a small Boston firm defend difficult clients and wrestle with their consciences."
+    },
+    {
+      "id": "tt0098844",
+      "type": "series",
+      "name": "Law & Order",
+      "poster": "https://images.metahub.space/poster/medium/tt0098844/img",
+      "background": "https://images.metahub.space/background/medium/tt0098844/img",
+      "releaseInfo": "1990–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "S. Epatha Merkerson",
+        "Sam Waterston",
+        "Jerry Orbach",
+        "Steven Hill"
+      ],
+      "director": [],
+      "description": "New York crimes are followed from the police investigation to the courtroom."
+    },
+    {
+      "id": "tt0108757",
+      "type": "series",
+      "name": "ER",
+      "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+      "background": "https://images.metahub.space/background/medium/tt0108757/img",
+      "releaseInfo": "1994–2009",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Anthony Edwards",
+        "George Clooney",
+        "Julianna Margulies",
+        "Noah Wyle"
+      ],
+      "director": [
+        "Michael Crichton"
+      ],
+      "description": "Doctors and nurses fight to save lives in a busy Chicago emergency room."
+    },
+    {
+      "id": "tt0106079",
+      "type": "series",
+      "name": "NYPD Blue",
+      "poster": "https://images.metahub.space/poster/medium/tt0106079/img",
+      "background": "https://images.metahub.space/background/medium/tt0106079/img",
+      "releaseInfo": "1993–2005",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Dennis Franz",
+        "Gordon Clapp",
+        "James McDaniel",
+        "Bill Brochtrup"
+      ],
+      "director": [],
+      "description": "Detectives in a Manhattan precinct deal with violent crime and their own demons."
+    },
+    {
+      "id": "tt0103512",
+      "type": "series",
+      "name": "Picket Fences",
+      "poster": "https://images.metahub.space/poster/medium/tt0103512/img",
+      "background": "https://images.metahub.space/background/medium/tt0103512/img",
+      "releaseInfo": "1992–1996",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Kathy Baker",
+        "Tom Skerritt",
+        "Lauren Holly"
+      ],
+      "director": [],
+      "description": "A sheriff, his doctor wife and their children live in a small Wisconsin town where odd things happen."
+    },
+    {
+      "id": "tt0098878",
+      "type": "series",
+      "name": "Northern Exposure",
+      "poster": "https://images.metahub.space/poster/medium/tt0098878/img",
+      "background": "https://images.metahub.space/background/medium/tt0098878/img",
+      "releaseInfo": "1990",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Rob Morrow",
+        "Janine Turner",
+        "Barry Corbin"
+      ],
+      "director": [],
+      "description": "A young New York doctor is sent to work in a remote and eccentric Alaskan town."
+    },
+    {
+      "id": "tt0090466",
+      "type": "series",
+      "name": "L.A. Law",
+      "poster": "https://images.metahub.space/poster/medium/tt0090466/img",
+      "background": "https://images.metahub.space/background/medium/tt0090466/img",
+      "releaseInfo": "1986–1994",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Harry Hamlin",
+        "Susan Dey",
+        "Corbin Bernsen",
+        "Jill Eikenberry"
+      ],
+      "director": [],
+      "description": "The partners and staff of a Los Angeles law firm juggle big cases and tangled private lives."
+    },
+    {
+      "id": "tt0081873",
+      "type": "series",
+      "name": "Hill Street Blues",
+      "poster": "https://images.metahub.space/poster/medium/tt0081873/img",
+      "background": "https://images.metahub.space/background/medium/tt0081873/img",
+      "releaseInfo": "1981",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Daniel J. Travanti",
+        "Michael Warren",
+        "Bruce Weitz",
+        "James Sikking"
+      ],
+      "director": [],
+      "description": "The officers of a struggling inner-city precinct try to hold on to their lives and each other."
+    },
+    {
+      "id": "tt0083395",
+      "type": "series",
+      "name": "Cagney & Lacey",
+      "poster": "https://images.metahub.space/poster/medium/tt0083395/img",
+      "background": "https://images.metahub.space/background/medium/tt0083395/img",
+      "releaseInfo": "1981",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Tyne Daly",
+        "Sharon Gless"
+      ],
+      "director": [],
+      "description": "Two female detectives with very different lives work together in New York City."
+    }
+  ]
+}

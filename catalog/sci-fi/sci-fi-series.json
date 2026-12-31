@@ -1,0 +1,626 @@
+{
+  "metas": [
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Adam Scott",
+        "Britt Lower",
+        "Zach Cherry",
+        "Tramell Tillman"
+      ],
+      "director": [
+        "Dan Erickson"
+      ],
+      "description": "Office workers have their memories surgically divided between work and home.",
+      "trailers": [
+        {
+          "source": "xEQP4VVuyrY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "background": "https://images.metahub.space/background/medium/tt5753856/img",
+      "releaseInfo": "2017–2020",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Louis Hofmann",
+        "Karoline Eichhorn",
+        "Lisa Vicari",
+        "Maja Schöne"
+      ],
+      "director": [
+        "Baran bo Odar",
+        "Jantje Friese"
+      ],
+      "description": "Missing children in a German town expose the secrets of four families across time.",
+      "trailers": [
+        {
+          "source": "ESEUoa-mz2c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2085059",
+      "type": "series",
+      "name": "Black Mirror",
+      "poster": "https://images.metahub.space/poster/medium/tt2085059/img",
+      "background": "https://images.metahub.space/background/medium/tt2085059/img",
+      "releaseInfo": "2011–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Anjana Vasan",
+        "Cristin Milioti",
+        "Jesse Plemons",
+        "Aaron Paul"
+      ],
+      "director": [
+        "Charlie Brooker"
+      ],
+      "description": "Stand-alone stories explore the dark side of technology.",
+      "trailers": [
+        {
+          "source": "1iqra1ojEvM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3230854",
+      "type": "series",
+      "name": "The Expanse",
+      "poster": "https://images.metahub.space/poster/medium/tt3230854/img",
+      "background": "https://images.metahub.space/background/medium/tt3230854/img",
+      "releaseInfo": "2015–2022",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Steven Strait",
+        "Dominique Tipper",
+        "Wes Chatham",
+        "Shohreh Aghdashloo"
+      ],
+      "director": [
+        "Mark Fergus",
+        "Hawk Ostby",
+        "Daniel Abraham"
+      ],
+      "description": "A conspiracy threatens the fragile peace between Earth, Mars and the asteroid belt.",
+      "trailers": [
+        {
+          "source": "ydKmedH336Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0407362",
+      "type": "series",
+      "name": "Battlestar Galactica",
+      "poster": "https://images.metahub.space/poster/medium/tt0407362/img",
+      "background": "https://images.metahub.space/background/medium/tt0407362/img",
+      "releaseInfo": "2004–2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Edward James Olmos",
+        "Mary McDonnell",
+        "Jamie Bamber",
+        "James Callis"
+      ],
+      "director": [
+        "Ronald D. Moore",
+        "Glen A. Larson"
+      ],
+      "description": "The last survivors of humanity flee through space from the machines they created."
+    },
+    {
+      "id": "tt0303461",
+      "type": "series",
+      "name": "Firefly",
+      "poster": "https://images.metahub.space/poster/medium/tt0303461/img",
+      "background": "https://images.metahub.space/background/medium/tt0303461/img",
+      "releaseInfo": "2002–2003",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Nathan Fillion",
+        "Gina Torres",
+        "Alan Tudyk",
+        "Morena Baccarin"
+      ],
+      "director": [
+        "Joss Whedon"
+      ],
+      "description": "The crew of a small spaceship takes any job it can get while staying away from the authorities."
+    },
+    {
+      "id": "tt1119644",
+      "type": "series",
+      "name": "Fringe",
+      "poster": "https://images.metahub.space/poster/medium/tt1119644/img",
+      "background": "https://images.metahub.space/background/medium/tt1119644/img",
+      "releaseInfo": "2008–2013",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Anna Torv",
+        "Joshua Jackson",
+        "Jasika Nicole",
+        "John Noble"
+      ],
+      "director": [],
+      "description": "An FBI agent and a father and son team investigate cases at the edge of science."
+    },
+    {
+      "id": "tt0475784",
+      "type": "series",
+      "name": "Westworld",
+      "poster": "https://images.metahub.space/poster/medium/tt0475784/img",
+      "background": "https://images.metahub.space/background/medium/tt0475784/img",
+      "releaseInfo": "2016–2022",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Evan Rachel Wood",
+        "Jeffrey Wright",
+        "Ed Harris"
+      ],
+      "director": [
+        "Lisa Joy",
+        "Jonathan Nolan"
+      ],
+      "description": "Robot hosts in a Wild West theme park begin to remember what guests have done to them.",
+      "trailers": [
+        {
+          "source": "9BqKiZhEFFw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0436992",
+      "type": "series",
+      "name": "Doctor Who",
+      "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
+      "background": "https://images.metahub.space/background/medium/tt0436992/img",
+      "releaseInfo": "2005–2022",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Matt Smith",
+        "David Tennant",
+        "Peter Capaldi",
+        "Jenna Coleman"
+      ],
+      "director": [
+        "Sydney Newman",
+        "C. E. Webber",
+        "Donald Wilson"
+      ],
+      "description": "A time-travelling alien and a series of human companions explore the universe and defend it.",
+      "trailers": [
+        {
+          "source": "MLn1IuAyKaI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0092455",
+      "type": "series",
+      "name": "Star Trek: The Next Generation",
+      "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
+      "background": "https://images.metahub.space/background/medium/tt0092455/img",
+      "releaseInfo": "1987",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Patrick Stewart",
+        "Brent Spiner",
+        "Jonathan Frakes",
+        "LeVar Burton"
+      ],
+      "director": [
+        "Gene Roddenberry"
+      ],
+      "description": "Captain Picard and the crew of a new Enterprise explore the galaxy a century after Kirk."
+    },
+    {
+      "id": "tt0106145",
+      "type": "series",
+      "name": "Star Trek: Deep Space Nine",
+      "poster": "https://images.metahub.space/poster/medium/tt0106145/img",
+      "background": "https://images.metahub.space/background/medium/tt0106145/img",
+      "releaseInfo": "1993–1999",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Avery Brooks",
+        "Rene Auberjonois",
+        "Cirroc Lofton",
+        "Alexander Siddig"
+      ],
+      "director": [],
+      "description": "Commander Sisko runs a space station beside a wormhole as tensions grow toward war."
+    },
+    {
+      "id": "tt8134186",
+      "type": "series",
+      "name": "Devs",
+      "poster": "https://images.metahub.space/poster/medium/tt8134186/img",
+      "background": "https://images.metahub.space/background/medium/tt8134186/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Sonoya Mizuno",
+        "Nick Offerman",
+        "Jin Ha"
+      ],
+      "director": [
+        "Alex Garland"
+      ],
+      "description": "An engineer looks into the secret division of the tech company she blames for her boyfriend's death."
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "background": "https://images.metahub.space/background/medium/tt9253284/img",
+      "releaseInfo": "2022–2025",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Diego Luna",
+        "Denise Gough",
+        "Stellan Skarsgård",
+        "Kyle Soller"
+      ],
+      "director": [
+        "Tony Gilroy"
+      ],
+      "description": "A thief becomes a rebel in the years before the fight against the Empire began in earnest.",
+      "trailers": [
+        {
+          "source": "PboKpnin_Wg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0804484",
+      "type": "series",
+      "name": "Foundation",
+      "poster": "https://images.metahub.space/poster/medium/tt0804484/img",
+      "background": "https://images.metahub.space/background/medium/tt0804484/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Lou Llobell",
+        "Jared Harris",
+        "Lee Pace"
+      ],
+      "director": [
+        "David S. Goyer",
+        "Josh Friedman"
+      ],
+      "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
+      "trailers": [
+        {
+          "source": "wvOAA1U0li8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7772588",
+      "type": "series",
+      "name": "For All Mankind",
+      "poster": "https://images.metahub.space/poster/medium/tt7772588/img",
+      "background": "https://images.metahub.space/background/medium/tt7772588/img",
+      "releaseInfo": "2019–2027",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Joel Kinnaman",
+        "Michael Dorman",
+        "Wrenn Schmidt"
+      ],
+      "director": [
+        "Ronald D. Moore",
+        "Ben Nedivi",
+        "Matt Wolpert"
+      ],
+      "description": "The space race never ends in a history where the Soviets reach the Moon first.",
+      "trailers": [
+        {
+          "source": "KZBQVLZVidM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Rebecca Ferguson",
+        "Shane McRae",
+        "Common",
+        "Tim Robbins"
+      ],
+      "director": [],
+      "description": "The last ten thousand people on Earth live underground, and no one is allowed to ask why.",
+      "trailers": [
+        {
+          "source": "8ZYhuvIv1pA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0106179",
+      "type": "series",
+      "name": "The X-Files",
+      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+      "background": "https://images.metahub.space/background/medium/tt0106179/img",
+      "releaseInfo": "1993–2018",
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "David Duchovny",
+        "Gillian Anderson",
+        "Mitch Pileggi",
+        "William B. Davis"
+      ],
+      "director": [
+        "Chris Carter"
+      ],
+      "description": "Two FBI agents investigate unexplained cases, one a believer and the other a sceptic."
+    },
+    {
+      "id": "tt9561862",
+      "type": "series",
+      "name": "Love, Death & Robots",
+      "poster": "https://images.metahub.space/poster/medium/tt9561862/img",
+      "background": "https://images.metahub.space/background/medium/tt9561862/img",
+      "releaseInfo": "2019–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Scott Whyte",
+        "Nolan North",
+        "Matthew Yang King"
+      ],
+      "director": [
+        "Tim Miller"
+      ],
+      "description": "Short animated stories for adults that mix science fiction, horror and comedy.",
+      "trailers": [
+        {
+          "source": "1cotItdK_Eg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt22202452",
+      "type": "series",
+      "name": "Pluribus",
+      "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
+      "background": "https://images.metahub.space/background/medium/tt22202452/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Rhea Seehorn",
+        "Karolina Wydra",
+        "Carlos-Manuel Vesga",
+        "Samba Schutte"
+      ],
+      "director": [],
+      "description": "One of the unhappiest people on Earth must save the world from happiness.",
+      "trailers": [
+        {
+          "source": "gpnizY19kEM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2234222",
+      "type": "series",
+      "name": "Orphan Black",
+      "poster": "https://images.metahub.space/poster/medium/tt2234222/img",
+      "background": "https://images.metahub.space/background/medium/tt2234222/img",
+      "releaseInfo": "2013–2017",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Tatiana Maslany",
+        "Jordan Gavaris",
+        "Maria Doyle Kennedy",
+        "Kristian Bruun"
+      ],
+      "director": [],
+      "description": "A con artist takes the identity of a dead woman who looks just like her and discovers she is a clone."
+    },
+    {
+      "id": "tt0118480",
+      "type": "series",
+      "name": "Stargate SG-1",
+      "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
+      "background": "https://images.metahub.space/background/medium/tt0118480/img",
+      "releaseInfo": "1997–2007",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Amanda Tapping",
+        "Christopher Judge",
+        "Michael Shanks",
+        "Richard Dean Anderson"
+      ],
+      "director": [],
+      "description": "A military team travels through an ancient ring to other planets."
+    },
+    {
+      "id": "tt2261227",
+      "type": "series",
+      "name": "Altered Carbon",
+      "poster": "https://images.metahub.space/poster/medium/tt2261227/img",
+      "background": "https://images.metahub.space/background/medium/tt2261227/img",
+      "releaseInfo": "2018–2020",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Chris Conner",
+        "Renée Elise Goldsberry",
+        "Joel Kinnaman",
+        "James Purefoy"
+      ],
+      "director": [
+        "Laeta Kalogridis"
+      ],
+      "description": "In a future where minds can change bodies, a former soldier is hired to solve a rich man's murder.",
+      "trailers": [
+        {
+          "source": "M8PsZki6NGU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4122068",
+      "type": "series",
+      "name": "Humans",
+      "poster": "https://images.metahub.space/poster/medium/tt4122068/img",
+      "background": "https://images.metahub.space/background/medium/tt4122068/img",
+      "releaseInfo": "2015–2018",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Katherine Parkinson",
+        "Gemma Chan",
+        "Lucy Carless",
+        "Tom Goodman-Hill"
+      ],
+      "director": [],
+      "description": "Lifelike robot servants are part of everyday life, and some of them have begun to feel.",
+      "trailers": [
+        {
+          "source": "BV8qFeZxZPE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0052520",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "background": "https://images.metahub.space/background/medium/tt0052520/img",
+      "releaseInfo": "1959–1964",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "cast": [
+        "Rod Serling",
+        "Robert McCord",
+        "Jay Overholts",
+        "James Turley"
+      ],
+      "director": [
+        "Rod Serling"
+      ],
+      "description": "Stand-alone tales of the strange and uncanny, each introduced by Rod Serling."
+    }
+  ]
+}

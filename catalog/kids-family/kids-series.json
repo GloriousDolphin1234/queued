@@ -1,0 +1,536 @@
+{
+  "metas": [
+    {
+      "id": "tt7678620",
+      "type": "series",
+      "name": "Bluey",
+      "poster": "https://images.metahub.space/poster/medium/tt7678620/img",
+      "background": "https://images.metahub.space/background/medium/tt7678620/img",
+      "releaseInfo": "2018–",
+      "genres": [
+        "Animation",
+        "Short",
+        "Comedy"
+      ],
+      "cast": [
+        "David McCormack",
+        "Melanie Zanetti",
+        "Brad Elliott",
+        "Dan Brumm"
+      ],
+      "director": [
+        "Joe Brumm"
+      ],
+      "description": "A playful puppy, her sister and their parents turn everyday life into games."
+    },
+    {
+      "id": "tt0417299",
+      "type": "series",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
+      "background": "https://images.metahub.space/background/medium/tt0417299/img",
+      "releaseInfo": "2005–2008",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Dee Bradley Baker",
+        "Zach Tyler Eisen",
+        "Mae Whitman",
+        "Jack De Sena"
+      ],
+      "director": [
+        "Michael Dante DiMartino",
+        "Bryan Konietzko"
+      ],
+      "description": "The last airbender must master four elements to end a century of war."
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Gravity Falls",
+      "poster": "https://images.metahub.space/poster/medium/tt1865718/img",
+      "background": "https://images.metahub.space/background/medium/tt1865718/img",
+      "releaseInfo": "2012–2016",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "cast": [
+        "Jason Ritter",
+        "Alex Hirsch",
+        "Kristen Schaal",
+        "Linda Cardellini"
+      ],
+      "director": [
+        "Alex Hirsch"
+      ],
+      "description": "Twins spend the summer with their great-uncle in a town full of mysteries.",
+      "trailers": [
+        {
+          "source": "yfUDIPUETUg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1305826",
+      "type": "series",
+      "name": "Adventure Time",
+      "poster": "https://images.metahub.space/poster/medium/tt1305826/img",
+      "background": "https://images.metahub.space/background/medium/tt1305826/img",
+      "releaseInfo": "2010–2018",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "John DiMaggio",
+        "Jeremy Shada",
+        "Tom Kenny",
+        "Hynden Walch"
+      ],
+      "director": [
+        "Pendleton Ward"
+      ],
+      "description": "A boy and his magical dog go on strange adventures in the Land of Ooo.",
+      "trailers": [
+        {
+          "source": "dQX4tS9JSj8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+      "background": "https://images.metahub.space/background/medium/tt0206512/img",
+      "releaseInfo": "1999–",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Tom Kenny",
+        "Rodger Bumpass",
+        "Bill Fagerbakke"
+      ],
+      "director": [],
+      "description": "A cheerful sea sponge works as a fry cook and lives in a pineapple under the sea."
+    },
+    {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Phineas and Ferb",
+      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
+      "background": "https://images.metahub.space/background/medium/tt0852863/img",
+      "releaseInfo": "2007–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Vincent Martella",
+        "Ashley Tisdale",
+        "Thomas Brodie-Sangster",
+        "Dan Povenmire"
+      ],
+      "director": [],
+      "description": "Two stepbrothers spend the summer building huge inventions while their sister tries to get them caught."
+    },
+    {
+      "id": "tt3061046",
+      "type": "series",
+      "name": "Steven Universe",
+      "poster": "https://images.metahub.space/poster/medium/tt3061046/img",
+      "background": "https://images.metahub.space/background/medium/tt3061046/img",
+      "releaseInfo": "2013–2019",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Zach Callison",
+        "Deedee Magno",
+        "Michaela Dietz",
+        "Estelle"
+      ],
+      "director": [
+        "Rebecca Sugar"
+      ],
+      "description": "A boy with a magical gem learns to protect the Earth beside three alien guardians.",
+      "trailers": [
+        {
+          "source": "JPcnUOd_AgM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "The Owl House",
+      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+      "background": "https://images.metahub.space/background/medium/tt8050756/img",
+      "releaseInfo": "2020–2023",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Sarah-Nicole Robles",
+        "Alex Hirsch",
+        "Wendie Malick"
+      ],
+      "director": [
+        "Dana Terrace"
+      ],
+      "description": "A human girl finds her way into a world of demons and trains to be a witch.",
+      "trailers": [
+        {
+          "source": "nPdz1F7U4eE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6385540",
+      "type": "series",
+      "name": "Hilda",
+      "poster": "https://images.metahub.space/poster/medium/tt6385540/img",
+      "background": "https://images.metahub.space/background/medium/tt6385540/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Bella Ramsey",
+        "Ameerah Falzon-Ojo",
+        "Oliver Nelson"
+      ],
+      "director": [
+        "Kurt Mueller",
+        "Luke Pearson",
+        "Stephanie Simpson"
+      ],
+      "description": "A fearless blue-haired girl moves from the wilderness to a walled city full of creatures."
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "background": "https://images.metahub.space/background/medium/tt3718778/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Animation",
+        "Short",
+        "Adventure"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Collin Dean",
+        "Melanie Lynskey",
+        "Christopher Lloyd"
+      ],
+      "director": [
+        "Katie Krentz",
+        "Patrick McHale"
+      ],
+      "description": "Two half-brothers try to find their way home through a strange forest.",
+      "trailers": [
+        {
+          "source": "qsmGk5zhrDI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5531466",
+      "type": "series",
+      "name": "DuckTales",
+      "poster": "https://images.metahub.space/poster/medium/tt5531466/img",
+      "background": "https://images.metahub.space/background/medium/tt5531466/img",
+      "releaseInfo": "2017–2021",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "David Tennant",
+        "Ben Schwartz",
+        "Danny Pudi"
+      ],
+      "director": [
+        "Francisco Angones",
+        "Matt Youngberg"
+      ],
+      "description": "Scrooge McDuck takes his nephews and his old crew on treasure-hunting adventures.",
+      "trailers": [
+        {
+          "source": "AHmRQ2Zuqr4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0103359",
+      "type": "series",
+      "name": "Batman: The Animated Series",
+      "poster": "https://images.metahub.space/poster/medium/tt0103359/img",
+      "background": "https://images.metahub.space/background/medium/tt0103359/img",
+      "releaseInfo": "1992–1995",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Kevin Conroy",
+        "Loren Lester",
+        "Efrem Zimbalist Jr.",
+        "Bob Hastings"
+      ],
+      "director": [
+        "Bill Finger",
+        "Carmine Infantino",
+        "Robert Kanigher"
+      ],
+      "description": "Batman protects Gotham City from the Joker, Two-Face and other villains."
+    },
+    {
+      "id": "tt0168366",
+      "type": "series",
+      "name": "Pokémon",
+      "poster": "https://images.metahub.space/poster/medium/tt0168366/img",
+      "background": "https://images.metahub.space/background/medium/tt0168366/img",
+      "releaseInfo": "1997–2023",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Ikue Ôtani",
+        "Rica Matsumoto",
+        "Rodger Parsons",
+        "Kayzie Rogers"
+      ],
+      "director": [],
+      "description": "Ash and his partner Pikachu travel the world on a journey to become a Pokémon Master.",
+      "trailers": [
+        {
+          "source": "Dm74XaBx7js",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0426769",
+      "type": "series",
+      "name": "Peppa Pig",
+      "poster": "https://images.metahub.space/poster/medium/tt0426769/img",
+      "background": "https://images.metahub.space/background/medium/tt0426769/img",
+      "releaseInfo": "2004–",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "John Sparkes",
+        "Morwenna Banks",
+        "Richard Ridings",
+        "Oliver May"
+      ],
+      "director": [],
+      "description": "A little pig enjoys everyday adventures with her family and friends."
+    },
+    {
+      "id": "tt0983983",
+      "type": "series",
+      "name": "Shaun the Sheep",
+      "poster": "https://images.metahub.space/poster/medium/tt0983983/img",
+      "background": "https://images.metahub.space/background/medium/tt0983983/img",
+      "releaseInfo": "2007–2025",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Justin Fletcher",
+        "John Sparkes",
+        "Richard Webber",
+        "Kate Harbour"
+      ],
+      "director": [],
+      "description": "A clever sheep leads his flock into trouble behind the farmer's back."
+    },
+    {
+      "id": "tt0063951",
+      "type": "series",
+      "name": "Sesame Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0063951/img",
+      "background": "https://images.metahub.space/background/medium/tt0063951/img",
+      "releaseInfo": "1969–",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Caroll Spinney",
+        "Frank Oz",
+        "Jerry Nelson",
+        "Martin P. Robinson"
+      ],
+      "director": [],
+      "description": "Puppets and people on a friendly city street teach young children letters, numbers and kindness."
+    },
+    {
+      "id": "tt0063950",
+      "type": "series",
+      "name": "Scooby Doo, Where Are You!",
+      "poster": "https://images.metahub.space/poster/medium/tt0063950/img",
+      "background": "https://images.metahub.space/background/medium/tt0063950/img",
+      "releaseInfo": "1969",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Don Messick",
+        "Casey Kasem",
+        "Frank Welker"
+      ],
+      "director": [],
+      "description": "Four teenagers and their hungry Great Dane unmask the people behind supposed hauntings."
+    },
+    {
+      "id": "tt1695360",
+      "type": "series",
+      "name": "The Legend of Korra",
+      "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+      "background": "https://images.metahub.space/background/medium/tt1695360/img",
+      "releaseInfo": "2012–2014",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Janet Varney",
+        "Jeff Bennett",
+        "Dee Bradley Baker",
+        "P.J. Byrne"
+      ],
+      "director": [
+        "Michael Dante DiMartino",
+        "Bryan Konietzko"
+      ],
+      "description": "A headstrong young Avatar faces political and spiritual unrest in a fast-changing world.",
+      "trailers": [
+        {
+          "source": "-1ftJQmyv5E",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0343314",
+      "type": "series",
+      "name": "Teen Titans",
+      "poster": "https://images.metahub.space/poster/medium/tt0343314/img",
+      "background": "https://images.metahub.space/background/medium/tt0343314/img",
+      "releaseInfo": "2003–2006",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Hynden Walch",
+        "Scott Menville",
+        "Greg Cipes",
+        "Khary Payton"
+      ],
+      "director": [],
+      "description": "Five young superheroes live together and protect their city while learning to be a team."
+    },
+    {
+      "id": "tt0169414",
+      "type": "series",
+      "name": "Arthur",
+      "poster": "https://images.metahub.space/poster/medium/tt0169414/img",
+      "background": "https://images.metahub.space/background/medium/tt0169414/img",
+      "releaseInfo": "1996–2022",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [],
+      "director": [],
+      "description": "An eight-year-old aardvark deals with school, family and friends."
+    },
+    {
+      "id": "tt0108847",
+      "type": "series",
+      "name": "The Magic School Bus",
+      "poster": "https://images.metahub.space/poster/medium/tt0108847/img",
+      "background": "https://images.metahub.space/background/medium/tt0108847/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Lily Tomlin"
+      ],
+      "director": [],
+      "description": "Ms Frizzle takes her class on science field trips in a bus that can become almost anything."
+    },
+    {
+      "id": "tt0458290",
+      "type": "series",
+      "name": "Star Wars: The Clone Wars",
+      "poster": "https://images.metahub.space/poster/medium/tt0458290/img",
+      "background": "https://images.metahub.space/background/medium/tt0458290/img",
+      "releaseInfo": "2008–2020",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Tom Kane",
+        "Dee Bradley Baker",
+        "Matt Lanter"
+      ],
+      "director": [],
+      "description": "Anakin Skywalker, Obi-Wan Kenobi and Ahsoka Tano lead the Republic's clone army into war.",
+      "trailers": [
+        {
+          "source": "Tas9_TYri4w",
+          "type": "Trailer"
+        }
+      ]
+    }
+  ]
+}

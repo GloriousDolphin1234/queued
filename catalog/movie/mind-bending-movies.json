@@ -1,0 +1,588 @@
+{
+  "metas": [
+    {
+      "id": "tt1375666",
+      "type": "movie",
+      "name": "Inception",
+      "poster": "https://images.metahub.space/poster/medium/tt1375666/img",
+      "background": "https://images.metahub.space/background/medium/tt1375666/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page",
+        "Tom Hardy"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "A thief who steals secrets from dreams is hired to plant an idea instead.",
+      "trailers": [
+        {
+          "source": "cdx31ak4KbQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "The Matrix",
+      "poster": "https://images.metahub.space/poster/medium/tt0133093/img",
+      "background": "https://images.metahub.space/background/medium/tt0133093/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "Carrie-Anne Moss",
+        "Hugo Weaving"
+      ],
+      "director": [
+        "Lana Wachowski",
+        "Lilly Wachowski"
+      ],
+      "description": "A hacker learns that the world he knows is a simulation built by machines.",
+      "trailers": [
+        {
+          "source": "FVI84Dfx2-I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0209144",
+      "type": "movie",
+      "name": "Memento",
+      "poster": "https://images.metahub.space/poster/medium/tt0209144/img",
+      "background": "https://images.metahub.space/background/medium/tt0209144/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Guy Pearce",
+        "Carrie-Anne Moss",
+        "Joe Pantoliano",
+        "Mark Boone Junior"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "A man who cannot form new memories uses notes and tattoos to hunt his wife's killer."
+    },
+    {
+      "id": "tt2543164",
+      "type": "movie",
+      "name": "Arrival",
+      "poster": "https://images.metahub.space/poster/medium/tt2543164/img",
+      "background": "https://images.metahub.space/background/medium/tt2543164/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Amy Adams",
+        "Jeremy Renner",
+        "Forest Whitaker"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "A linguist is recruited to communicate with aliens whose ships have appeared around the world.",
+      "trailers": [
+        {
+          "source": "7W1m5ER3I1Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0390384",
+      "type": "movie",
+      "name": "Primer",
+      "poster": "https://images.metahub.space/poster/medium/tt0390384/img",
+      "background": "https://images.metahub.space/background/medium/tt0390384/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Shane Carruth",
+        "David Sullivan",
+        "Casey Gooden",
+        "Anand Upadhyaya",
+        "Carrie Crawford"
+      ],
+      "director": [
+        "Shane Carruth"
+      ],
+      "description": "Two engineers accidentally build a time machine in a garage and lose control of the consequences."
+    },
+    {
+      "id": "tt2866360",
+      "type": "movie",
+      "name": "Coherence",
+      "poster": "https://images.metahub.space/poster/medium/tt2866360/img",
+      "background": "https://images.metahub.space/background/medium/tt2866360/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Emily Baldoni",
+        "Maury Sterling",
+        "Nicholas Brendon",
+        "Elizabeth Gracen",
+        "Lorene Scafaria"
+      ],
+      "director": [
+        "James Ward Byrkit"
+      ],
+      "description": "As a comet passes, eight friends at a dinner party begin to meet other versions of themselves."
+    },
+    {
+      "id": "tt2397535",
+      "type": "movie",
+      "name": "Predestination",
+      "poster": "https://images.metahub.space/poster/medium/tt2397535/img",
+      "background": "https://images.metahub.space/background/medium/tt2397535/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Ethan Hawke",
+        "Sarah Snook",
+        "Noah Taylor"
+      ],
+      "director": [
+        "Michael Spierig",
+        "Peter Spierig"
+      ],
+      "description": "On his last assignment, an agent travels through time to stop a bomber who has always escaped him."
+    },
+    {
+      "id": "tt0246578",
+      "type": "movie",
+      "name": "Donnie Darko",
+      "poster": "https://images.metahub.space/poster/medium/tt0246578/img",
+      "background": "https://images.metahub.space/background/medium/tt0246578/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Jake Gyllenhaal",
+        "Jena Malone",
+        "Mary McDonnell"
+      ],
+      "director": [
+        "Richard Kelly"
+      ],
+      "description": "A troubled teenager is warned by a figure in a rabbit suit that the world will end in 28 days."
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "poster": "https://images.metahub.space/poster/medium/tt0338013/img",
+      "background": "https://images.metahub.space/background/medium/tt0338013/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Jim Carrey",
+        "Kate Winslet",
+        "Tom Wilkinson"
+      ],
+      "director": [
+        "Michel Gondry"
+      ],
+      "description": "After a painful breakup, a couple have their memories of each other erased.",
+      "trailers": [
+        {
+          "source": "c2e-bj6qy8Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2798920",
+      "type": "movie",
+      "name": "Annihilation",
+      "poster": "https://images.metahub.space/poster/medium/tt2798920/img",
+      "background": "https://images.metahub.space/background/medium/tt2798920/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror"
+      ],
+      "cast": [
+        "Natalie Portman",
+        "Jennifer Jason Leigh",
+        "Tessa Thompson"
+      ],
+      "director": [
+        "Alex Garland"
+      ],
+      "description": "A biologist enters a mysterious zone where the laws of nature no longer hold."
+    },
+    {
+      "id": "tt1187064",
+      "type": "movie",
+      "name": "Triangle",
+      "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
+      "background": "https://images.metahub.space/background/medium/tt1187064/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Melissa George",
+        "Joshua McIvor",
+        "Jack Taylor",
+        "Michael Dorman",
+        "Henry Nixon"
+      ],
+      "director": [
+        "Christopher Smith"
+      ],
+      "description": "Friends on a yachting trip board a deserted ocean liner where events seem to repeat."
+    },
+    {
+      "id": "tt6723592",
+      "type": "movie",
+      "name": "Tenet",
+      "poster": "https://images.metahub.space/poster/medium/tt6723592/img",
+      "background": "https://images.metahub.space/background/medium/tt6723592/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "John David Washington",
+        "Robert Pattinson",
+        "Elizabeth Debicki"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "A secret agent uses objects that move backwards through time to prevent a world war."
+    },
+    {
+      "id": "tt0166924",
+      "type": "movie",
+      "name": "Mulholland Drive",
+      "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
+      "background": "https://images.metahub.space/background/medium/tt0166924/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Naomi Watts",
+        "Laura Harring",
+        "Justin Theroux",
+        "Jeanne Bates",
+        "Dan Birnbaum"
+      ],
+      "director": [
+        "David Lynch"
+      ],
+      "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood."
+    },
+    {
+      "id": "tt0118929",
+      "type": "movie",
+      "name": "Dark City",
+      "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
+      "background": "https://images.metahub.space/background/medium/tt0118929/img",
+      "releaseInfo": "1998",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Rufus Sewell",
+        "William Hurt",
+        "Kiefer Sutherland"
+      ],
+      "director": [
+        "Alex Proyas"
+      ],
+      "description": "A man wakes with no memory in a city where it is always night and strangers rearrange the streets."
+    },
+    {
+      "id": "tt0945513",
+      "type": "movie",
+      "name": "Source Code",
+      "poster": "https://images.metahub.space/poster/medium/tt0945513/img",
+      "background": "https://images.metahub.space/background/medium/tt0945513/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Jake Gyllenhaal",
+        "Michelle Monaghan",
+        "Vera Farmiga"
+      ],
+      "director": [
+        "Duncan Jones"
+      ],
+      "description": "A soldier relives the last eight minutes before a train bombing until he can find the bomber."
+    },
+    {
+      "id": "tt6710474",
+      "type": "movie",
+      "name": "Everything Everywhere All at Once",
+      "poster": "https://images.metahub.space/poster/medium/tt6710474/img",
+      "background": "https://images.metahub.space/background/medium/tt6710474/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "cast": [
+        "Michelle Yeoh",
+        "Stephanie Hsu",
+        "Jamie Lee Curtis"
+      ],
+      "director": [
+        "Daniel Kwan",
+        "Daniel Scheinert"
+      ],
+      "description": "A laundromat owner discovers she must connect with other versions of herself to save every universe.",
+      "trailers": [
+        {
+          "source": "wxN1T1uxQ2g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "name": "Shutter Island",
+      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "background": "https://images.metahub.space/background/medium/tt1130884/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Emily Mortimer",
+        "Mark Ruffalo",
+        "Ben Kingsley"
+      ],
+      "director": [
+        "Martin Scorsese"
+      ],
+      "description": "A US marshal looks for a missing patient at a hospital for the criminally insane.",
+      "trailers": [
+        {
+          "source": "qdPw9x9h5CY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0383028",
+      "type": "movie",
+      "name": "Synecdoche, New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0383028/img",
+      "background": "https://images.metahub.space/background/medium/tt0383028/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Philip Seymour Hoffman",
+        "Samantha Morton",
+        "Michelle Williams",
+        "Catherine Keener",
+        "Sadie Goldstein"
+      ],
+      "director": [
+        "Charlie Kaufman"
+      ],
+      "description": "A theatre director builds a life-size copy of New York inside a warehouse for a play that never ends."
+    },
+    {
+      "id": "tt0086541",
+      "type": "movie",
+      "name": "Videodrome",
+      "poster": "https://images.metahub.space/poster/medium/tt0086541/img",
+      "background": "https://images.metahub.space/background/medium/tt0086541/img",
+      "releaseInfo": "1983",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "James Woods",
+        "Debbie Harry",
+        "Sonja Smits",
+        "Peter Dvorsky",
+        "Leslie Carlson"
+      ],
+      "director": [
+        "David Cronenberg"
+      ],
+      "description": "A TV executive finds a violent pirate broadcast that starts to change his mind and body."
+    },
+    {
+      "id": "tt0069293",
+      "type": "movie",
+      "name": "Solaris",
+      "poster": "https://images.metahub.space/poster/medium/tt0069293/img",
+      "background": "https://images.metahub.space/background/medium/tt0069293/img",
+      "releaseInfo": "1972",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Natalya Bondarchuk",
+        "Donatas Banionis",
+        "Jüri Järvet"
+      ],
+      "director": [
+        "Andrei Tarkovsky"
+      ],
+      "description": "A psychologist sent to a space station finds the crew haunted by visitors from their own memories."
+    },
+    {
+      "id": "tt0079944",
+      "type": "movie",
+      "name": "Stalker",
+      "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+      "background": "https://images.metahub.space/background/medium/tt0079944/img",
+      "releaseInfo": "1979",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Alisa Freyndlikh",
+        "Aleksandr Kaydanovskiy",
+        "Anatoliy Solonitsyn",
+        "Nikolay Grinko",
+        "Natalya Abramova"
+      ],
+      "director": [
+        "Andrei Tarkovsky"
+      ],
+      "description": "A guide leads a writer and a professor through a forbidden zone to a room said to grant wishes."
+    },
+    {
+      "id": "tt0120601",
+      "type": "movie",
+      "name": "Being John Malkovich",
+      "poster": "https://images.metahub.space/poster/medium/tt0120601/img",
+      "background": "https://images.metahub.space/background/medium/tt0120601/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "John Cusack",
+        "Cameron Diaz",
+        "Catherine Keener",
+        "John Malkovich",
+        "Ned Bellamy"
+      ],
+      "director": [
+        "Spike Jonze"
+      ],
+      "description": "A puppeteer finds a small door that leads into the mind of actor John Malkovich."
+    },
+    {
+      "id": "tt1276104",
+      "type": "movie",
+      "name": "Looper",
+      "poster": "https://images.metahub.space/poster/medium/tt1276104/img",
+      "background": "https://images.metahub.space/background/medium/tt1276104/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Joseph Gordon-Levitt",
+        "Bruce Willis",
+        "Emily Blunt",
+        "Paul Dano"
+      ],
+      "director": [
+        "Rian Johnson"
+      ],
+      "description": "A hired killer who disposes of targets from the future is sent his own older self."
+    },
+    {
+      "id": "tt1182345",
+      "type": "movie",
+      "name": "Moon",
+      "poster": "https://images.metahub.space/poster/medium/tt1182345/img",
+      "background": "https://images.metahub.space/background/medium/tt1182345/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Kevin Spacey",
+        "Dominique McElligott",
+        "Rosie Shaw",
+        "Adrienne Shaw"
+      ],
+      "director": [
+        "Duncan Jones"
+      ],
+      "description": "Near the end of a three-year shift alone on the Moon, a worker finds he may not be alone."
+    }
+  ]
+}

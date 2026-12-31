@@ -1,0 +1,517 @@
+{
+  "metas": [
+    {
+      "id": "tt1392190",
+      "type": "movie",
+      "name": "Mad Max: Fury Road",
+      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
+      "background": "https://images.metahub.space/background/medium/tt1392190/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Tom Hardy",
+        "Charlize Theron",
+        "Nicholas Hoult",
+        "Hugh Keays-Byrne"
+      ],
+      "director": [
+        "George Miller"
+      ],
+      "description": "In a desert wasteland, a rebel driver flees a tyrant with his captive wives and a reluctant drifter.",
+      "trailers": [
+        {
+          "source": "MonFNCgK4WE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Die Hard",
+      "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+      "background": "https://images.metahub.space/background/medium/tt0095016/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson"
+      ],
+      "director": [
+        "John McTiernan"
+      ],
+      "description": "An off-duty New York cop takes on the armed gang that has seized a Los Angeles skyscraper.",
+      "trailers": [
+        {
+          "source": "TotSHi0ViUc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2911666",
+      "type": "movie",
+      "name": "John Wick",
+      "poster": "https://images.metahub.space/poster/medium/tt2911666/img",
+      "background": "https://images.metahub.space/background/medium/tt2911666/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "cast": [
+        "Keanu Reeves",
+        "Michael Nyqvist",
+        "Alfie Allen",
+        "Willem Dafoe"
+      ],
+      "director": [
+        "Chad Stahelski",
+        "David Leitch"
+      ],
+      "description": "A retired hitman goes after the gangsters who took his car and killed his dog."
+    },
+    {
+      "id": "tt0468569",
+      "type": "movie",
+      "name": "The Dark Knight",
+      "poster": "https://images.metahub.space/poster/medium/tt0468569/img",
+      "background": "https://images.metahub.space/background/medium/tt0468569/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart",
+        "Michael Caine"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "Batman faces the Joker, a criminal who wants to prove that anyone can be corrupted.",
+      "trailers": [
+        {
+          "source": "_PZpmTj1Q8Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0103064",
+      "type": "movie",
+      "name": "Terminator 2: Judgment Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0103064/img",
+      "background": "https://images.metahub.space/background/medium/tt0103064/img",
+      "releaseInfo": "1991",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Linda Hamilton",
+        "Edward Furlong",
+        "Robert Patrick"
+      ],
+      "director": [
+        "James Cameron"
+      ],
+      "description": "A reprogrammed Terminator protects young John Connor from a more advanced machine."
+    },
+    {
+      "id": "tt0172495",
+      "type": "movie",
+      "name": "Gladiator",
+      "poster": "https://images.metahub.space/poster/medium/tt0172495/img",
+      "background": "https://images.metahub.space/background/medium/tt0172495/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Russell Crowe",
+        "Joaquin Phoenix",
+        "Connie Nielsen"
+      ],
+      "director": [
+        "Ridley Scott"
+      ],
+      "description": "A betrayed Roman general becomes a gladiator and seeks revenge on the emperor.",
+      "trailers": [
+        {
+          "source": "P5ieIbInFpg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1899353",
+      "type": "movie",
+      "name": "The Raid: Redemption",
+      "poster": "https://images.metahub.space/poster/medium/tt1899353/img",
+      "background": "https://images.metahub.space/background/medium/tt1899353/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "cast": [
+        "Iko Uwais",
+        "Ananda George",
+        "Ray Sahetapy",
+        "Donny Alamsyah"
+      ],
+      "director": [
+        "Gareth Evans"
+      ],
+      "description": "A police squad is trapped in a Jakarta tower block controlled by a drug lord."
+    },
+    {
+      "id": "tt4912910",
+      "type": "movie",
+      "name": "Mission: Impossible - Fallout",
+      "poster": "https://images.metahub.space/poster/medium/tt4912910/img",
+      "background": "https://images.metahub.space/background/medium/tt4912910/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Henry Cavill",
+        "Ving Rhames",
+        "Simon Pegg"
+      ],
+      "director": [
+        "Christopher McQuarrie"
+      ],
+      "description": "Ethan Hunt and his team race to recover stolen plutonium."
+    },
+    {
+      "id": "tt0266697",
+      "type": "movie",
+      "name": "Kill Bill: Vol. 1",
+      "poster": "https://images.metahub.space/poster/medium/tt0266697/img",
+      "background": "https://images.metahub.space/background/medium/tt0266697/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "cast": [
+        "Uma Thurman",
+        "David Carradine",
+        "Daryl Hannah",
+        "Lucy Liu"
+      ],
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "description": "A former assassin wakes from a coma and starts working through a list of the people who betrayed her."
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "name": "Aliens",
+      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
+      "background": "https://images.metahub.space/background/medium/tt0090605/img",
+      "releaseInfo": "1986",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "cast": [
+        "Sigourney Weaver",
+        "Michael Biehn",
+        "Carrie Henn",
+        "Paul Reiser"
+      ],
+      "director": [
+        "James Cameron"
+      ],
+      "description": "Ellen Ripley returns with a squad of marines to a colony overrun by the creatures she once survived."
+    },
+    {
+      "id": "tt0111257",
+      "type": "movie",
+      "name": "Speed",
+      "poster": "https://images.metahub.space/poster/medium/tt0111257/img",
+      "background": "https://images.metahub.space/background/medium/tt0111257/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "cast": [
+        "Keanu Reeves",
+        "Dennis Hopper",
+        "Sandra Bullock",
+        "Joe Morton"
+      ],
+      "director": [
+        "Jan de Bont"
+      ],
+      "description": "A bomb on a Los Angeles bus will go off if the speed drops below fifty miles an hour."
+    },
+    {
+      "id": "tt0104684",
+      "type": "movie",
+      "name": "Hard Boiled",
+      "poster": "https://images.metahub.space/poster/medium/tt0104684/img",
+      "background": "https://images.metahub.space/background/medium/tt0104684/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "cast": [
+        "Chow Yun-Fat",
+        "Tony Chiu-Wai Leung",
+        "Teresa Mo",
+        "Philip Chan"
+      ],
+      "director": [
+        "John Woo"
+      ],
+      "description": "A Hong Kong cop teams up with an undercover officer to bring down a gang of gun smugglers."
+    },
+    {
+      "id": "tt0381061",
+      "type": "movie",
+      "name": "Casino Royale",
+      "poster": "https://images.metahub.space/poster/medium/tt0381061/img",
+      "background": "https://images.metahub.space/background/medium/tt0381061/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "cast": [
+        "Daniel Craig",
+        "Eva Green",
+        "Judi Dench",
+        "Jeffrey Wright"
+      ],
+      "director": [
+        "Martin Campbell"
+      ],
+      "description": "On his first mission as 007, James Bond plays high-stakes poker against a banker to terrorists."
+    },
+    {
+      "id": "tt0440963",
+      "type": "movie",
+      "name": "The Bourne Ultimatum",
+      "poster": "https://images.metahub.space/poster/medium/tt0440963/img",
+      "background": "https://images.metahub.space/background/medium/tt0440963/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Edgar Ramírez",
+        "Joan Allen"
+      ],
+      "director": [
+        "Paul Greengrass"
+      ],
+      "description": "Jason Bourne hunts for the origins of the secret programme that made him an assassin."
+    },
+    {
+      "id": "tt0190332",
+      "type": "movie",
+      "name": "Crouching Tiger, Hidden Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt0190332/img",
+      "background": "https://images.metahub.space/background/medium/tt0190332/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Chow Yun-Fat",
+        "Michelle Yeoh",
+        "Ziyi Zhang",
+        "Chang Chen"
+      ],
+      "director": [
+        "Ang Lee"
+      ],
+      "description": "A stolen sword leads two warriors to a young noblewoman with a secret life."
+    },
+    {
+      "id": "tt1631867",
+      "type": "movie",
+      "name": "Edge of Tomorrow",
+      "poster": "https://images.metahub.space/poster/medium/tt1631867/img",
+      "background": "https://images.metahub.space/background/medium/tt1631867/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Emily Blunt",
+        "Bill Paxton"
+      ],
+      "director": [
+        "Doug Liman"
+      ],
+      "description": "A soldier relives the same losing battle against aliens and learns a little more each time."
+    },
+    {
+      "id": "tt1745960",
+      "type": "movie",
+      "name": "Top Gun: Maverick",
+      "poster": "https://images.metahub.space/poster/medium/tt1745960/img",
+      "background": "https://images.metahub.space/background/medium/tt1745960/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Jennifer Connelly",
+        "Miles Teller"
+      ],
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "description": "After thirty years of service, Maverick trains a new group of pilots for a dangerous mission.",
+      "trailers": [
+        {
+          "source": "Klc__shdj88",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Heat",
+      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
+      "background": "https://images.metahub.space/background/medium/tt0113277/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Val Kilmer",
+        "Jon Voight"
+      ],
+      "director": [
+        "Michael Mann"
+      ],
+      "description": "A master thief and a driven detective circle each other across Los Angeles."
+    },
+    {
+      "id": "tt3890160",
+      "type": "movie",
+      "name": "Baby Driver",
+      "poster": "https://images.metahub.space/poster/medium/tt3890160/img",
+      "background": "https://images.metahub.space/background/medium/tt3890160/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Ansel Elgort",
+        "Jon Bernthal",
+        "Jon Hamm",
+        "Eiza González"
+      ],
+      "director": [
+        "Edgar Wright"
+      ],
+      "description": "A young getaway driver who lives by his playlists is forced into one last heist."
+    },
+    {
+      "id": "tt8178634",
+      "type": "movie",
+      "name": "RRR",
+      "poster": "https://images.metahub.space/poster/medium/tt8178634/img",
+      "background": "https://images.metahub.space/background/medium/tt8178634/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "N.T. Rama Rao Jr.",
+        "Ram Charan",
+        "Ajay Devgn"
+      ],
+      "director": [
+        "S.S. Rajamouli"
+      ],
+      "description": "In 1920s India, two legendary revolutionaries become friends without knowing they are on opposite sides.",
+      "trailers": [
+        {
+          "source": "i4pjiLGUTtk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0119094",
+      "type": "movie",
+      "name": "Face/Off",
+      "poster": "https://images.metahub.space/poster/medium/tt0119094/img",
+      "background": "https://images.metahub.space/background/medium/tt0119094/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Action",
+        "Crime",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "John Travolta",
+        "Nicolas Cage",
+        "Joan Allen",
+        "Alessandro Nivola"
+      ],
+      "director": [
+        "John Woo"
+      ],
+      "description": "An FBI agent and a terrorist end up wearing each other's faces."
+    }
+  ]
+}

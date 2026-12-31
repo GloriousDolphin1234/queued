@@ -1,0 +1,573 @@
+{
+  "metas": [
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "background": "https://images.metahub.space/background/medium/tt15239678/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "Paul Atreides joins the Fremen and leads their war against the family that destroyed his own.",
+      "trailers": [
+        {
+          "source": "U2Qp5pL3ovA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1856101",
+      "type": "movie",
+      "name": "Blade Runner 2049",
+      "poster": "https://images.metahub.space/poster/medium/tt1856101/img",
+      "background": "https://images.metahub.space/background/medium/tt1856101/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Harrison Ford",
+        "Ryan Gosling",
+        "Ana de Armas"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "A young replicant hunter finds a buried secret and goes looking for the missing Rick Deckard.",
+      "trailers": [
+        {
+          "source": "geFtxCSz8xI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1392190",
+      "type": "movie",
+      "name": "Mad Max: Fury Road",
+      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
+      "background": "https://images.metahub.space/background/medium/tt1392190/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Tom Hardy",
+        "Charlize Theron",
+        "Nicholas Hoult",
+        "Hugh Keays-Byrne"
+      ],
+      "director": [
+        "George Miller"
+      ],
+      "description": "In a desert wasteland, a rebel driver flees a tyrant with his captive wives and a reluctant drifter.",
+      "trailers": [
+        {
+          "source": "MonFNCgK4WE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1745960",
+      "type": "movie",
+      "name": "Top Gun: Maverick",
+      "poster": "https://images.metahub.space/poster/medium/tt1745960/img",
+      "background": "https://images.metahub.space/background/medium/tt1745960/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Jennifer Connelly",
+        "Miles Teller"
+      ],
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "description": "After thirty years of service, Maverick trains a new group of pilots for a dangerous mission.",
+      "trailers": [
+        {
+          "source": "Klc__shdj88",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15398776",
+      "type": "movie",
+      "name": "Oppenheimer",
+      "poster": "https://images.metahub.space/poster/medium/tt15398776/img",
+      "background": "https://images.metahub.space/background/medium/tt15398776/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Cillian Murphy",
+        "Emily Blunt",
+        "Matt Damon",
+        "Robert Downey Jr."
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "Physicist J. Robert Oppenheimer leads the race to build the atomic bomb and faces what it means.",
+      "trailers": [
+        {
+          "source": "qiuSBWVdgLI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8579674",
+      "type": "movie",
+      "name": "1917",
+      "poster": "https://images.metahub.space/poster/medium/tt8579674/img",
+      "background": "https://images.metahub.space/background/medium/tt8579674/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "cast": [
+        "Dean-Charles Chapman",
+        "George MacKay",
+        "Daniel Mays",
+        "Colin Firth"
+      ],
+      "director": [
+        "Sam Mendes"
+      ],
+      "description": "Two British soldiers cross enemy territory with a message that could save 1,600 men."
+    },
+    {
+      "id": "tt0816692",
+      "type": "movie",
+      "name": "Interstellar",
+      "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
+      "background": "https://images.metahub.space/background/medium/tt0816692/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain",
+        "Ellen Burstyn"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "With Earth failing, a former pilot travels through a wormhole to look for a new home for humanity.",
+      "trailers": [
+        {
+          "source": "LY19rHKAaAg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1663202",
+      "type": "movie",
+      "name": "The Revenant",
+      "poster": "https://images.metahub.space/poster/medium/tt1663202/img",
+      "background": "https://images.metahub.space/background/medium/tt1663202/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Drama",
+        "Western"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Tom Hardy",
+        "Will Poulter"
+      ],
+      "director": [
+        "Alejandro G. Iñárritu"
+      ],
+      "description": "Left for dead after a bear attack, a frontiersman crosses the winter wilderness for revenge."
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: A Space Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+      "background": "https://images.metahub.space/background/medium/tt0062622/img",
+      "releaseInfo": "1968",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Keir Dullea",
+        "Gary Lockwood",
+        "William Sylvester",
+        "Daniel Richter"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "After a strange monolith is found on the Moon, astronauts travel toward Jupiter with a computer called HAL."
+    },
+    {
+      "id": "tt0056172",
+      "type": "movie",
+      "name": "Lawrence of Arabia",
+      "poster": "https://images.metahub.space/poster/medium/tt0056172/img",
+      "background": "https://images.metahub.space/background/medium/tt0056172/img",
+      "releaseInfo": "1962",
+      "genres": [
+        "Adventure",
+        "Biography",
+        "Drama"
+      ],
+      "cast": [
+        "Peter O'Toole",
+        "Alec Guinness",
+        "Anthony Quinn",
+        "Jack Hawkins"
+      ],
+      "director": [
+        "David Lean"
+      ],
+      "description": "A British officer unites Arab tribes against the Ottomans and loses his sense of who he is."
+    },
+    {
+      "id": "tt1630029",
+      "type": "movie",
+      "name": "Avatar: The Way of Water",
+      "poster": "https://images.metahub.space/poster/medium/tt1630029/img",
+      "background": "https://images.metahub.space/background/medium/tt1630029/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldana",
+        "Sigourney Weaver"
+      ],
+      "director": [
+        "James Cameron"
+      ],
+      "description": "Jake Sully and Neytiri take their children to the reef people when an old enemy returns."
+    },
+    {
+      "id": "tt5013056",
+      "type": "movie",
+      "name": "Dunkirk",
+      "poster": "https://images.metahub.space/poster/medium/tt5013056/img",
+      "background": "https://images.metahub.space/background/medium/tt5013056/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Fionn Whitehead",
+        "Barry Keoghan",
+        "Mark Rylance"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "Allied soldiers trapped on a French beach in 1940 wait for rescue by land, sea and air.",
+      "trailers": [
+        {
+          "source": "T7O7BtBnsG4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1454468",
+      "type": "movie",
+      "name": "Gravity",
+      "poster": "https://images.metahub.space/poster/medium/tt1454468/img",
+      "background": "https://images.metahub.space/background/medium/tt1454468/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "George Clooney",
+        "Ed Harris"
+      ],
+      "director": [
+        "Alfonso Cuarón"
+      ],
+      "description": "Two astronauts are left adrift after debris destroys their shuttle."
+    },
+    {
+      "id": "tt0103767",
+      "type": "movie",
+      "name": "Baraka",
+      "poster": "https://images.metahub.space/poster/medium/tt0103767/img",
+      "background": "https://images.metahub.space/background/medium/tt0103767/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Documentary"
+      ],
+      "cast": [],
+      "director": [
+        "Ron Fricke"
+      ],
+      "description": "A wordless journey through nature, ritual and city life in more than twenty countries."
+    },
+    {
+      "id": "tt0770802",
+      "type": "movie",
+      "name": "Samsara",
+      "poster": "https://images.metahub.space/poster/medium/tt0770802/img",
+      "background": "https://images.metahub.space/background/medium/tt0770802/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "cast": [],
+      "director": [
+        "Ron Fricke"
+      ],
+      "description": "A wordless film shot in twenty-five countries about birth, death and everything between."
+    },
+    {
+      "id": "tt0454876",
+      "type": "movie",
+      "name": "Life of Pi",
+      "poster": "https://images.metahub.space/poster/medium/tt0454876/img",
+      "background": "https://images.metahub.space/background/medium/tt0454876/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Suraj Sharma",
+        "Irrfan Khan",
+        "Adil Hussain",
+        "Tabu",
+        "Ayush Tandon"
+      ],
+      "director": [
+        "Ang Lee"
+      ],
+      "description": "After a shipwreck, a teenage boy shares a lifeboat with a Bengal tiger."
+    },
+    {
+      "id": "tt10366206",
+      "type": "movie",
+      "name": "John Wick: Chapter 4",
+      "poster": "https://images.metahub.space/poster/medium/tt10366206/img",
+      "background": "https://images.metahub.space/background/medium/tt10366206/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "cast": [
+        "Keanu Reeves",
+        "Donnie Yen",
+        "Bill Skarsgård",
+        "Laurence Fishburne"
+      ],
+      "director": [
+        "Chad Stahelski"
+      ],
+      "description": "John Wick fights for his freedom from the High Table in cities around the world."
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "background": "https://images.metahub.space/background/medium/tt9362722/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Shameik Moore",
+        "Hailee Steinfeld",
+        "Brian Tyree Henry",
+        "Luna Lauren Velez"
+      ],
+      "director": [
+        "Joaquim Dos Santos",
+        "Kemp Powers",
+        "Justin K. Thompson"
+      ],
+      "description": "Miles Morales meets a society of Spider-People and clashes with them over his own fate.",
+      "trailers": [
+        {
+          "source": "yFrxzaBLDQM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1877830",
+      "type": "movie",
+      "name": "The Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt1877830/img",
+      "background": "https://images.metahub.space/background/medium/tt1877830/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Crime",
+        "Mystery"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Zoë Kravitz",
+        "Jeffrey Wright"
+      ],
+      "director": [
+        "Matt Reeves"
+      ],
+      "description": "In his second year as Batman, Bruce Wayne tracks a killer who targets the powerful of Gotham.",
+      "trailers": [
+        {
+          "source": "vc7_mH2PWHs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0078788",
+      "type": "movie",
+      "name": "Apocalypse Now",
+      "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+      "background": "https://images.metahub.space/background/medium/tt0078788/img",
+      "releaseInfo": "1979",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "War"
+      ],
+      "cast": [
+        "Martin Sheen",
+        "Marlon Brando",
+        "Robert Duvall",
+        "Frederic Forrest"
+      ],
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "description": "During the Vietnam War, a captain travels upriver to find and kill a colonel who has gone rogue."
+    },
+    {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Heat",
+      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
+      "background": "https://images.metahub.space/background/medium/tt0113277/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Val Kilmer",
+        "Jon Voight"
+      ],
+      "director": [
+        "Michael Mann"
+      ],
+      "description": "A master thief and a driven detective circle each other across Los Angeles."
+    },
+    {
+      "id": "tt31193180",
+      "type": "movie",
+      "name": "Sinners",
+      "poster": "https://images.metahub.space/poster/medium/tt31193180/img",
+      "background": "https://images.metahub.space/background/medium/tt31193180/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Horror"
+      ],
+      "cast": [
+        "Michael B. Jordan",
+        "Jack O'Connell",
+        "Hailee Steinfeld"
+      ],
+      "director": [
+        "Ryan Coogler"
+      ],
+      "description": "Twin brothers open a juke joint in 1932 Mississippi, and something evil comes to the door.",
+      "trailers": [
+        {
+          "source": "l2h2lC0vlX4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16311594",
+      "type": "movie",
+      "name": "F1: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt16311594/img",
+      "background": "https://images.metahub.space/background/medium/tt16311594/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Sport"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Damson Idris",
+        "Javier Bardem"
+      ],
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "description": "A veteran driver comes back to Formula 1 to race beside a young talent on a struggling team.",
+      "trailers": [
+        {
+          "source": "ge_ABjtYx88",
+          "type": "Trailer"
+        }
+      ]
+    }
+  ]
+}

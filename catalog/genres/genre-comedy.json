@@ -1,0 +1,498 @@
+{
+  "metas": [
+    {
+      "id": "tt0107048",
+      "type": "movie",
+      "name": "Groundhog Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+      "background": "https://images.metahub.space/background/medium/tt0107048/img",
+      "releaseInfo": "1993",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Bill Murray",
+        "Andie MacDowell",
+        "Chris Elliott"
+      ],
+      "director": [
+        "Harold Ramis"
+      ],
+      "description": "A grumpy weatherman has to live the same day in a small town over and over again."
+    },
+    {
+      "id": "tt0118715",
+      "type": "movie",
+      "name": "The Big Lebowski",
+      "poster": "https://images.metahub.space/poster/medium/tt0118715/img",
+      "background": "https://images.metahub.space/background/medium/tt0118715/img",
+      "releaseInfo": "1998",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Jeff Bridges",
+        "John Goodman",
+        "Julianne Moore",
+        "Steve Buscemi"
+      ],
+      "director": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "description": "A Los Angeles slacker mistaken for a millionaire just wants his rug replaced."
+    },
+    {
+      "id": "tt0829482",
+      "type": "movie",
+      "name": "Superbad",
+      "poster": "https://images.metahub.space/poster/medium/tt0829482/img",
+      "background": "https://images.metahub.space/background/medium/tt0829482/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Michael Cera",
+        "Jonah Hill",
+        "Christopher Mintz-Plasse"
+      ],
+      "director": [
+        "Greg Mottola"
+      ],
+      "description": "Two best friends try to bring alcohol to a party before school ends and they part ways."
+    },
+    {
+      "id": "tt0080339",
+      "type": "movie",
+      "name": "Airplane!",
+      "poster": "https://images.metahub.space/poster/medium/tt0080339/img",
+      "background": "https://images.metahub.space/background/medium/tt0080339/img",
+      "releaseInfo": "1980",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Robert Hays",
+        "Julie Hagerty",
+        "Leslie Nielsen",
+        "Kareem Abdul-Jabbar",
+        "Lloyd Bridges"
+      ],
+      "director": [
+        "Jim Abrahams",
+        "David Zucker",
+        "Jerry Zucker"
+      ],
+      "description": "A nervous former pilot must land a passenger jet after the crew is felled by food poisoning."
+    },
+    {
+      "id": "tt0071853",
+      "type": "movie",
+      "name": "Monty Python and the Holy Grail",
+      "poster": "https://images.metahub.space/poster/medium/tt0071853/img",
+      "background": "https://images.metahub.space/background/medium/tt0071853/img",
+      "releaseInfo": "1975",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "cast": [
+        "Graham Chapman",
+        "John Cleese",
+        "Eric Idle",
+        "Terry Gilliam"
+      ],
+      "director": [
+        "Terry Gilliam",
+        "Terry Jones"
+      ],
+      "description": "King Arthur and his knights seek the Grail, meeting killer rabbits and rude Frenchmen along the way."
+    },
+    {
+      "id": "tt0053291",
+      "type": "movie",
+      "name": "Some Like It Hot",
+      "poster": "https://images.metahub.space/poster/medium/tt0053291/img",
+      "background": "https://images.metahub.space/background/medium/tt0053291/img",
+      "releaseInfo": "1959",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Romance"
+      ],
+      "cast": [
+        "Marilyn Monroe",
+        "Tony Curtis",
+        "Jack Lemmon",
+        "George Raft"
+      ],
+      "director": [
+        "Billy Wilder"
+      ],
+      "description": "Two musicians who witnessed a mob killing hide out in an all-female band."
+    },
+    {
+      "id": "tt2278388",
+      "type": "movie",
+      "name": "The Grand Budapest Hotel",
+      "poster": "https://images.metahub.space/poster/medium/tt2278388/img",
+      "background": "https://images.metahub.space/background/medium/tt2278388/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Ralph Fiennes",
+        "F. Murray Abraham",
+        "Mathieu Amalric",
+        "Adrien Brody"
+      ],
+      "director": [
+        "Wes Anderson"
+      ],
+      "description": "A famous concierge is framed for murder and turns to his loyal lobby boy for help."
+    },
+    {
+      "id": "tt0425112",
+      "type": "movie",
+      "name": "Hot Fuzz",
+      "poster": "https://images.metahub.space/poster/medium/tt0425112/img",
+      "background": "https://images.metahub.space/background/medium/tt0425112/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery"
+      ],
+      "cast": [
+        "Simon Pegg",
+        "Nick Frost",
+        "Martin Freeman"
+      ],
+      "director": [
+        "Edgar Wright"
+      ],
+      "description": "A top London officer is moved to a sleepy village where people keep dying in accidents."
+    },
+    {
+      "id": "tt0365748",
+      "type": "movie",
+      "name": "Shaun of the Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt0365748/img",
+      "background": "https://images.metahub.space/background/medium/tt0365748/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "cast": [
+        "Simon Pegg",
+        "Kate Ashfield",
+        "Nick Frost"
+      ],
+      "director": [
+        "Edgar Wright"
+      ],
+      "description": "A directionless salesman tries to win back his girlfriend in the middle of a zombie outbreak."
+    },
+    {
+      "id": "tt0091042",
+      "type": "movie",
+      "name": "Ferris Bueller's Day Off",
+      "poster": "https://images.metahub.space/poster/medium/tt0091042/img",
+      "background": "https://images.metahub.space/background/medium/tt0091042/img",
+      "releaseInfo": "1986",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Matthew Broderick",
+        "Alan Ruck",
+        "Mia Sara",
+        "Jeffrey Jones",
+        "Jennifer Grey"
+      ],
+      "director": [
+        "John Hughes"
+      ],
+      "description": "A charming teenager skips school and leads his friends on a day out in Chicago."
+    },
+    {
+      "id": "tt1478338",
+      "type": "movie",
+      "name": "Bridesmaids",
+      "poster": "https://images.metahub.space/poster/medium/tt1478338/img",
+      "background": "https://images.metahub.space/background/medium/tt1478338/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Kristen Wiig",
+        "Maya Rudolph",
+        "Rose Byrne",
+        "Terry Crews",
+        "Tom Yi"
+      ],
+      "director": [
+        "Paul Feig"
+      ],
+      "description": "A single woman's life falls apart while she serves as maid of honour for her best friend."
+    },
+    {
+      "id": "tt9484998",
+      "type": "movie",
+      "name": "Palm Springs",
+      "poster": "https://images.metahub.space/poster/medium/tt9484998/img",
+      "background": "https://images.metahub.space/background/medium/tt9484998/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Mystery"
+      ],
+      "cast": [
+        "Andy Samberg",
+        "Cristin Milioti",
+        "J.K. Simmons",
+        "Peter Gallagher",
+        "Meredith Hagner"
+      ],
+      "director": [
+        "Max Barbakow"
+      ],
+      "description": "Two wedding guests are stuck living the same day in Palm Springs over and over."
+    },
+    {
+      "id": "tt3799694",
+      "type": "movie",
+      "name": "The Nice Guys",
+      "poster": "https://images.metahub.space/poster/medium/tt3799694/img",
+      "background": "https://images.metahub.space/background/medium/tt3799694/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Russell Crowe",
+        "Ryan Gosling",
+        "Angourie Rice",
+        "Matt Bomer"
+      ],
+      "director": [
+        "Shane Black"
+      ],
+      "description": "A hired enforcer and a hapless private eye look for a missing girl in 1970s Los Angeles."
+    },
+    {
+      "id": "tt3416742",
+      "type": "movie",
+      "name": "What We Do in the Shadows",
+      "poster": "https://images.metahub.space/poster/medium/tt3416742/img",
+      "background": "https://images.metahub.space/background/medium/tt3416742/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "cast": [
+        "Jemaine Clement",
+        "Taika Waititi",
+        "Jonny Brugh",
+        "Cori Gonzalez-Macuer"
+      ],
+      "director": [
+        "Jemaine Clement",
+        "Taika Waititi"
+      ],
+      "description": "A camera crew follows vampire flatmates dealing with modern life in Wellington, New Zealand."
+    },
+    {
+      "id": "tt0357413",
+      "type": "movie",
+      "name": "Anchorman: The Legend of Ron Burgundy",
+      "poster": "https://images.metahub.space/poster/medium/tt0357413/img",
+      "background": "https://images.metahub.space/background/medium/tt0357413/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Will Ferrell",
+        "Christina Applegate",
+        "Steve Carell",
+        "Paul Rudd",
+        "David Koechner"
+      ],
+      "director": [
+        "Adam McKay"
+      ],
+      "description": "A 1970s San Diego newsreader's ego is tested when a talented woman joins the team."
+    },
+    {
+      "id": "tt0057012",
+      "type": "movie",
+      "name": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      "poster": "https://images.metahub.space/poster/medium/tt0057012/img",
+      "background": "https://images.metahub.space/background/medium/tt0057012/img",
+      "releaseInfo": "1964",
+      "genres": [
+        "Comedy",
+        "War"
+      ],
+      "cast": [
+        "Peter Sellers",
+        "George C. Scott",
+        "Sterling Hayden",
+        "Keenan Wynn"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "A rogue American general sends bombers to the Soviet Union, and the war room tries to call them back."
+    },
+    {
+      "id": "tt0088258",
+      "type": "movie",
+      "name": "This Is Spinal Tap",
+      "poster": "https://images.metahub.space/poster/medium/tt0088258/img",
+      "background": "https://images.metahub.space/background/medium/tt0088258/img",
+      "releaseInfo": "1984",
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "cast": [
+        "Rob Reiner",
+        "Michael McKean",
+        "Christopher Guest",
+        "Kimberly Stringer",
+        "Chazz Dominguez"
+      ],
+      "director": [
+        "Rob Reiner"
+      ],
+      "description": "A film crew follows an ageing British rock band on a disastrous American tour."
+    },
+    {
+      "id": "tt0151804",
+      "type": "movie",
+      "name": "Office Space",
+      "poster": "https://images.metahub.space/poster/medium/tt0151804/img",
+      "background": "https://images.metahub.space/background/medium/tt0151804/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Ron Livingston",
+        "Jennifer Aniston",
+        "David Herman",
+        "Ajay Naidu",
+        "Diedrich Bader"
+      ],
+      "director": [
+        "Mike Judge"
+      ],
+      "description": "A bored programmer stops caring about his job, and it turns out to be good for his career."
+    },
+    {
+      "id": "tt0112697",
+      "type": "movie",
+      "name": "Clueless",
+      "poster": "https://images.metahub.space/poster/medium/tt0112697/img",
+      "background": "https://images.metahub.space/background/medium/tt0112697/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "cast": [
+        "Alicia Silverstone",
+        "Stacey Dash",
+        "Brittany Murphy",
+        "Paul Rudd",
+        "Donald Faison"
+      ],
+      "director": [
+        "Amy Heckerling"
+      ],
+      "description": "A popular Beverly Hills student plays matchmaker for everyone but herself."
+    },
+    {
+      "id": "tt0374900",
+      "type": "movie",
+      "name": "Napoleon Dynamite",
+      "poster": "https://images.metahub.space/poster/medium/tt0374900/img",
+      "background": "https://images.metahub.space/background/medium/tt0374900/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Jon Heder",
+        "Efren Ramirez",
+        "Jon Gries",
+        "Aaron Ruell",
+        "Diedrich Bader"
+      ],
+      "director": [
+        "Jared Hess"
+      ],
+      "description": "An awkward teenager in Idaho helps his new friend run for class president."
+    },
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "The Holdovers",
+      "poster": "https://images.metahub.space/poster/medium/tt14849194/img",
+      "background": "https://images.metahub.space/background/medium/tt14849194/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Paul Giamatti",
+        "Da'Vine Joy Randolph",
+        "Dominic Sessa",
+        "Carrie Preston"
+      ],
+      "director": [
+        "Alexander Payne"
+      ],
+      "description": "A grumpy teacher, a grieving cook and a stranded student spend Christmas at an empty boarding school."
+    },
+    {
+      "id": "tt0838283",
+      "type": "movie",
+      "name": "Step Brothers",
+      "poster": "https://images.metahub.space/poster/medium/tt0838283/img",
+      "background": "https://images.metahub.space/background/medium/tt0838283/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Will Ferrell",
+        "John C. Reilly",
+        "Mary Steenburgen",
+        "Richard Jenkins",
+        "Adam Scott"
+      ],
+      "director": [
+        "Adam McKay"
+      ],
+      "description": "Two spoiled middle-aged men become rivals when their parents marry."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "io.github.queued",
+  "version": "1.0.0",
+  "name": "Queued",
+  "description": "Ready-made movie and series rows for Stremio, AIOStreams and Fusion. No account, no server.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "trending-movies",
+      "name": "Trending movies"
+    },
+    {
+      "type": "series",
+      "id": "trending-series",
+      "name": "Trending series"
+    },
+    {
+      "type": "movie",
+      "id": "4k-showcase-movies",
+      "name": "4K showcase movies"
+    },
+    {
+      "type": "series",
+      "id": "streaming-netflix",
+      "name": "Netflix"
+    },
+    {
+      "type": "series",
+      "id": "streaming-hbo-max",
+      "name": "HBO Max"
+    },
+    {
+      "type": "series",
+      "id": "streaming-disney-plus",
+      "name": "Disney+"
+    },
+    {
+      "type": "movie",
+      "id": "genre-action",
+      "name": "Action"
+    },
+    {
+      "type": "movie",
+      "id": "genre-comedy",
+      "name": "Comedy"
+    },
+    {
+      "type": "movie",
+      "id": "genre-horror",
+      "name": "Horror"
+    },
+    {
+      "type": "movie",
+      "id": "genre-thriller",
+      "name": "Thriller"
+    },
+    {
+      "type": "series",
+      "id": "anime-series",
+      "name": "Anime series"
+    },
+    {
+      "type": "movie",
+      "id": "anime-movies",
+      "name": "Anime movies"
+    },
+    {
+      "type": "movie",
+      "id": "mind-bending-movies",
+      "name": "Mind-bending movies"
+    },
+    {
+      "type": "series",
+      "id": "sci-fi-series",
+      "name": "Sci-fi series"
+    },
+    {
+      "type": "movie",
+      "id": "studio-ghibli",
+      "name": "Studio Ghibli"
+    },
+    {
+      "type": "movie",
+      "id": "best-of-the-90s",
+      "name": "Best of the 90s"
+    },
+    {
+      "type": "movie",
+      "id": "best-picture-winners",
+      "name": "Best Picture winners"
+    },
+    {
+      "type": "movie",
+      "id": "family-movies",
+      "name": "Family movies"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  }
+}

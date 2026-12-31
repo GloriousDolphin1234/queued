@@ -40,6 +40,39 @@ QueuedCovers.THEMES            // [{id, name}] 12 or more
 QueuedCovers.svg({theme, title, label, shape:'poster'|'wide'|'square', seed, accent}) // -> standalone SVG string, no external refs, title XML-escaped and wrapped
 QueuedCovers.toPng(svg, width) // -> Promise<Blob>, browser only
 QueuedPublish.toRepo({token, owner, repo, branch, dir, files:[{path, content:string|Blob}], onProgress}) // -> Promise<{baseUrl}> one commit through the Git Data API; baseUrl is raw.githubusercontent.com/<owner>/<repo>/<branch>/<dir>
-QueuedPublish.toGist({token, description, files:{name:string}, isPublic}) // -> Promise<{htmlUrl, raw:{name:url}}> raw urls without the commit hash
+QueuedPublish.toGist({token, description, files:{name:string}, isPublic, gistId}) // -> Promise<{id, owner, htmlUrl, raw:{name:url}}> raw urls without the commit hash; gistId updates that Gist in place
 ```
 Published build folder: `<dir>/manifest.json`, `<dir>/catalog/<type>/<rowId>.json`, `<dir>/covers/<rowId>.png`.
+
+## Tile groups
+Rows with the same `g` show as cover tiles under one heading (engine: `layout`, `withoutLayout`, `nuvioExport`, `fusionExport`).
+Worker links use `encodeState(withoutLayout(state))`; share links and backups keep the groups.
+```js
+QueuedTiles.STYLES   // [{id, name}] extra cover styles: textured wall, service logo, genre scene, photo tint
+QueuedTiles.SERVICES // [{id, name}]   QueuedTiles.SCENES // [{id, name}]
+QueuedTiles.svg({theme, title, label, shape, seed, accent, service, scene, photo /* data URL */, tint:[c1,c2], showTitle}) // -> standalone SVG string
+QueuedTiles.suggest({name, sources:[catalogId], group}) // -> cover object fitting that row
+QueuedTiles.render(cover) // -> SVG string for any cover object, whether its theme is from QueuedTiles or QueuedCovers
+```
+
+## Editing an installed build later
+- `behaviorHints.configurable` is true. Stremio then opens `<addon base>/configure`.
+- Worker `GET /c/<state>/configure` redirects (302) to `<CATALOG_BASE>/#b=<state>`.
+- Pages site: `configure/index.html` sends people to the studio.
+- **Gist-backed address that never changes:** Worker `GET /g/<user>/<gistId>/manifest.json`, `/g/<user>/<gistId>/catalog/<type>/<rowId>.json`,
+  `/g/<user>/<gistId>/configure` (→ `<CATALOG_BASE>/#g=<user>/<gistId>`). The Worker reads the build as plain JSON (withoutLayout(state)) from
+  `https://gist.githubusercontent.com/<user>/<gistId>/raw/queued-build.json` (short cache). `user` matches `^[A-Za-z0-9-]{1,39}$`, `gistId` `^[0-9a-f]{20,40}$`.
+  These two hosts, the pool and that one Gist file, are the only things the Worker ever fetches.
+- `QueuedPublish.toGist({..., gistId})` updates an existing Gist in place.
+- Studio hashes: `#b=<state>` and `#g=<user>/<gistId>` open that build for editing.
+
+## Where the data comes from
+The repository is public, so it holds no IMDb ratings or text: IMDb does not allow republishing them. Ids, names, years and credits are facts,
+descriptions are written for this project or come from TMDB, posters are links. `imdbRating` is the field name Stremio defines; here it holds the
+TMDB score and is absent until the owner adds `TMDB_API_KEY`. The studio calls it "Rating", credits TMDB, and when no title has a rating it explains the filter instead of showing empty rows.
+
+## Fixed addon ids and tips
+Builds at a fixed address use `manifest(state, addon, { id: QueuedEngine.fixedId(addon, 'g' + gistId) })` (Worker `/g`) or `'p' + owner/repo/dir` (Publish to GitHub), so edits do not look like a new addon.
+Tip links live in `catalogs_index.json > addon.support`: `{ "kofi": "", "githubSponsors": "" }` (names, not addresses). Empty means hidden. They never unlock anything.
+
+`tmdb_texts.json` holds hashes of descriptions that came from TMDB, so later runs can refresh those and never touch text a person wrote. Keep it committed.

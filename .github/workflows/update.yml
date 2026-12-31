@@ -1,0 +1,55 @@
+name: Update catalogs
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-catalogs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Refresh rows and heal titles
+        env:
+          # Both keys are optional. Without them those sources are skipped.
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          MDBLIST_API_KEY: ${{ secrets.MDBLIST_API_KEY }}
+        run: python update_catalogs.py
+
+      - name: Validate every file
+        run: python update_catalogs.py --check
+
+      - name: Commit and push when something changed
+        run: |
+          git add -A -- catalogs_index.json manifest.json changelog.json tmdb_texts.json catalog
+          if git diff --cached --quiet; then
+            echo "Nothing changed today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update catalogs"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push $attempt was refused; rebasing on main."
+            git pull --rebase origin main
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not push the update."
+          exit 1

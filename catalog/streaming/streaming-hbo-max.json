@@ -1,0 +1,598 @@
+{
+  "metas": [
+    {
+      "id": "tt0141842",
+      "type": "series",
+      "name": "The Sopranos",
+      "poster": "https://images.metahub.space/poster/medium/tt0141842/img",
+      "background": "https://images.metahub.space/background/medium/tt0141842/img",
+      "releaseInfo": "1999–2007",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "James Gandolfini",
+        "Lorraine Bracco",
+        "Edie Falco",
+        "Michael Imperioli"
+      ],
+      "director": [
+        "David Chase"
+      ],
+      "description": "A New Jersey mob boss starts seeing a therapist as his two families pull him apart.",
+      "trailers": [
+        {
+          "source": "Q8cBFvpqmH0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0306414",
+      "type": "series",
+      "name": "The Wire",
+      "poster": "https://images.metahub.space/poster/medium/tt0306414/img",
+      "background": "https://images.metahub.space/background/medium/tt0306414/img",
+      "releaseInfo": "2002–2008",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Dominic West",
+        "Lance Reddick",
+        "Sonja Sohn",
+        "John Doman"
+      ],
+      "director": [
+        "David Simon"
+      ],
+      "description": "Baltimore's drug trade seen through the eyes of police, dealers, politicians, schools and the press."
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+      "background": "https://images.metahub.space/background/medium/tt0944947/img",
+      "releaseInfo": "2011–2019",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Emilia Clarke",
+        "Peter Dinklage",
+        "Kit Harington",
+        "Lena Headey"
+      ],
+      "director": [
+        "David Benioff",
+        "D.B. Weiss"
+      ],
+      "description": "Noble families fight for the Iron Throne while an ancient threat stirs in the north.",
+      "trailers": [
+        {
+          "source": "KPLWWIOCOOQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7660850",
+      "type": "series",
+      "name": "Succession",
+      "poster": "https://images.metahub.space/poster/medium/tt7660850/img",
+      "background": "https://images.metahub.space/background/medium/tt7660850/img",
+      "releaseInfo": "2018–2023",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Nicholas Braun",
+        "Brian Cox",
+        "Kieran Culkin",
+        "Peter Friedman"
+      ],
+      "director": [
+        "Jesse Armstrong"
+      ],
+      "description": "The children of a media tycoon fight each other for control of the family company.",
+      "trailers": [
+        {
+          "source": "OzYxJV_rmE8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7366338",
+      "type": "series",
+      "name": "Chernobyl",
+      "poster": "https://images.metahub.space/poster/medium/tt7366338/img",
+      "background": "https://images.metahub.space/background/medium/tt7366338/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "cast": [
+        "Jared Harris",
+        "Jessie Buckley",
+        "Stellan Skarsgård",
+        "Emily Watson"
+      ],
+      "director": [
+        "Craig Mazin"
+      ],
+      "description": "The 1986 nuclear disaster, the people who fought to contain it and the lies that made it possible.",
+      "trailers": [
+        {
+          "source": "s9APLXM9Ei8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0185906",
+      "type": "series",
+      "name": "Band of Brothers",
+      "poster": "https://images.metahub.space/poster/medium/tt0185906/img",
+      "background": "https://images.metahub.space/background/medium/tt0185906/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Scott Grimes",
+        "Damian Lewis",
+        "Ron Livingston",
+        "Matthew Leitch"
+      ],
+      "director": [
+        "Tom Hanks"
+      ],
+      "description": "The soldiers of Easy Company fight from D-Day to the end of the war in Europe.",
+      "trailers": [
+        {
+          "source": "aH06LWZs-Ys",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2356777",
+      "type": "series",
+      "name": "True Detective",
+      "poster": "https://images.metahub.space/poster/medium/tt2356777/img",
+      "background": "https://images.metahub.space/background/medium/tt2356777/img",
+      "releaseInfo": "2014–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Vince Vaughn",
+        "Colin Farrell",
+        "Rachel McAdams",
+        "Matthew McConaughey"
+      ],
+      "director": [
+        "Nic Pizzolatto",
+        "Issa López"
+      ],
+      "description": "In each season, different detectives are changed by a dark and complicated case.",
+      "trailers": [
+        {
+          "source": "fVQUcaO4AvE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "background": "https://images.metahub.space/background/medium/tt3581920/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Bella Ramsey",
+        "Pedro Pascal",
+        "Gabriel Luna",
+        "Isabela Merced"
+      ],
+      "director": [
+        "Neil Druckmann",
+        "Craig Mazin"
+      ],
+      "description": "A hardened survivor escorts a teenage girl across an America ruined by a fungal plague.",
+      "trailers": [
+        {
+          "source": "EVyDWbsucRA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
+      "background": "https://images.metahub.space/background/medium/tt31938062/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Noah Wyle",
+        "Patrick Ball",
+        "Katherine LaNasa",
+        "Fiona Dourif"
+      ],
+      "director": [
+        "R. Scott Gemmill"
+      ],
+      "description": "Each season follows one gruelling shift in a Pittsburgh emergency room.",
+      "trailers": [
+        {
+          "source": "ufR_08V38sQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11815682",
+      "type": "series",
+      "name": "Hacks",
+      "poster": "https://images.metahub.space/poster/medium/tt11815682/img",
+      "background": "https://images.metahub.space/background/medium/tt11815682/img",
+      "releaseInfo": "2021–2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Jean Smart",
+        "Hannah Einbinder",
+        "Carl Clemons-Hopkins"
+      ],
+      "director": [
+        "Lucia Aniello",
+        "Paul W. Downs",
+        "Jen Statsky"
+      ],
+      "description": "A veteran Las Vegas comedian takes on a young writer whose career has stalled."
+    },
+    {
+      "id": "tt0248654",
+      "type": "series",
+      "name": "Six Feet Under",
+      "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
+      "background": "https://images.metahub.space/background/medium/tt0248654/img",
+      "releaseInfo": "2001–2005",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Peter Krause",
+        "Michael C. Hall",
+        "Frances Conroy",
+        "Lauren Ambrose"
+      ],
+      "director": [
+        "Alan Ball"
+      ],
+      "description": "A family runs a funeral home in Los Angeles after the sudden death of the father."
+    },
+    {
+      "id": "tt0264235",
+      "type": "series",
+      "name": "Curb Your Enthusiasm",
+      "poster": "https://images.metahub.space/poster/medium/tt0264235/img",
+      "background": "https://images.metahub.space/background/medium/tt0264235/img",
+      "releaseInfo": "2000–2024",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Larry David",
+        "Cheryl Hines",
+        "Jeff Garlin",
+        "Susie Essman"
+      ],
+      "director": [
+        "Larry David"
+      ],
+      "description": "Larry David turns life's smallest annoyances into large disasters."
+    },
+    {
+      "id": "tt5348176",
+      "type": "series",
+      "name": "Barry",
+      "poster": "https://images.metahub.space/poster/medium/tt5348176/img",
+      "background": "https://images.metahub.space/background/medium/tt5348176/img",
+      "releaseInfo": "2018–2023",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Bill Hader",
+        "Stephen Root",
+        "Sarah Goldberg"
+      ],
+      "director": [
+        "Alec Berg",
+        "Bill Hader"
+      ],
+      "description": "A hitman finds an acting class in Los Angeles and wants to change his life.",
+      "trailers": [
+        {
+          "source": "BKaL8jiAGuI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13406094",
+      "type": "series",
+      "name": "The White Lotus",
+      "poster": "https://images.metahub.space/poster/medium/tt13406094/img",
+      "background": "https://images.metahub.space/background/medium/tt13406094/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Jon Gries",
+        "Natasha Rothwell",
+        "Jennifer Coolidge",
+        "Leslie Bibb"
+      ],
+      "director": [
+        "Mike White"
+      ],
+      "description": "Rich guests and overworked staff clash at a luxury resort, where someone will end up dead.",
+      "trailers": [
+        {
+          "source": "TGLq7_MonZ4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8772296",
+      "type": "series",
+      "name": "Euphoria",
+      "poster": "https://images.metahub.space/poster/medium/tt8772296/img",
+      "background": "https://images.metahub.space/background/medium/tt8772296/img",
+      "releaseInfo": "2019–2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": [
+        "Zendaya",
+        "Hunter Schafer",
+        "Jacob Elordi"
+      ],
+      "director": [],
+      "description": "A teenager returns from rehab with no plan to stay clean as her classmates face troubles of their own.",
+      "trailers": [
+        {
+          "source": "JjcfL8fbs7k",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1759761",
+      "type": "series",
+      "name": "Veep",
+      "poster": "https://images.metahub.space/poster/medium/tt1759761/img",
+      "background": "https://images.metahub.space/background/medium/tt1759761/img",
+      "releaseInfo": "2012–2019",
+      "genres": [
+        "Comedy"
+      ],
+      "cast": [
+        "Julia Louis-Dreyfus",
+        "Anna Chlumsky",
+        "Tony Hale",
+        "Reid Scott"
+      ],
+      "director": [
+        "Armando Iannucci"
+      ],
+      "description": "An ambitious US vice president finds that the job comes with little power and constant humiliation.",
+      "trailers": [
+        {
+          "source": "--Mo61W9e-8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2699128",
+      "type": "series",
+      "name": "The Leftovers",
+      "poster": "https://images.metahub.space/poster/medium/tt2699128/img",
+      "background": "https://images.metahub.space/background/medium/tt2699128/img",
+      "releaseInfo": "2014–2017",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "cast": [
+        "Justin Theroux",
+        "Amy Brenneman",
+        "Christopher Eccleston",
+        "Chris Zylka"
+      ],
+      "director": [],
+      "description": "Three years after two per cent of the population vanished, a small town struggles to go on.",
+      "trailers": [
+        {
+          "source": "-j8kQC8wreQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
+      "background": "https://images.metahub.space/background/medium/tt11198330/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Matt Smith",
+        "Emma D'Arcy",
+        "Olivia Cooke",
+        "Steve Toussaint"
+      ],
+      "director": [],
+      "description": "Two hundred years before Game of Thrones, a fight over succession splits the Targaryen family.",
+      "trailers": [
+        {
+          "source": "DotnJ7tTA34",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10155688",
+      "type": "series",
+      "name": "Mare of Easttown",
+      "poster": "https://images.metahub.space/poster/medium/tt10155688/img",
+      "background": "https://images.metahub.space/background/medium/tt10155688/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Kate Winslet",
+        "Jean Smart",
+        "Julianne Nicholson",
+        "Angourie Rice",
+        "Evan Peters"
+      ],
+      "director": [
+        "Brad Ingelsby"
+      ],
+      "description": "A small-town detective investigates a murder while her own life falls apart.",
+      "trailers": [
+        {
+          "source": "42d1aF1QkEY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7049682",
+      "type": "series",
+      "name": "Watchmen",
+      "poster": "https://images.metahub.space/poster/medium/tt7049682/img",
+      "background": "https://images.metahub.space/background/medium/tt7049682/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Regina King",
+        "Yahya Abdul-Mateen II",
+        "Tom Mison"
+      ],
+      "director": [
+        "Damon Lindelof"
+      ],
+      "description": "In an alternate America, a masked detective investigates a white supremacist group in Tulsa.",
+      "trailers": [
+        {
+          "source": "zymgtV99Rko",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15435876",
+      "type": "series",
+      "name": "The Penguin",
+      "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+      "background": "https://images.metahub.space/background/medium/tt15435876/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Colin Farrell",
+        "Cristin Milioti",
+        "Rhenzy Feliz",
+        "Deirdre O'Connell"
+      ],
+      "director": [
+        "Lauren LeFranc"
+      ],
+      "description": "After Gotham is flooded, Oz Cobb makes his move to take over the criminal underworld.",
+      "trailers": [
+        {
+          "source": "da6afm5AAIY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13146488",
+      "type": "series",
+      "name": "Peacemaker",
+      "poster": "https://images.metahub.space/poster/medium/tt13146488/img",
+      "background": "https://images.metahub.space/background/medium/tt13146488/img",
+      "releaseInfo": "2022–2025",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "cast": [
+        "John Cena",
+        "Danielle Brooks",
+        "Freddie Stroma"
+      ],
+      "director": [],
+      "description": "A foul-mouthed vigilante who wants peace at any price joins a secret government mission.",
+      "trailers": [
+        {
+          "source": "WHXq62VCaCM",
+          "type": "Trailer"
+        }
+      ]
+    }
+  ]
+}

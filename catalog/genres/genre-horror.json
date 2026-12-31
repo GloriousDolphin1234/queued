@@ -1,0 +1,510 @@
+{
+  "metas": [
+    {
+      "id": "tt0081505",
+      "type": "movie",
+      "name": "The Shining",
+      "poster": "https://images.metahub.space/poster/medium/tt0081505/img",
+      "background": "https://images.metahub.space/background/medium/tt0081505/img",
+      "releaseInfo": "1980",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "cast": [
+        "Jack Nicholson",
+        "Shelley Duvall",
+        "Danny Lloyd",
+        "Scatman Crothers"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "A writer takes a winter caretaker job at an isolated hotel, and his mind begins to come apart."
+    },
+    {
+      "id": "tt0070047",
+      "type": "movie",
+      "name": "The Exorcist",
+      "poster": "https://images.metahub.space/poster/medium/tt0070047/img",
+      "background": "https://images.metahub.space/background/medium/tt0070047/img",
+      "releaseInfo": "1973",
+      "genres": [
+        "Horror"
+      ],
+      "cast": [
+        "Ellen Burstyn",
+        "Max von Sydow",
+        "Linda Blair",
+        "Lee J. Cobb"
+      ],
+      "director": [
+        "William Friedkin"
+      ],
+      "description": "A mother turns to two priests when her daughter shows signs of demonic possession."
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Alien",
+      "poster": "https://images.metahub.space/poster/medium/tt0078748/img",
+      "background": "https://images.metahub.space/background/medium/tt0078748/img",
+      "releaseInfo": "1979",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Sigourney Weaver",
+        "Tom Skerritt",
+        "John Hurt",
+        "Veronica Cartwright"
+      ],
+      "director": [
+        "Ridley Scott"
+      ],
+      "description": "The crew of a space freighter answers a distress call and brings something deadly back on board."
+    },
+    {
+      "id": "tt0084787",
+      "type": "movie",
+      "name": "The Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
+      "background": "https://images.metahub.space/background/medium/tt0084787/img",
+      "releaseInfo": "1982",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Kurt Russell",
+        "Wilford Brimley",
+        "Keith David",
+        "T.K. Carter"
+      ],
+      "director": [
+        "John Carpenter"
+      ],
+      "description": "Researchers in Antarctica face a creature that can take the shape of any living thing."
+    },
+    {
+      "id": "tt0054215",
+      "type": "movie",
+      "name": "Psycho",
+      "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
+      "background": "https://images.metahub.space/background/medium/tt0054215/img",
+      "releaseInfo": "1960",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Anthony Perkins",
+        "Janet Leigh",
+        "Vera Miles",
+        "John Gavin"
+      ],
+      "director": [
+        "Alfred Hitchcock"
+      ],
+      "description": "A secretary on the run with stolen money stops at a lonely motel run by a nervous young man."
+    },
+    {
+      "id": "tt5052448",
+      "type": "movie",
+      "name": "Get Out",
+      "poster": "https://images.metahub.space/poster/medium/tt5052448/img",
+      "background": "https://images.metahub.space/background/medium/tt5052448/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Daniel Kaluuya",
+        "Allison Williams",
+        "Bradley Whitford"
+      ],
+      "director": [
+        "Jordan Peele"
+      ],
+      "description": "A young Black man meets his white girlfriend's parents, and their welcome feels wrong."
+    },
+    {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Hereditary",
+      "poster": "https://images.metahub.space/poster/medium/tt7784604/img",
+      "background": "https://images.metahub.space/background/medium/tt7784604/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Toni Collette",
+        "Milly Shapiro",
+        "Gabriel Byrne"
+      ],
+      "director": [
+        "Ari Aster"
+      ],
+      "description": "After the death of a secretive grandmother, a family is stalked by something she left behind."
+    },
+    {
+      "id": "tt1457767",
+      "type": "movie",
+      "name": "The Conjuring",
+      "poster": "https://images.metahub.space/poster/medium/tt1457767/img",
+      "background": "https://images.metahub.space/background/medium/tt1457767/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Patrick Wilson",
+        "Vera Farmiga",
+        "Ron Livingston"
+      ],
+      "director": [
+        "James Wan"
+      ],
+      "description": "Paranormal investigators Ed and Lorraine Warren help a family in a haunted Rhode Island farmhouse."
+    },
+    {
+      "id": "tt6644200",
+      "type": "movie",
+      "name": "A Quiet Place",
+      "poster": "https://images.metahub.space/poster/medium/tt6644200/img",
+      "background": "https://images.metahub.space/background/medium/tt6644200/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Emily Blunt",
+        "John Krasinski",
+        "Millicent Simmonds"
+      ],
+      "director": [
+        "John Krasinski"
+      ],
+      "description": "A family must live in silence to hide from creatures that hunt by sound."
+    },
+    {
+      "id": "tt3235888",
+      "type": "movie",
+      "name": "It Follows",
+      "poster": "https://images.metahub.space/poster/medium/tt3235888/img",
+      "background": "https://images.metahub.space/background/medium/tt3235888/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Maika Monroe",
+        "Keir Gilchrist",
+        "Olivia Luccardi",
+        "Lili Sepe",
+        "Bailey Spry"
+      ],
+      "director": [
+        "David Robert Mitchell"
+      ],
+      "description": "After a sexual encounter, a teenager is followed by something that never stops walking toward her."
+    },
+    {
+      "id": "tt2321549",
+      "type": "movie",
+      "name": "The Babadook",
+      "poster": "https://images.metahub.space/poster/medium/tt2321549/img",
+      "background": "https://images.metahub.space/background/medium/tt2321549/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Essie Davis",
+        "Noah Wiseman",
+        "Daniel Henshall",
+        "Hayley McElhinney",
+        "Barbara West"
+      ],
+      "director": [
+        "Jennifer Kent"
+      ],
+      "description": "A widow and her son are haunted by a creature from a children's book."
+    },
+    {
+      "id": "tt0077651",
+      "type": "movie",
+      "name": "Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0077651/img",
+      "background": "https://images.metahub.space/background/medium/tt0077651/img",
+      "releaseInfo": "1978",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "cast": [
+        "Donald Pleasence",
+        "Jamie Lee Curtis",
+        "Tony Moran",
+        "Nancy Kyes",
+        "P.J. Soles"
+      ],
+      "director": [
+        "John Carpenter"
+      ],
+      "description": "Fifteen years after killing his sister, a masked man escapes and returns to his home town."
+    },
+    {
+      "id": "tt0087800",
+      "type": "movie",
+      "name": "A Nightmare on Elm Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0087800/img",
+      "background": "https://images.metahub.space/background/medium/tt0087800/img",
+      "releaseInfo": "1984",
+      "genres": [
+        "Horror"
+      ],
+      "cast": [
+        "Heather Langenkamp",
+        "Johnny Depp",
+        "Robert Englund"
+      ],
+      "director": [
+        "Wes Craven"
+      ],
+      "description": "Teenagers are stalked in their dreams by a burned man with knives on his glove.",
+      "trailers": [
+        {
+          "source": "CBcVZcornjI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0063522",
+      "type": "movie",
+      "name": "Rosemary's Baby",
+      "poster": "https://images.metahub.space/poster/medium/tt0063522/img",
+      "background": "https://images.metahub.space/background/medium/tt0063522/img",
+      "releaseInfo": "1968",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "cast": [
+        "Mia Farrow",
+        "John Cassavetes",
+        "Ruth Gordon",
+        "Sidney Blackmer",
+        "Maurice Evans"
+      ],
+      "director": [
+        "Roman Polanski"
+      ],
+      "description": "A pregnant woman begins to suspect that her kindly neighbours have plans for her baby."
+    },
+    {
+      "id": "tt5700672",
+      "type": "movie",
+      "name": "Train to Busan",
+      "poster": "https://images.metahub.space/poster/medium/tt5700672/img",
+      "background": "https://images.metahub.space/background/medium/tt5700672/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "cast": [
+        "Gong Yoo",
+        "Jung Yu-mi",
+        "Ma Dong-seok",
+        "Su-an Kim"
+      ],
+      "director": [
+        "Sang-ho Yeon"
+      ],
+      "description": "A father and daughter are trapped on a high-speed train as zombies overrun South Korea."
+    },
+    {
+      "id": "tt0117571",
+      "type": "movie",
+      "name": "Scream",
+      "poster": "https://images.metahub.space/poster/medium/tt0117571/img",
+      "background": "https://images.metahub.space/background/medium/tt0117571/img",
+      "releaseInfo": "1996",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Drew Barrymore",
+        "Roger Jackson",
+        "Kevin Patrick Walls",
+        "David Booth"
+      ],
+      "director": [
+        "Wes Craven"
+      ],
+      "description": "A masked killer who loves horror movies targets a teenager a year after her mother's murder."
+    },
+    {
+      "id": "tt0072271",
+      "type": "movie",
+      "name": "The Texas Chain Saw Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt0072271/img",
+      "background": "https://images.metahub.space/background/medium/tt0072271/img",
+      "releaseInfo": "1974",
+      "genres": [
+        "Horror"
+      ],
+      "cast": [
+        "Marilyn Burns",
+        "Edwin Neal",
+        "Allen Danziger",
+        "Paul A. Partain",
+        "William Vail"
+      ],
+      "director": [
+        "Tobe Hooper"
+      ],
+      "description": "Five friends travelling through rural Texas stumble on a family of killers."
+    },
+    {
+      "id": "tt0185937",
+      "type": "movie",
+      "name": "The Blair Witch Project",
+      "poster": "https://images.metahub.space/poster/medium/tt0185937/img",
+      "background": "https://images.metahub.space/background/medium/tt0185937/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Heather Donahue",
+        "Michael C. Williams",
+        "Joshua Leonard",
+        "Bob Griffin",
+        "Jim King"
+      ],
+      "director": [
+        "Daniel Myrick",
+        "Eduardo Sánchez"
+      ],
+      "description": "Three film students vanish in the Maryland woods, leaving only their footage behind."
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "The Substance",
+      "poster": "https://images.metahub.space/poster/medium/tt17526714/img",
+      "background": "https://images.metahub.space/background/medium/tt17526714/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Demi Moore",
+        "Margaret Qualley",
+        "Dennis Quaid"
+      ],
+      "director": [
+        "Coralie Fargeat"
+      ],
+      "description": "A fading celebrity takes a black-market drug that creates a younger version of herself.",
+      "trailers": [
+        {
+          "source": "lR5nlovVgvQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5040012",
+      "type": "movie",
+      "name": "Nosferatu",
+      "poster": "https://images.metahub.space/poster/medium/tt5040012/img",
+      "background": "https://images.metahub.space/background/medium/tt5040012/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Lily-Rose Depp",
+        "Nicholas Hoult",
+        "Bill Skarsgård",
+        "Aaron Taylor-Johnson"
+      ],
+      "director": [
+        "Robert Eggers"
+      ],
+      "description": "A young woman in 19th-century Germany is haunted by an ancient vampire who is obsessed with her."
+    },
+    {
+      "id": "tt26581740",
+      "type": "movie",
+      "name": "Weapons",
+      "poster": "https://images.metahub.space/poster/medium/tt26581740/img",
+      "background": "https://images.metahub.space/background/medium/tt26581740/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "cast": [
+        "Julia Garner",
+        "Josh Brolin",
+        "Alden Ehrenreich"
+      ],
+      "director": [
+        "Zach Cregger"
+      ],
+      "description": "Seventeen children from the same class vanish from their homes at the same minute of the night."
+    },
+    {
+      "id": "tt15791034",
+      "type": "movie",
+      "name": "Barbarian",
+      "poster": "https://images.metahub.space/poster/medium/tt15791034/img",
+      "background": "https://images.metahub.space/background/medium/tt15791034/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Georgina Campbell",
+        "Bill Skarsgård",
+        "Justin Long",
+        "Matthew Patrick Davis",
+        "Richard Brake"
+      ],
+      "director": [
+        "Zach Cregger"
+      ],
+      "description": "A woman finds that her rental home is double-booked, and that something is wrong in the basement."
+    }
+  ]
+}

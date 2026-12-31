@@ -1,0 +1,608 @@
+{
+  "metas": [
+    {
+      "id": "tt5491994",
+      "type": "series",
+      "name": "Planet Earth II",
+      "poster": "https://images.metahub.space/poster/medium/tt5491994/img",
+      "background": "https://images.metahub.space/background/medium/tt5491994/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "cast": [
+        "David Attenborough",
+        "Gordon Buchanan",
+        "Fredi Devas",
+        "Elizabeth White"
+      ],
+      "director": [
+        "Alastair Fothergill"
+      ],
+      "description": "David Attenborough shows how animals survive on islands, mountains, deserts and in cities.",
+      "trailers": [
+        {
+          "source": "92bmDq2h92Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6769208",
+      "type": "series",
+      "name": "Blue Planet II",
+      "poster": "https://images.metahub.space/poster/medium/tt6769208/img",
+      "background": "https://images.metahub.space/background/medium/tt6769208/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "cast": [
+        "David Attenborough",
+        "Peter Drost",
+        "Roger Horrocks",
+        "Roger Munns"
+      ],
+      "director": [
+        "James Honeyborne"
+      ],
+      "description": "David Attenborough explores the deep, the coasts and the reefs of the world's oceans.",
+      "trailers": [
+        {
+          "source": "-pdlqV4fo68",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9253866",
+      "type": "series",
+      "name": "Our Planet",
+      "poster": "https://images.metahub.space/poster/medium/tt9253866/img",
+      "background": "https://images.metahub.space/background/medium/tt9253866/img",
+      "releaseInfo": "2019–2023",
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "cast": [
+        "David Attenborough"
+      ],
+      "director": [
+        "Alastair Fothergill"
+      ],
+      "description": "David Attenborough looks at the natural world and at how climate change is altering it.",
+      "trailers": [
+        {
+          "source": "ZVjo86OEeFc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9805674",
+      "type": "series",
+      "name": "Planet Earth III",
+      "poster": "https://images.metahub.space/poster/medium/tt9805674/img",
+      "background": "https://images.metahub.space/background/medium/tt9805674/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary"
+      ],
+      "cast": [
+        "David Attenborough"
+      ],
+      "director": [],
+      "description": "David Attenborough looks at how animals cope with a planet shaped by people."
+    },
+    {
+      "id": "tt10324164",
+      "type": "series",
+      "name": "Prehistoric Planet",
+      "poster": "https://images.metahub.space/poster/medium/tt10324164/img",
+      "background": "https://images.metahub.space/background/medium/tt10324164/img",
+      "releaseInfo": "2022–2025",
+      "genres": [
+        "Animation",
+        "Documentary",
+        "Family"
+      ],
+      "cast": [
+        "David Attenborough",
+        "Tom Hiddleston",
+        "Ella Gilbert"
+      ],
+      "director": [],
+      "description": "A natural history series that shows how dinosaurs lived 66 million years ago.",
+      "trailers": [
+        {
+          "source": "vnoNeMlNeD0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
+      "background": "https://images.metahub.space/background/medium/tt11198330/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Matt Smith",
+        "Emma D'Arcy",
+        "Olivia Cooke",
+        "Steve Toussaint"
+      ],
+      "director": [],
+      "description": "Two hundred years before Game of Thrones, a fight over succession splits the Targaryen family.",
+      "trailers": [
+        {
+          "source": "DotnJ7tTA34",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+      "background": "https://images.metahub.space/background/medium/tt0944947/img",
+      "releaseInfo": "2011–2019",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Emilia Clarke",
+        "Peter Dinklage",
+        "Kit Harington",
+        "Lena Headey"
+      ],
+      "director": [
+        "David Benioff",
+        "D.B. Weiss"
+      ],
+      "description": "Noble families fight for the Iron Throne while an ancient threat stirs in the north.",
+      "trailers": [
+        {
+          "source": "KPLWWIOCOOQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+      "background": "https://images.metahub.space/background/medium/tt7631058/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Morfydd Clark",
+        "Charlie Vickers",
+        "Robert Aramayo",
+        "Ismael Cruz Cordova"
+      ],
+      "director": [],
+      "description": "Thousands of years before The Hobbit, evil returns to Middle-earth and the great rings are made.",
+      "trailers": [
+        {
+          "source": "x8UAUAuKNcU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "background": "https://images.metahub.space/background/medium/tt9253284/img",
+      "releaseInfo": "2022–2025",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Diego Luna",
+        "Denise Gough",
+        "Stellan Skarsgård",
+        "Kyle Soller"
+      ],
+      "director": [
+        "Tony Gilroy"
+      ],
+      "description": "A thief becomes a rebel in the years before the fight against the Empire began in earnest.",
+      "trailers": [
+        {
+          "source": "PboKpnin_Wg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8111088",
+      "type": "series",
+      "name": "The Mandalorian",
+      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
+      "background": "https://images.metahub.space/background/medium/tt8111088/img",
+      "releaseInfo": "2019–2023",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "cast": [
+        "Pedro Pascal",
+        "Chris Bartlett",
+        "Katee Sackhoff",
+        "Carl Weathers"
+      ],
+      "director": [
+        "Jon Favreau"
+      ],
+      "description": "A lone bounty hunter protects a small child who is strong with the Force.",
+      "trailers": [
+        {
+          "source": "XmI7WKrAtqs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0804484",
+      "type": "series",
+      "name": "Foundation",
+      "poster": "https://images.metahub.space/poster/medium/tt0804484/img",
+      "background": "https://images.metahub.space/background/medium/tt0804484/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Lou Llobell",
+        "Jared Harris",
+        "Lee Pace"
+      ],
+      "director": [
+        "David S. Goyer",
+        "Josh Friedman"
+      ],
+      "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
+      "trailers": [
+        {
+          "source": "wvOAA1U0li8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Adam Scott",
+        "Britt Lower",
+        "Zach Cherry",
+        "Tramell Tillman"
+      ],
+      "director": [
+        "Dan Erickson"
+      ],
+      "description": "Office workers have their memories surgically divided between work and home.",
+      "trailers": [
+        {
+          "source": "xEQP4VVuyrY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "background": "https://images.metahub.space/background/medium/tt3581920/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Bella Ramsey",
+        "Pedro Pascal",
+        "Gabriel Luna",
+        "Isabela Merced"
+      ],
+      "director": [
+        "Neil Druckmann",
+        "Craig Mazin"
+      ],
+      "description": "A hardened survivor escorts a teenage girl across an America ruined by a fungal plague.",
+      "trailers": [
+        {
+          "source": "EVyDWbsucRA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7366338",
+      "type": "series",
+      "name": "Chernobyl",
+      "poster": "https://images.metahub.space/poster/medium/tt7366338/img",
+      "background": "https://images.metahub.space/background/medium/tt7366338/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "cast": [
+        "Jared Harris",
+        "Jessie Buckley",
+        "Stellan Skarsgård",
+        "Emily Watson"
+      ],
+      "director": [
+        "Craig Mazin"
+      ],
+      "description": "The 1986 nuclear disaster, the people who fought to contain it and the lies that made it possible.",
+      "trailers": [
+        {
+          "source": "s9APLXM9Ei8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2788316",
+      "type": "series",
+      "name": "Shōgun",
+      "poster": "https://images.metahub.space/poster/medium/tt2788316/img",
+      "background": "https://images.metahub.space/background/medium/tt2788316/img",
+      "releaseInfo": "2024–2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Cosmo Jarvis",
+        "Hiroyuki Sanada",
+        "Anna Sawai",
+        "Tadanobu Asano"
+      ],
+      "director": [
+        "Rachel Kondo",
+        "Justin Marks"
+      ],
+      "description": "An English sailor shipwrecked in feudal Japan becomes part of a powerful lord's fight for survival.",
+      "trailers": [
+        {
+          "source": "wPL80Xqc_f4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0475784",
+      "type": "series",
+      "name": "Westworld",
+      "poster": "https://images.metahub.space/poster/medium/tt0475784/img",
+      "background": "https://images.metahub.space/background/medium/tt0475784/img",
+      "releaseInfo": "2016–2022",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Evan Rachel Wood",
+        "Jeffrey Wright",
+        "Ed Harris"
+      ],
+      "director": [
+        "Lisa Joy",
+        "Jonathan Nolan"
+      ],
+      "description": "Robot hosts in a Wild West theme park begin to remember what guests have done to them.",
+      "trailers": [
+        {
+          "source": "9BqKiZhEFFw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12637874",
+      "type": "series",
+      "name": "Fallout",
+      "poster": "https://images.metahub.space/poster/medium/tt12637874/img",
+      "background": "https://images.metahub.space/background/medium/tt12637874/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Ella Purnell",
+        "Aaron Moten",
+        "Walton Goggins"
+      ],
+      "director": [],
+      "description": "Two centuries after a nuclear war, a woman leaves her vault to search the wasteland for her father.",
+      "trailers": [
+        {
+          "source": "7h8zJHywjAw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11126994",
+      "type": "series",
+      "name": "Arcane",
+      "poster": "https://images.metahub.space/poster/medium/tt11126994/img",
+      "background": "https://images.metahub.space/background/medium/tt11126994/img",
+      "releaseInfo": "2021–2024",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Kevin Alejandro",
+        "Hailee Steinfeld",
+        "Ella Purnell",
+        "Katie Leung"
+      ],
+      "director": [],
+      "description": "Two sisters end up on opposite sides of a conflict between a rich city and its undercity.",
+      "trailers": [
+        {
+          "source": "W4gLFBNGgiY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "background": "https://images.metahub.space/background/medium/tt4574334/img",
+      "releaseInfo": "2016–2025",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "cast": [
+        "Millie Bobby Brown",
+        "Finn Wolfhard",
+        "Winona Ryder",
+        "David Harbour"
+      ],
+      "director": [
+        "Matt Duffer",
+        "Ross Duffer"
+      ],
+      "description": "When a boy vanishes in a small Indiana town, his friends find a girl with strange powers.",
+      "trailers": [
+        {
+          "source": "mnd7sFt5c3A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Rebecca Ferguson",
+        "Shane McRae",
+        "Common",
+        "Tim Robbins"
+      ],
+      "director": [],
+      "description": "The last ten thousand people on Earth live underground, and no one is allowed to ask why.",
+      "trailers": [
+        {
+          "source": "8ZYhuvIv1pA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4786824",
+      "type": "series",
+      "name": "The Crown",
+      "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+      "background": "https://images.metahub.space/background/medium/tt4786824/img",
+      "releaseInfo": "2016–2023",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "cast": [
+        "Claire Foy",
+        "Olivia Colman",
+        "Imelda Staunton",
+        "Matt Smith"
+      ],
+      "director": [
+        "Peter Morgan"
+      ],
+      "description": "The reign of Queen Elizabeth II, from her wedding to the early 21st century.",
+      "trailers": [
+        {
+          "source": "JWtnJjn6ng0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11016042",
+      "type": "series",
+      "name": "Ripley",
+      "poster": "https://images.metahub.space/poster/medium/tt11016042/img",
+      "background": "https://images.metahub.space/background/medium/tt11016042/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Andrew Scott",
+        "Dakota Fanning",
+        "Johnny Flynn"
+      ],
+      "director": [],
+      "description": "A small-time con man in 1960s New York is sent to Italy and takes a liking to another man's life.",
+      "trailers": [
+        {
+          "source": "UE0byWSKp0E",
+          "type": "Trailer"
+        }
+      ]
+    }
+  ]
+}

@@ -15,23 +15,58 @@
 
   // ---- State: the compact object that travels in a URL ----
   // { v:1, n:name, d:0|1 dedupe, r:minRating, y:[from,to], k:rpdbKey, rows:[Row] }
-  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId], m:[[tt, name, year, 'm'|'s', rating]] }
+  // Row { i:id, n:name, t:'movie'|'series', s:[catalogId], m:[[tt, name, year, 'm'|'s', rating]], g:tile group, o:1 when switched off }
+  // A switched-off row keeps its settings but is left out of previews, addons and every export.
+  // gs: { groupName: 'poster'|'square' } tile shape per group; wide when absent.
+  // Rows sharing a `g` appear as cover tiles under one heading (Genres: Action, Comedy...) in Fusion, Nuvio
+  // collections and the preview. Stremio has no tiles, so groups are left out of addon links (see withoutLayout).
 
+  const list = (x) => (Array.isArray(x) ? x : []);
   const cleanRow = (r) => {
-    const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: (r.s || []).filter((x) => /^[a-z0-9-]+$/.test(x)) };
-    const m = (r.m || []).filter((x) => Array.isArray(x) && TT.test(x[0]));
+    r = r || {};
+    const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => /^[a-z0-9-]+$/.test(x)) };
+    const m = list(r.m).filter((x) => Array.isArray(x) && TT.test(x[0]));
     if (m.length) row.m = m.map((x) => [x[0], String(x[1] || ''), x[2] || 0, x[3] === 's' ? 's' : 'm', x[4] || 0]);
+    if (r.o) row.o = 1;
+    if (r.g) row.g = String(r.g).trim().slice(0, 40);
     return row;
   };
 
   function cleanState(s) {
-    const out = { v: 1, n: String((s && s.n) || 'My build').slice(0, 60), rows: ((s && s.rows) || []).map(cleanRow) };
+    const out = { v: 1, n: String((s && s.n) || 'My build').slice(0, 60), rows: list(s && s.rows).map(cleanRow) };
+    s = s || {};
     if (s.d) out.d = 1;
     if (+s.r > 0) out.r = +s.r;
     if (Array.isArray(s.y) && (s.y[0] || s.y[1])) out.y = [+s.y[0] || 0, +s.y[1] || 9999];
     if (s.k && /^[\w-]+$/.test(s.k)) out.k = s.k;
     const used = new Set();
-    out.rows.forEach((r) => { let id = r.i, n = 2; while (used.has(id)) id = `${r.i}-${n++}`; used.add(r.i = id); });
+    out.rows.forEach((r) => { const stem = r.i.slice(0, 44).replace(/-+$/, ''); let id = r.i, n = 2; while (used.has(id)) id = `${stem}-${n++}`; used.add(r.i = id); });
+    out.rows.forEach((r) => { const a = r.g && s.gs && Object.hasOwn(s.gs, r.g) && s.gs[r.g]; if (a === 'poster' || a === 'square') (out.gs = out.gs || {})[r.g] = a; });
+    return out;
+  }
+
+  function active(state) {
+    const s = cleanState(state);
+    s.rows = s.rows.filter((r) => !r.o);
+    return s;
+  }
+
+  // The build as an addon sees it: rows that are on, no tile groups. Use this for Worker links.
+  function withoutLayout(state) {
+    const s = active(state);
+    delete s.gs;
+    s.rows.forEach((r) => delete r.g);
+    return s;
+  }
+
+  // Home screen order: [{ kind:'row', row }, { kind:'tiles', title, aspect:'wide'|'poster'|'square', rows }]
+  function layout(state) {
+    const s = active(state), groups = new Map(), out = [];
+    for (const row of s.rows) {
+      if (!row.g) { out.push({ kind: 'row', row }); continue; }
+      if (!groups.has(row.g)) { const g = { kind: 'tiles', title: row.g, aspect: (s.gs || {})[row.g] || 'wide', rows: [] }; groups.set(row.g, g); out.push(g); }
+      groups.get(row.g).rows.push(row);
+    }
     return out;
   }
 
@@ -46,9 +81,11 @@
 
   // ---- Helpers ----
   function slug(s) {
-    return String(s || 'row').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48) || 'row';
+    return String(s || 'row').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+/, '').slice(0, 48).replace(/-+$/, '') || 'row';
   }
   function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return (h >>> 0).toString(36); }
+  // Builds at a fixed address keep a fixed addon id, so apps see an edit as the same addon. where: 'g'+gistId or 'p'+owner/repo/dir.
+  const fixedId = (addon, where) => `${addon.id}.${where[0]}${hash(where.slice(1))}`;
   const yearOf = (m) => +(/\d{4}/.exec(String(m.releaseInfo || '')) || [0])[0];
   const posterFor = (id) => `${METAHUB}/poster/medium/${id}/img`;
   const backgroundFor = (id) => `${METAHUB}/background/medium/${id}/img`;
@@ -65,10 +102,10 @@
   // ---- Compile: state + { catalogId: metas[] } -> rows of metas ----
   // A title without a rating (or year) fails an active rating (or year) filter.
   function compile(state, sources) {
-    const s = cleanState(state), seenAll = new Set();
+    const s = active(state), seenAll = new Set();
     return s.rows.map((row) => {
       const seen = s.d ? seenAll : new Set(), metas = [];
-      for (const m of [...row.s.flatMap((id) => sources[id] || []), ...(row.m || []).map(inlineMeta)]) {
+      for (const m of [...row.s.flatMap((id) => (Object.hasOwn(sources, id) ? sources[id] : null) || []), ...(row.m || []).map(inlineMeta)]) {
         if (seen.has(m.id)) continue;
         if (s.r && !(+m.imdbRating >= s.r)) continue;
         if (s.y) { const y = yearOf(m); if (!y || y < s.y[0] || y > s.y[1]) continue; }
@@ -79,29 +116,53 @@
     });
   }
 
+  // configurable: true adds a Configure button in Stremio, which opens <base>/configure. The Worker and the Pages
+  // site answer it. Files published to raw.githubusercontent.com cannot, so pass { behaviorHints: { configurable: false } }.
   function manifest(state, addon, extra) {
-    const s = cleanState(state);
+    const s = withoutLayout(state);
     return {
       id: `${addon.id}.${hash(JSON.stringify(s))}`, version: addon.version || '1.0.0',
       name: `${addon.name}: ${s.n}`, description: `${s.rows.length} rows built with ${addon.name}.`,
       ...(addon.logo && /^https:/.test(addon.logo) ? { logo: addon.logo } : {}),
       resources: ['catalog'], types: [...new Set(s.rows.map((r) => r.t))], idPrefixes: ['tt'],
       catalogs: s.rows.map((r) => ({ type: r.t, id: r.i, name: r.n })),
-      behaviorHints: { configurable: false, configurationRequired: false }, ...extra,
+      behaviorHints: { configurable: true, configurationRequired: false }, ...extra,
     };
   }
 
   // ---- Fusion widgets v1 ----
   // opts: { manifestUrl, layout:'rows'|'collection', aspect:'poster'|'wide'|'square', covers:{rowId:url}, title }
+  // Tile groups always become collection rows. 'collection' also gathers the remaining rows into one.
   function fusionExport(state, opts) {
-    const s = cleanState(state), url = opts.manifestUrl, aspect = opts.aspect || 'poster';
+    const s = active(state), url = opts.manifestUrl, aspect = opts.aspect || 'poster', covers = opts.covers || {};
     const source = (r) => ({ kind: 'addonCatalog', payload: { addonId: url, catalogId: `${r.t}::${r.i}`, type: r.t } });
-    const widgets = opts.layout === 'collection'
-      ? [{ id: `collection.${slug(s.n)}`, type: 'collection.row', title: opts.title || s.n, hideTitle: false,
-          dataSource: { kind: 'collection', payload: { items: s.rows.map((r) => ({ id: r.i, title: r.n, hideTitle: !!(opts.covers || {})[r.i], imageAspect: aspect, imageURL: (opts.covers || {})[r.i] || '', dataSources: [source(r)] })) } } }]
-      : s.rows.map((r) => ({ id: `catalog.${r.i}`, type: 'row.classic', title: r.n, hideTitle: false, limit: 20, cacheTTL: 3600,
-          presentation: { aspectRatio: aspect, cardStyle: 'medium', badges: { providers: false, ratings: true } }, dataSource: source(r) }));
+    const tiles = (title, shape, rows) => ({ id: `collection.${slug(title)}-${hash(title)}`, type: 'collection.row', title, hideTitle: false,
+      dataSource: { kind: 'collection', payload: { items: rows.map((r) => ({ id: r.i, title: r.n, hideTitle: false, imageAspect: shape, imageURL: covers[r.i] || '', dataSources: [source(r)] })) } } });
+    let parts = layout(s);
+    if (opts.layout === 'collection') {
+      const loose = parts.filter((p) => p.kind === 'row').map((p) => p.row);
+      parts = [...parts.filter((p) => p.kind === 'tiles'), ...(loose.length ? [{ kind: 'tiles', title: opts.title || s.n, aspect, rows: loose }] : [])];
+    }
+    const widgets = parts.map((p) => p.kind === 'tiles' ? tiles(p.title, p.aspect, p.rows)
+      : { id: `catalog.${p.row.i}`, type: 'row.classic', title: p.row.n, hideTitle: false, limit: 20, cacheTTL: 3600,
+          presentation: { aspectRatio: aspect, cardStyle: 'medium', badges: { providers: false, ratings: true } }, dataSource: source(p.row) });
     return { exportType: 'fusionWidgets', exportVersion: 1, requiredAddons: [url], widgets };
+  }
+
+  // opts: { manifestUrl, covers, addonId } addonId only when the live manifest has a fixed id (Gist or published builds).
+  // ---- Nuvio collections: a bare list, one per tile group. Loose rows need no entry: Nuvio shows them as rows. ----
+  function nuvioExport(state, addon, opts) {
+    const s = active(state), m = manifest(s, addon), covers = opts.covers || {};
+    const base = opts.manifestUrl.replace(/\/manifest\.json$/, '');
+    return layout(s).filter((p) => p.kind === 'tiles').map((p) => ({
+      id: `queued-${slug(p.title)}-${hash(p.title)}`, title: p.title, backdropImageUrl: null, pinToTop: false, focusGlowEnabled: true, viewMode: 'TABBED_GRID', showAllTab: true,
+      folders: p.rows.map((r) => {
+        const src = { addonId: opts.addonId || m.id, addonBaseUrl: base, addonName: m.name, type: r.t, catalogId: r.i, catalogName: r.n, title: r.n, genre: null };
+        return { id: r.i, title: r.n, coverImageUrl: covers[r.i] || null, focusGifUrl: null, focusGifEnabled: true, coverEmoji: null,
+          tileShape: { wide: 'LANDSCAPE', poster: 'POSTER', square: 'SQUARE' }[p.aspect], hideTitle: false,
+          sources: [{ provider: 'addon', ...src }], catalogSources: [src], heroBackdropUrl: null, heroVideoUrl: null, titleLogoUrl: null };
+      }),
+    }));
   }
 
   // ---- Validation. Each finding: { level:'error'|'warn'|'ok', text } ----
@@ -127,7 +188,8 @@
     return f;
   }
 
-  // strict: also require the full set of fields the static pool promises.
+  // strict: also require the full set of fields the static pool promises. The rating may be absent: it comes
+  // from TMDB, once the owner has added a key.
   function validateMetas(metas, strict) {
     const f = [], seen = new Set();
     if (!Array.isArray(metas)) return [E('"metas" must be a list.')];
@@ -141,7 +203,7 @@
       if (m) seen.add(m.id);
       if (strict && m) {
         for (const k of ['background', 'releaseInfo', 'description']) if (!isStr(m[k])) f.push(E(`${at}: "${k}" is missing.`));
-        if (!isStr(m.imdbRating) || !(+m.imdbRating > 0 && +m.imdbRating <= 10)) f.push(E(`${at}: "imdbRating" must be text such as "8.1".`));
+        if (m.imdbRating !== undefined && (!isStr(m.imdbRating) || !(+m.imdbRating > 0 && +m.imdbRating <= 10))) f.push(E(`${at}: "imdbRating" must be text such as "8.1".`));
         for (const k of ['genres', 'cast', 'director']) if (!Array.isArray(m[k]) || !m[k].every(isStr)) f.push(E(`${at}: "${k}" must be a list of names.`));
       }
     });
@@ -150,14 +212,16 @@
 
   // Health of a whole build. url is the manifest address, when there is one.
   function health(state, compiled, addon, url) {
-    const s = cleanState(state), f = [...validateManifest(manifest(s, addon))];
+    const s = active(state), f = [...validateManifest(manifest(s, addon))];
     compiled.forEach((r) => {
       if (!r.metas.length) f.push(W(`"${r.name}" is empty after your filters.`));
       if (r.metas.some((m) => m.type !== r.type)) f.push(W(`"${r.name}" mixes movies and series. Stremio shows it; Fusion may hide the ${r.type === 'movie' ? 'series' : 'movies'}.`));
       validateMetas(r.metas).filter((x) => x.level === 'error').slice(0, 3).forEach((x) => f.push(E(`${r.name}: ${x.text}`)));
     });
-    const n = new Set(s.rows.flatMap((r) => r.s)).size;
-    if (n > MAX_SOURCES) f.push(E(`This build reads ${n} source rows. The free Worker can read ${MAX_SOURCES} per request.`));
+    // With dedupe on, the Worker reads every earlier row's sources too; otherwise only one row's.
+    const n = s.d ? new Set(s.rows.flatMap((r) => r.s)).size : Math.max(0, ...s.rows.map((r) => new Set(r.s).size));
+    if (n > MAX_SOURCES) f.push(E(`One request would read ${n} library rows. The free Worker can read ${MAX_SOURCES}.`));
+    else if (n > 25) f.push(W(`One request would read ${n} library rows, which can be slow on the free Worker. Under 25 is safer.`));
     if (url) {
       if (!/^https:\/\//.test(url)) f.push(E('AIOStreams needs an https address.'));
       if (!/\/manifest\.json$/.test(url.split(/[?#]/)[0])) f.push(E('The address must end in /manifest.json.'));
@@ -169,5 +233,5 @@
 
   const installUrl = (url) => url.replace(/^https?:\/\//, 'stremio://');
 
-  return { TT, MAX_SOURCES, cleanState, encodeState, decodeState, compile, manifest, fusionExport, validateManifest, validateMetas, health, slug, hash, yearOf, posterFor, backgroundFor, rpdbPoster, inlineMeta, toInline, installUrl };
+  return { TT, MAX_SOURCES, cleanState, active, encodeState, decodeState, withoutLayout, layout, compile, manifest, fusionExport, nuvioExport, validateManifest, validateMetas, health, slug, hash, fixedId, yearOf, posterFor, backgroundFor, rpdbPoster, inlineMeta, toInline, installUrl };
 });

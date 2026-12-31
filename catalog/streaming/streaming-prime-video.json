@@ -1,0 +1,561 @@
+{
+  "metas": [
+    {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
+      "background": "https://images.metahub.space/background/medium/tt1190634/img",
+      "releaseInfo": "2019–2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "cast": [
+        "Karl Urban",
+        "Jack Quaid",
+        "Antony Starr",
+        "Erin Moriarty"
+      ],
+      "director": [
+        "Eric Kripke"
+      ],
+      "description": "A group of vigilantes takes on corrupt superheroes run by a powerful company.",
+      "trailers": [
+        {
+          "source": "tcrNsIaQkb4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12637874",
+      "type": "series",
+      "name": "Fallout",
+      "poster": "https://images.metahub.space/poster/medium/tt12637874/img",
+      "background": "https://images.metahub.space/background/medium/tt12637874/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Ella Purnell",
+        "Aaron Moten",
+        "Walton Goggins"
+      ],
+      "director": [],
+      "description": "Two centuries after a nuclear war, a woman leaves her vault to search the wasteland for her father.",
+      "trailers": [
+        {
+          "source": "7h8zJHywjAw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "poster": "https://images.metahub.space/poster/medium/tt9288030/img",
+      "background": "https://images.metahub.space/background/medium/tt9288030/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Alan Ritchson",
+        "Maria Sten",
+        "Malcolm Goodwin",
+        "Anggun"
+      ],
+      "director": [
+        "Nick Santora"
+      ],
+      "description": "A former military policeman wanders into small towns and into trouble.",
+      "trailers": [
+        {
+          "source": "GSycMV-_Csw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6741278",
+      "type": "series",
+      "name": "Invincible",
+      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+      "background": "https://images.metahub.space/background/medium/tt6741278/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Steven Yeun",
+        "J.K. Simmons",
+        "Sandra Oh",
+        "Gillian Jacobs"
+      ],
+      "director": [
+        "Robert Kirkman",
+        "Ryan Ottley",
+        "Cory Walker"
+      ],
+      "description": "A teenager gains superpowers and learns the truth about his father, the strongest hero on Earth.",
+      "trailers": [
+        {
+          "source": "jlqTPB3K7_0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5788792",
+      "type": "series",
+      "name": "The Marvelous Mrs. Maisel",
+      "poster": "https://images.metahub.space/poster/medium/tt5788792/img",
+      "background": "https://images.metahub.space/background/medium/tt5788792/img",
+      "releaseInfo": "2017–2023",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Rachel Brosnahan",
+        "Alex Borstein",
+        "Michael Zegen",
+        "Marin Hinkle"
+      ],
+      "director": [
+        "Amy Sherman-Palladino"
+      ],
+      "description": "A 1950s housewife discovers that she has a talent for stand-up comedy."
+    },
+    {
+      "id": "tt1740299",
+      "type": "series",
+      "name": "The Man in the High Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt1740299/img",
+      "background": "https://images.metahub.space/background/medium/tt1740299/img",
+      "releaseInfo": "2015–2019",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "cast": [
+        "Alexa Davalos",
+        "Luke Kleintank",
+        "Rufus Sewell"
+      ],
+      "director": [
+        "Frank Spotnitz"
+      ],
+      "description": "In a world where the Axis won the war, forbidden films suggest that history could be different.",
+      "trailers": [
+        {
+          "source": "_SQcJj2XsaI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3502248",
+      "type": "series",
+      "name": "Bosch",
+      "poster": "https://images.metahub.space/poster/medium/tt3502248/img",
+      "background": "https://images.metahub.space/background/medium/tt3502248/img",
+      "releaseInfo": "2014–2021",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Titus Welliver",
+        "Jamie Hector",
+        "Amy Aquino",
+        "Lance Reddick"
+      ],
+      "director": [
+        "Eric Ellis Overmyer"
+      ],
+      "description": "A stubborn Los Angeles detective hunts killers and fights the system."
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+      "background": "https://images.metahub.space/background/medium/tt7631058/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Morfydd Clark",
+        "Charlie Vickers",
+        "Robert Aramayo",
+        "Ismael Cruz Cordova"
+      ],
+      "director": [],
+      "description": "Thousands of years before The Hobbit, evil returns to Middle-earth and the great rings are made.",
+      "trailers": [
+        {
+          "source": "x8UAUAuKNcU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14016500",
+      "type": "series",
+      "name": "The Summer I Turned Pretty",
+      "poster": "https://images.metahub.space/poster/medium/tt14016500/img",
+      "background": "https://images.metahub.space/background/medium/tt14016500/img",
+      "releaseInfo": "2022–2025",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Lola Tung",
+        "Jackie Chung",
+        "Rachel Blanchard"
+      ],
+      "director": [
+        "Jenny Han"
+      ],
+      "description": "A teenager spends summers at a beach house and is torn between two brothers.",
+      "trailers": [
+        {
+          "source": "gtVtE2bZLfs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5057054",
+      "type": "series",
+      "name": "Jack Ryan",
+      "poster": "https://images.metahub.space/poster/medium/tt5057054/img",
+      "background": "https://images.metahub.space/background/medium/tt5057054/img",
+      "releaseInfo": "2018–2023",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "John Krasinski",
+        "Wendell Pierce",
+        "Michael Kelly"
+      ],
+      "director": [
+        "Carlton Cuse",
+        "Graham Roland"
+      ],
+      "description": "A CIA analyst is pulled from his desk into dangerous work in the field.",
+      "trailers": [
+        {
+          "source": "1KsyZF590NM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7826376",
+      "type": "series",
+      "name": "Upload",
+      "poster": "https://images.metahub.space/poster/medium/tt7826376/img",
+      "background": "https://images.metahub.space/background/medium/tt7826376/img",
+      "releaseInfo": "2020–2025",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Robbie Amell",
+        "Andy Allo",
+        "Allegra Edwards"
+      ],
+      "director": [
+        "Greg Daniels"
+      ],
+      "description": "A man who dies young lives on in a digital afterlife and falls for his customer service agent.",
+      "trailers": [
+        {
+          "source": "SXys2yHrRio",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8101850",
+      "type": "series",
+      "name": "Undone",
+      "poster": "https://images.metahub.space/poster/medium/tt8101850/img",
+      "background": "https://images.metahub.space/background/medium/tt8101850/img",
+      "releaseInfo": "2019–2022",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Rosa Salazar",
+        "Angelique Cabral",
+        "Constance Marie"
+      ],
+      "director": [
+        "Raphael Bob-Waksberg",
+        "Kate Purdy"
+      ],
+      "description": "After a car crash, a woman finds that she can move through time.",
+      "trailers": [
+        {
+          "source": "f8kW2LI19K4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3502262",
+      "type": "series",
+      "name": "Transparent",
+      "poster": "https://images.metahub.space/poster/medium/tt3502262/img",
+      "background": "https://images.metahub.space/background/medium/tt3502262/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Jeffrey Tambor",
+        "Gaby Hoffmann",
+        "Amy Landecker",
+        "Jay Duplass"
+      ],
+      "director": [
+        "Joey Soloway"
+      ],
+      "description": "A family in Los Angeles changes when the person they knew as their father comes out as a trans woman."
+    },
+    {
+      "id": "tt7462410",
+      "type": "series",
+      "name": "The Wheel of Time",
+      "poster": "https://images.metahub.space/poster/medium/tt7462410/img",
+      "background": "https://images.metahub.space/background/medium/tt7462410/img",
+      "releaseInfo": "2021–2025",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Rosamund Pike",
+        "Daniel Henney",
+        "Madeleine Madden"
+      ],
+      "director": [
+        "Rafe Judkins"
+      ],
+      "description": "A powerful woman leads five young people on a journey, believing that one could save or destroy the world.",
+      "trailers": [
+        {
+          "source": "mPAYuCt7Eco",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7456722",
+      "type": "series",
+      "name": "Hunters",
+      "poster": "https://images.metahub.space/poster/medium/tt7456722/img",
+      "background": "https://images.metahub.space/background/medium/tt7456722/img",
+      "releaseInfo": "2020–2023",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "cast": [
+        "Al Pacino",
+        "Logan Lerman",
+        "Lena Olin"
+      ],
+      "director": [
+        "David Weil"
+      ],
+      "description": "In 1977 New York, a group of Nazi hunters uncovers a plot to build a new Reich.",
+      "trailers": [
+        {
+          "source": "_VURTfEOOVw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11743610",
+      "type": "series",
+      "name": "The Terminal List",
+      "poster": "https://images.metahub.space/poster/medium/tt11743610/img",
+      "background": "https://images.metahub.space/background/medium/tt11743610/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "cast": [
+        "Chris Pratt",
+        "Constance Wu",
+        "Taylor Kitsch"
+      ],
+      "director": [],
+      "description": "A Navy SEAL investigates why his platoon was ambushed and finds a conspiracy.",
+      "trailers": [
+        {
+          "source": "9_5OIq5orqA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7008682",
+      "type": "series",
+      "name": "Homecoming",
+      "poster": "https://images.metahub.space/poster/medium/tt7008682/img",
+      "background": "https://images.metahub.space/background/medium/tt7008682/img",
+      "releaseInfo": "2018–2020",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "cast": [
+        "Stephan James",
+        "Bobby Cannavale",
+        "Hong Chau"
+      ],
+      "director": [
+        "Micah Bloomberg",
+        "Eli Horowitz",
+        "Sam Esmail"
+      ],
+      "description": "A former caseworker cannot remember the secretive programme for soldiers that she once ran.",
+      "trailers": [
+        {
+          "source": "z4a1ORwXWwo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0489974",
+      "type": "series",
+      "name": "Carnival Row",
+      "poster": "https://images.metahub.space/poster/medium/tt0489974/img",
+      "background": "https://images.metahub.space/background/medium/tt0489974/img",
+      "releaseInfo": "2019–2023",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Orlando Bloom",
+        "Cara Delevingne",
+        "Simon McBurney"
+      ],
+      "director": [
+        "Travis Beacham",
+        "René Echevarria"
+      ],
+      "description": "In a Victorian-style city, a detective and a faerie refugee are caught up in murders and rising hatred.",
+      "trailers": [
+        {
+          "source": "KOzl_gpelmU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11794812",
+      "type": "series",
+      "name": "Cross",
+      "poster": "https://images.metahub.space/poster/medium/tt11794812/img",
+      "background": "https://images.metahub.space/background/medium/tt11794812/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Aldis Hodge",
+        "Isaiah Mustafa"
+      ],
+      "director": [],
+      "description": "Detective and psychologist Alex Cross hunts a killer in Washington, DC."
+    },
+    {
+      "id": "tt13159924",
+      "type": "series",
+      "name": "Gen V",
+      "poster": "https://images.metahub.space/poster/medium/tt13159924/img",
+      "background": "https://images.metahub.space/background/medium/tt13159924/img",
+      "releaseInfo": "2023–2025",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "cast": [
+        "Jaz Sinclair",
+        "Lizze Broadway",
+        "Maddie Phillips"
+      ],
+      "director": [
+        "Craig Rosenberg"
+      ],
+      "description": "Students at a college for superheroes compete for fame and uncover what is hidden beneath the campus.",
+      "trailers": [
+        {
+          "source": "uhjJ5brX-bY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6704972",
+      "type": "series",
+      "name": "The Underground Railroad",
+      "poster": "https://images.metahub.space/poster/medium/tt6704972/img",
+      "background": "https://images.metahub.space/background/medium/tt6704972/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "History"
+      ],
+      "cast": [
+        "Thuso Mbedu",
+        "Chase Dillon",
+        "Joel Edgerton"
+      ],
+      "director": [],
+      "description": "An enslaved woman flees a Georgia plantation on a railroad that runs beneath the ground."
+    }
+  ]
+}

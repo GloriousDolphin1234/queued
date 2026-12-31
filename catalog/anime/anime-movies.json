@@ -1,0 +1,568 @@
+{
+  "metas": [
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+      "background": "https://images.metahub.space/background/medium/tt0245429/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "cast": [
+        "Miyu Irino",
+        "Rumi Hiiragi",
+        "Mari Natsuki",
+        "Takashi Naitô"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A girl must work in a bathhouse for spirits to free her parents, who have been turned into pigs.",
+      "trailers": [
+        {
+          "source": "GAp2_0JJskk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5311514",
+      "type": "movie",
+      "name": "Your Name.",
+      "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
+      "background": "https://images.metahub.space/background/medium/tt5311514/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Ryūnosuke Kamiki",
+        "Mone Kamishiraishi",
+        "Ryō Narita",
+        "Aoi Yûki"
+      ],
+      "director": [
+        "Makoto Shinkai"
+      ],
+      "description": "A city boy and a country girl who have never met begin to swap bodies."
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+      "background": "https://images.metahub.space/background/medium/tt0094625/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Action",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Mitsuo Iwata",
+        "Nozomu Sasaki",
+        "Mami Koyama",
+        "Tesshô Genda"
+      ],
+      "director": [
+        "Katsuhiro Ôtomo"
+      ],
+      "description": "In Neo-Tokyo, a biker gang leader tries to stop a friend whose new psychic powers are out of control."
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+      "background": "https://images.metahub.space/background/medium/tt0119698/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "cast": [
+        "Yôji Matsuda",
+        "Yuriko Ishida",
+        "Yûko Tanaka",
+        "Kaoru Kobayashi"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "A cursed prince is caught in a war between a mining town and the gods of the forest."
+    },
+    {
+      "id": "tt0113568",
+      "type": "movie",
+      "name": "Ghost in the Shell",
+      "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+      "background": "https://images.metahub.space/background/medium/tt0113568/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Action",
+        "Animation",
+        "Crime"
+      ],
+      "cast": [
+        "Atsuko Tanaka",
+        "Iemasa Kayumi",
+        "Akio Ôtsuka",
+        "Kôichi Yamadera"
+      ],
+      "director": [
+        "Mamoru Oshii"
+      ],
+      "description": "A cyborg police officer hunts a mysterious hacker and starts to question what makes her human."
+    },
+    {
+      "id": "tt0156887",
+      "type": "movie",
+      "name": "Perfect Blue",
+      "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
+      "background": "https://images.metahub.space/background/medium/tt0156887/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Junko Iwao",
+        "Rica Matsumoto",
+        "Shinpachi Tsuji",
+        "Masaaki Ôkura",
+        "Yôsuke Akimoto"
+      ],
+      "director": [
+        "Satoshi Kon"
+      ],
+      "description": "A pop singer turned actress loses her grip on reality as a stalker closes in."
+    },
+    {
+      "id": "tt0851578",
+      "type": "movie",
+      "name": "Paprika",
+      "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
+      "background": "https://images.metahub.space/background/medium/tt0851578/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Megumi Hayashibara",
+        "Tôru Emori",
+        "Katsunosuke Hori",
+        "Tôru Furuya",
+        "Kôichi Yamadera"
+      ],
+      "director": [
+        "Satoshi Kon"
+      ],
+      "description": "A device that lets therapists enter dreams is stolen, and dreams begin to spill into the waking world."
+    },
+    {
+      "id": "tt0095327",
+      "type": "movie",
+      "name": "Grave of the Fireflies",
+      "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+      "background": "https://images.metahub.space/background/medium/tt0095327/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Animation",
+        "Drama",
+        "War"
+      ],
+      "cast": [
+        "Tsutomu Tatsumi",
+        "Ayano Shiraishi",
+        "Akemi Yamaguchi",
+        "Yoshiko Shinohara"
+      ],
+      "director": [
+        "Isao Takahata"
+      ],
+      "description": "A teenage boy and his little sister struggle to survive in Japan at the end of the Second World War."
+    },
+    {
+      "id": "tt5323662",
+      "type": "movie",
+      "name": "A Silent Voice: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt5323662/img",
+      "background": "https://images.metahub.space/background/medium/tt5323662/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Miyu Irino",
+        "Saori Hayami",
+        "Aoi Yûki",
+        "Kenshô Ono"
+      ],
+      "director": [
+        "Naoko Yamada"
+      ],
+      "description": "A former bully tries to make amends with the deaf girl he tormented at school."
+    },
+    {
+      "id": "tt9426210",
+      "type": "movie",
+      "name": "Weathering with You",
+      "poster": "https://images.metahub.space/poster/medium/tt9426210/img",
+      "background": "https://images.metahub.space/background/medium/tt9426210/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Kotaro Daigo",
+        "Nana Mori",
+        "Tsubasa Honda",
+        "Sakura Kiryu",
+        "Sei Hiraizumi"
+      ],
+      "director": [
+        "Makoto Shinkai"
+      ],
+      "description": "A runaway boy in rainy Tokyo meets a girl who can bring out the sun."
+    },
+    {
+      "id": "tt16428256",
+      "type": "movie",
+      "name": "Suzume",
+      "poster": "https://images.metahub.space/poster/medium/tt16428256/img",
+      "background": "https://images.metahub.space/background/medium/tt16428256/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Nanoka Hara",
+        "Hokuto Matsumura",
+        "Eri Fukatsu",
+        "Kôshirô Matsumoto"
+      ],
+      "director": [
+        "Makoto Shinkai"
+      ],
+      "description": "A teenage girl travels across Japan closing the doors that let disaster into the world."
+    },
+    {
+      "id": "tt0808506",
+      "type": "movie",
+      "name": "The Girl Who Leapt Through Time",
+      "poster": "https://images.metahub.space/poster/medium/tt0808506/img",
+      "background": "https://images.metahub.space/background/medium/tt0808506/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Riisa Naka",
+        "Takuya Ishida"
+      ],
+      "director": [
+        "Mamoru Hosoda"
+      ],
+      "description": "A schoolgirl finds she can jump back in time and wastes the gift on small problems."
+    },
+    {
+      "id": "tt2140203",
+      "type": "movie",
+      "name": "Wolf Children",
+      "poster": "https://images.metahub.space/poster/medium/tt2140203/img",
+      "background": "https://images.metahub.space/background/medium/tt2140203/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Aoi Miyazaki",
+        "Takao Osawa"
+      ],
+      "director": [
+        "Mamoru Hosoda"
+      ],
+      "description": "A young widow raises two children who can turn into wolves."
+    },
+    {
+      "id": "tt0291350",
+      "type": "movie",
+      "name": "Millennium Actress",
+      "poster": "https://images.metahub.space/poster/medium/tt0291350/img",
+      "background": "https://images.metahub.space/background/medium/tt0291350/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "cast": [
+        "Miyoko Shôji",
+        "Shôzô Îzuka",
+        "Mami Koyama",
+        "Fumiko Orikasa",
+        "Shôko Tsuda"
+      ],
+      "director": [
+        "Satoshi Kon",
+        "Kô Matsuo"
+      ],
+      "description": "A retired film star tells her life story, and her memories merge with the roles she played."
+    },
+    {
+      "id": "tt0388473",
+      "type": "movie",
+      "name": "Tokyo Godfathers",
+      "poster": "https://images.metahub.space/poster/medium/tt0388473/img",
+      "background": "https://images.metahub.space/background/medium/tt0388473/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Tôru Emori",
+        "Yoshiaki Umegaki",
+        "Aya Okamoto",
+        "Shôzô Îzuka",
+        "Seizô Katô"
+      ],
+      "director": [
+        "Shôgo Furuya",
+        "Satoshi Kon"
+      ],
+      "description": "Three homeless friends find an abandoned baby on Christmas Eve and search for the parents."
+    },
+    {
+      "id": "tt1474276",
+      "type": "movie",
+      "name": "Summer Wars",
+      "poster": "https://images.metahub.space/poster/medium/tt1474276/img",
+      "background": "https://images.metahub.space/background/medium/tt1474276/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Ryûnosuke Kamiki",
+        "Nanami Sakuraba",
+        "Mitsuki Tanimura",
+        "Takahiro Yokokawa"
+      ],
+      "director": [
+        "Mamoru Hosoda"
+      ],
+      "description": "A maths whiz pretending to be a friend's fiancé must stop a rogue AI with help from her big family."
+    },
+    {
+      "id": "tt1483797",
+      "type": "movie",
+      "name": "Redline",
+      "poster": "https://images.metahub.space/poster/medium/tt1483797/img",
+      "background": "https://images.metahub.space/background/medium/tt1483797/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Animation",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Takuya Kimura",
+        "Yû Aoi",
+        "Tadanobu Asano",
+        "Yoshiyuki Morishita"
+      ],
+      "director": [
+        "Takeshi Koike"
+      ],
+      "description": "A daredevil driver enters an illegal race on a planet whose rulers want it stopped."
+    },
+    {
+      "id": "tt0107692",
+      "type": "movie",
+      "name": "Ninja Scroll",
+      "poster": "https://images.metahub.space/poster/medium/tt0107692/img",
+      "background": "https://images.metahub.space/background/medium/tt0107692/img",
+      "releaseInfo": "1993",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Kôichi Yamadera",
+        "Emi Shinohara",
+        "Takeshi Aono",
+        "Osamu Saka"
+      ],
+      "director": [
+        "Yoshiaki Kawajiri"
+      ],
+      "description": "A wandering swordsman is forced to fight a band of warriors with supernatural powers."
+    },
+    {
+      "id": "tt0983213",
+      "type": "movie",
+      "name": "5 Centimeters per Second",
+      "poster": "https://images.metahub.space/poster/medium/tt0983213/img",
+      "background": "https://images.metahub.space/background/medium/tt0983213/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "cast": [
+        "Kenji Mizuhashi",
+        "Yoshimi Kondou",
+        "Satomi Hanamura",
+        "Ayaka Onoue",
+        "Risa Mizuno"
+      ],
+      "director": [
+        "Makoto Shinkai"
+      ],
+      "description": "Three chapters follow a boy and a girl as time and distance pull them apart."
+    },
+    {
+      "id": "tt6587046",
+      "type": "movie",
+      "name": "The Boy and the Heron",
+      "poster": "https://images.metahub.space/poster/medium/tt6587046/img",
+      "background": "https://images.metahub.space/background/medium/tt6587046/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Soma Santoki",
+        "Masaki Suda",
+        "Kô Shibasaki",
+        "Aimyon",
+        "Yoshino Kimura"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "Grieving for his mother, a boy follows a talking heron into another world."
+    },
+    {
+      "id": "tt6900448",
+      "type": "movie",
+      "name": "Mirai",
+      "poster": "https://images.metahub.space/poster/medium/tt6900448/img",
+      "background": "https://images.metahub.space/background/medium/tt6900448/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Rebecca Hall",
+        "Daniel Dae Kim",
+        "John Cho",
+        "Kôji Yakusho",
+        "Crispin Freeman"
+      ],
+      "director": [
+        "Mamoru Hosoda"
+      ],
+      "description": "A four-year-old jealous of his baby sister meets members of his family from the past and future."
+    },
+    {
+      "id": "tt13651628",
+      "type": "movie",
+      "name": "Belle",
+      "poster": "https://images.metahub.space/poster/medium/tt13651628/img",
+      "background": "https://images.metahub.space/background/medium/tt13651628/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Kaho Nakamura",
+        "Ryo Narita",
+        "Shôta Sometani",
+        "Tina Tamashiro",
+        "Lilas Ikuta"
+      ],
+      "director": [
+        "Mamoru Hosoda"
+      ],
+      "description": "A shy student becomes a famous singer in a virtual world and meets its feared Beast."
+    },
+    {
+      "id": "tt31711040",
+      "type": "movie",
+      "name": "Look Back",
+      "poster": "https://images.metahub.space/poster/medium/tt31711040/img",
+      "background": "https://images.metahub.space/background/medium/tt31711040/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "cast": [
+        "Yumi Kawai",
+        "Mizuki Yoshida",
+        "Yôichirô Saitô",
+        "Kôta Oka",
+        "Kureha Maki"
+      ],
+      "director": [
+        "Kiyotaka Oshiyama"
+      ],
+      "description": "Two small-town girls are brought together by their love of drawing manga."
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train",
+      "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
+      "background": "https://images.metahub.space/background/medium/tt11032374/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "cast": [
+        "Natsuki Hanae",
+        "Akari Kitô",
+        "Yoshitsugu Matsuoka",
+        "Hiro Shimono"
+      ],
+      "director": [
+        "Haruo Sotozaki"
+      ],
+      "description": "Tanjiro and his friends board a train where passengers have been disappearing."
+    }
+  ]
+}

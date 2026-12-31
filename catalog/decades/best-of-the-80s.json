@@ -1,0 +1,561 @@
+{
+  "metas": [
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Back to the Future",
+      "poster": "https://images.metahub.space/poster/medium/tt0088763/img",
+      "background": "https://images.metahub.space/background/medium/tt0088763/img",
+      "releaseInfo": "1985",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Michael J. Fox",
+        "Christopher Lloyd",
+        "Lea Thompson",
+        "Crispin Glover"
+      ],
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "description": "A teenager is sent back to 1955 in a DeLorean and must make sure his parents fall in love.",
+      "trailers": [
+        {
+          "source": "ez6WQ7IX72U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0080684",
+      "type": "movie",
+      "name": "Star Wars: Episode V - The Empire Strikes Back",
+      "poster": "https://images.metahub.space/poster/medium/tt0080684/img",
+      "background": "https://images.metahub.space/background/medium/tt0080684/img",
+      "releaseInfo": "1980",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Mark Hamill",
+        "Harrison Ford",
+        "Carrie Fisher",
+        "Billy Dee Williams"
+      ],
+      "director": [
+        "Irvin Kershner"
+      ],
+      "description": "Luke Skywalker trains with Yoda while Darth Vader hunts his friends across the galaxy."
+    },
+    {
+      "id": "tt0082971",
+      "type": "movie",
+      "name": "Raiders of the Lost Ark",
+      "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
+      "background": "https://images.metahub.space/background/medium/tt0082971/img",
+      "releaseInfo": "1981",
+      "genres": [
+        "Adventure"
+      ],
+      "cast": [
+        "Harrison Ford",
+        "Karen Allen",
+        "Paul Freeman",
+        "Ronald Lacey"
+      ],
+      "director": [
+        "Steven Spielberg"
+      ],
+      "description": "Archaeologist Indiana Jones races the Nazis to find the Ark of the Covenant."
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Die Hard",
+      "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+      "background": "https://images.metahub.space/background/medium/tt0095016/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson"
+      ],
+      "director": [
+        "John McTiernan"
+      ],
+      "description": "An off-duty New York cop takes on the armed gang that has seized a Los Angeles skyscraper.",
+      "trailers": [
+        {
+          "source": "TotSHi0ViUc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "name": "Aliens",
+      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
+      "background": "https://images.metahub.space/background/medium/tt0090605/img",
+      "releaseInfo": "1986",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "cast": [
+        "Sigourney Weaver",
+        "Michael Biehn",
+        "Carrie Henn",
+        "Paul Reiser"
+      ],
+      "director": [
+        "James Cameron"
+      ],
+      "description": "Ellen Ripley returns with a squad of marines to a colony overrun by the creatures she once survived."
+    },
+    {
+      "id": "tt0081505",
+      "type": "movie",
+      "name": "The Shining",
+      "poster": "https://images.metahub.space/poster/medium/tt0081505/img",
+      "background": "https://images.metahub.space/background/medium/tt0081505/img",
+      "releaseInfo": "1980",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "cast": [
+        "Jack Nicholson",
+        "Shelley Duvall",
+        "Danny Lloyd",
+        "Scatman Crothers"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "A writer takes a winter caretaker job at an isolated hotel, and his mind begins to come apart."
+    },
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Blade Runner",
+      "poster": "https://images.metahub.space/poster/medium/tt0083658/img",
+      "background": "https://images.metahub.space/background/medium/tt0083658/img",
+      "releaseInfo": "1982",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Harrison Ford",
+        "Rutger Hauer",
+        "Sean Young",
+        "Edward James Olmos"
+      ],
+      "director": [
+        "Ridley Scott"
+      ],
+      "description": "In a future Los Angeles, a burned-out detective hunts artificial humans who want longer lives."
+    },
+    {
+      "id": "tt0084787",
+      "type": "movie",
+      "name": "The Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
+      "background": "https://images.metahub.space/background/medium/tt0084787/img",
+      "releaseInfo": "1982",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Kurt Russell",
+        "Wilford Brimley",
+        "Keith David",
+        "T.K. Carter"
+      ],
+      "director": [
+        "John Carpenter"
+      ],
+      "description": "Researchers in Antarctica face a creature that can take the shape of any living thing."
+    },
+    {
+      "id": "tt0083866",
+      "type": "movie",
+      "name": "E.T. the Extra-Terrestrial",
+      "poster": "https://images.metahub.space/poster/medium/tt0083866/img",
+      "background": "https://images.metahub.space/background/medium/tt0083866/img",
+      "releaseInfo": "1982",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Henry Thomas",
+        "Drew Barrymore",
+        "Peter Coyote"
+      ],
+      "director": [
+        "Steven Spielberg"
+      ],
+      "description": "A lonely boy hides a stranded alien and tries to help him get home."
+    },
+    {
+      "id": "tt0088247",
+      "type": "movie",
+      "name": "The Terminator",
+      "poster": "https://images.metahub.space/poster/medium/tt0088247/img",
+      "background": "https://images.metahub.space/background/medium/tt0088247/img",
+      "releaseInfo": "1984",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Linda Hamilton",
+        "Michael Biehn",
+        "Paul Winfield"
+      ],
+      "director": [
+        "James Cameron"
+      ],
+      "description": "A cyborg is sent back from the future to kill the woman whose son will lead the resistance."
+    },
+    {
+      "id": "tt0087332",
+      "type": "movie",
+      "name": "Ghostbusters",
+      "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
+      "background": "https://images.metahub.space/background/medium/tt0087332/img",
+      "releaseInfo": "1984",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "cast": [
+        "Bill Murray",
+        "Dan Aykroyd",
+        "Sigourney Weaver",
+        "Harold Ramis"
+      ],
+      "director": [
+        "Ivan Reitman"
+      ],
+      "description": "Three out-of-work scientists start a ghost-catching business just as New York needs one."
+    },
+    {
+      "id": "tt0088847",
+      "type": "movie",
+      "name": "The Breakfast Club",
+      "poster": "https://images.metahub.space/poster/medium/tt0088847/img",
+      "background": "https://images.metahub.space/background/medium/tt0088847/img",
+      "releaseInfo": "1985",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Emilio Estevez",
+        "Judd Nelson",
+        "Molly Ringwald",
+        "Ally Sheedy",
+        "Paul Gleason"
+      ],
+      "director": [
+        "John Hughes"
+      ],
+      "description": "Five very different students spend a Saturday in detention and find out what they share."
+    },
+    {
+      "id": "tt0093058",
+      "type": "movie",
+      "name": "Full Metal Jacket",
+      "poster": "https://images.metahub.space/poster/medium/tt0093058/img",
+      "background": "https://images.metahub.space/background/medium/tt0093058/img",
+      "releaseInfo": "1987",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "cast": [
+        "Matthew Modine",
+        "R. Lee Ermey",
+        "Vincent D'Onofrio",
+        "Adam Baldwin"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "Young Marines go from brutal boot camp to the street fighting of the Vietnam War."
+    },
+    {
+      "id": "tt0086250",
+      "type": "movie",
+      "name": "Scarface",
+      "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
+      "background": "https://images.metahub.space/background/medium/tt0086250/img",
+      "releaseInfo": "1983",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Al Pacino",
+        "Michelle Pfeiffer",
+        "Steven Bauer"
+      ],
+      "director": [
+        "Brian De Palma"
+      ],
+      "description": "A Cuban refugee claws his way to the top of Miami's cocaine trade.",
+      "trailers": [
+        {
+          "source": "lZMIrD36MG8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0081398",
+      "type": "movie",
+      "name": "Raging Bull",
+      "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
+      "background": "https://images.metahub.space/background/medium/tt0081398/img",
+      "releaseInfo": "1980",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Cathy Moriarty",
+        "Joe Pesci",
+        "Frank Vincent"
+      ],
+      "director": [
+        "Martin Scorsese"
+      ],
+      "description": "The rage that makes Jake LaMotta a champion boxer ruins his life outside the ring."
+    },
+    {
+      "id": "tt0093779",
+      "type": "movie",
+      "name": "The Princess Bride",
+      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
+      "background": "https://images.metahub.space/background/medium/tt0093779/img",
+      "releaseInfo": "1987",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "cast": [
+        "Cary Elwes",
+        "Mandy Patinkin",
+        "Robin Wright"
+      ],
+      "director": [
+        "Rob Reiner"
+      ],
+      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince."
+    },
+    {
+      "id": "tt0092005",
+      "type": "movie",
+      "name": "Stand by Me",
+      "poster": "https://images.metahub.space/poster/medium/tt0092005/img",
+      "background": "https://images.metahub.space/background/medium/tt0092005/img",
+      "releaseInfo": "1986",
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Wil Wheaton",
+        "River Phoenix",
+        "Corey Feldman",
+        "Jerry O'Connell"
+      ],
+      "director": [
+        "Rob Reiner"
+      ],
+      "description": "Four boys walk along the railway tracks to find the body of a missing kid."
+    },
+    {
+      "id": "tt0097216",
+      "type": "movie",
+      "name": "Do the Right Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0097216/img",
+      "background": "https://images.metahub.space/background/medium/tt0097216/img",
+      "releaseInfo": "1989",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Danny Aiello",
+        "Ossie Davis",
+        "Ruby Dee",
+        "Richard Edson",
+        "Giancarlo Esposito"
+      ],
+      "director": [
+        "Spike Lee"
+      ],
+      "description": "On the hottest day of summer, tensions on a Brooklyn block come to a boil."
+    },
+    {
+      "id": "tt0097165",
+      "type": "movie",
+      "name": "Dead Poets Society",
+      "poster": "https://images.metahub.space/poster/medium/tt0097165/img",
+      "background": "https://images.metahub.space/background/medium/tt0097165/img",
+      "releaseInfo": "1989",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "cast": [
+        "Robin Williams",
+        "Robert Sean Leonard",
+        "Ethan Hawke",
+        "Josh Charles"
+      ],
+      "director": [
+        "Peter Weir"
+      ],
+      "description": "An unusual English teacher encourages the boys of a strict school to think for themselves."
+    },
+    {
+      "id": "tt0086879",
+      "type": "movie",
+      "name": "Amadeus",
+      "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
+      "background": "https://images.metahub.space/background/medium/tt0086879/img",
+      "releaseInfo": "1984",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "cast": [
+        "F. Murray Abraham",
+        "Tom Hulce",
+        "Elizabeth Berridge",
+        "Roy Dotrice"
+      ],
+      "director": [
+        "Miloš Forman"
+      ],
+      "description": "Composer Antonio Salieri recalls his bitter envy of the vulgar young genius Mozart."
+    },
+    {
+      "id": "tt0087843",
+      "type": "movie",
+      "name": "Once Upon a Time in America",
+      "poster": "https://images.metahub.space/poster/medium/tt0087843/img",
+      "background": "https://images.metahub.space/background/medium/tt0087843/img",
+      "releaseInfo": "1984",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "James Woods",
+        "Elizabeth McGovern",
+        "Treat Williams"
+      ],
+      "director": [
+        "Sergio Leone"
+      ],
+      "description": "A former gangster returns to New York to face the friendships and betrayals of his youth."
+    },
+    {
+      "id": "tt0095765",
+      "type": "movie",
+      "name": "Cinema Paradiso",
+      "poster": "https://images.metahub.space/poster/medium/tt0095765/img",
+      "background": "https://images.metahub.space/background/medium/tt0095765/img",
+      "releaseInfo": "1988",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Philippe Noiret",
+        "Enzo Cannavale",
+        "Antonella Attili",
+        "Isa Danieli"
+      ],
+      "director": [
+        "Giuseppe Tornatore"
+      ],
+      "description": "A famous director remembers his childhood friendship with the projectionist of a village cinema."
+    },
+    {
+      "id": "tt0093773",
+      "type": "movie",
+      "name": "Predator",
+      "poster": "https://images.metahub.space/poster/medium/tt0093773/img",
+      "background": "https://images.metahub.space/background/medium/tt0093773/img",
+      "releaseInfo": "1987",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Carl Weathers",
+        "Kevin Peter Hall"
+      ],
+      "director": [
+        "John McTiernan"
+      ],
+      "description": "A team of commandos in the jungle is hunted by something that is not human."
+    },
+    {
+      "id": "tt0098635",
+      "type": "movie",
+      "name": "When Harry Met Sally...",
+      "poster": "https://images.metahub.space/poster/medium/tt0098635/img",
+      "background": "https://images.metahub.space/background/medium/tt0098635/img",
+      "releaseInfo": "1989",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "cast": [
+        "Billy Crystal",
+        "Meg Ryan",
+        "Carrie Fisher",
+        "Bruno Kirby",
+        "Steven Ford"
+      ],
+      "director": [
+        "Rob Reiner"
+      ],
+      "description": "Over twelve years, two friends keep asking whether men and women can be just friends."
+    }
+  ]
+}
