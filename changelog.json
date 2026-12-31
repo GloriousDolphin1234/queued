@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "date": "2026-12-31T03:09:12Z",
+      "added": 0,
+      "removed": 0,
+      "healed": 2,
+      "duplicatesRemoved": 0,
+      "rows": [
+        {
+          "id": "trending-movies",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "4k-showcase-movies",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-31T02:54:38Z",
       "added": 0,
       "removed": 0,
