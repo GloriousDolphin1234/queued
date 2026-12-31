@@ -187,8 +187,17 @@ test('typing "like Netflix" arranges the screen; your own rows are kept and come
   await page.click('#shelf [aria-label="My own screen"]'); assert.deepEqual(await blocks(page), was); assert.equal(JSON.stringify((await page.state()).rows), before);
   await page.click('#undoBtn'); assert.match((await blocks(page))[0], /^Choose a world/);
 });
+test('covers reach the apps: a look has an address for every cover, a link brings the look along, and the rest is named', async (page) => {
+  await own(page, HEADS); await page.evaluate(() => window.Studio.arrange(window.QueuedLooks.byId('netflix'))); await page.waitForFunction(() => (window.Studio.profile().like || {}).id === 'netflix');
+  const r = await page.evaluate(() => { const S = window.Studio, s = S.state(); return { tiles: s.rows.filter((x) => x.g), gaps: S.coverGaps().length, kept: S.profile().state.rows.some((x) => x.c), url: S.address(), share: window.QueuedEngine.encodeState(S.state(S.profile(), false)) }; });
+  assert.ok(r.tiles.length > 5 && r.tiles.every((x) => /^\/covers\/drawn\/\w+\.jpg$/.test(x.c)), JSON.stringify(r.tiles)); assert.equal(r.gaps, 0); assert.equal(r.kept, false); for (const x of r.tiles) assert.equal((await page.request.get(HOME + x.c.slice(1))).status(), 200);
+  await page.evaluate((h) => { location.hash = `#b=${h}`; }, r.share); await page.click('#askBtns >> text=Add as a new profile'); await page.waitForFunction(() => window.Studio.store.profiles.length === 2);
+  const c = await page.evaluate(() => { const p = window.Studio.profile(), x = p.state.rows.filter((q) => q.g); return x.map((q) => [p.covers[q.i].theme, p.covers[q.i].bg, q.c]); }); assert.ok(c.every((x) => x[0] === 'bigtype' && x[1] && !x[2]), JSON.stringify(c));
+  assert.deepEqual(await page.evaluate(() => window.Studio.state().rows.filter((x) => x.g).map((x) => x.c)), r.tiles.map((x) => x.c), 'the same covers again');
+  await page.evaluate(() => { const S = window.Studio, x = S.profile().state.rows.find((q) => q.g); S.wear([x.i], { theme: 'neon', colour: '#123456' }, 'Mine'); }); assert.equal(await page.evaluate(() => window.Studio.coverGaps().length), 1);
+});
 test('type over a name on the screen; the tools sit beside it', async (page) => {
-  await own(page, HEADS); await edit(page, 'Apps'); await page.keyboard.type('Where to watch'); await page.keyboard.press('Enter'); assert.match((await blocks(page))[1], /^Where to watch: /); assert.equal(await page.isVisible('#tools'), true); await page.click('#tools [aria-label=Poster]'); assert.equal((await page.state()).gs['Where to watch'], 'poster');
+  await own(page, HEADS); await edit(page, 'Apps'); await page.keyboard.type('Where to watch'); await page.keyboard.press('Enter'); assert.match((await blocks(page))[1], /^Where to watch: /); await page.waitForSelector('#tools:not([hidden])'); await page.click('#tools [aria-label=Poster]'); assert.equal((await page.state()).gs['Where to watch'], 'poster');
   await sec(page, 'Where to watch').locator('.sec-name').click(); await page.keyboard.type('Nope'); await page.keyboard.press('Escape'); assert.match((await blocks(page))[1], /^Where to watch: /); await page.click('#tools [aria-label=Hide]'); assert.equal((await page.state()).rows.filter((r) => r.o).length, 3);
 });
 test('drag with a finger after a short hold, swipe without moving anything', async (page) => {

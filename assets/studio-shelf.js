@@ -25,6 +25,7 @@
     ['Around the world', 'wide', ['Korean', 'Japanese', 'French', 'Spanish', 'Indian', 'British', 'Italian']],
     ['Moods', 'wide', ['Cozy', 'Feel good', 'Mind-bending', 'Tearjerkers', 'Scary', 'Dark comedy', 'Romantic']],
   ];
+  S.shelfSets = () => SETS.map(([group, shape, w]) => ({ group, shape, rows: w.map(itemOf).filter(Boolean) }));
   const memo = new Map();
   const itemOf = (text) => { if (memo.has(text)) return memo.get(text); const x = S.understand(text), ok = x.s.length && !(x.left || []).length ? { name: text, s: x.s } : null; if (S.tags) memo.set(text, ok); return ok; };
   const pictureOf = (x, group = '', shape = 'wide') => { const c = x.s.length === 1 ? S.cat(x.s[0]) : S.index.catalogs.find((k) => k.name === x.name); return c && c.cover ? S.pictureOf(c, shape) : S.coverUrl({ ...T.suggest({ name: x.name, sources: x.s, group }), title: x.name, seed: x.name, shape, showTitle: true }); };

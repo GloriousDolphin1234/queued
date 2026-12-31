@@ -86,6 +86,7 @@ const states = {
   'rows switched off': { v: 1, d: 1, rows: [{ n: 'Same', s: ['alpha'], o: 1 }, { n: 'Same', s: ['alpha'] }, { n: 'Same', t: 'series', s: ['gamma'], o: true }] },
   'every row off': { v: 1, rows: rows.map((r) => ({ ...r, o: 1 })) },
   'tile groups': { v: 1, gs: { Genres: 'poster', constructor: 'square' }, rows: [{ ...rows[0], g: 'Genres' }, { ...rows[1], g: ' constructor ' }, { ...rows[2], g: 7 }] },
+  'covers with an address': { v: 1, rows: [{ ...rows[0], g: 'Genres', c: '/covers/drawn/1abc.jpg' }, { ...rows[1], g: 'Genres', c: 'https://pics.example/a b.jpg' }, { ...rows[2], c: 'https://pics.example/a.jpg' }, { i: 'x', n: 'X', s: ['alpha'], g: 'Genres', c: 'https://pics.example/a.jpg?w=2' }, { i: 'y', n: 'Y', s: ['alpha'], g: 'Genres', c: 'javascript:alert(1)' }, { i: 'z', n: 'Z', s: ['alpha'], g: 'Genres', c: 7 }] },
   'long names cut at a dash': { v: 1, rows: [{ n: `${'a'.repeat(47)} tail`, s: ['alpha'] }, { n: `${'a'.repeat(47)} tail`, s: ['beta'] }, { n: 'b'.repeat(60), s: ['beta'], o: 1 }, { n: 'b'.repeat(60), s: ['beta'] }] },
   'broken rows': { v: 1, rows: [null, 'text', { i: 'a', s: 'alpha', m: 'x' }, { i: 'b', s: { 0: 'alpha' } }] },
   'source named like a prototype key': { v: 1, rows: [{ i: 'a', s: ['constructor', 'alpha'] }] },
@@ -287,11 +288,12 @@ test('the tiles address answers every file the engine makes, with covers', async
   index.catalogs[0].cover = true;
   const raw = { v: 1, n: 'Tiles', d: 1, gs: { Genres: 'poster' }, rows: [
     { i: 'loose', n: 'Loose', t: 'movie', s: ['alpha'], a: 'wide' }, { i: 'a', n: 'Alpha', t: 'movie', s: ['alpha'], g: 'Discover' }, { i: 'off', n: 'Off', t: 'movie', s: ['beta'], g: 'Discover', o: 1 },
-    { i: 'b', n: 'Both', t: 'movie', s: ['alpha', 'beta'], g: 'Genres' }, { i: 'c', n: 'Mine', t: 'series', s: [], m: [[tt(5), 'Five', 2001, 's', 0]], g: 'Genres' }, { i: 'g', n: 'Gamma', t: 'series', s: ['gamma'], a: 'square', g: 'Discover' }] };
+    { i: 'b', n: 'Both', t: 'movie', s: ['alpha', 'beta'], g: 'Genres' }, { i: 'c', n: 'Mine', t: 'series', s: [], m: [[tt(5), 'Five', 2001, 's', 0]], g: 'Genres' }, { i: 'g', n: 'Gamma', t: 'series', s: ['gamma'], a: 'square', g: 'Discover', c: '/covers/drawn/1abc.jpg' }, { i: 'h', n: 'Photo', t: 'movie', s: ['alpha'], g: 'Discover', c: 'https://pics.example/a.jpg' }] };
   const packed = pack(raw), state = engine.decodeState(packed), all = engine.tilesFiles(state, files, index.addon, { index, site: BASE });
-  assert.equal(all.length, 1 + 1 + 2 + 4);
+  assert.equal(all.length, 1 + 1 + 2 + 5);
   for (const f of all) { const res = await call(`/c/${packed}/${f.path}`); assert.equal(res.status, 200, f.path); assert.deepEqual(await res.json(), plain(f.body), f.path); }
   assert.equal(all.find((f) => f.path.endsWith('queued.a.json')).body.meta.poster, `${BASE}/covers/wide/alpha.jpg`);
+  const pic = (id) => all.find((f) => f.path.endsWith(`queued.${id}.json`)).body.meta.poster; assert.equal(pic('g'), `${BASE}/covers/drawn/1abc.jpg`); assert.equal(pic('h'), 'https://pics.example/a.jpg');
   // A tile is not also a row there, and the ordinary address knows nothing about tiles.
   assert.equal((await call(`/c/${packed}/tiles/catalog/movie/a.json`)).status, 404);
   assert.equal((await call(`/c/${packed}/meta/movie/queued.a.json`)).status, 404);

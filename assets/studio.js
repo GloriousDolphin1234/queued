@@ -166,7 +166,7 @@
   const usable = S.store && Array.isArray(S.store.profiles) && S.store.profiles.filter((p) => p && p.id && p.state);
   if (usable && usable.length) { S.store.profiles = usable; usable.forEach((p) => { p.covers = p.covers || {}; p.name = String(p.name || 'My build'); p.state = Q.cleanState(p.state); delete p.state.k; }); } else S.seed();
   if (broken) { S.go('start'); S.fill($('starters'), h('p', { class: 'note bad' }, broken)); return; }
-  S.initMake(); S.save(); await S.load(S.neededIds()); S.initEdit(); S.refresh();
+  S.initMake(); S.save(); await Promise.all([S.load(S.neededIds()), S.loadDrawn()]); S.initEdit(); S.refresh();
   if (!S.step) S.go('edit');
   const incoming = async () => {
     const at = location.hash; if (!/^#[bg]=/.test(at)) return;

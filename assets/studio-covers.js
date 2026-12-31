@@ -53,6 +53,28 @@
     if (!memo.has(k)) { if (memo.size > 400) memo.clear(); memo.set(k, 'data:image/svg+xml,' + encodeURIComponent(S.coverSvg(c))); }
     return memo.get(k);
   };
+  // ---- Covers an app can fetch. Apps cannot draw, so a cover reaches them only as a picture with a public address: a community
+  // cover, a photo link, or one of the covers drawn ahead (covers/drawn/, made by tools/draw-covers.mjs), found by its exact design. ----
+  S.drawn = new Set();
+  S.loadDrawn = () => fetch('covers/drawn/list.json').then((r) => (r.ok ? r.json() : [])).then((l) => { S.drawn = new Set(l); }).catch(() => {});
+  const NOT = new Set(['posters', 'picture', 'photo', 'community']);
+  S.coverKey = (c) => { const t = T.tidy(c); if (t.service && t.service !== 'none' && !t.showTitle) delete t.title; return Q.hash(JSON.stringify(T.FIELDS.filter(([k]) => !NOT.has(k) && t[k] !== undefined).map(([k]) => [k, t[k]]))); };
+  const QUIET = { service: 'bigtype', tube: 'spotlight' }; // styles that are nothing but their words become a plain ground or a light in the same colour
+  S.wordless = (c) => ({ ...c, theme: QUIET[c.theme] || c.theme, title: '', label: '', corner: '', showTitle: false, service: 'none' });
+  // -> null: nothing chosen, the ready-made picture is right. { c, exact }: its address; not exact means the same design without the name on it. { gap }: only this page can show it.
+  S.publicCover = (row, p = S.profile()) => {
+    const own = p.covers[row.i], lib = S.cat(libraryRow(row)); if (!own && lib && lib.cover && (lib.name === row.n || /scene|service/.test(S.coverOf(row, p).theme))) return null;
+    const c = S.coverOf(row, p); if (c.community) { const m = /covers-community\/.+$/.exec(T.packUrl(c)); return m ? { c: '/' + m[0], exact: true } : { gap: true }; }
+    if (c.photo || (c.picture && c.picture !== 'none')) return /^https:\/\/[^\s"'<>\\]{4,500}$/i.test(c.picture || '') ? { c: c.picture, exact: true } : { gap: true };
+    for (const [k, exact] of [[S.coverKey(c), true], [S.coverKey(S.wordless(c)), false]]) if (S.drawn.has(k)) return { c: `/covers/drawn/${k}.jpg`, exact }; return { gap: true };
+  };
+  S.coverGaps = (p = S.profile()) => p.state.rows.filter((r) => r.g && !r.o && p.covers[r.i]).map((r) => [r, S.publicCover(r, p)]).filter(([, x]) => x && x.gap).map(([r]) => r);
+  // The other way round: a link that carries covers gives them back as something to edit.
+  S.coversFrom = async (state) => {
+    const covers = {}, rows = state.rows.filter((r) => r.c); if (!rows.length) return covers; const looks = rows.some((r) => /^\/covers\/drawn\//.test(r.c)) ? await fetch('covers/drawn/looks.json').then((r) => r.json()).catch(() => ({})) : {};
+    for (const r of rows) { const pack = /^\/covers-community\/([\w-]+\/[\w.-]+)\.(?:wide|poster|square)\.webp$/.exec(r.c), mine = /^\/covers\/drawn\/(\w+)\.jpg$/.exec(r.c), look = mine && looks[mine[1]]; if (pack) covers[r.i] = { community: pack[1] }; else if (/^https:/.test(r.c)) covers[r.i] = { theme: 'spotlight', picture: r.c, showTitle: true }; else if (look) covers[r.i] = { ...look }; }
+    return covers;
+  };
   S.coverPng = (c) => typeof T.toPng === 'function' ? T.toPng(c) : C.toPng(S.coverSvg(c), c.shape === 'wide' ? 960 : c.shape === 'square' ? 640 : 600);
 
   // ---- The cover editor of one tile. It keeps its place while the panel around it is drawn again. ----

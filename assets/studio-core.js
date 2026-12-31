@@ -63,7 +63,7 @@ window.Studio = (() => {
   S.profile = () => S.store.profiles.find((p) => p.id === S.store.active) || S.store.profiles[0];
   S.uid = () => 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   S.uniqueName = (name) => { const has = (n) => S.store.profiles.some((p) => p.name === n); let n = name, i = 2; while (has(n)) n = `${name} ${i++}`; return n; };
-  S.makeProfile = (name, state, covers) => { const c = Q.cleanState({ ...state, n: name }); delete c.k; S.tidy(c); return { id: S.uid(), name: c.n, state: c, covers: covers || {} }; };
+  S.makeProfile = (name, state, covers) => { const c = Q.cleanState({ ...state, n: name }); delete c.k; S.tidy(c); c.rows.forEach((r) => { delete r.c; }); return { id: S.uid(), name: c.n, state: c, covers: covers || {} }; };
   S.addProfile = (p) => { S.edit(() => { S.store.profiles.push(p); S.store.active = p.id; S.sel = null; }); return S.load(S.neededIds()).then(S.refresh); };
 
   // Queue order as blocks: a loose row, or a heading with its tiles. Unlike the engine's layout this keeps switched-off rows.
@@ -82,8 +82,9 @@ window.Studio = (() => {
   // Library titles may have no rating yet. Then a rating filter would empty every row, so it is left out.
   S.hasRatings = (p = S.profile()) => p.state.rows.some((r) => (r.m || []).some((m) => m[4] > 0) || r.s.some((id) => (S.sources[id] || []).some((m) => +m.imdbRating > 0)));
   // The state that travels in a link. The RPDB key is only in it when this build uses RPDB.
-  S.state = (p = S.profile(), withKey = true) => {
-    const s = { ...p.state, n: p.name }; delete s.k;
+  // bare: without the public addresses of the covers, which take a moment to look up.
+  S.state = (p = S.profile(), withKey = true, bare = false) => {
+    const s = { ...p.state, n: p.name }; if (!bare && S.publicCover) s.rows = s.rows.map((r) => { const x = r.g && !r.o && S.publicCover(r, p); return x && x.c ? { ...r, c: x.c } : r; }); delete s.k;
     if (s.r && S.neededIds(p).every((id) => S.sources[id]) && !S.hasRatings(p)) delete s.r;
     if (withKey && p.rpdb && S.keys.rpdb) s.k = S.keys.rpdb;
     return Q.cleanState(s);
@@ -180,7 +181,7 @@ window.Studio = (() => {
   S.neededIds = (p = S.profile()) => [...new Set(p.state.rows.flatMap((r) => r.s))];
   S.pool = () => { const seen = new Set(); return S.index.catalogs.flatMap((c) => S.sources[c.id] || []).filter((m) => !seen.has(m.id) && seen.add(m.id)); };
   // Only rows that are switched on; look results up by id.
-  S.compiled = () => cache || (cache = Q.compile(S.state(), S.sources));
+  S.compiled = () => cache || (cache = Q.compile(S.state(S.profile(), true, true), S.sources));
   S.rawCount = (row) => new Set([...row.s.flatMap((id) => (S.sources[id] || []).map((m) => m.id)), ...(row.m || []).map((m) => m[0])]).size;
 
   S.newRowId = (name) => { const ids = new Set(S.profile().state.rows.map((r) => r.i)), b = Q.slug(name); let id = b, n = 2; while (ids.has(id)) id = `${b}-${n++}`; return id; };

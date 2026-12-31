@@ -24,6 +24,7 @@
   // A source is a library row, or a rule that picks its own titles from the daily pool: ~movie.g-thriller.c-kr (assets/rules.js).
   const SOURCE = /^(?:[a-z0-9-]+|~(?:movie|series)(?:\.[a-z]{1,2}-[a-z0-9-]+)*)$/;
   const list = (x) => (Array.isArray(x) ? x : []);
+  const PICTURE = /^(?:https:\/\/[^\s"'<>\\]{4,500}|\/covers(?:-community)?\/[a-z0-9-]+\/[\w.-]{1,90})$/i; // a cover: a public link, or a picture of this site
   const cleanRow = (r) => {
     r = r || {};
     const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => SOURCE.test(x)) };
@@ -33,6 +34,7 @@
     if (r.a === 'wide' || r.a === 'square') row.a = r.a;
     if (r.x && row.s.length + (row.m ? 1 : 0) > 1) row.x = 1;
     if (r.g) row.g = String(r.g).trim().slice(0, 40);
+    if (row.g && typeof r.c === 'string' && PICTURE.test(r.c)) row.c = r.c;
     return row;
   };
 
@@ -59,7 +61,7 @@
   function withoutLayout(state) {
     const s = active(state);
     delete s.gs;
-    s.rows.forEach((r) => delete r.g);
+    s.rows.forEach((r) => { delete r.g; delete r.c; });
     return s;
   }
 
@@ -151,7 +153,9 @@
   const SHAPES = { wide: 'landscape', poster: 'poster', square: 'square' };
   const tilesId = (title) => `tiles-${slug(title)}-${hash(title)}`;
   // A row that is one untouched library row uses the picture this site ships; any other gets one of six plain ones without words.
+  // c: the cover the person chose, when it has a public address.
   function tileCover(row, aspect, index, site) {
+    if (row.c && (site || row.c[0] !== '/')) return row.c[0] === '/' ? site + row.c : row.c;
     const c = site && row.s.length === 1 && !row.m && index && list(index.catalogs).find((x) => x && x.id === row.s[0] && x.cover);
     return site ? `${site}/covers/${aspect}/${c ? c.id : `plain-${(parseInt(hash(row.i), 36) % 6) + 1}`}.jpg` : row.m ? posterFor(row.m[0][0]) : '';
   }

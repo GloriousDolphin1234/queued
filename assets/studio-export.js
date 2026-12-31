@@ -34,7 +34,7 @@
     const state = Q.cleanState({ ...st, d: 0, r: 0, y: null, rows: ok.map((r) => ({ ...r, i: r.s[0] })) });
     const same = !st.d && !st.r && !st.y && !st.k && JSON.stringify(rows.map((r) => [r.a ? '' : r.i, r.n])) === JSON.stringify(S.siteRows().map((r) => [r.i, r.n]));
     const look = (l) => JSON.stringify(l.map((r) => [r.s, r.n, r.t, r.g || '', !!r.m, r.a || ''])), own = S.siteLayout(), plain = !st.d && !st.r && !st.y && !st.k;
-    const sameTiles = !!own && plain && look(rows) === look(own.rows) && JSON.stringify(st.gs || {}) === JSON.stringify(Q.cleanState(own).gs || {});
+    const sameTiles = !!own && plain && !rows.some((r) => r.c) && look(rows) === look(own.rows) && JSON.stringify(st.gs || {}) === JSON.stringify(Q.cleanState(own).gs || {});
     return { state, left: rows.length - ok.length, same, sameTiles, src: new Map(state.rows.map((r) => [r.i, r.s[0]])) };
   }
 
@@ -156,7 +156,12 @@
   const SECRET = 'Treat that sign-in address like a password and use it only on your own devices.';
   function tilesAddress(a) {
     if (!a.tiles) return [note('warn', a.host === 'github' ? 'This build was saved before tiles were possible. Open Change how it is hosted and publish once more.' : 'This site has no address with tiles yet.')];
-    return [copyBox('tilesUrl', 'Address with tiles', a.tiles, 'tiles', 'Copy tiles address'), h('p', { class: 'hint' }, 'Only for AIOStreams. In Stremio or Nuvio its tiles would show up as broken movies.')];
+    return [copyBox('tilesUrl', 'Address with tiles', a.tiles, 'tiles', 'Copy tiles address'), h('p', { class: 'hint' }, 'Only for AIOStreams. In Stremio or Nuvio its tiles would show up as broken movies.'), gapNote()];
+  }
+  // Covers only this page can draw. Said plainly, with the names, so nobody wonders why an app shows another picture.
+  function gapNote() {
+    const p = S.profile(), l = host(p) === 'github' ? [] : S.coverGaps(p), n = l.map((r) => r.n); if (!l.length) return null;
+    return note('warn', `${n.slice(0, 3).join(', ')}${n.length > 3 ? ` and ${n.length - 3} more` : ''} ${n.length === 1 ? 'has a cover' : 'have covers'} that only this page can show. Your apps show a ready-made picture there. Save your build to GitHub to take yours along.`);
   }
   function aiostreams(a, flat) {
     const app = S.prefs.watch === 'jellyfin', seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Which app do you open?' });
@@ -175,11 +180,12 @@
     const f = { layout: 'rows', aspect: 'poster', ...p.fusion }, site = a.host === 'site' ? siteBuild(p) : null, state = site ? site.state : S.state(p), covers = {};
     // Library rows have ready pictures on this site. Pictures the visitor published go first.
     for (const r of state.rows) { const c = r.s.length === 1 && !r.m && S.cat(r.s[0]); if (c && c.cover) covers[r.i] = new URL(`covers/${r.g ? (state.gs || {})[r.g] || 'wide' : f.aspect}/${encodeURIComponent(c.id)}.jpg`, base()).href; }
+    for (const r of state.rows) if (r.c) covers[r.i] = r.c[0] === '/' ? new URL(r.c.slice(1), base()).href : r.c;
     if (p.published) p.published.covers.forEach((id) => { covers[id] = `${p.published.baseUrl}/covers/${encodeURIComponent(id)}.png`; });
     const addonId = site ? (siteMan && siteMan.id) || S.index.addon.id : a.host === 'gist' ? Q.fixedId(S.index.addon, 'g' + p.gist.id) : a.host === 'github' ? p.published.addonId : undefined;
     // On the site's address a catalog is known by its library id, also when a row is both loose and a tile.
     const real = (x) => (site ? JSON.parse(JSON.stringify(x), (k, v) => { if (k !== 'catalogId') return v; const m = /^(.*::)?(.*)$/.exec(v); return (m[1] || '') + (site.src.get(m[2]) || m[2]); }) : x);
-    const drawn = Q.layout(state).filter((b) => b.kind === 'tiles').flatMap((b) => b.rows).some((r) => { const c = p.covers[site ? (S.state(p).rows.find((x) => x.g === r.g && x.s[0] === r.s[0]) || {}).i : r.i]; return c && c.theme; }) && !p.published;
+    const drawn = Q.layout(state).filter((b) => b.kind === 'tiles').flatMap((b) => b.rows).some((r) => { const c = p.covers[site ? (S.state(p).rows.find((x) => x.g === r.g && x.s[0] === r.s[0]) || {}).i : r.i]; return c && c.theme && !r.c; }) && !p.published;
     return { f, drawn, bareLoose: state.rows.some((r) => !r.g && !r.o && !covers[r.i]), left: site ? site.left : 0, bare: Q.layout(state).filter((b) => b.kind === 'tiles').flatMap((b) => b.rows).some((r) => !covers[r.i]),
       fusion: real(Q.fusionExport(state, { manifestUrl: a.url, layout: f.layout, aspect: f.aspect, covers, title: p.name })), nuvio: real(Q.nuvioExport(state, S.index.addon, { manifestUrl: a.url, covers, addonId })) };
   }
@@ -222,13 +228,13 @@
     throw new Error('There is no build in this link. Paste an address that ends in /manifest.json, or a studio link.');
   }
   S.openLink = async (text) => {
-    const { state: s, gist } = await readSetup(text), all = S.store.profiles, match = (gist && all.find((p) => p.gist && p.gist.id === gist.id)) || all.find((p) => p.name === s.n), hadKey = !!s.k; delete s.k;
+    const { state: s, gist } = await readSetup(text), all = S.store.profiles, match = (gist && all.find((p) => p.gist && p.gist.id === gist.id)) || all.find((p) => p.name === s.n), hadKey = !!s.k, covers = await S.coversFrom(s); delete s.k; s.rows.forEach((r) => { delete r.c; });
     const names = s.rows.slice(0, 5).map((r) => r.n).join(', '), what = await S.ask(`Open “${s.n}”?`, s.rows.length ? `It has ${S.plural(s.rows.length, 'row')}: ${names}${s.rows.length > 5 ? ' and more' : ''}.${hadKey ? ' It also holds an RPDB key, which is left out.' : ''}` : 'It has no rows in it.',
       [...(match ? [['replace', `Replace ${match.name}`]] : []), ['add', 'Add as a new profile', 'btn-primary']]);
     if (!what) return false;
     const link2 = gist && { ...gist };
-    if (what === 'add') { const p = S.makeProfile(S.uniqueName(s.n), s); await S.addProfile(p); if (link2) keep(p.id, (q) => { q.gist = { ...link2, mark: mark(q, 'gist') }; }); S.toast(`Added ${p.name}`); }
-    else { S.edit(() => { const p = S.store.profiles.find((x) => x.id === match.id); p.name = s.n; p.state = s; delete p.from; delete p.origins; delete p.auto; S.store.active = p.id; S.sel = null; }, `Replaced ${match.name}`); if (link2) keep(match.id, (q) => { q.gist = { ...link2, mark: mark(q, 'gist') }; }); await S.load(S.neededIds()); S.refresh(); }
+    if (what === 'add') { const p = S.makeProfile(S.uniqueName(s.n), s, covers); await S.addProfile(p); if (link2) keep(p.id, (q) => { q.gist = { ...link2, mark: mark(q, 'gist') }; }); S.toast(`Added ${p.name}`); }
+    else { S.edit(() => { const p = S.store.profiles.find((x) => x.id === match.id); p.name = s.n; p.state = s; p.covers = covers; delete p.look; delete p.mine; delete p.like; delete p.from; delete p.origins; delete p.auto; S.store.active = p.id; S.sel = null; }, `Replaced ${match.name}`); if (link2) keep(match.id, (q) => { q.gist = { ...link2, mark: mark(q, 'gist') }; }); await S.load(S.neededIds()); S.refresh(); }
     document.querySelectorAll('dialog[open]').forEach((d) => d.close()); S.go('edit'); return true;
   };
   $('linkForm').addEventListener('submit', async (e) => { e.preventDefault(); const er = $('linkError'); er.hidden = true; try { if (await S.openLink($('linkInput').value)) $('linkInput').value = ''; } catch (err) { er.textContent = err.message; er.hidden = false; } });

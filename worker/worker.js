@@ -47,6 +47,7 @@ const slug = (s) => String(s || 'row').toLowerCase().normalize('NFKD').replace(/
 const hash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return (h >>> 0).toString(36); };
 const yearOf = (m) => +(/\d{4}/.exec(String(m.releaseInfo || '')) || [0])[0];
 const list = (x) => (Array.isArray(x) ? x : []);
+const PICTURE = /^(?:https:\/\/[^\s"'<>\\]{4,500}|\/covers(?:-community)?\/[a-z0-9-]+\/[\w.-]{1,90})$/i; // a cover: a public link, or a picture of this site
 function cleanRow(r) {
   r = r || {};
   const row = { i: slug(r.i || r.n), n: String(r.n || 'Untitled row').slice(0, 80), t: r.t === 'series' ? 'series' : 'movie', s: list(r.s).filter((x) => SOURCE.test(x)) };
@@ -56,6 +57,7 @@ function cleanRow(r) {
   if (r.a === 'wide' || r.a === 'square') row.a = r.a; // shape of the row's own cards
   if (r.x && row.s.length + (row.m ? 1 : 0) > 1) row.x = 1; // a merged row whose sources take turns
   if (r.g) row.g = String(r.g).trim().slice(0, 40); // tile group: layout, only used by /tiles/
+  if (row.g && typeof r.c === 'string' && PICTURE.test(r.c)) row.c = r.c; // the cover of a tile
   return row;
 }
 function cleanState(s) {
@@ -79,7 +81,7 @@ function parseState(text) { // null when it is not a build this Worker understan
 }
 
 // ---- Manifest and rows, as in assets/engine.js ----
-const withoutLayout = ({ gs, ...s }) => ({ ...s, rows: s.rows.map(({ g, ...r }) => r) });
+const withoutLayout = ({ gs, ...s }) => ({ ...s, rows: s.rows.map(({ g, c, ...r }) => r) });
 const catalogOf = (r, endless) => ({ type: r.t, id: r.i, name: r.n, ...(r.s.some(endless) ? { extra: [{ name: 'skip' }] } : {}) });
 const manifest = (s, addon, fixed, endless) => ({ // a build in a Gist keeps one id, so an edit is not seen as a new addon
   id: `${addon.id}.${fixed ? `g${hash(fixed)}` : hash(JSON.stringify(s))}`, version: addon.version || '1.0.0',
@@ -107,7 +109,7 @@ function tilesManifest(s, addon, fixed, endless) {
 }
 function tileMeta(row, aspect, index, base, items) {
   const c = row.s.length === 1 && !row.m && index.catalogs.find((x) => x && x.id === row.s[0] && x.cover);
-  const cover = `${base}/covers/${aspect}/${c ? c.id : `plain-${(parseInt(hash(row.i), 36) % 6) + 1}`}.jpg`; // any other row gets one of six plain covers
+  const cover = row.c ? (row.c[0] === '/' ? base + row.c : row.c) : `${base}/covers/${aspect}/${c ? c.id : `plain-${(parseInt(hash(row.i), 36) % 6) + 1}`}.jpg`; // any other row gets one of six plain covers
   return { id: `queued.${row.i}`, type: 'movie', name: row.n, poster: cover, posterShape: SHAPES[aspect], collection: items ? { items } : {} };
 }
 function inlineMeta([id, name, year, t, rating]) {
