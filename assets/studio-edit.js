@@ -30,7 +30,6 @@
 
   // ---- Canvas. A section is rebuilt only when what it shows has changed. ----
   const drawn = new Map();
-  const coverImg = (r) => h('img', { class: 'cover', alt: '', draggable: 'false', src: S.tileUrl(r) });
   const onSwitch = (name, on, flip, k) => h('button', { type: 'button', class: 'switch', role: 'switch', 'aria-checked': String(on), 'aria-label': `Show ${name}`, data: { k }, onclick: (e) => { e.stopPropagation(); flip(); } });
   const flipRow = (id) => S.edit(() => { const x = rowById(id); if (x.o) delete x.o; else x.o = 1; });
   const flipGroup = (g, on) => S.edit((p) => p.state.rows.forEach((r) => { if (r.g === g) { if (on) r.o = 1; else delete r.o; } }));
@@ -50,7 +49,7 @@
     const name = tiles ? b.title : r.n, was = old && old.el.querySelector('.rail'), x = was ? was.scrollLeft : 0; // an empty row has no rail
     const grip = h('button', { type: 'button', class: 'grip', 'aria-label': `Move ${name}. Press the up or down arrow key, or drag`, data: { k: 'grip' + key }, onkeydown: (e) => { const d = { ArrowUp: -1, ArrowDown: 1 }[e.key]; if (d) { e.preventDefault(); moveBlock(key, d); } } }, icon('grip'));
     const rail = h('div', { class: `rail ${shape}` }, tiles
-      ? b.rows.map((t, i) => h('button', { type: 'button', class: 'tile' + (t.o ? ' off' : ''), 'aria-label': `Edit ${t.n}${t.o ? ', switched off' : ''}`, data: { key: 'r:' + t.i, k: 'tile' + t.i }, onkeydown: (e) => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d && e.altKey) { e.preventDefault(); moveTile(t.i, d); } } }, h('img', { class: 'cover', alt: '', draggable: 'false', src: covers[i] }), S.carries(t) ? null : h('span', { class: 'under-name' }, t.n), t.o ? h('span', { class: 'tag' }, 'Off') : null))
+      ? b.rows.map((t, i) => h('button', { type: 'button', class: 'tile' + (t.o ? ' off' : ''), 'aria-label': `Edit ${t.n}${t.o ? ', switched off' : ''}`, data: { key: 'r:' + t.i, k: 'tile' + t.i }, onkeydown: (e) => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d && e.altKey) { e.preventDefault(); moveTile(t.i, d); } } }, S.coverImg(t, S.profile(), covers[i]), S.carries(t) ? null : h('span', { class: 'under-name' }, t.n), t.o ? h('span', { class: 'tag' }, 'Off') : null))
       : some.map((m) => (shape === 'wide' ? h('div', null, S.art(m, shape), h('span', { class: 'under-name' }, m.name)) : S.art(m, shape))));
     const why = !tiles && !some.length && (wait ? ['Loading titles'] : reason(r)), empty = why && h('div', { class: 'nothing' }, h('p', null, why[0]), why[1] ? h('button', { type: 'button', class: 'btn', data: { k: 'fix' + key }, onclick: (e) => { e.stopPropagation(); why[2](); } }, why[1]) : null);
     const el = h('section', { class: `sec ${tiles ? 'heading' : 'row'}${off ? ' off' : ''}`, 'aria-label': name, data: { key } },
@@ -208,7 +207,7 @@
     const g = b.title, now = () => S.sel.slice(2), i = all.indexOf(b), on = b.rows.some((r) => !r.o);
     return [nameField('headName', 'Heading', g, 40, (v) => { v = v.slice(0, 40).trim(); const cur = S.sel.slice(2); if (v === cur || S.profile().state.rows.some((r) => r.g === v)) return; S.sel = 'g:' + v; S.edit((p) => { setShape(p.state, v, (p.state.gs || {})[cur] || 'wide'); p.state.rows.forEach((r) => { if (r.g === cur) r.g = v; }); }, '', 'head'); }), shapes('Shape of these tiles', b.aspect, (v) => S.edit((p) => setShape(p.state, now(), v))), // now(): the heading may have been renamed since this was drawn
       onLine(g, on, () => flipGroup(now(), on)), h('div', null, h('p', { class: 'label' }, 'Place'), places(i, all.length, (d) => moveBlock('g:' + now(), d), ['Up', 'Down', 'up', 'down'])),
-      h('div', null, h('p', { class: 'label' }, S.plural(b.rows.length, 'tile')), h('ul', { class: 'titles tiles' }, b.rows.map((r) => h('li', { class: r.o ? 'off' : '' }, h('button', { type: 'button', class: 'grip', 'aria-label': `Move ${r.n}. Press the up or down arrow key, or drag`, data: { k: 'hg' + r.i }, onkeydown: (e) => { const d = { ArrowUp: -1, ArrowDown: 1 }[e.key]; if (d) { e.preventDefault(); moveTile(r.i, d); } }, onpointerdown: (e) => { const li = e.currentTarget.closest('li'); drag(e, li, 'yy', (to) => moveTile(r.i, 0, to), ''); } }, icon('grip')), h('button', { type: 'button', class: 't-open', data: { k: 'ho' + r.i }, onclick: () => S.open('r:' + r.i) }, coverImg(r), h('span', { class: 't-name' }, r.n)), onSwitch(r.n, !r.o, () => flipRow(r.i), 'hs' + r.i)))), btn('Add a tile', () => S.openAdd({ group: now() }), { icon: 'plus' })),
+      h('div', null, h('p', { class: 'label' }, S.plural(b.rows.length, 'tile')), h('ul', { class: 'titles tiles' }, b.rows.map((r) => h('li', { class: r.o ? 'off' : '' }, h('button', { type: 'button', class: 'grip', 'aria-label': `Move ${r.n}. Press the up or down arrow key, or drag`, data: { k: 'hg' + r.i }, onkeydown: (e) => { const d = { ArrowUp: -1, ArrowDown: 1 }[e.key]; if (d) { e.preventDefault(); moveTile(r.i, d); } }, onpointerdown: (e) => { const li = e.currentTarget.closest('li'); drag(e, li, 'yy', (to) => moveTile(r.i, 0, to), ''); } }, icon('grip')), h('button', { type: 'button', class: 't-open', data: { k: 'ho' + r.i }, onclick: () => S.open('r:' + r.i) }, S.coverImg(r), h('span', { class: 't-name' }, r.n)), onSwitch(r.n, !r.o, () => flipRow(r.i), 'hs' + r.i)))), btn('Add a tile', () => S.openAdd({ group: now() }), { icon: 'plus' })),
       h('div', { class: 'btns acts' }, btn('Turn into rows', () => { const n = now(); S.sel = null; S.edit((p) => p.state.rows.forEach((r) => { if (r.g === n) delete r.g; }), `${n} is now separate rows`); }), btn('Remove', () => { const n = now(); S.sel = null; S.edit((p) => { p.state.rows = p.state.rows.filter((r) => r.g !== n); }, `Removed ${n}`); }, { class: 'btn-danger' }))];
   }
   function tilePanel(r, all) {
@@ -240,12 +239,12 @@
   // ---- TV and phone frames: a look at the same build, not another editor ----
   let screen = null;
   const VIEWS = [['plain', 'Edit'], ['tv', 'TV'], ['mobile', 'Phone']];
-  function setView(v) { S.prefs.view = v; S.savePrefs(); if (v !== 'plain') { S.sel = null; drawPanel(); } $('frame').hidden = v === 'plain'; $('frame').className = 'is-' + v; canvas.hidden = v !== 'plain'; if (v === 'plain' && screen) { screen.destroy(); screen = null; } S.seg($('views'), VIEWS, v, setView); drawCanvas(); scrollTo(0, 0); }
+  function setView(v) { S.prefs.view = v; S.savePrefs(); if (v !== 'plain') { S.sel = null; drawPanel(); } $('frame').hidden = v === 'plain'; $('tapHint').hidden = !!S.prefs.hinted || v !== 'plain'; $('frame').className = 'is-' + v; canvas.hidden = v !== 'plain'; if (v === 'plain' && screen) { screen.destroy(); screen = null; } S.seg($('views'), VIEWS, v, setView); drawCanvas(); scrollTo(0, 0); }
   function drawScreen() {
     const p = S.profile(), by = new Map(p.state.rows.map((r) => [r.i, r])); screen = screen || window.QueuedPreview.mount($('frame'), {});
     screen.update({ mode: S.prefs.view, rows: S.compiled().map((r) => { const row = by.get(r.id); return { ...r, empty: r.metas.length ? '' : reason(row)[0], metas: !r.metas.length && waiting(row) ? null : r.metas, group: row.g, aspect: gs()[row.g] || 'wide', sources: row.s, cover: row.g ? S.tileUrl(row) : '', carries: !!row.g && S.carries(row) }; }) });
   }
-  S.initEdit = () => { if (!VIEWS.some(([v]) => v === S.prefs.view)) S.prefs.view = 'plain'; $('tapHint').hidden = !!S.prefs.hinted; setView(S.prefs.view); };
+  S.initEdit = () => { if (!VIEWS.some(([v]) => v === S.prefs.view)) S.prefs.view = 'plain'; setView(S.prefs.view); };
 
   // ---- Add ----
   let cat = ''; const norm = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');

@@ -172,7 +172,7 @@ test('headings and tiles: make, rename, shape, switch, take out, turn into rows'
 test('a tile shows its name below only when the cover does not', async (page) => {
   await own(page, [cat('genre-action', 'Mixed'), cat('streaming-netflix', 'Mixed'), cat('best-of-the-90s', 'Mixed')]); assert.deepEqual(await page.locator('#canvas .tile .under-name').allTextContents(), ['Action']);
   await page.evaluate(() => Studio.edit((p) => { p.covers['genre-action'] = { theme: 'scene', scene: 'action', showTitle: true }; })); assert.equal(await page.locator('#canvas .tile .under-name').count(), 0);
-  await page.evaluate(() => Studio.edit((p) => { p.covers = {}; })); for (const v of ['TV', 'Phone']) { await page.click(`#views >> text=${v}`); assert.deepEqual(await page.locator('#frame .qp-tile .qp-under-name').allTextContents(), ['Action'], v); }
+  await page.evaluate(() => Studio.edit((p) => { p.covers = {}; })); for (const v of ['TV', 'Phone']) { await page.click(`#views >> text=${v}`); assert.deepEqual(await page.locator('#frame .qp-tile .qp-under-name').allTextContents(), ['Action'], v); assert.match(await page.locator('#frame .qp-tile img').first().getAttribute('src'), /covers\/poster\/genre-action\.jpg|covers\/wide\/genre-action\.jpg/); }
 });
 test('filters: no ratings means no rating filter, no repeats, years, clear', async (page) => {
   await own(page, [cat('trending-movies'), { ...cat('trending-movies'), i: 'twin', n: 'Twin' }], { r: 8 }); await more(page, 'filtersDlg');

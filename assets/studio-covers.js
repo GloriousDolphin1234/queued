@@ -39,6 +39,12 @@
     const c = S.coverOf(row, p), site = !p.covers[row.i] && S.cat(libraryRow(row));
     return site && site.cover && (site.name === row.n || /scene|service/.test(c.theme)) ? S.pictureOf(site, c.shape) : S.coverUrl(c);
   };
+  // The picture of a tile. One that still waits for its art stays a plain card, then fades in, instead of flashing an empty design.
+  S.coverImg = (row, p, src = S.tileUrl(row, p)) => {
+    const img = h('img', { class: 'cover', alt: '', draggable: 'false', src }); if (!/^blob:/.test(src) || !T.artKey) return img;
+    const c = S.coverOf(row, p); if (!T.artKey(c).includes('0')) return img;
+    img.classList.add('art-wait'); T.prepare(c).then(() => setTimeout(() => img.classList.remove('art-wait'), 140)); return img; // tiles.js swaps the picture a moment after its art is in
+  };
   S.coverSvg = (c) => T.render(c);
   // Community covers are pictures with an address of their own; tiles.js knows where they live.
   S.coverUrl = (c) => {

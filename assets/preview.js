@@ -279,7 +279,7 @@
     const aspectOf = (r) => (['wide', 'poster', 'square'].includes(r.aspect) ? r.aspect : 'wide');
     const SHAPE = { wide: 'qp-wide', square: 'qp-square', poster: '' };
     function coverFor(r, aspect) { // the row's own cover, else a suggested one, else none and the lettering stays
-      const given = imageUrl(r.cover); if (given) return given;
+      const given = imageUrl(r.cover) || (/^covers\/[\w/.%-]+$/.test(r.cover || '') ? r.cover : ''); if (given) return given; // covers/: a ready picture of this site
       const Q = root.QueuedTiles; if (!Q) return '';
       const key = JSON.stringify([r.name, r.sources, r.group, aspect]);
       if (!covers.has(key)) {

@@ -136,7 +136,7 @@
       // The card shows the covers the build gets. Two starters with the same first heading would look alike, so services go first where they are the point.
       const first = tiles.length && (tiles.find((r) => Object.keys(p.covers).length ? p.covers[r.i] : (x.id === 'series' || x.id === 'everything') && /streaming/.test(r.s[0])) || tiles[0]).g, spent = new Set();
       const take = (r) => { const out = [], l = (r && S.sources[r.s[0]]) || [], lead = l.find((m) => m.id === hero || m.name === hero); for (const m of lead ? [lead, ...l] : l) { if (out.length === 5) break; if (!m.poster || spent.has(m.id)) continue; spent.add(m.id); out.push(m); } return h('span', { class: 'peek posters' }, out.map((m) => S.art(m, '', 'late'))); };
-      const top = first ? h('span', { class: `peek tiles ${(p.state.gs || {})[first] || 'wide'}` }, tiles.filter((r) => r.g === first).slice(0, 5).map((r) => h('img', { alt: '', src: S.tileUrl(r, p) }))) : take(loose[0]);
+      const top = first ? h('span', { class: `peek tiles ${(p.state.gs || {})[first] || 'wide'}` }, tiles.filter((r) => r.g === first).slice(0, 5).map((r) => S.coverImg(r, p))) : take(loose[0]);
       return h('button', { type: 'button', class: 'starter', data: { id: x.id }, onclick: () => S.start(x.name, b.state, JSON.parse(JSON.stringify(b.covers))) }, h('span', { class: 'peeks', 'aria-hidden': 'true', ...(/^#[0-9a-f]{6}$/i.test(accent || '') ? { data: { accent } } : {}) }, top, take(loose[first ? 0 : 1] || rows[1])), h('strong', null, x.name), h('span', { class: 'hint' }, x.blurb));
     }));
     $('starters').querySelectorAll('[data-accent]').forEach((e) => { e.style.backgroundImage = `linear-gradient(${e.dataset.accent}66, ${e.dataset.accent}26)`; });

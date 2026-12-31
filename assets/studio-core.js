@@ -135,7 +135,8 @@ window.Studio = (() => {
     let val = null;
     S.fill($('askBtns'), S.h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => d.close() }, 'Cancel'),
       choices.map(([v, label, c]) => S.h('button', { type: 'button', class: `btn ${c || ''}`, onclick: () => { val = v; d.close(); } }, label)));
-    d.addEventListener('close', () => done(val), { once: true });
+    const end = () => { if (d.open) return; d.removeEventListener('close', end); done(val); }; // the close event comes late: a question asked meanwhile must not take it as its answer
+    d.addEventListener('close', end);
     d.showModal();
   });
   S.copy = async (text, done) => {
