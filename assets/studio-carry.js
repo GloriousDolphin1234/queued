@@ -6,18 +6,18 @@
   S.carrying = false;
 
   // ---- Putting a thing in its place, by drag, tap or keyboard. spot: { at: place among the blocks } or { group, index } ----
-  // item: { row: id } moves one, { name, s, m, t } makes a row, { group, shape, rows } makes a heading with covers.
+  // item: { row: id } moves one, { name, s } makes a row (whole: a row as it was, cover: its cover), { group, shape, rows } makes a heading with covers.
   S.put = (item, spot = {}) => {
     const st = S.profile().state, moved = item.row && st.rows.find((r) => r.i === item.row), made = []; let sel = '';
     const text = moved ? '' : item.group != null ? `Added ${item.group}` : `Added ${item.name}`;
-    const row = (x, g) => { const i = S.newRowId(g ? `${g} ${x.name}` : x.name), r = x.s.length ? S.rowFrom(x) : { n: x.name, t: 'movie', s: [] }; made.push(...x.s); return { ...r, i, ...(g ? { g } : {}) }; };
+    const row = (x, g) => { const i = S.newRowId(g ? `${g} ${x.name}` : x.name), r = x.whole ? { ...x.whole } : x.s.length ? S.rowFrom(x) : { n: x.name, t: 'movie', s: [] }; delete r.g; made.push(...x.s); return { ...r, i, ...(g ? { g } : {}) }; };
     S.edit((p) => {
       const all = S.blocks(p.state); let l;
       if (item.group != null) { const g = S.freeHeading(item.group), ids = new Set(p.state.rows.map((r) => r.i)); l = item.rows.map((x) => { const r = row(x, g); let i = r.i, n = 2; while (ids.has(i)) i = `${r.i}-${n++}`; ids.add(i); return { ...r, i }; }); S.setShape(p.state, g, item.shape || 'wide'); sel = 'g:' + g; }
       else { const r = moved ? { ...moved } : row(item, spot.group); if (spot.group) r.g = spot.group; else delete r.g; l = [r]; sel = 'r:' + r.i; }
       if (spot.group) { const b = all.find((x) => x.title === spot.group); let at = spot.index == null ? b.rows.length : spot.index; const was = moved ? b.rows.findIndex((r) => r.i === moved.i) : -1; if (was >= 0) b.rows.splice(was, 1); b.rows.splice(at, 0, ...l); if (moved && was < 0) for (const x of all) if (x !== b) x.rows = x.rows.filter((r) => r.i !== moved.i); }
       else { const at = spot.at == null ? all.length : spot.at; if (moved) for (const x of all) x.rows = x.rows.filter((r) => r.i !== moved.i); all.splice(at, 0, { rows: l }); }
-      p.state.rows = all.flatMap((b) => b.rows); l.forEach((r) => S.matchNew(p, r.i, l.map((x) => x.i)));
+      p.state.rows = all.flatMap((b) => b.rows); (moved ? [] : item.rows || [item]).forEach((x, i) => { if (x.cover) p.covers[l[i].i] = { ...x.cover }; }); l.forEach((r) => S.matchNew(p, r.i, l.map((x) => x.i)));
     }, text);
     if (made.length) S.load(made).then(S.refresh); return sel;
   };

@@ -254,9 +254,12 @@
     S.edit(() => {
       for (const p of j.profiles) {
         if (!p || typeof p !== 'object') continue;
-        const covers = {}; for (const [k, c] of Object.entries(p.covers || {})) if (c && typeof c === 'object' && /^[a-z0-9-]+$/.test(k)) covers[k] = cover(c);
+        const clean = (l) => { const covers = {}; for (const [k, c] of Object.entries(l || {})) if (c && typeof c === 'object' && /^[a-z0-9-]+$/.test(k)) covers[k] = cover(c); return covers; }, look = (v) => (typeof v === 'string' && window.QueuedThemes.unpack(v) ? v : ''), covers = clean(p.covers);
         const q = S.makeProfile(S.uniqueName(String(p.name || (p.state && p.state.n) || 'My build').slice(0, 56)), p.state || {}, covers);
         if (p.rpdb) q.rpdb = true;
+        if (look(p.look)) q.look = p.look;
+        if (p.mine && Array.isArray(p.mine.rows)) { const c = Q.cleanState({ v: 1, rows: p.mine.rows, gs: p.mine.gs }); if (c.rows.length) q.mine = { rows: c.rows, gs: c.gs || {}, covers: clean(p.mine.covers), look: look(p.mine.look) }; }
+        if (q.mine && p.like && window.QueuedLooks.byId(p.like.id) && Array.isArray(p.like.made)) q.like = { id: p.like.id, made: p.like.made.filter((x) => typeof x === 'string').slice(0, 200) };
         if (p.gist && /^[0-9a-f]{20,40}$/.test(p.gist.id) && /^[A-Za-z0-9-]{1,39}$/.test(p.gist.owner)) q.gist = { id: p.gist.id, owner: p.gist.owner, mark: str(p.gist.mark, 20) };
         S.store.profiles.push(q); made.push(q);
       }

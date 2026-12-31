@@ -28,6 +28,8 @@
   const memo = new Map();
   const itemOf = (text) => { if (memo.has(text)) return memo.get(text); const x = S.understand(text), ok = x.s.length && !(x.left || []).length ? { name: text, s: x.s } : null; if (S.tags) memo.set(text, ok); return ok; };
   const pictureOf = (x, group = '', shape = 'wide') => { const c = x.s.length === 1 ? S.cat(x.s[0]) : S.index.catalogs.find((k) => k.name === x.name); return c && c.cover ? S.pictureOf(c, shape) : S.coverUrl({ ...T.suggest({ name: x.name, sources: x.s, group }), title: x.name, seed: x.name, shape, showTitle: true }); };
+  // Rows put aside by "Like Netflix" and the others, unless they are back on the screen.
+  const mine = () => { const p = S.profile(), m = p.mine; if (!m) return []; const on = new Set(p.state.rows.map((r) => S.sameRow(r))), piece = (r) => ({ name: r.n, s: r.s, whole: r, cover: (m.covers || {})[r.i] }); return S.blocks(m).filter((b) => !b.rows.every((r) => on.has(S.sameRow(r)))).map((b) => (b.kind === 'row' ? piece(b.rows[0]) : { group: b.title, shape: b.aspect, rows: b.rows.map(piece) })); };
   const pic = (x, group, shape) => h('img', { alt: '', draggable: 'false', class: shape || 'wide', src: pictureOf(x, group, shape) });
 
   // Where a tap puts things: the "+" that was pressed, the heading that is open, below the open row, or the end.
@@ -50,6 +52,8 @@
       !S.tags && h('p', { class: 'hint' }, 'Getting the lists'),
       h('div', { class: 'pieces' }, few.map((x) => h('button', { type: 'button', class: 'piece', 'aria-label': `Add ${x.name}`, data: { k: 'sp' + x.name }, onpointerdown: lift({ kind: 'row', item: x, ghost: () => pic(x) }), onclick: () => tapped(x) }, pic(x), h('span', null, x.name)))),
       items.length > few.length && h('button', { type: 'button', class: 'btn wide-btn', data: { k: 'sAll' }, onclick: () => { all = true; draw(); } }, `Show all ${items.length}`),
+      !into && mine().length > 0 && h('h3', null, 'Your own rows'),
+      !into && h('div', { class: 'pieces' }, mine().map((x) => { const g = x.group != null, name = g ? x.group : x.name, face = () => (g ? pic(x.rows[0], x.group) : pic(x)); return h('button', { type: 'button', class: 'piece', 'aria-label': `Put back ${name}`, data: { k: 'sm' + name }, onpointerdown: lift({ kind: g ? 'group' : 'row', item: x, ghost: face }), onclick: () => tapped(x, true) }, face(), h('span', null, name)); })),
       !into && sets.length > 0 && h('h3', null, 'Rows of covers'),
       !into && h('div', { class: 'sets' }, sets.map((g) => h('button', { type: 'button', class: 'set', 'aria-label': `Add ${g.group}, ${g.rows.length} covers`, data: { k: 'sg' + g.group }, onpointerdown: lift({ kind: 'group', item: g, ghost: () => fan(g) }), onclick: () => tapped(g, true) }, fan(g), h('span', null, h('strong', null, g.group), h('span', { class: 'hint' }, S.plural(g.rows.length, 'cover')))))),
       h('h3', null, 'Fill it yourself'),
@@ -61,13 +65,18 @@
   const fan = (g) => h('span', { class: `fan ${g.shape}` }, g.rows.slice(0, 3).map((x) => pic(x, g.group, g.shape)));
 
   // ---- Style ----
+  const arrange = (p) => [h('h3', null, 'Arrange my screen like'), h('div', { class: 'looks-row slide' },
+    p.mine && h('button', { type: 'button', class: 'piece tap', 'aria-label': 'My own screen', data: { k: 'lkMine' }, onclick: () => { sheetOff(); S.arrangeBack(); } }, h('img', { alt: '', class: 'wide', src: S.lookPicture(null) }), h('span', null, 'My own')),
+    window.QueuedLooks.LIST.map((l) => h('button', { type: 'button', class: 'piece tap', 'aria-label': `Like ${l.name}. ${l.note}`, title: l.note, 'aria-pressed': String((p.like || {}).id === l.id), data: { k: 'lk' + l.id }, onclick: () => { sheetOff(); S.arrange(l); } }, h('img', { alt: '', class: 'wide', src: S.lookPicture(l) }), h('span', null, l.name)))),
+  h('p', { class: 'hint' }, 'Queued’s own covers and names in a familiar order. Not made or approved by these services. Your own rows are kept.')];
   let last = null, seed = Math.floor(Math.random() * 1e6);
   function styleTab() {
-    const p = S.profile(), tiles = p.state.rows.filter((r) => r.g), r = tiles.find((x) => /action|trending/i.test(x.n)) || tiles[0]; if (!r) return [h('p', { class: 'hint' }, 'Styles dress covers. Add a row of covers first.'), h('button', { type: 'button', class: 'btn', onclick: () => { tab = 'add'; draw(); } }, 'Add one')];
+    const p = S.profile(), tiles = p.state.rows.filter((r) => r.g), r = tiles.find((x) => /action|trending/i.test(x.n)) || tiles[0]; if (!r) return [...arrange(p), h('h3', null, 'Covers'), h('p', { class: 'hint' }, 'Styles dress covers. Add a row of covers first.'), h('button', { type: 'button', class: 'btn', onclick: () => { tab = 'add'; draw(); } }, 'Add one')];
     const now = p.look ? Y.unpack(p.look) : null, wear = (look, name) => { if (!justCarried) { S.wear(null, look, name); sheetOff(); } };
     const face = (look) => h('img', { alt: '', draggable: 'false', class: 'wide', src: S.tileUrl({ ...r }, { ...p, covers: { ...p.covers, [r.i]: look ? S.dressed(r, look, [0, 6]) : undefined }, state: { ...p.state, gs: {} } }) });
     const card = (name, look, id) => h('button', { type: 'button', class: 'piece', 'aria-label': `${name} on every cover`, 'aria-pressed': String(look ? !!now && now.theme === look.theme : !now && tiles.every((x) => !p.covers[x.i])), data: { k: 'st' + id }, onpointerdown: look ? lift({ kind: 'style', look, name, ghost: () => face(look) }) : null, onclick: () => wear(look, name) }, face(look), h('span', null, name));
     return [
+      ...arrange(p), h('h3', null, 'Covers'),
       h('p', { class: 'hint' }, S.wide() ? 'Tap one for your whole screen, or drag it onto a heading or a single cover.' : 'Tap one for your whole screen, or hold and drag it onto a cover.'),
       h('div', { class: 'btns' }, h('button', { type: 'button', class: 'btn', data: { k: 'sS' }, onclick: () => { last = Y.surprise(seed++, last); S.wear(null, last, 'A surprise'); } }, 'Surprise me'), now && h('button', { type: 'button', class: 'btn btn-quiet', data: { k: 'sO' }, onclick: () => wear(null, 'The original covers') }, 'Back to original')),
       now && h('div', { class: 'q' }, h('p', { class: 'label' }, 'Colour'), h('div', { class: 'dots', role: 'group', 'aria-label': 'Colour of every cover' }, [{ name: 'As designed', hex: '' }, ...Y.COLOURS].map((c) => { const i = h('i'); if (c.hex) i.style.background = c.hex; return h('button', { type: 'button', class: 'dot' + (c.hex ? '' : ' none'), 'aria-label': c.name, title: c.name, 'aria-pressed': String((now.colour || '') === c.hex), data: { k: 'sc' + c.name }, onclick: () => S.wear(null, { ...now, colour: c.hex }, c.name) }, i); }))),
