@@ -31,36 +31,6 @@
       ]
     },
     {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-      "background": "https://images.metahub.space/background/medium/tt16358384/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Sylvester Stallone",
-        "Andrea Savage",
-        "Martin Starr",
-        "Jay Will"
-      ],
-      "director": [
-        "Taylor Sheridan"
-      ],
-      "description": "After twenty-five years in prison, a New York mobster is sent to build an empire in Oklahoma.",
-      "trailers": [
-        {
-          "source": "aaQSScwZPbA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0121955",
       "type": "series",
       "name": "South Park",
@@ -85,6 +55,27 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+      "background": "https://images.metahub.space/background/medium/tt0206512/img",
+      "releaseInfo": "1999–",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Tom Kenny",
+        "Rodger Bumpass",
+        "Bill Fagerbakke"
+      ],
+      "director": [],
+      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
     },
     {
       "id": "tt31510819",
@@ -113,25 +104,31 @@
       ]
     },
     {
-      "id": "tt0206512",
+      "id": "tt11041332",
       "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
-      "background": "https://images.metahub.space/background/medium/tt0206512/img",
-      "releaseInfo": "1999–",
+      "name": "Yellowjackets",
+      "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+      "background": "https://images.metahub.space/background/medium/tt11041332/img",
+      "releaseInfo": "2021–",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
+        "Drama",
+        "Horror",
+        "Mystery"
       ],
-      "imdbRating": "7.7",
+      "imdbRating": "7.4",
       "cast": [
-        "Tom Kenny",
-        "Rodger Bumpass",
-        "Bill Fagerbakke"
+        "Melanie Lynskey",
+        "Sophie Nélisse",
+        "Jasmin Savoy Brown"
       ],
       "director": [],
-      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
+      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "trailers": [
+        {
+          "source": "Axx9Qhct49w",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt13875494",
@@ -156,6 +153,60 @@
       "trailers": [
         {
           "source": "Hw6RlFyPbNM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36849871",
+      "type": "series",
+      "name": "Marshals",
+      "poster": "https://images.metahub.space/poster/medium/tt36849871/img",
+      "background": "https://images.metahub.space/background/medium/tt36849871/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Luke Grimes",
+        "Ash Santos",
+        "Logan Marshall-Green"
+      ],
+      "director": [],
+      "description": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
+      "trailers": [
+        {
+          "source": "FGKuQa6ulEQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
+      "background": "https://images.metahub.space/background/medium/tt3121722/img",
+      "releaseInfo": "2013–",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Ron Pardo",
+        "Lilly Noelle Bartlam",
+        "Justin Paul Kelly"
+      ],
+      "director": [],
+      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+      "trailers": [
+        {
+          "source": "L7jRlusWNzg",
           "type": "Trailer"
         }
       ]
@@ -237,6 +288,36 @@
       "trailers": [
         {
           "source": "BhtDgn31XZo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+      "background": "https://images.metahub.space/background/medium/tt16358384/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Sylvester Stallone",
+        "Andrea Savage",
+        "Martin Starr",
+        "Jay Will"
+      ],
+      "director": [
+        "Taylor Sheridan"
+      ],
+      "description": "After twenty-five years in prison, a New York mobster is sent to build an empire in Oklahoma.",
+      "trailers": [
+        {
+          "source": "aaQSScwZPbA",
           "type": "Trailer"
         }
       ]
@@ -657,33 +738,6 @@
       ]
     },
     {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
-      "background": "https://images.metahub.space/background/medium/tt3121722/img",
-      "releaseInfo": "2013–",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Ron Pardo",
-        "Lilly Noelle Bartlam",
-        "Justin Paul Kelly"
-      ],
-      "director": [],
-      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
-      "trailers": [
-        {
-          "source": "L7jRlusWNzg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1553656",
       "type": "series",
       "name": "Under the Dome",
@@ -915,33 +969,6 @@
       "trailers": [
         {
           "source": "XwoSe9OfM9Y",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
-      "background": "https://images.metahub.space/background/medium/tt11041332/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Melanie Lynskey",
-        "Sophie Nélisse",
-        "Jasmin Savoy Brown"
-      ],
-      "director": [],
-      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-      "trailers": [
-        {
-          "source": "Axx9Qhct49w",
           "type": "Trailer"
         }
       ]
@@ -1531,36 +1558,6 @@
       ],
       "director": [],
       "description": "Life’s good for deliveryman Doug Heffernan, until his newly widowed father-in-law, Arthur, moves in with him and his wife Carrie. Doug is no longer the king of his domain, and instead of having a big screen television in his recently renovated basement, he now has a crazy old man."
-    },
-    {
-      "id": "tt11712058",
-      "type": "series",
-      "name": "Mayor of Kingstown",
-      "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
-      "background": "https://images.metahub.space/background/medium/tt11712058/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Jeremy Renner",
-        "Hugh Dillon",
-        "Tobi Bamtefa"
-      ],
-      "director": [
-        "Hugh Dillon",
-        "Taylor Sheridan"
-      ],
-      "description": "A power broker keeps the peace in a Michigan town whose main business is prisons.",
-      "trailers": [
-        {
-          "source": "VkQzvwxOp0s",
-          "type": "Trailer"
-        }
-      ]
     }
   ]
 }

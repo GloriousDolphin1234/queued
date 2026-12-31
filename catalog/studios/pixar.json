@@ -31,6 +31,35 @@
       ]
     },
     {
+      "id": "tt26443616",
+      "type": "movie",
+      "name": "Hoppers",
+      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+      "background": "https://images.metahub.space/background/medium/tt26443616/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm"
+      ],
+      "director": [
+        "Daniel Chong"
+      ],
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "trailers": [
+        {
+          "source": "PypDSyIRRSs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt2380307",
       "type": "movie",
       "name": "Coco",
@@ -821,35 +850,6 @@
       "trailers": [
         {
           "source": "hXzcyx9V0xw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26443616",
-      "type": "movie",
-      "name": "Hoppers",
-      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-      "background": "https://images.metahub.space/background/medium/tt26443616/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Piper Curda",
-        "Bobby Moynihan",
-        "Jon Hamm"
-      ],
-      "director": [
-        "Daniel Chong"
-      ],
-      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
-      "trailers": [
-        {
-          "source": "PypDSyIRRSs",
           "type": "Trailer"
         }
       ]

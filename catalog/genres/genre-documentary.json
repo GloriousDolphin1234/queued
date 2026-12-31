@@ -30,33 +30,6 @@
       ]
     },
     {
-      "id": "tt44766123",
-      "type": "movie",
-      "name": "Naza",
-      "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
-      "background": "https://images.metahub.space/background/medium/tt44766123/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "War"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Yuval Abraham"
-      ],
-      "director": [
-        "Yuval Abraham",
-        "Rachel Szor"
-      ],
-      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-      "trailers": [
-        {
-          "source": "40KW6knYMo4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt16116174",
       "type": "movie",
       "name": "Harry Potter 20th Anniversary: Return to Hogwarts",
@@ -200,6 +173,33 @@
       "trailers": [
         {
           "source": "lQm4efsmVGA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt44766123",
+      "type": "movie",
+      "name": "Naza",
+      "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
+      "background": "https://images.metahub.space/background/medium/tt44766123/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Yuval Abraham"
+      ],
+      "director": [
+        "Yuval Abraham",
+        "Rachel Szor"
+      ],
+      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "trailers": [
+        {
+          "source": "40KW6knYMo4",
           "type": "Trailer"
         }
       ]
@@ -488,6 +488,33 @@
       "trailers": [
         {
           "source": "XbXdwBNkCmk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt20425026",
+      "type": "movie",
+      "name": "Spider-Man: All Roads Lead to No Way Home",
+      "poster": "https://images.metahub.space/poster/medium/tt20425026/img",
+      "background": "https://images.metahub.space/background/medium/tt20425026/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Avi Arad",
+        "Kevin Feige",
+        "Andrew Garfield"
+      ],
+      "director": [],
+      "description": "JB Smoove and Martin Starr host a celebration of 20 years of \"Spider-Man\" movies, from the Sam Raimi trilogy to Marc Webb's movies and the trio from Jon Watts.",
+      "trailers": [
+        {
+          "source": "Sn68AF2MGo8",
           "type": "Trailer"
         }
       ]
@@ -1690,36 +1717,6 @@
       "trailers": [
         {
           "source": "XcIFgM79a0o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1117523",
-      "type": "movie",
-      "name": "Jackass 2.5",
-      "poster": "https://images.metahub.space/poster/medium/tt1117523/img",
-      "background": "https://images.metahub.space/background/medium/tt1117523/img",
-      "releaseInfo": "2007",
-      "genres": [
-        "Documentary",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "6.1",
-      "cast": [
-        "Johnny Knoxville",
-        "Bam Margera",
-        "Preston Lacy",
-        "Dave England"
-      ],
-      "director": [
-        "Jeff Tremaine"
-      ],
-      "description": "The crew have now set off to finish what as left over from Jackass 2.0, and in this version they have Wee Man use a 'pee' gun on themselves, having a mini motor bike fracas in the grocery mall, a sperm test, a portly crew member disguised as King Kong, as well as include three episodes of their hilarious adventures in India.",
-      "trailers": [
-        {
-          "source": "-aUnmIs3elU",
           "type": "Trailer"
         }
       ]

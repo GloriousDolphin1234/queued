@@ -87,6 +87,91 @@
       ]
     },
     {
+      "id": "tt38958590",
+      "type": "movie",
+      "name": "Mission Cross 2",
+      "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
+      "background": "https://images.metahub.space/background/medium/tt38958590/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "cast": [
+        "Hwang Jung-min",
+        "Yum Jung-ah",
+        "Jeong Man-sik"
+      ],
+      "director": [
+        "Lee Myung Hoon"
+      ],
+      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "trailers": [
+        {
+          "source": "aDrr_NnPoAY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker-In-Law",
+      "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+      "background": "https://images.metahub.space/background/medium/tt34966140/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Robert De Niro",
+        "Ben Stiller",
+        "Ariana Grande"
+      ],
+      "director": [
+        "John Hamburg"
+      ],
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "trailers": [
+        {
+          "source": "9CKu3WoMYCg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26735127",
+      "type": "movie",
+      "name": "Jumanji: Open World",
+      "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
+      "background": "https://images.metahub.space/background/medium/tt26735127/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black"
+      ],
+      "director": [
+        "Jake Kasdan"
+      ],
+      "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "trailers": [
+        {
+          "source": "SLiWA0DIMQw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt38058097",
       "type": "movie",
       "name": "Club Kid",
@@ -115,57 +200,30 @@
       ]
     },
     {
-      "id": "tt34966140",
+      "id": "tt15799564",
       "type": "movie",
-      "name": "Focker-In-Law",
-      "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
-      "background": "https://images.metahub.space/background/medium/tt34966140/img",
+      "name": "Wild Horse Nine",
+      "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
+      "background": "https://images.metahub.space/background/medium/tt15799564/img",
       "releaseInfo": "2026",
       "genres": [
-        "Comedy"
+        "Comedy",
+        "Crime",
+        "Drama"
       ],
-      "imdbRating": "6.9",
+      "imdbRating": "7.9",
       "cast": [
-        "Robert De Niro",
-        "Ben Stiller",
-        "Beanie Feldstein"
+        "Sam Rockwell",
+        "Steve Buscemi",
+        "Parker Posey"
       ],
       "director": [
-        "John Hamburg"
+        "Martin McDonagh"
       ],
-      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "trailers": [
         {
-          "source": "9CKu3WoMYCg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26735127",
-      "type": "movie",
-      "name": "Jumanji: Open World",
-      "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
-      "background": "https://images.metahub.space/background/medium/tt26735127/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Dwayne Johnson",
-        "Karen Gillan",
-        "Jack Black"
-      ],
-      "director": [
-        "Jake Kasdan"
-      ],
-      "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "trailers": [
-        {
-          "source": "SLiWA0DIMQw",
+          "source": "kqxuamKxRTo",
           "type": "Trailer"
         }
       ]
@@ -201,29 +259,31 @@
       ]
     },
     {
-      "id": "tt38958590",
+      "id": "tt2321555",
       "type": "movie",
-      "name": "Mission Cross 2",
-      "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
-      "background": "https://images.metahub.space/background/medium/tt38958590/img",
+      "name": "The Cat in the Hat",
+      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+      "background": "https://images.metahub.space/background/medium/tt2321555/img",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
+        "Animation",
         "Adventure",
         "Comedy"
       ],
+      "imdbRating": "7.1",
       "cast": [
-        "Hwang Jung-min",
-        "Yum Jung-ah",
-        "Jeong Man-sik"
+        "Bill Hader",
+        "Mayabella Sage Mccrillis",
+        "Johnny Haemmerle"
       ],
       "director": [
-        "Lee Myung Hoon"
+        "Alessandro Carloni",
+        "Erica Rivinoja"
       ],
-      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "trailers": [
         {
-          "source": "aDrr_NnPoAY",
+          "source": "tkZpcypT8Z4",
           "type": "Trailer"
         }
       ]
@@ -258,31 +318,29 @@
       ]
     },
     {
-      "id": "tt2321555",
+      "id": "tt34718200",
       "type": "movie",
-      "name": "The Cat in the Hat",
-      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-      "background": "https://images.metahub.space/background/medium/tt2321555/img",
+      "name": "The Debut",
+      "poster": "https://images.metahub.space/poster/medium/tt34718200/img",
+      "background": "https://images.metahub.space/background/medium/tt34718200/img",
       "releaseInfo": "2026",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
+        "Music",
+        "Comedy",
+        "Drama"
       ],
-      "imdbRating": "7.1",
       "cast": [
-        "Bill Hader",
-        "Mayabella Sage Mccrillis",
-        "Johnny Haemmerle"
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Halle Bailey"
       ],
       "director": [
-        "Alessandro Carloni",
-        "Erica Rivinoja"
+        "Jesse Eisenberg"
       ],
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
       "trailers": [
         {
-          "source": "tkZpcypT8Z4",
+          "source": "lF9n06SMDPU",
           "type": "Trailer"
         }
       ]
@@ -318,63 +376,6 @@
       ]
     },
     {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
-      "background": "https://images.metahub.space/background/medium/tt15799564/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Sam Rockwell",
-        "Steve Buscemi",
-        "Parker Posey"
-      ],
-      "director": [
-        "Martin McDonagh"
-      ],
-      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "trailers": [
-        {
-          "source": "kqxuamKxRTo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt34718200",
-      "type": "movie",
-      "name": "The Debut",
-      "poster": "https://images.metahub.space/poster/medium/tt34718200/img",
-      "background": "https://images.metahub.space/background/medium/tt34718200/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Comedy",
-        "Drama"
-      ],
-      "cast": [
-        "Julianne Moore",
-        "Paul Giamatti",
-        "Halle Bailey"
-      ],
-      "director": [
-        "Jesse Eisenberg"
-      ],
-      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
-      "trailers": [
-        {
-          "source": "lF9n06SMDPU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt33071426",
       "type": "movie",
       "name": "The Drama",
@@ -402,56 +403,6 @@
           "type": "Trailer"
         }
       ]
-    },
-    {
-      "id": "tt1756855",
-      "type": "movie",
-      "name": "Coyote vs. Acme",
-      "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
-      "background": "https://images.metahub.space/background/medium/tt1756855/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Will Forte",
-        "Lana Condor",
-        "John Cena"
-      ],
-      "director": [
-        "Dave Green"
-      ],
-      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
-      "trailers": [
-        {
-          "source": "kMsiD1Nky5I",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39384188",
-      "type": "movie",
-      "name": "Revenge",
-      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
-      "background": "https://images.metahub.space/background/medium/tt39384188/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Thriller"
-      ],
-      "cast": [
-        "Vanessa Aleksander",
-        "Izabela Kuna",
-        "Michał Żebrowski"
-      ],
-      "director": [
-        "Kalina Alabrudzińska"
-      ],
-      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
     },
     {
       "id": "tt31349844",
@@ -493,7 +444,7 @@
         "Action",
         "Comedy"
       ],
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "cast": [
         "Cameron Diaz",
         "Sherry Cola",
@@ -511,31 +462,52 @@
       ]
     },
     {
-      "id": "tt29611136",
+      "id": "tt39384188",
       "type": "movie",
-      "name": "Wicker",
-      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "background": "https://images.metahub.space/background/medium/tt29611136/img",
+      "name": "Revenge",
+      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+      "background": "https://images.metahub.space/background/medium/tt39384188/img",
       "releaseInfo": "2026",
       "genres": [
         "Comedy",
-        "Drama",
-        "Fantasy"
+        "Thriller"
       ],
-      "imdbRating": "7.4",
       "cast": [
-        "Olivia Colman",
-        "Alexander Skarsgård",
-        "Elizabeth Debicki"
+        "Vanessa Aleksander",
+        "Izabela Kuna",
+        "Michał Żebrowski"
       ],
       "director": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
+        "Kalina Alabrudzińska"
       ],
-      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
+    },
+    {
+      "id": "tt36583977",
+      "type": "movie",
+      "name": "Forgotten Island",
+      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+      "background": "https://images.metahub.space/background/medium/tt36583977/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "H.E.R.",
+        "Liza Soberano",
+        "Dave Franco"
+      ],
+      "director": [
+        "Joel Crawford",
+        "Januel P. Mercado"
+      ],
+      "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
       "trailers": [
         {
-          "source": "kA9NfV4pM_Q",
+          "source": "PhgY8cOJiQA",
           "type": "Trailer"
         }
       ]
@@ -565,6 +537,64 @@
       "trailers": [
         {
           "source": "EEz5xbzYPKI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26443616",
+      "type": "movie",
+      "name": "Hoppers",
+      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+      "background": "https://images.metahub.space/background/medium/tt26443616/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm"
+      ],
+      "director": [
+        "Daniel Chong"
+      ],
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "trailers": [
+        {
+          "source": "PypDSyIRRSs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "The Man with the Bag",
+      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+      "background": "https://images.metahub.space/background/medium/tt16995302/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.4",
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Awkwafina"
+      ],
+      "director": [
+        "Adam Shankman"
+      ],
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "trailers": [
+        {
+          "source": "PEVkJHLq4rQ",
           "type": "Trailer"
         }
       ]
@@ -601,65 +631,6 @@
       ]
     },
     {
-      "id": "tt32890033",
-      "type": "movie",
-      "name": "Minions & Monsters",
-      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
-      "background": "https://images.metahub.space/background/medium/tt32890033/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Pierre Coffin",
-        "Trey Parker",
-        "Allison Janney"
-      ],
-      "director": [
-        "Pierre Coffin",
-        "Patrick Delage"
-      ],
-      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
-      "trailers": [
-        {
-          "source": "V-O-uBaHk3c",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt16995302",
-      "type": "movie",
-      "name": "The Man with the Bag",
-      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-      "background": "https://images.metahub.space/background/medium/tt16995302/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": "6.4",
-      "cast": [
-        "Arnold Schwarzenegger",
-        "Alan Ritchson",
-        "Awkwafina"
-      ],
-      "director": [
-        "Adam Shankman"
-      ],
-      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "trailers": [
-        {
-          "source": "PEVkJHLq4rQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt38077943",
       "type": "movie",
       "name": "Hexed",
@@ -685,34 +656,6 @@
       "trailers": [
         {
           "source": "9ke5KSOUl-U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt33612209",
-      "type": "movie",
-      "name": "The Devil Wears Prada 2",
-      "poster": "https://images.metahub.space/poster/medium/tt33612209/img",
-      "background": "https://images.metahub.space/background/medium/tt33612209/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Meryl Streep",
-        "Anne Hathaway",
-        "Emily Blunt"
-      ],
-      "director": [
-        "David Frankel"
-      ],
-      "description": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
-      "trailers": [
-        {
-          "source": "PMd1at7OwiE",
           "type": "Trailer"
         }
       ]
@@ -746,89 +689,88 @@
       ]
     },
     {
-      "id": "tt37281055",
+      "id": "tt33612209",
       "type": "movie",
-      "name": "Buddy",
-      "poster": "https://images.metahub.space/poster/medium/tt37281055/img",
-      "background": "https://images.metahub.space/background/medium/tt37281055/img",
+      "name": "The Devil Wears Prada 2",
+      "poster": "https://images.metahub.space/poster/medium/tt33612209/img",
+      "background": "https://images.metahub.space/background/medium/tt33612209/img",
       "releaseInfo": "2026",
       "genres": [
-        "Fantasy",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "6.6",
-      "cast": [
-        "Cristin Milioti",
-        "Delaney Quinn",
-        "Topher Grace"
-      ],
-      "director": [
-        "Casper Kelly"
-      ],
-      "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "trailers": [
-        {
-          "source": "pHPx4LzCna0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt36583977",
-      "type": "movie",
-      "name": "Forgotten Island",
-      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
-      "background": "https://images.metahub.space/background/medium/tt36583977/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "H.E.R.",
-        "Liza Soberano",
-        "Dave Franco"
-      ],
-      "director": [
-        "Joel Crawford",
-        "Januel P. Mercado"
-      ],
-      "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
-      "trailers": [
-        {
-          "source": "PhgY8cOJiQA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "poster": "https://images.metahub.space/poster/medium/tt33095251/img",
-      "background": "https://images.metahub.space/background/medium/tt33095251/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
         "Comedy",
         "Drama"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "7.0",
       "cast": [
-        "Dominic Sessa",
-        "Antonio Banderas",
-        "Emilia Jones"
+        "Meryl Streep",
+        "Anne Hathaway",
+        "Emily Blunt"
       ],
       "director": [
-        "Matt Johnson"
+        "David Frankel"
       ],
-      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "description": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
       "trailers": [
         {
-          "source": "k1MVnzd2aVc",
+          "source": "PMd1at7OwiE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14413964",
+      "type": "movie",
+      "name": "Steps",
+      "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
+      "background": "https://images.metahub.space/background/medium/tt14413964/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Amanda Seyfried",
+        "Daniel Radcliffe",
+        "Peter Dinklage"
+      ],
+      "director": [
+        "John Ripa",
+        "Alyce Tzue",
+        "Priscilla Wong"
+      ],
+      "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+      "trailers": [
+        {
+          "source": "tNV4i3BqUGY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32093575",
+      "type": "movie",
+      "name": "Scary Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt32093575/img",
+      "background": "https://images.metahub.space/background/medium/tt32093575/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "6.2",
+      "cast": [
+        "Marlon Wayans",
+        "Shawn Wayans",
+        "Anna Faris"
+      ],
+      "director": [
+        "Michael Tiddes"
+      ],
+      "description": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
+      "trailers": [
+        {
+          "source": "cGgWAHXuTKc",
           "type": "Trailer"
         }
       ]
@@ -1732,6 +1674,64 @@
       "trailers": [
         {
           "source": "qOg3AoRc4nI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0268380",
+      "type": "movie",
+      "name": "Ice Age",
+      "poster": "https://images.metahub.space/poster/medium/tt0268380/img",
+      "background": "https://images.metahub.space/background/medium/tt0268380/img",
+      "releaseInfo": "2002",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Denis Leary",
+        "John Leguizamo",
+        "Ray Romano"
+      ],
+      "director": [
+        "Carlos Saldanha",
+        "Chris Wedge"
+      ],
+      "description": "Manny the mammoth, Sid the loquacious sloth, and Diego the sabre-toothed tiger go on a comical quest to return a human baby back to his father, across a world on the brink of an ice age.",
+      "trailers": [
+        {
+          "source": "i4noiCRJRoE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0458352",
+      "type": "movie",
+      "name": "The Devil Wears Prada",
+      "poster": "https://images.metahub.space/poster/medium/tt0458352/img",
+      "background": "https://images.metahub.space/background/medium/tt0458352/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Anne Hathaway",
+        "Meryl Streep",
+        "Adrian Grenier"
+      ],
+      "director": [
+        "David Frankel"
+      ],
+      "description": "A young woman from the Midwest gets more than she bargained for when she moves to New York to become a writer and ends up as the assistant to the tyrannical, larger-than-life editor-in-chief of a major fashion magazine.",
+      "trailers": [
+        {
+          "source": "6ZOZwUQKu3E",
           "type": "Trailer"
         }
       ]

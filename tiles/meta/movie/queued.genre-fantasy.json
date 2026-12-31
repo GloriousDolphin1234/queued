@@ -66,35 +66,6 @@
           ]
         },
         {
-          "id": "tt2056785",
-          "type": "movie",
-          "name": "Wildwood",
-          "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-          "background": "https://images.metahub.space/background/medium/tt2056785/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "8.2",
-          "cast": [
-            "Peyton Elizabeth Lee",
-            "Jacob Tremblay",
-            "Carey Mulligan"
-          ],
-          "director": [
-            "Travis Knight"
-          ],
-          "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-          "trailers": [
-            {
-              "source": "bJQGtSeLPII",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt26735127",
           "type": "movie",
           "name": "Jumanji: Open World",
@@ -106,10 +77,10 @@
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "6.9",
+          "imdbRating": "7.0",
           "cast": [
             "Dwayne Johnson",
-            "Karen Gillan",
+            "Kevin Hart",
             "Jack Black"
           ],
           "director": [
@@ -119,6 +90,33 @@
           "trailers": [
             {
               "source": "SLiWA0DIMQw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27419420",
+          "type": "movie",
+          "name": "Street Fighter",
+          "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+          "background": "https://images.metahub.space/background/medium/tt27419420/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Noah Centineo",
+            "Andrew Koji",
+            "Callina Liang"
+          ],
+          "director": [
+            "Kitao Sakurai"
+          ],
+          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+          "trailers": [
+            {
+              "source": "U6sbm1OaJb8",
               "type": "Trailer"
             }
           ]
@@ -154,28 +152,31 @@
           ]
         },
         {
-          "id": "tt27419420",
+          "id": "tt36583977",
           "type": "movie",
-          "name": "Street Fighter",
-          "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-          "background": "https://images.metahub.space/background/medium/tt27419420/img",
+          "name": "Forgotten Island",
+          "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+          "background": "https://images.metahub.space/background/medium/tt36583977/img",
           "releaseInfo": "2026",
           "genres": [
-            "Action"
+            "Animation",
+            "Action",
+            "Adventure"
           ],
-          "imdbRating": "6.5",
+          "imdbRating": "8.0",
           "cast": [
-            "Noah Centineo",
-            "Andrew Koji",
-            "Callina Liang"
+            "H.E.R.",
+            "Liza Soberano",
+            "Dave Franco"
           ],
           "director": [
-            "Kitao Sakurai"
+            "Joel Crawford",
+            "Januel P. Mercado"
           ],
-          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+          "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
           "trailers": [
             {
-              "source": "U6sbm1OaJb8",
+              "source": "PhgY8cOJiQA",
               "type": "Trailer"
             }
           ]
@@ -210,36 +211,6 @@
           ]
         },
         {
-          "id": "tt29611136",
-          "type": "movie",
-          "name": "Wicker",
-          "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-          "background": "https://images.metahub.space/background/medium/tt29611136/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Fantasy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Olivia Colman",
-            "Alexander Skarsgård",
-            "Elizabeth Debicki"
-          ],
-          "director": [
-            "Alex Huston Fischer",
-            "Eleanor Wilson"
-          ],
-          "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-          "trailers": [
-            {
-              "source": "kA9NfV4pM_Q",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt27419466",
           "type": "movie",
           "name": "Moana",
@@ -264,6 +235,35 @@
           "trailers": [
             {
               "source": "EEz5xbzYPKI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt16995302",
+          "type": "movie",
+          "name": "The Man with the Bag",
+          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+          "background": "https://images.metahub.space/background/medium/tt16995302/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime"
+          ],
+          "imdbRating": "6.4",
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Alan Ritchson",
+            "Awkwafina"
+          ],
+          "director": [
+            "Adam Shankman"
+          ],
+          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+          "trailers": [
+            {
+              "source": "PEVkJHLq4rQ",
               "type": "Trailer"
             }
           ]
@@ -300,65 +300,6 @@
           ]
         },
         {
-          "id": "tt32890033",
-          "type": "movie",
-          "name": "Minions & Monsters",
-          "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
-          "background": "https://images.metahub.space/background/medium/tt32890033/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.5",
-          "cast": [
-            "Pierre Coffin",
-            "Trey Parker",
-            "Allison Janney"
-          ],
-          "director": [
-            "Pierre Coffin",
-            "Patrick Delage"
-          ],
-          "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
-          "trailers": [
-            {
-              "source": "V-O-uBaHk3c",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt16995302",
-          "type": "movie",
-          "name": "The Man with the Bag",
-          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-          "background": "https://images.metahub.space/background/medium/tt16995302/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.4",
-          "cast": [
-            "Arnold Schwarzenegger",
-            "Alan Ritchson",
-            "Awkwafina"
-          ],
-          "director": [
-            "Adam Shankman"
-          ],
-          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-          "trailers": [
-            {
-              "source": "PEVkJHLq4rQ",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt38077943",
           "type": "movie",
           "name": "Hexed",
@@ -389,89 +330,32 @@
           ]
         },
         {
-          "id": "tt37281055",
+          "id": "tt14413964",
           "type": "movie",
-          "name": "Buddy",
-          "poster": "https://images.metahub.space/poster/medium/tt37281055/img",
-          "background": "https://images.metahub.space/background/medium/tt37281055/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Fantasy",
-            "Horror",
-            "Thriller"
-          ],
-          "imdbRating": "6.6",
-          "cast": [
-            "Cristin Milioti",
-            "Delaney Quinn",
-            "Topher Grace"
-          ],
-          "director": [
-            "Casper Kelly"
-          ],
-          "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-          "trailers": [
-            {
-              "source": "pHPx4LzCna0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt36583977",
-          "type": "movie",
-          "name": "Forgotten Island",
-          "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
-          "background": "https://images.metahub.space/background/medium/tt36583977/img",
+          "name": "Steps",
+          "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
+          "background": "https://images.metahub.space/background/medium/tt14413964/img",
           "releaseInfo": "2026",
           "genres": [
             "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.0",
-          "cast": [
-            "H.E.R.",
-            "Liza Soberano",
-            "Dave Franco"
-          ],
-          "director": [
-            "Joel Crawford",
-            "Januel P. Mercado"
-          ],
-          "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
-          "trailers": [
-            {
-              "source": "PhgY8cOJiQA",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1757678",
-          "type": "movie",
-          "name": "Avatar: Fire and Ash",
-          "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
-          "background": "https://images.metahub.space/background/medium/tt1757678/img",
-          "releaseInfo": "2025",
-          "genres": [
-            "Action",
             "Adventure",
-            "Drama"
+            "Comedy"
           ],
-          "imdbRating": "7.6",
+          "imdbRating": "7.5",
           "cast": [
-            "Sam Worthington",
-            "Zoe Saldaña",
-            "Sigourney Weaver"
+            "Amanda Seyfried",
+            "Daniel Radcliffe",
+            "Peter Dinklage"
           ],
           "director": [
-            "James Cameron"
+            "John Ripa",
+            "Alyce Tzue",
+            "Priscilla Wong"
           ],
-          "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
+          "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
           "trailers": [
             {
-              "source": "Ma1x7ikpid8",
+              "source": "tNV4i3BqUGY",
               "type": "Trailer"
             }
           ]
@@ -1757,6 +1641,123 @@
           "trailers": [
             {
               "source": "xBgSfhp5Fxo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0103639",
+          "type": "movie",
+          "name": "Aladdin",
+          "poster": "https://images.metahub.space/poster/medium/tt0103639/img",
+          "background": "https://images.metahub.space/background/medium/tt0103639/img",
+          "releaseInfo": "1992",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Scott Weinger",
+            "Robin Williams",
+            "Linda Larkin"
+          ],
+          "director": [
+            "Ron Clements",
+            "John Musker"
+          ],
+          "description": "In the boorish city of Agrabah, kind-hearted street urchin Aladdin and Princess Jasmine fall in love, although she can only marry a prince. He and power-hungry Grand Vizier Jafar vie for a magic lamp that can fulfill their wishes.",
+          "trailers": [
+            {
+              "source": "XBrfbWtmvWs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0327597",
+          "type": "movie",
+          "name": "Coraline",
+          "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+          "background": "https://images.metahub.space/background/medium/tt0327597/img",
+          "releaseInfo": "2009",
+          "genres": [
+            "Animation",
+            "Drama",
+            "Family"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Dakota Fanning",
+            "Teri Hatcher",
+            "John Hodgman"
+          ],
+          "director": [
+            "Henry Selick"
+          ],
+          "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
+          "trailers": [
+            {
+              "source": "T6iQnnHNF50",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7975244",
+          "type": "movie",
+          "name": "Jumanji: The Next Level",
+          "poster": "https://images.metahub.space/poster/medium/tt7975244/img",
+          "background": "https://images.metahub.space/background/medium/tt7975244/img",
+          "releaseInfo": "2019",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "6.9",
+          "cast": [
+            "Dwayne Johnson",
+            "Jack Black",
+            "Kevin Hart"
+          ],
+          "director": [
+            "Jake Kasdan"
+          ],
+          "description": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game.",
+          "trailers": [
+            {
+              "source": "F6QaLsw8EWY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1386697",
+          "type": "movie",
+          "name": "Suicide Squad",
+          "poster": "https://images.metahub.space/poster/medium/tt1386697/img",
+          "background": "https://images.metahub.space/background/medium/tt1386697/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "5.9",
+          "cast": [
+            "Will Smith",
+            "Jared Leto",
+            "Margot Robbie"
+          ],
+          "director": [
+            "David Ayer"
+          ],
+          "description": "From DC Comics comes the Suicide Squad, an antihero team of incarcerated supervillains who act as deniable assets for the United States government, undertaking high-risk black ops missions in exchange for commuted prison sentences.",
+          "trailers": [
+            {
+              "source": "m0Xb9BhfVjY",
               "type": "Trailer"
             }
           ]

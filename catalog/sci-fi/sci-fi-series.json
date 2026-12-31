@@ -28,33 +28,6 @@
       ]
     },
     {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "From",
-      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
-      "background": "https://images.metahub.space/background/medium/tt9813792/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "Harold Perrineau",
-        "Catalina Sandino Moreno",
-        "David Alpay"
-      ],
-      "director": [],
-      "description": "A town traps everyone who enters it, and creatures come out of the forest at night.",
-      "trailers": [
-        {
-          "source": "pDHqAj4eJcM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt5332206",
       "type": "series",
       "name": "Signal",
@@ -109,26 +82,81 @@
       ]
     },
     {
-      "id": "tt23112594",
+      "id": "tt0434665",
       "type": "series",
-      "name": "VisionQuest",
-      "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
-      "background": "https://images.metahub.space/background/medium/tt23112594/img",
-      "releaseInfo": "2026",
+      "name": "Bleach",
+      "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
+      "background": "https://images.metahub.space/background/medium/tt0434665/img",
+      "releaseInfo": "2004–2012",
       "genres": [
-        "Action"
+        "Animation",
+        "Action",
+        "Adventure"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "8.3",
       "cast": [
-        "Paul Bettany",
-        "James Spader",
-        "Ruaridh Mollica"
+        "Johnny Yong Bosch",
+        "Michelle Ruff",
+        "Stephanie Sheh"
       ],
       "director": [],
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
       "trailers": [
         {
-          "source": "sXKnmgmbkoE",
+          "source": "0c4IoCA5fY0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36721183",
+      "type": "series",
+      "name": "Liao Zhai",
+      "poster": "https://images.metahub.space/poster/medium/tt36721183/img",
+      "background": "https://images.metahub.space/background/medium/tt36721183/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "cast": [
+        "Zhang Miaoyi",
+        "Chang Huasen"
+      ],
+      "director": [
+        "Sha Weiqi"
+      ],
+      "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
+      "trailers": [
+        {
+          "source": "MV5opBO-RCI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "From",
+      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
+      "background": "https://images.metahub.space/background/medium/tt9813792/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Harold Perrineau",
+        "Catalina Sandino Moreno",
+        "David Alpay"
+      ],
+      "director": [],
+      "description": "A town traps everyone who enters it, and creatures come out of the forest at night.",
+      "trailers": [
+        {
+          "source": "pDHqAj4eJcM",
           "type": "Trailer"
         }
       ]
@@ -161,241 +189,53 @@
       ]
     },
     {
-      "id": "tt36721183",
+      "id": "tt23112594",
       "type": "series",
-      "name": "Liao Zhai",
-      "poster": "https://images.metahub.space/poster/medium/tt36721183/img",
-      "background": "https://images.metahub.space/background/medium/tt36721183/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "cast": [
-        "Zhang Miaoyi",
-        "Chang Huasen"
-      ],
-      "director": [
-        "Sha Weiqi"
-      ],
-      "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
-      "trailers": [
-        {
-          "source": "MV5opBO-RCI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt18224594",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
-      "background": "https://images.metahub.space/background/medium/tt18224594/img",
+      "name": "VisionQuest",
+      "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
+      "background": "https://images.metahub.space/background/medium/tt23112594/img",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
-        "Drama",
-        "Mystery"
+        "Action"
       ],
-      "imdbRating": "6.6",
+      "imdbRating": "8.1",
       "cast": [
-        "Dimitri Abold",
-        "Tom Burke",
-        "Lewis Gribben"
+        "Paul Bettany",
+        "James Spader",
+        "Ruaridh Mollica"
       ],
       "director": [],
-      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "trailers": [
         {
-          "source": "1d4x_eSdqNc",
+          "source": "sXKnmgmbkoE",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt13622776",
+      "id": "tt7631058",
       "type": "series",
-      "name": "Ahsoka",
-      "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
-      "background": "https://images.metahub.space/background/medium/tt13622776/img",
-      "releaseInfo": "2023–",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+      "background": "https://images.metahub.space/background/medium/tt7631058/img",
+      "releaseInfo": "2022–",
       "genres": [
         "Action",
         "Adventure",
-        "Fantasy"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Rosario Dawson",
-        "Natasha Liu Bordizzo",
-        "Mary Elizabeth Winstead"
-      ],
-      "director": [],
-      "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
-      "trailers": [
-        {
-          "source": "J_1EXWNETiI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5607616",
-      "type": "series",
-      "name": "Re: Zero - Starting Life in Another World",
-      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
-      "background": "https://images.metahub.space/background/medium/tt5607616/img",
-      "releaseInfo": "2016–",
-      "genres": [
-        "Animation",
-        "Adventure",
         "Drama"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "7.2",
       "cast": [
-        "Yusuke Kobayashi",
-        "Rie Takahashi",
-        "Rie Murakawa"
+        "Morfydd Clark",
+        "Charlie Vickers",
+        "Robert Aramayo"
       ],
       "director": [],
-      "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
+      "description": "Thousands of years before The Hobbit, evil returns to Middle-earth and the great rings are made.",
       "trailers": [
         {
-          "source": "P4l9d-rlD4o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26545992",
-      "type": "series",
-      "name": "Lanterns",
-      "poster": "https://images.metahub.space/poster/medium/tt26545992/img",
-      "background": "https://images.metahub.space/background/medium/tt26545992/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Kyle Chandler",
-        "Aaron Pierre",
-        "Kelly Macdonald"
-      ],
-      "director": [],
-      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
-      "trailers": [
-        {
-          "source": "7UIBOsuUwc4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0434665",
-      "type": "series",
-      "name": "Bleach",
-      "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
-      "background": "https://images.metahub.space/background/medium/tt0434665/img",
-      "releaseInfo": "2004–2012",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Johnny Yong Bosch",
-        "Michelle Ruff",
-        "Stephanie Sheh"
-      ],
-      "director": [],
-      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
-      "trailers": [
-        {
-          "source": "0c4IoCA5fY0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2359704",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure",
-      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
-      "background": "https://images.metahub.space/background/medium/tt2359704/img",
-      "releaseInfo": "2012–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "David Vincent",
-        "Daisuke Ono",
-        "Matthew Mercer"
-      ],
-      "director": [],
-      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-      "trailers": [
-        {
-          "source": "fOvrr5izejw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39395275",
-      "type": "series",
-      "name": "Dragon Ball Super: Beerus",
-      "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
-      "background": "https://images.metahub.space/background/medium/tt39395275/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation"
-      ],
-      "imdbRating": "9.6",
-      "cast": [
-        "Kôichi Yamadera",
-        "Masako Nozawa",
-        "Ryô Horikawa"
-      ],
-      "director": [],
-      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth. Remastered and re-edited version of Dragon Ball Super.",
-      "trailers": [
-        {
-          "source": "lJMXyiENRAM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
-      "background": "https://images.metahub.space/background/medium/tt43613803/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Koki Uchiyama",
-        "Jun'ya Enoki",
-        "Aya Endô"
-      ],
-      "director": [],
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "trailers": [
-        {
-          "source": "2Qg_AfPF2sM",
+          "source": "x8UAUAuKNcU",
           "type": "Trailer"
         }
       ]
@@ -423,33 +263,6 @@
       "trailers": [
         {
           "source": "sItUCKJQLTU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt10946316",
-      "type": "series",
-      "name": "The Institute",
-      "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
-      "background": "https://images.metahub.space/background/medium/tt10946316/img",
-      "releaseInfo": "2025–",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Ben Barnes",
-        "Joe Freeman",
-        "Simone Miller"
-      ],
-      "director": [],
-      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-      "trailers": [
-        {
-          "source": "1BcvAdfyL5Y",
           "type": "Trailer"
         }
       ]
@@ -483,66 +296,12 @@
       ]
     },
     {
-      "id": "tt4574334",
+      "id": "tt6741278",
       "type": "series",
-      "name": "Stranger Things",
-      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
-      "background": "https://images.metahub.space/background/medium/tt4574334/img",
-      "releaseInfo": "2016–2025",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "Millie Bobby Brown",
-        "Finn Wolfhard",
-        "Winona Ryder"
-      ],
-      "director": [],
-      "description": "When a boy vanishes in a small Indiana town, his friends find a girl with strange powers.",
-      "trailers": [
-        {
-          "source": "mnd7sFt5c3A",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32766897",
-      "type": "series",
-      "name": "Ranma ½",
-      "poster": "https://images.metahub.space/poster/medium/tt32766897/img",
-      "background": "https://images.metahub.space/background/medium/tt32766897/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Suzie Yeung",
-        "David Errigo Jr.",
-        "Yuki Tamai"
-      ],
-      "director": [],
-      "description": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
-      "trailers": [
-        {
-          "source": "GICvY-T6nKs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt12343534",
-      "type": "series",
-      "name": "Jujutsu Kaisen",
-      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
-      "background": "https://images.metahub.space/background/medium/tt12343534/img",
-      "releaseInfo": "2020–",
+      "name": "Invincible",
+      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+      "background": "https://images.metahub.space/background/medium/tt6741278/img",
+      "releaseInfo": "2021–",
       "genres": [
         "Animation",
         "Action",
@@ -550,96 +309,96 @@
       ],
       "imdbRating": "8.6",
       "cast": [
-        "Jun'ya Enoki",
-        "Adam McArthur",
-        "Yuma Uchida"
+        "Steven Yeun",
+        "J.K. Simmons",
+        "Sandra Oh"
       ],
       "director": [],
-      "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
+      "description": "A teenager gains superpowers and learns the truth about his father, the strongest hero on Earth.",
       "trailers": [
         {
-          "source": "VpO6APNqY1c",
+          "source": "-bfAVpuko5o",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt1190634",
+      "id": "tt10946316",
       "type": "series",
-      "name": "The Boys",
-      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
-      "background": "https://images.metahub.space/background/medium/tt1190634/img",
-      "releaseInfo": "2019–2026",
+      "name": "The Institute",
+      "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
+      "background": "https://images.metahub.space/background/medium/tt10946316/img",
+      "releaseInfo": "2025–",
       "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
       ],
-      "imdbRating": "8.4",
+      "imdbRating": "7.5",
       "cast": [
-        "Karl Urban",
-        "Jack Quaid",
-        "Antony Starr"
+        "Ben Barnes",
+        "Joe Freeman",
+        "Simone Miller"
       ],
       "director": [],
-      "description": "A group of vigilantes takes on corrupt superheroes run by a powerful company.",
+      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
       "trailers": [
         {
-          "source": "tcrNsIaQkb4",
+          "source": "1BcvAdfyL5Y",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt33334216",
+      "id": "tt2359704",
       "type": "series",
-      "name": "The Exiled Heavy Knight Knows How to Game the System",
-      "poster": "https://images.metahub.space/poster/medium/tt33334216/img",
-      "background": "https://images.metahub.space/background/medium/tt33334216/img",
-      "releaseInfo": "2026–",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+      "background": "https://images.metahub.space/background/medium/tt2359704/img",
+      "releaseInfo": "2012–",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "8.5",
       "cast": [
-        "Takeo Otsuka",
-        "Shion Wakayama",
-        "Natsuko Abe"
+        "David Vincent",
+        "Daisuke Ono",
+        "Matthew Mercer"
       ],
       "director": [],
-      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
       "trailers": [
         {
-          "source": "mcZRE6a2XgU",
+          "source": "fOvrr5izejw",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt12324366",
+      "id": "tt12590266",
       "type": "series",
-      "name": "Percy Jackson and the Olympians",
-      "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
-      "background": "https://images.metahub.space/background/medium/tt12324366/img",
-      "releaseInfo": "2023–",
+      "name": "Cyberpunk: Edgerunners",
+      "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
+      "background": "https://images.metahub.space/background/medium/tt12590266/img",
+      "releaseInfo": "2022–",
       "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Family"
+        "Adventure"
       ],
-      "imdbRating": "7.3",
+      "imdbRating": "8.5",
       "cast": [
-        "Walker Scobell",
-        "Leah Sava' Jeffries",
-        "Aryan Simhadri"
+        "Kentarô Tone",
+        "Koki Uchiyama",
+        "Momoka Terasawa"
       ],
       "director": [],
-      "description": "A twelve-year-old finds out he is the son of a Greek god and is accused of stealing Zeus's lightning bolt.",
+      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
       "trailers": [
         {
-          "source": "yT1ng2tiwLA",
+          "source": "JtqIas3bYhg",
           "type": "Trailer"
         }
       ]
@@ -672,32 +431,6 @@
       ]
     },
     {
-      "id": "tt11540908",
-      "type": "series",
-      "name": "Carrie",
-      "poster": "https://images.metahub.space/poster/medium/tt11540908/img",
-      "background": "https://images.metahub.space/background/medium/tt11540908/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Summer H. Howell",
-        "Samantha Sloyan",
-        "Siena Agudong"
-      ],
-      "director": [],
-      "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
-      "trailers": [
-        {
-          "source": "jkUw2nh6fT0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt13016388",
       "type": "series",
       "name": "3 Body Problem",
@@ -725,55 +458,190 @@
       ]
     },
     {
-      "id": "tt2861424",
+      "id": "tt18224594",
       "type": "series",
-      "name": "Rick and Morty",
-      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
-      "background": "https://images.metahub.space/background/medium/tt2861424/img",
-      "releaseInfo": "2013–",
+      "name": "Blade Runner 2099",
+      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
+      "background": "https://images.metahub.space/background/medium/tt18224594/img",
+      "releaseInfo": "2026",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
+        "Action",
+        "Drama",
+        "Mystery"
       ],
-      "imdbRating": "8.7",
+      "imdbRating": "6.6",
       "cast": [
-        "Chris Parnell",
-        "Spencer Grammer",
-        "Sarah Chalke"
+        "Dimitri Abold",
+        "Tom Burke",
+        "Lewis Gribben"
       ],
       "director": [],
-      "description": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
+      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "trailers": [
         {
-          "source": "WNhH00OIPP0",
+          "source": "1d4x_eSdqNc",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt22248376",
+      "id": "tt32766897",
       "type": "series",
-      "name": "Frieren: Beyond Journey's End",
-      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
-      "background": "https://images.metahub.space/background/medium/tt22248376/img",
-      "releaseInfo": "2023–",
+      "name": "Ranma ½",
+      "poster": "https://images.metahub.space/poster/medium/tt32766897/img",
+      "background": "https://images.metahub.space/background/medium/tt32766897/img",
+      "releaseInfo": "2024–",
       "genres": [
         "Animation",
-        "Adventure",
-        "Comedy"
+        "Action",
+        "Adventure"
       ],
-      "imdbRating": "8.8",
+      "imdbRating": "8.1",
       "cast": [
-        "Atsumi Tanezaki",
-        "Kana Ichinose",
-        "Mallorie Rodak"
+        "Suzie Yeung",
+        "David Errigo Jr.",
+        "Yuki Tamai"
       ],
       "director": [],
-      "description": "An elf mage who outlives her fellow heroes sets out to understand the people she lost.",
+      "description": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
       "trailers": [
         {
-          "source": "01WEqntM1NI",
+          "source": "GICvY-T6nKs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "background": "https://images.metahub.space/background/medium/tt4574334/img",
+      "releaseInfo": "2016–2025",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Millie Bobby Brown",
+        "Finn Wolfhard",
+        "Winona Ryder"
+      ],
+      "director": [],
+      "description": "When a boy vanishes in a small Indiana town, his friends find a girl with strange powers.",
+      "trailers": [
+        {
+          "source": "mnd7sFt5c3A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
+      "background": "https://images.metahub.space/background/medium/tt1190634/img",
+      "releaseInfo": "2019–2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Karl Urban",
+        "Jack Quaid",
+        "Antony Starr"
+      ],
+      "director": [],
+      "description": "A group of vigilantes takes on corrupt superheroes run by a powerful company.",
+      "trailers": [
+        {
+          "source": "tcrNsIaQkb4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+      "background": "https://images.metahub.space/background/medium/tt12343534/img",
+      "releaseInfo": "2020–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.6",
+      "cast": [
+        "Jun'ya Enoki",
+        "Adam McArthur",
+        "Yuma Uchida"
+      ],
+      "director": [],
+      "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
+      "trailers": [
+        {
+          "source": "VpO6APNqY1c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13622776",
+      "type": "series",
+      "name": "Ahsoka",
+      "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+      "background": "https://images.metahub.space/background/medium/tt13622776/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Rosario Dawson",
+        "Natasha Liu Bordizzo",
+        "Mary Elizabeth Winstead"
+      ],
+      "director": [],
+      "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
+      "trailers": [
+        {
+          "source": "J_1EXWNETiI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
+      "background": "https://images.metahub.space/background/medium/tt43613803/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Koki Uchiyama",
+        "Jun'ya Enoki",
+        "Aya Endô"
+      ],
+      "director": [],
+      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "trailers": [
+        {
+          "source": "2Qg_AfPF2sM",
           "type": "Trailer"
         }
       ]
@@ -881,6 +749,33 @@
       "trailers": [
         {
           "source": "X4bF_quwNtw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick and Morty",
+      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+      "background": "https://images.metahub.space/background/medium/tt2861424/img",
+      "releaseInfo": "2013–",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Chris Parnell",
+        "Spencer Grammer",
+        "Sarah Chalke"
+      ],
+      "director": [],
+      "description": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
+      "trailers": [
+        {
+          "source": "WNhH00OIPP0",
           "type": "Trailer"
         }
       ]
@@ -1274,33 +1169,6 @@
       ]
     },
     {
-      "id": "tt7631058",
-      "type": "series",
-      "name": "The Lord of the Rings: The Rings of Power",
-      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
-      "background": "https://images.metahub.space/background/medium/tt7631058/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Morfydd Clark",
-        "Charlie Vickers",
-        "Robert Aramayo"
-      ],
-      "director": [],
-      "description": "Thousands of years before The Hobbit, evil returns to Middle-earth and the great rings are made.",
-      "trailers": [
-        {
-          "source": "x8UAUAuKNcU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0436992",
       "type": "series",
       "name": "Doctor Who",
@@ -1437,33 +1305,6 @@
       "trailers": [
         {
           "source": "eb90gqGYP9c",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt6741278",
-      "type": "series",
-      "name": "Invincible",
-      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
-      "background": "https://images.metahub.space/background/medium/tt6741278/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.6",
-      "cast": [
-        "Steven Yeun",
-        "J.K. Simmons",
-        "Sandra Oh"
-      ],
-      "director": [],
-      "description": "A teenager gains superpowers and learns the truth about his father, the strongest hero on Earth.",
-      "trailers": [
-        {
-          "source": "-bfAVpuko5o",
           "type": "Trailer"
         }
       ]
@@ -1624,6 +1465,168 @@
       "trailers": [
         {
           "source": "bkxJ0DojPJ4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11126994",
+      "type": "series",
+      "name": "Arcane",
+      "poster": "https://images.metahub.space/poster/medium/tt11126994/img",
+      "background": "https://images.metahub.space/background/medium/tt11126994/img",
+      "releaseInfo": "2021–2024",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Kevin Alejandro",
+        "Hailee Steinfeld",
+        "Ella Purnell"
+      ],
+      "director": [],
+      "description": "Two sisters end up on opposite sides of a conflict between a rich city and its undercity.",
+      "trailers": [
+        {
+          "source": "W4gLFBNGgiY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4644488",
+      "type": "series",
+      "name": "Dragon Ball Super",
+      "poster": "https://images.metahub.space/poster/medium/tt4644488/img",
+      "background": "https://images.metahub.space/background/medium/tt4644488/img",
+      "releaseInfo": "2015–2018",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Masako Nozawa",
+        "Naoki Tatsuta",
+        "Sean Schemmel"
+      ],
+      "director": [],
+      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?",
+      "trailers": [
+        {
+          "source": "_DDm-2h8sbw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1567432",
+      "type": "series",
+      "name": "Teen Wolf",
+      "poster": "https://images.metahub.space/poster/medium/tt1567432/img",
+      "background": "https://images.metahub.space/background/medium/tt1567432/img",
+      "releaseInfo": "2011–2017",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Tyler Posey",
+        "Holland Roden",
+        "Dylan O'Brien"
+      ],
+      "director": [],
+      "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them.",
+      "trailers": [
+        {
+          "source": "BmHM5eUp9w4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2364582",
+      "type": "series",
+      "name": "Agents of S.H.I.E.L.D.",
+      "poster": "https://images.metahub.space/poster/medium/tt2364582/img",
+      "background": "https://images.metahub.space/background/medium/tt2364582/img",
+      "releaseInfo": "2013–2020",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Clark Gregg",
+        "Ming-Na Wen",
+        "Brett Dalton"
+      ],
+      "director": [],
+      "description": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary.",
+      "trailers": [
+        {
+          "source": "T3T-evQZiQo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3749900",
+      "type": "series",
+      "name": "Gotham",
+      "poster": "https://images.metahub.space/poster/medium/tt3749900/img",
+      "background": "https://images.metahub.space/background/medium/tt3749900/img",
+      "releaseInfo": "2014–2019",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Ben McKenzie",
+        "Jada Pinkett Smith",
+        "Donal Logue"
+      ],
+      "director": [],
+      "description": "Everyone knows the name Commissioner Gordon. He is one of the crime world's greatest foes, a man whose reputation is synonymous with law and order. But what is known of Gordon's story and his rise from rookie detective to Police Commissioner? What did it take to navigate the multiple layers of corruption that secretly ruled Gotham City, the spawning ground of the world's most iconic villains? And what circumstances created them – the larger-than-life personas who would become Catwoman, The Penguin, The Riddler, Two-Face and The Joker?",
+      "trailers": [
+        {
+          "source": "0d1zpt6k5OI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3006802",
+      "type": "series",
+      "name": "Outlander",
+      "poster": "https://images.metahub.space/poster/medium/tt3006802/img",
+      "background": "https://images.metahub.space/background/medium/tt3006802/img",
+      "releaseInfo": "2014–2026",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Caitríona Balfe",
+        "Sam Heughan",
+        "Sophie Skelton"
+      ],
+      "director": [],
+      "description": "The story of Claire Randall, a married combat nurse from 1945 who is mysteriously swept back in time to 1743, where she is immediately thrown into an unknown world where her life is threatened. When she is forced to marry Jamie, a chivalrous and romantic young Scottish warrior, a passionate affair is ignited that tears Claire's heart between two vastly different men in two irreconcilable lives.",
+      "trailers": [
+        {
+          "source": "KAS01FFj1fQ",
           "type": "Trailer"
         }
       ]

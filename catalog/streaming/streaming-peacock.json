@@ -1,55 +1,28 @@
 {
   "metas": [
     {
-      "id": "tt6151526",
+      "id": "tt0203259",
       "type": "series",
-      "name": "The Rainmaker",
-      "poster": "https://images.metahub.space/poster/medium/tt6151526/img",
-      "background": "https://images.metahub.space/background/medium/tt6151526/img",
-      "releaseInfo": "2025–",
+      "name": "Law & Order: Special Victims Unit",
+      "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+      "background": "https://images.metahub.space/background/medium/tt0203259/img",
+      "releaseInfo": "1999–",
       "genres": [
         "Crime",
         "Drama",
-        "Thriller"
+        "Mystery"
       ],
-      "imdbRating": "7.8",
+      "imdbRating": "8.0",
       "cast": [
-        "Milo Callaghan",
-        "Lana Parrilla",
-        "Madison Iseman"
+        "Mariska Hargitay",
+        "Christopher Meloni",
+        "Ice-T"
       ],
       "director": [],
-      "description": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
+      "description": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "trailers": [
         {
-          "source": "Lw0LV7iVX70",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt23148340",
-      "type": "series",
-      "name": "Crystal Lake",
-      "poster": "https://images.metahub.space/poster/medium/tt23148340/img",
-      "background": "https://images.metahub.space/background/medium/tt23148340/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Linda Cardellini",
-        "Gwendolyn Sundstrom",
-        "Danielle Kotch"
-      ],
-      "director": [],
-      "description": "Single mother Pam Voorhees has been unable to shake her grief after her young, sickly son Jason tragically drowned in the town lake almost a year before. When two strangers arrive at Pam's door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees?",
-      "trailers": [
-        {
-          "source": "Rs49eRHFD9c",
+          "source": "O53wYUc_fA4",
           "type": "Trailer"
         }
       ]
@@ -77,33 +50,6 @@
       "trailers": [
         {
           "source": "yy96yJjkvjo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0203259",
-      "type": "series",
-      "name": "Law & Order: Special Victims Unit",
-      "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
-      "background": "https://images.metahub.space/background/medium/tt0203259/img",
-      "releaseInfo": "1999–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Mariska Hargitay",
-        "Christopher Meloni",
-        "Ice-T"
-      ],
-      "director": [],
-      "description": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-      "trailers": [
-        {
-          "source": "O53wYUc_fA4",
           "type": "Trailer"
         }
       ]
@@ -1561,6 +1507,60 @@
       "trailers": [
         {
           "source": "7PfEmwy7wAQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0071054",
+      "type": "series",
+      "name": "The Six Million Dollar Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0071054/img",
+      "background": "https://images.metahub.space/background/medium/tt0071054/img",
+      "releaseInfo": "1974–1978",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Lee Majors",
+        "Richard Anderson",
+        "Martin E. Brooks"
+      ],
+      "director": [],
+      "description": "Follow the adventures of Steve Austin, cybernetically enhanced astronaut turned secret agent, employed by the OSI, under the command of Oscar Goldman and supervised by the scientist who created his cybernetics, Rudy Wells. Steve uses the superior strength and speed provided by his bionic arm and legs, and the enhanced vision provided by his artificial eye, to fight enemy agents, aliens, mad scientists, and a wide variety of other villains.",
+      "trailers": [
+        {
+          "source": "o5ZKGje11Hg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0103442",
+      "type": "series",
+      "name": "Highlander",
+      "poster": "https://images.metahub.space/poster/medium/tt0103442/img",
+      "background": "https://images.metahub.space/background/medium/tt0103442/img",
+      "releaseInfo": "1992–1998",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Adrian Paul",
+        "Stan Kirsch",
+        "Jim Byrnes"
+      ],
+      "director": [],
+      "description": "Duncan MacLeod cannot die -- he is a 400-year-old immortal, who has seen his share of humanity's history. Still, he risks his life in battle against other immortals and tries to save people from harm.",
+      "trailers": [
+        {
+          "source": "ypyvcfnu4Gg",
           "type": "Trailer"
         }
       ]

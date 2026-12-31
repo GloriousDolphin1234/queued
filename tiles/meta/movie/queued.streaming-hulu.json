@@ -8,27 +8,108 @@
     "collection": {
       "items": [
         {
-          "id": "tt0096697",
+          "id": "tt0434665",
           "type": "series",
-          "name": "The Simpsons",
-          "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-          "background": "https://images.metahub.space/background/medium/tt0096697/img",
-          "releaseInfo": "1989–",
+          "name": "Bleach",
+          "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
+          "background": "https://images.metahub.space/background/medium/tt0434665/img",
+          "releaseInfo": "2004–2012",
           "genres": [
             "Animation",
-            "Comedy"
+            "Action",
+            "Adventure"
           ],
-          "imdbRating": "8.0",
+          "imdbRating": "8.3",
           "cast": [
-            "Dan Castellaneta",
-            "Nancy Cartwright",
-            "Julie Kavner"
+            "Johnny Yong Bosch",
+            "Michelle Ruff",
+            "Stephanie Sheh"
           ],
           "director": [],
-          "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+          "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
           "trailers": [
             {
-              "source": "_jgYEYERYFQ",
+              "source": "0c4IoCA5fY0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt26743760",
+          "type": "series",
+          "name": "The Apothecary Diaries",
+          "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
+          "background": "https://images.metahub.space/background/medium/tt26743760/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Animation",
+            "Drama",
+            "History"
+          ],
+          "imdbRating": "8.7",
+          "cast": [
+            "Aoi Yûki",
+            "Emi Lo",
+            "Takeo Otsuka"
+          ],
+          "director": [],
+          "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+          "trailers": [
+            {
+              "source": "3lfb_KeqdEM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0388629",
+          "type": "series",
+          "name": "One Piece",
+          "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+          "background": "https://images.metahub.space/background/medium/tt0388629/img",
+          "releaseInfo": "1999–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.8",
+          "cast": [
+            "Mayumi Tanaka",
+            "Akemi Okamura",
+            "Kazuya Nakai"
+          ],
+          "director": [],
+          "description": "A boy with a body like rubber sails with his crew in search of the greatest pirate treasure.",
+          "trailers": [
+            {
+              "source": "1KMcoJBMWE4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt40197357",
+          "type": "series",
+          "name": "Scrubs",
+          "poster": "https://images.metahub.space/poster/medium/tt40197357/img",
+          "background": "https://images.metahub.space/background/medium/tt40197357/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Sarah Chalke",
+            "Donald Faison",
+            "Ava Bunn"
+          ],
+          "director": [],
+          "description": "J.D. & Turk scrub in together for the first time in a long time–medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
+          "trailers": [
+            {
+              "source": "YY4__ZDJCnA",
               "type": "Trailer"
             }
           ]
@@ -62,141 +143,6 @@
           ]
         },
         {
-          "id": "tt0388629",
-          "type": "series",
-          "name": "One Piece",
-          "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
-          "background": "https://images.metahub.space/background/medium/tt0388629/img",
-          "releaseInfo": "1999–",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.8",
-          "cast": [
-            "Mayumi Tanaka",
-            "Akemi Okamura",
-            "Kazuya Nakai"
-          ],
-          "director": [],
-          "description": "A boy with a body like rubber sails with his crew in search of the greatest pirate treasure.",
-          "trailers": [
-            {
-              "source": "1KMcoJBMWE4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt26743760",
-          "type": "series",
-          "name": "The Apothecary Diaries",
-          "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
-          "background": "https://images.metahub.space/background/medium/tt26743760/img",
-          "releaseInfo": "2023–",
-          "genres": [
-            "Animation",
-            "Drama",
-            "History"
-          ],
-          "imdbRating": "8.7",
-          "cast": [
-            "Aoi Yûki",
-            "Emi Lo",
-            "Takeo Otsuka"
-          ],
-          "director": [],
-          "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
-          "trailers": [
-            {
-              "source": "3lfb_KeqdEM",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt13622776",
-          "type": "series",
-          "name": "Ahsoka",
-          "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
-          "background": "https://images.metahub.space/background/medium/tt13622776/img",
-          "releaseInfo": "2023–",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Rosario Dawson",
-            "Natasha Liu Bordizzo",
-            "Mary Elizabeth Winstead"
-          ],
-          "director": [],
-          "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
-          "trailers": [
-            {
-              "source": "J_1EXWNETiI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt5607616",
-          "type": "series",
-          "name": "Re: Zero - Starting Life in Another World",
-          "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
-          "background": "https://images.metahub.space/background/medium/tt5607616/img",
-          "releaseInfo": "2016–",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Drama"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Yusuke Kobayashi",
-            "Rie Takahashi",
-            "Rie Murakawa"
-          ],
-          "director": [],
-          "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
-          "trailers": [
-            {
-              "source": "P4l9d-rlD4o",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0434665",
-          "type": "series",
-          "name": "Bleach",
-          "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
-          "background": "https://images.metahub.space/background/medium/tt0434665/img",
-          "releaseInfo": "2004–2012",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.3",
-          "cast": [
-            "Johnny Yong Bosch",
-            "Michelle Ruff",
-            "Stephanie Sheh"
-          ],
-          "director": [],
-          "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
-          "trailers": [
-            {
-              "source": "0c4IoCA5fY0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt2359704",
           "type": "series",
           "name": "JoJo's Bizarre Adventure",
@@ -219,31 +165,6 @@
           "trailers": [
             {
               "source": "fOvrr5izejw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt39395275",
-          "type": "series",
-          "name": "Dragon Ball Super: Beerus",
-          "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
-          "background": "https://images.metahub.space/background/medium/tt39395275/img",
-          "releaseInfo": "2026–",
-          "genres": [
-            "Animation"
-          ],
-          "imdbRating": "9.6",
-          "cast": [
-            "Kôichi Yamadera",
-            "Masako Nozawa",
-            "Ryô Horikawa"
-          ],
-          "director": [],
-          "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth. Remastered and re-edited version of Dragon Ball Super.",
-          "trailers": [
-            {
-              "source": "lJMXyiENRAM",
               "type": "Trailer"
             }
           ]
@@ -276,6 +197,33 @@
           ]
         },
         {
+          "id": "tt13875494",
+          "type": "series",
+          "name": "Tracker",
+          "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
+          "background": "https://images.metahub.space/background/medium/tt13875494/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Justin Hartley",
+            "Fiona Rene",
+            "Chris Lee"
+          ],
+          "director": [],
+          "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
+          "trailers": [
+            {
+              "source": "Hw6RlFyPbNM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt13196080",
           "type": "series",
           "name": "Tokyo Revengers",
@@ -298,60 +246,6 @@
           "trailers": [
             {
               "source": "idlLFNNpZiI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt12343534",
-          "type": "series",
-          "name": "Jujutsu Kaisen",
-          "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
-          "background": "https://images.metahub.space/background/medium/tt12343534/img",
-          "releaseInfo": "2020–",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.6",
-          "cast": [
-            "Jun'ya Enoki",
-            "Adam McArthur",
-            "Yuma Uchida"
-          ],
-          "director": [],
-          "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
-          "trailers": [
-            {
-              "source": "VpO6APNqY1c",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt12324366",
-          "type": "series",
-          "name": "Percy Jackson and the Olympians",
-          "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
-          "background": "https://images.metahub.space/background/medium/tt12324366/img",
-          "releaseInfo": "2023–",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Family"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Walker Scobell",
-            "Leah Sava' Jeffries",
-            "Aryan Simhadri"
-          ],
-          "director": [],
-          "description": "A twelve-year-old finds out he is the son of a Greek god and is accused of stealing Zeus's lightning bolt.",
-          "trailers": [
-            {
-              "source": "yT1ng2tiwLA",
               "type": "Trailer"
             }
           ]
@@ -384,158 +278,31 @@
           ]
         },
         {
-          "id": "tt31289994",
+          "id": "tt0203259",
           "type": "series",
-          "name": "The Lowdown",
-          "poster": "https://images.metahub.space/poster/medium/tt31289994/img",
-          "background": "https://images.metahub.space/background/medium/tt31289994/img",
-          "releaseInfo": "2025–",
+          "name": "Law & Order: Special Victims Unit",
+          "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+          "background": "https://images.metahub.space/background/medium/tt0203259/img",
+          "releaseInfo": "1999–",
           "genres": [
-            "Biography",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.9",
-          "cast": [
-            "Ethan Hawke",
-            "Keith David",
-            "Ryan Kiera Armstrong"
-          ],
-          "director": [],
-          "description": "Follow the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
-          "trailers": [
-            {
-              "source": "cE9bq37W3Qo",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt2861424",
-          "type": "series",
-          "name": "Rick and Morty",
-          "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
-          "background": "https://images.metahub.space/background/medium/tt2861424/img",
-          "releaseInfo": "2013–",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "8.7",
-          "cast": [
-            "Chris Parnell",
-            "Spencer Grammer",
-            "Sarah Chalke"
-          ],
-          "director": [],
-          "description": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
-          "trailers": [
-            {
-              "source": "WNhH00OIPP0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt13875494",
-          "type": "series",
-          "name": "Tracker",
-          "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
-          "background": "https://images.metahub.space/background/medium/tt13875494/img",
-          "releaseInfo": "2024–",
-          "genres": [
-            "Action",
             "Crime",
-            "Drama"
-          ],
-          "imdbRating": "7.6",
-          "cast": [
-            "Justin Hartley",
-            "Fiona Rene",
-            "Chris Lee"
-          ],
-          "director": [],
-          "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
-          "trailers": [
-            {
-              "source": "Hw6RlFyPbNM",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt14452776",
-          "type": "series",
-          "name": "The Bear",
-          "poster": "https://images.metahub.space/poster/medium/tt14452776/img",
-          "background": "https://images.metahub.space/background/medium/tt14452776/img",
-          "releaseInfo": "2022–2026",
-          "genres": [
-            "Comedy",
-            "Drama"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Jeremy Allen White",
-            "Ebon Moss-Bachrach",
-            "Ayo Edebiri"
-          ],
-          "director": [],
-          "description": "Carmy, a young fine-dining chef, comes home to Chicago to run his family sandwich shop. As he fights to transform the shop and himself, he works alongside a rough-around-the-edges crew that ultimately reveal themselves as his chosen family.",
-          "trailers": [
-            {
-              "source": "WBlIUsFEnsw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt22248376",
-          "type": "series",
-          "name": "Frieren: Beyond Journey's End",
-          "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
-          "background": "https://images.metahub.space/background/medium/tt22248376/img",
-          "releaseInfo": "2023–",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "8.8",
-          "cast": [
-            "Atsumi Tanezaki",
-            "Kana Ichinose",
-            "Mallorie Rodak"
-          ],
-          "director": [],
-          "description": "An elf mage who outlives her fellow heroes sets out to understand the people she lost.",
-          "trailers": [
-            {
-              "source": "01WEqntM1NI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0413573",
-          "type": "series",
-          "name": "Grey's Anatomy",
-          "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
-          "background": "https://images.metahub.space/background/medium/tt0413573/img",
-          "releaseInfo": "2005–",
-          "genres": [
             "Drama",
-            "Romance"
+            "Mystery"
           ],
-          "imdbRating": "8.2",
+          "imdbRating": "8.0",
           "cast": [
-            "Ellen Pompeo",
-            "Chandra Wilson",
-            "James Pickens Jr."
+            "Mariska Hargitay",
+            "Christopher Meloni",
+            "Ice-T"
           ],
           "director": [],
-          "description": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital."
+          "description": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+          "trailers": [
+            {
+              "source": "O53wYUc_fA4",
+              "type": "Trailer"
+            }
+          ]
         },
         {
           "id": "tt0182576",
@@ -562,6 +329,106 @@
               "type": "Trailer"
             }
           ]
+        },
+        {
+          "id": "tt12343534",
+          "type": "series",
+          "name": "Jujutsu Kaisen",
+          "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+          "background": "https://images.metahub.space/background/medium/tt12343534/img",
+          "releaseInfo": "2020–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.6",
+          "cast": [
+            "Jun'ya Enoki",
+            "Adam McArthur",
+            "Yuma Uchida"
+          ],
+          "director": [],
+          "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
+          "trailers": [
+            {
+              "source": "VpO6APNqY1c",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13622776",
+          "type": "series",
+          "name": "Ahsoka",
+          "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+          "background": "https://images.metahub.space/background/medium/tt13622776/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Rosario Dawson",
+            "Natasha Liu Bordizzo",
+            "Mary Elizabeth Winstead"
+          ],
+          "director": [],
+          "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
+          "trailers": [
+            {
+              "source": "J_1EXWNETiI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0096697",
+          "type": "series",
+          "name": "The Simpsons",
+          "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+          "background": "https://images.metahub.space/background/medium/tt0096697/img",
+          "releaseInfo": "1989–",
+          "genres": [
+            "Animation",
+            "Comedy"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Dan Castellaneta",
+            "Nancy Cartwright",
+            "Julie Kavner"
+          ],
+          "director": [],
+          "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+          "trailers": [
+            {
+              "source": "_jgYEYERYFQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0413573",
+          "type": "series",
+          "name": "Grey's Anatomy",
+          "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+          "background": "https://images.metahub.space/background/medium/tt0413573/img",
+          "releaseInfo": "2005–",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Ellen Pompeo",
+            "Chandra Wilson",
+            "James Pickens Jr."
+          ],
+          "director": [],
+          "description": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital."
         },
         {
           "id": "tt1196946",
@@ -591,28 +458,28 @@
           ]
         },
         {
-          "id": "tt0203259",
+          "id": "tt2861424",
           "type": "series",
-          "name": "Law & Order: Special Victims Unit",
-          "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
-          "background": "https://images.metahub.space/background/medium/tt0203259/img",
-          "releaseInfo": "1999–",
+          "name": "Rick and Morty",
+          "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+          "background": "https://images.metahub.space/background/medium/tt2861424/img",
+          "releaseInfo": "2013–",
           "genres": [
-            "Crime",
-            "Drama",
-            "Mystery"
+            "Animation",
+            "Adventure",
+            "Comedy"
           ],
-          "imdbRating": "8.0",
+          "imdbRating": "8.7",
           "cast": [
-            "Mariska Hargitay",
-            "Christopher Meloni",
-            "Ice-T"
+            "Chris Parnell",
+            "Spencer Grammer",
+            "Sarah Chalke"
           ],
           "director": [],
-          "description": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+          "description": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
           "trailers": [
             {
-              "source": "O53wYUc_fA4",
+              "source": "WNhH00OIPP0",
               "type": "Trailer"
             }
           ]
@@ -1595,6 +1462,135 @@
           "trailers": [
             {
               "source": "Rga4rp4j5TY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2250192",
+          "type": "series",
+          "name": "Sword Art Online",
+          "poster": "https://images.metahub.space/poster/medium/tt2250192/img",
+          "background": "https://images.metahub.space/background/medium/tt2250192/img",
+          "releaseInfo": "2012–2020",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Yoshitsugu Matsuoka",
+            "Haruka Tomatsu",
+            "Bryce Papenbrook"
+          ],
+          "director": [],
+          "description": "In the near future, a Virtual Reality Massive Multiplayer Online Role-Playing Game (VRMMORPG) called Sword Art Online has been released where players control their avatars with their bodies using a piece of technology called Nerve Gear. One day, players discover they cannot log out, as the game creator is holding them captive unless they reach the 100th floor of the game's tower and defeat the final boss. However, if they die in the game, they die in real life. Their struggle for survival starts now...",
+          "trailers": [
+            {
+              "source": "6ohYYtxfDCg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1219024",
+          "type": "series",
+          "name": "Castle",
+          "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+          "background": "https://images.metahub.space/background/medium/tt1219024/img",
+          "releaseInfo": "2009–2016",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Nathan Fillion",
+            "Stana Katic",
+            "Susan Sullivan"
+          ],
+          "director": [],
+          "description": "After a serial killer imitates the plots of his novels, successful mystery novelist Richard \"Rick\" Castle receives permission from the Mayor of New York City to tag along with an NYPD homicide investigation team for research purposes.",
+          "trailers": [
+            {
+              "source": "xjrObBtzGYg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0313043",
+          "type": "series",
+          "name": "CSI: Miami",
+          "poster": "https://images.metahub.space/poster/medium/tt0313043/img",
+          "background": "https://images.metahub.space/background/medium/tt0313043/img",
+          "releaseInfo": "2002–2012",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "David Caruso",
+            "Emily Procter",
+            "Adam Rodriguez"
+          ],
+          "director": [],
+          "description": "The show follows Crime Scene Investigators working for the Miami-Dade Police Department as they use physical evidence, similar to their Las Vegas counterparts, to solve grisly murders. The series mixes deduction, gritty subject matter, and character-driven drama in the same vein as the original series in the CSI franchise, except that the Miami CSIs are cops first, scientists second."
+        },
+        {
+          "id": "tt5834204",
+          "type": "series",
+          "name": "The Handmaid's Tale",
+          "poster": "https://images.metahub.space/poster/medium/tt5834204/img",
+          "background": "https://images.metahub.space/background/medium/tt5834204/img",
+          "releaseInfo": "2017–2025",
+          "genres": [
+            "Drama",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Elisabeth Moss",
+            "Yvonne Strahovski",
+            "Ann Dowd"
+          ],
+          "director": [],
+          "description": "In a brutal theocracy, a woman forced to bear children for the powerful fights to survive.",
+          "trailers": [
+            {
+              "source": "81PyH5TH-NQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13706018",
+          "type": "series",
+          "name": "Spy x Family",
+          "poster": "https://images.metahub.space/poster/medium/tt13706018/img",
+          "background": "https://images.metahub.space/background/medium/tt13706018/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Comedy"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Atsumi Tanezaki",
+            "Takuya Eguchi",
+            "Saori Hayami"
+          ],
+          "director": [],
+          "description": "A spy, an assassin and a telepathic child form a pretend family, each hiding a secret.",
+          "trailers": [
+            {
+              "source": "JP6vBnazpWI",
               "type": "Trailer"
             }
           ]

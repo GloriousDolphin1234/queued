@@ -1,6 +1,410 @@
 {
   "entries": [
     {
+      "date": "2026-12-31T13:10:47Z",
+      "added": 103,
+      "removed": 103,
+      "healed": 8,
+      "duplicatesRemoved": 0,
+      "rows": [
+        {
+          "id": "trending-movies",
+          "added": [
+            "One Last Shot",
+            "The End of Oak Street",
+            "The Furious",
+            "Forgotten Island",
+            "The Only Living Pickpocket in New York",
+            "Hoppers",
+            "Marty Supreme",
+            "Hotel Tehran",
+            "Hamnet",
+            "How to Rob a Bank",
+            "Fall 2: Deadpoint"
+          ],
+          "removed": [
+            "Wildwood",
+            "Resident Evil",
+            "Obsession",
+            "Fjord",
+            "Coyote vs. Acme",
+            "All of a Sudden",
+            "Heart of the Beast",
+            "Verity",
+            "Whalefall",
+            "Wicker",
+            "Minions & Monsters"
+          ],
+          "healed": 5
+        },
+        {
+          "id": "trending-series",
+          "added": [
+            "I Miss You",
+            "Blue Box",
+            "The Lord of the Rings: The Rings of Power",
+            "Scrubs",
+            "Yellowjackets",
+            "Invincible",
+            "Detective Conan",
+            "Xi Ren Qi Miao Ye",
+            "Cyberpunk: Edgerunners",
+            "Tracker",
+            "Marshals",
+            "Futurama",
+            "The Chosen",
+            "3 Body Problem",
+            "Family Plan",
+            "100 Days of Lies",
+            "PAW Patrol",
+            "Daredevil: Born Again",
+            "Spider-Noir",
+            "All Creatures Great & Small",
+            "Law & Order: Special Victims Unit"
+          ],
+          "removed": [
+            "The Simpsons",
+            "Tulsa King",
+            "Koori no Jyouheki",
+            "Natural High",
+            "Ahsoka",
+            "Beast Games",
+            "Re: Zero - Starting Life in Another World",
+            "Ludwig",
+            "Lanterns",
+            "Dragon Ball Super: Beerus",
+            "Sweetpea",
+            "Fool Night",
+            "The Gilded Age",
+            "Widow's Bay",
+            "Rauls",
+            "Jujutsu Kaisen",
+            "Bakemonogatari",
+            "The Exiled Heavy Knight Knows How to Game the System",
+            "Percy Jackson and the Olympians",
+            "C.B. Strike",
+            "The Other Bennet Sister"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "streaming-netflix",
+          "added": [
+            "Blue Box",
+            "Yellowjackets",
+            "Cyberpunk: Edgerunners",
+            "PAW Patrol",
+            "My Hero Academia"
+          ],
+          "removed": [
+            "Koori no Jyouheki",
+            "Dragon Ball Super: Beerus",
+            "Rauls",
+            "Percy Jackson and the Olympians",
+            "Frieren: Beyond Journey's End"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-hbo-max",
+          "added": [
+            "The Penguin"
+          ],
+          "removed": [
+            "C.B. Strike"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-prime-video",
+          "added": [
+            "Yellowjackets",
+            "Spider-Noir",
+            "Peacemaker",
+            "Jack Ryan"
+          ],
+          "removed": [
+            "Beast Games",
+            "The Rainmaker",
+            "Carrie",
+            "Off Campus"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-apple-tv",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "streaming-hulu",
+          "added": [
+            "Scrubs",
+            "Sword Art Online",
+            "Castle",
+            "CSI: Miami",
+            "The Handmaid's Tale",
+            "Spy x Family"
+          ],
+          "removed": [
+            "Re: Zero - Starting Life in Another World",
+            "Dragon Ball Super: Beerus",
+            "Percy Jackson and the Olympians",
+            "The Lowdown",
+            "The Bear",
+            "Frieren: Beyond Journey's End"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-paramount-plus",
+          "added": [
+            "Marshals"
+          ],
+          "removed": [
+            "Mayor of Kingstown"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-peacock",
+          "added": [
+            "The Six Million Dollar Man",
+            "Highlander"
+          ],
+          "removed": [
+            "The Rainmaker",
+            "Crystal Lake"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "genre-action",
+          "added": [
+            "One Last Shot",
+            "Hotel Tehran",
+            "The Dog Stars"
+          ],
+          "removed": [
+            "Superman",
+            "The Hunger Games",
+            "Ant-Man"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-adventure",
+          "added": [
+            "Hoppers",
+            "Steps",
+            "Pirates of the Caribbean: The Curse of the Black Pearl",
+            "Thor",
+            "Thor: Ragnarok",
+            "Up",
+            "Gladiator"
+          ],
+          "removed": [
+            "Wildwood",
+            "Resident Evil",
+            "Coyote vs. Acme",
+            "Heart of the Beast",
+            "Minions & Monsters",
+            "Superman",
+            "Avatar: Fire and Ash"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-animation",
+          "added": [
+            "Hoppers",
+            "Steps",
+            "Puss in Boots: The Last Wish"
+          ],
+          "removed": [
+            "Wildwood",
+            "Coyote vs. Acme",
+            "Minions & Monsters"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-comedy",
+          "added": [
+            "Hoppers",
+            "Steps",
+            "Scary Movie",
+            "Ice Age",
+            "The Devil Wears Prada"
+          ],
+          "removed": [
+            "Coyote vs. Acme",
+            "Wicker",
+            "Minions & Monsters",
+            "Buddy",
+            "Tony"
+          ],
+          "healed": 3
+        },
+        {
+          "id": "genre-drama",
+          "added": [
+            "Hamnet",
+            "Fury",
+            "Your Name.",
+            "The Revenant"
+          ],
+          "removed": [
+            "Fjord",
+            "'Tis So Sweet",
+            "Irandu Vaanam",
+            "Tony"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-fantasy",
+          "added": [
+            "Steps",
+            "Aladdin",
+            "Coraline",
+            "Jumanji: The Next Level",
+            "Suicide Squad"
+          ],
+          "removed": [
+            "Wildwood",
+            "Wicker",
+            "Minions & Monsters",
+            "Buddy",
+            "Avatar: Fire and Ash"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-horror",
+          "added": [
+            "Life",
+            "The Mummy"
+          ],
+          "removed": [
+            "Buddy",
+            "28 Years Later: The Bone Temple"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-mystery",
+          "added": [
+            "Sleepy Hollow",
+            "Angels & Demons"
+          ],
+          "removed": [
+            "Verity",
+            "Buddy"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "genre-romance",
+          "added": [
+            "Hamnet",
+            "Grease"
+          ],
+          "removed": [
+            "Wicker",
+            "Irandu Vaanam"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-thriller",
+          "added": [
+            "One Last Shot",
+            "Hotel Tehran",
+            "Fall 2: Deadpoint",
+            "The Dog Stars"
+          ],
+          "removed": [
+            "Heart of the Beast",
+            "Verity",
+            "28 Years Later: The Bone Temple",
+            "Nightcrawler"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-documentary",
+          "added": [
+            "Spider-Man: All Roads Lead to No Way Home"
+          ],
+          "removed": [
+            "Jackass 2.5"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "anime-series",
+          "added": [
+            "Blue Box",
+            "Fullmetal Alchemist",
+            "That Time I Got Reincarnated as a Slime",
+            "Classroom of the Elite"
+          ],
+          "removed": [
+            "Koori no Jyouheki",
+            "Dragon Ball Super: Beerus",
+            "The Exiled Heavy Knight Knows How to Game the System",
+            "The Detective Is Already Dead"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "sci-fi-series",
+          "added": [
+            "Cyberpunk: Edgerunners",
+            "Arcane",
+            "Dragon Ball Super",
+            "Teen Wolf",
+            "Agents of S.H.I.E.L.D.",
+            "Gotham",
+            "Outlander"
+          ],
+          "removed": [
+            "Re: Zero - Starting Life in Another World",
+            "Lanterns",
+            "Dragon Ball Super: Beerus",
+            "The Exiled Heavy Knight Knows How to Game the System",
+            "Percy Jackson and the Olympians",
+            "Carrie",
+            "Frieren: Beyond Journey's End"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "a24",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "family-movies",
+          "added": [
+            "Hoppers",
+            "Steps",
+            "The Grinch"
+          ],
+          "removed": [
+            "Wildwood",
+            "Coyote vs. Acme",
+            "Minions & Monsters"
+          ],
+          "healed": 0
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-31T03:39:26Z",
       "added": 1611,
       "removed": 354,

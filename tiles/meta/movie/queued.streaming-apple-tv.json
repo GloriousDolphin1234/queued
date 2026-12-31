@@ -8,33 +8,6 @@
     "collection": {
       "items": [
         {
-          "id": "tt32375763",
-          "type": "series",
-          "name": "12 12 12",
-          "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-          "background": "https://images.metahub.space/background/medium/tt32375763/img",
-          "releaseInfo": "2026–",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdbRating": "6.3",
-          "cast": [
-            "Anthony Mackie",
-            "Jamie Dornan",
-            "Julius Feldmeier"
-          ],
-          "director": [],
-          "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-          "trailers": [
-            {
-              "source": "pWdt8WMCqnc",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt26598805",
           "type": "series",
           "name": "Nocturne",
@@ -62,6 +35,33 @@
           ]
         },
         {
+          "id": "tt32375763",
+          "type": "series",
+          "name": "12 12 12",
+          "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+          "background": "https://images.metahub.space/background/medium/tt32375763/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdbRating": "6.2",
+          "cast": [
+            "Anthony Mackie",
+            "Jamie Dornan",
+            "Julius Feldmeier"
+          ],
+          "director": [],
+          "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+          "trailers": [
+            {
+              "source": "pWdt8WMCqnc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt31710249",
           "type": "series",
           "name": "Stick",
@@ -83,33 +83,6 @@
           "trailers": [
             {
               "source": "72oB_zVF_6o",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt15203646",
-          "type": "series",
-          "name": "Bad Monkey",
-          "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
-          "background": "https://images.metahub.space/background/medium/tt15203646/img",
-          "releaseInfo": "2024–",
-          "genres": [
-            "Comedy",
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "7.2",
-          "cast": [
-            "Vince Vaughn",
-            "Natalie Martinez",
-            "L. Scott Caldwell"
-          ],
-          "director": [],
-          "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
-          "trailers": [
-            {
-              "source": "RokJ4M2UjNc",
               "type": "Trailer"
             }
           ]
@@ -143,28 +116,28 @@
           ]
         },
         {
-          "id": "tt33332385",
+          "id": "tt15203646",
           "type": "series",
-          "name": "Widow's Bay",
-          "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
-          "background": "https://images.metahub.space/background/medium/tt33332385/img",
-          "releaseInfo": "2026–",
+          "name": "Bad Monkey",
+          "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+          "background": "https://images.metahub.space/background/medium/tt15203646/img",
+          "releaseInfo": "2024–",
           "genres": [
-            "Horror",
-            "Mystery",
-            "Thriller"
+            "Comedy",
+            "Crime",
+            "Drama"
           ],
-          "imdbRating": "8.0",
+          "imdbRating": "7.2",
           "cast": [
-            "Matthew Rhys",
-            "Kate O'Flynn",
-            "Kevin Carroll"
+            "Vince Vaughn",
+            "Natalie Martinez",
+            "L. Scott Caldwell"
           ],
           "director": [],
-          "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
+          "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
           "trailers": [
             {
-              "source": "VcpYPxKeGAc",
+              "source": "RokJ4M2UjNc",
               "type": "Trailer"
             }
           ]
@@ -364,6 +337,33 @@
           "trailers": [
             {
               "source": "oNjnEFEheh4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt33332385",
+          "type": "series",
+          "name": "Widow's Bay",
+          "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
+          "background": "https://images.metahub.space/background/medium/tt33332385/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Matthew Rhys",
+            "Kate O'Flynn",
+            "Kevin Carroll"
+          ],
+          "director": [],
+          "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
+          "trailers": [
+            {
+              "source": "VcpYPxKeGAc",
               "type": "Trailer"
             }
           ]

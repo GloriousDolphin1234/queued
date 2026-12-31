@@ -115,35 +115,6 @@
       ]
     },
     {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity",
-      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
-      "background": "https://images.metahub.space/background/medium/tt32261958/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Anne Hathaway",
-        "Dakota Johnson",
-        "Josh Hartnett"
-      ],
-      "director": [
-        "Michael Showalter"
-      ],
-      "description": "A struggling writer hired to finish a famous author's novels finds a disturbing manuscript in her home.",
-      "trailers": [
-        {
-          "source": "xdPMKhjMSFs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt27165187",
       "type": "movie",
       "name": "The End of Oak Street",
@@ -168,35 +139,6 @@
       "trailers": [
         {
           "source": "u4tgctWuHc0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "poster": "https://images.metahub.space/poster/medium/tt37281055/img",
-      "background": "https://images.metahub.space/background/medium/tt37281055/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Fantasy",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "6.6",
-      "cast": [
-        "Cristin Milioti",
-        "Delaney Quinn",
-        "Topher Grace"
-      ],
-      "director": [
-        "Casper Kelly"
-      ],
-      "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
-      "trailers": [
-        {
-          "source": "pHPx4LzCna0",
           "type": "Trailer"
         }
       ]
@@ -1736,6 +1678,63 @@
       "trailers": [
         {
           "source": "9KXxG-KjfUc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0162661",
+      "type": "movie",
+      "name": "Sleepy Hollow",
+      "poster": "https://images.metahub.space/poster/medium/tt0162661/img",
+      "background": "https://images.metahub.space/background/medium/tt0162661/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Johnny Depp",
+        "Christina Ricci",
+        "Miranda Richardson"
+      ],
+      "director": [
+        "Tim Burton"
+      ],
+      "description": "Skeptical young detective Ichabod Crane gets transferred to the hamlet of Sleepy Hollow, New York, where he is tasked with investigating the decapitations of three people – murders the townsfolk attribute to a legendary specter, The Headless Horseman.",
+      "trailers": [
+        {
+          "source": "XB-y10r77V8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0808151",
+      "type": "movie",
+      "name": "Angels & Demons",
+      "poster": "https://images.metahub.space/poster/medium/tt0808151/img",
+      "background": "https://images.metahub.space/background/medium/tt0808151/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Tom Hanks",
+        "Ewan McGregor",
+        "Ayelet Zurer"
+      ],
+      "director": [
+        "Ron Howard"
+      ],
+      "description": "Harvard symbologist Robert Langdon is recruited by the Vatican to investigate the apparent return of the Illuminati – a secret, underground organization – after four cardinals are kidnapped on the night of the papal conclave.",
+      "trailers": [
+        {
+          "source": "arb2-aZMDFg",
           "type": "Trailer"
         }
       ]

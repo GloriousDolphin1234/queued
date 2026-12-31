@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt3121722",
+      "type": "series",
+      "name": "PAW Patrol",
+      "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
+      "background": "https://images.metahub.space/background/medium/tt3121722/img",
+      "releaseInfo": "2013–",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Ron Pardo",
+        "Lilly Noelle Bartlam",
+        "Justin Paul Kelly"
+      ],
+      "director": [],
+      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+      "trailers": [
+        {
+          "source": "L7jRlusWNzg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt2580046",
       "type": "series",
       "name": "Miraculous: Tales of Ladybug & Cat Noir",
@@ -146,33 +173,6 @@
       "trailers": [
         {
           "source": "cjcblaS1gwc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
-      "background": "https://images.metahub.space/background/medium/tt3121722/img",
-      "releaseInfo": "2013–",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Ron Pardo",
-        "Lilly Noelle Bartlam",
-        "Justin Paul Kelly"
-      ],
-      "director": [],
-      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
-      "trailers": [
-        {
-          "source": "L7jRlusWNzg",
           "type": "Trailer"
         }
       ]

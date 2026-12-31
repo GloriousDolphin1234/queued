@@ -118,6 +118,64 @@
       ]
     },
     {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+      "background": "https://images.metahub.space/background/medium/tt38773219/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Ian McKellen"
+      ],
+      "director": [
+        "Ti West"
+      ],
+      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "trailers": [
+        {
+          "source": "D-n-lqKVr78",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "background": "https://images.metahub.space/background/medium/tt36408401/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "trailers": [
+        {
+          "source": "fJH-wfSXnWg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt22084616",
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
@@ -146,30 +204,29 @@
       ]
     },
     {
-      "id": "tt38773219",
+      "id": "tt38686316",
       "type": "movie",
-      "name": "Ebenezer",
-      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
-      "background": "https://images.metahub.space/background/medium/tt38773219/img",
+      "name": "Archangel",
+      "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+      "background": "https://images.metahub.space/background/medium/tt38686316/img",
       "releaseInfo": "2026",
       "genres": [
-        "Adventure",
-        "Comedy",
+        "Action",
         "Drama"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Ian McKellen"
+        "Alexej Manvelov",
+        "Jim Caviezel",
+        "Garret Dillahunt"
       ],
       "director": [
-        "Ti West"
+        "William Eubank"
       ],
-      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "trailers": [
         {
-          "source": "D-n-lqKVr78",
+          "source": "UKaWzMf9Ybc",
           "type": "Trailer"
         }
       ]
@@ -205,90 +262,6 @@
       ]
     },
     {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-      "background": "https://images.metahub.space/background/medium/tt36408401/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Brad Pitt",
-        "Elizabeth Debicki",
-        "Scott Caan"
-      ],
-      "director": [
-        "David Fincher"
-      ],
-      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "trailers": [
-        {
-          "source": "fJH-wfSXnWg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38686316",
-      "type": "movie",
-      "name": "Archangel",
-      "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
-      "background": "https://images.metahub.space/background/medium/tt38686316/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Alexej Manvelov",
-        "Jim Caviezel",
-        "Garret Dillahunt"
-      ],
-      "director": [
-        "William Eubank"
-      ],
-      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "trailers": [
-        {
-          "source": "UKaWzMf9Ybc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35514120",
-      "type": "movie",
-      "name": "Werwulf",
-      "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
-      "background": "https://images.metahub.space/background/medium/tt35514120/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Bodhi Rae Breathnach",
-        "Aaron Taylor-Johnson",
-        "Willem Dafoe"
-      ],
-      "director": [
-        "Robert Eggers"
-      ],
-      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "trailers": [
-        {
-          "source": "CL1EFACsWag",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt18270542",
       "type": "movie",
       "name": "Ray Gunn",
@@ -318,58 +291,114 @@
       ]
     },
     {
-      "id": "tt38058097",
+      "id": "tt34206385",
       "type": "movie",
-      "name": "Club Kid",
-      "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
-      "background": "https://images.metahub.space/background/medium/tt38058097/img",
+      "name": "Primetime",
+      "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
+      "background": "https://images.metahub.space/background/medium/tt34206385/img",
       "releaseInfo": "2026",
       "genres": [
-        "Comedy",
+        "Biography",
+        "Crime",
         "Drama"
       ],
-      "imdbRating": "7.7",
+      "imdbRating": "6.6",
       "cast": [
-        "Jordan Firstman",
-        "Cara Delevingne",
-        "Kirby Howell-Baptiste"
+        "Robert Pattinson",
+        "Merritt Wever",
+        "Skyler Gisondo"
       ],
       "director": [
-        "Jordan Firstman"
+        "Lance Oppenheim"
       ],
-      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "trailers": [
         {
-          "source": "guKEdb_iRXw",
+          "source": "C0NZa01qTRU",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt2056785",
+      "id": "tt35514120",
       "type": "movie",
-      "name": "Wildwood",
-      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-      "background": "https://images.metahub.space/background/medium/tt2056785/img",
+      "name": "Werwulf",
+      "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
+      "background": "https://images.metahub.space/background/medium/tt35514120/img",
       "releaseInfo": "2026",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
+        "Horror"
       ],
-      "imdbRating": "8.2",
+      "imdbRating": "7.6",
       "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan"
+        "Bodhi Rae Breathnach",
+        "Aaron Taylor-Johnson",
+        "Willem Dafoe"
       ],
       "director": [
-        "Travis Knight"
+        "Robert Eggers"
       ],
-      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "trailers": [
         {
-          "source": "bJQGtSeLPII",
+          "source": "CL1EFACsWag",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
+      "background": "https://images.metahub.space/background/medium/tt34890576/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Tom Rhys Harries",
+        "Tim Faraday",
+        "Naomi Todd"
+      ],
+      "director": [
+        "James Watkins"
+      ],
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "trailers": [
+        {
+          "source": "f7jlCqdtwdM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38958590",
+      "type": "movie",
+      "name": "Mission Cross 2",
+      "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
+      "background": "https://images.metahub.space/background/medium/tt38958590/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "cast": [
+        "Hwang Jung-min",
+        "Yum Jung-ah",
+        "Jeong Man-sik"
+      ],
+      "director": [
+        "Lee Myung Hoon"
+      ],
+      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "trailers": [
+        {
+          "source": "aDrr_NnPoAY",
           "type": "Trailer"
         }
       ]
@@ -382,13 +411,14 @@
       "background": "https://images.metahub.space/background/medium/tt34966140/img",
       "releaseInfo": "2026",
       "genres": [
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "cast": [
         "Robert De Niro",
         "Ben Stiller",
-        "Beanie Feldstein"
+        "Ariana Grande"
       ],
       "director": [
         "John Hamburg"
@@ -397,92 +427,6 @@
       "trailers": [
         {
           "source": "9CKu3WoMYCg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
-      "background": "https://images.metahub.space/background/medium/tt35538033/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Austin Abrams",
-        "Paul Walter Hauser",
-        "Zach Cherry"
-      ],
-      "director": [
-        "Zach Cregger"
-      ],
-      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "trailers": [
-        {
-          "source": "mNd1gb19A-c",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26735127",
-      "type": "movie",
-      "name": "Jumanji: Open World",
-      "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
-      "background": "https://images.metahub.space/background/medium/tt26735127/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Dwayne Johnson",
-        "Karen Gillan",
-        "Jack Black"
-      ],
-      "director": [
-        "Jake Kasdan"
-      ],
-      "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "trailers": [
-        {
-          "source": "SLiWA0DIMQw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37287335",
-      "type": "movie",
-      "name": "Obsession",
-      "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
-      "background": "https://images.metahub.space/background/medium/tt37287335/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson"
-      ],
-      "director": [
-        "Curry Barker"
-      ],
-      "description": "A young man uses a wish-granting toy to win his crush and gets far more devotion than he wanted.",
-      "trailers": [
-        {
-          "source": "gMC8kkwbIQQ",
           "type": "Trailer"
         }
       ]
@@ -516,30 +460,145 @@
       ]
     },
     {
-      "id": "tt34206385",
+      "id": "tt26735127",
       "type": "movie",
-      "name": "Primetime",
-      "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
-      "background": "https://images.metahub.space/background/medium/tt34206385/img",
+      "name": "Jumanji: Open World",
+      "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
+      "background": "https://images.metahub.space/background/medium/tt26735127/img",
       "releaseInfo": "2026",
       "genres": [
-        "Biography",
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black"
+      ],
+      "director": [
+        "Jake Kasdan"
+      ],
+      "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "trailers": [
+        {
+          "source": "SLiWA0DIMQw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
+      "background": "https://images.metahub.space/background/medium/tt38058097/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Jordan Firstman",
+        "Cara Delevingne",
+        "Kirby Howell-Baptiste"
+      ],
+      "director": [
+        "Jordan Firstman"
+      ],
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "trailers": [
+        {
+          "source": "guKEdb_iRXw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms",
+      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
+      "background": "https://images.metahub.space/background/medium/tt26657236/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Mark Duplass"
+      ],
+      "director": [
+        "Kane Parsons"
+      ],
+      "description": "A strange doorway appears in the basement of a furniture showroom.",
+      "trailers": [
+        {
+          "source": "0HjdiohVOik",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
+      "background": "https://images.metahub.space/background/medium/tt15799564/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
         "Crime",
         "Drama"
       ],
-      "imdbRating": "6.6",
+      "imdbRating": "7.9",
       "cast": [
-        "Robert Pattinson",
-        "Merritt Wever",
-        "Skyler Gisondo"
+        "Sam Rockwell",
+        "Steve Buscemi",
+        "Parker Posey"
       ],
       "director": [
-        "Lance Oppenheim"
+        "Martin McDonagh"
       ],
-      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "trailers": [
         {
-          "source": "C0NZa01qTRU",
+          "source": "kqxuamKxRTo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt45368240",
+      "type": "movie",
+      "name": "You Can See Everything",
+      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+      "background": "https://images.metahub.space/background/medium/tt45368240/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Billy Evans",
+        "Nathan Fielder",
+        "Elizabeth Holmes"
+      ],
+      "director": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "trailers": [
+        {
+          "source": "IEx8D1Wb__U",
           "type": "Trailer"
         }
       ]
@@ -576,87 +635,29 @@
       ]
     },
     {
-      "id": "tt38958590",
+      "id": "tt33044571",
       "type": "movie",
-      "name": "Mission Cross 2",
-      "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
-      "background": "https://images.metahub.space/background/medium/tt38958590/img",
+      "name": "Aakasamlo Oka Tara",
+      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
+      "background": "https://images.metahub.space/background/medium/tt33044571/img",
       "releaseInfo": "2026",
       "genres": [
         "Action",
         "Adventure",
-        "Comedy"
+        "Drama"
       ],
       "cast": [
-        "Hwang Jung-min",
-        "Yum Jung-ah",
-        "Jeong Man-sik"
+        "Keshav Deepak",
+        "Shruti Haasan",
+        "Dulquer Salmaan"
       ],
       "director": [
-        "Lee Myung Hoon"
+        "Pavan Sadineni"
       ],
-      "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
       "trailers": [
         {
-          "source": "aDrr_NnPoAY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "You Can See Everything",
-      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-      "background": "https://images.metahub.space/background/medium/tt45368240/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Biography"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Billy Evans",
-        "Nathan Fielder",
-        "Elizabeth Holmes"
-      ],
-      "director": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "trailers": [
-        {
-          "source": "IEx8D1Wb__U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
-      "background": "https://images.metahub.space/background/medium/tt34890576/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Tom Rhys Harries",
-        "Tim Faraday",
-        "Naomi Todd"
-      ],
-      "director": [
-        "James Watkins"
-      ],
-      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "trailers": [
-        {
-          "source": "f7jlCqdtwdM",
+          "source": "qeKB7vEpcM8",
           "type": "Trailer"
         }
       ]
@@ -686,6 +687,62 @@
       "trailers": [
         {
           "source": "XbWoyfA44qA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37971717",
+      "type": "movie",
+      "name": "One Last Shot",
+      "poster": "https://images.metahub.space/poster/medium/tt37971717/img",
+      "background": "https://images.metahub.space/background/medium/tt37971717/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Scott Adkins",
+        "Steven Cree",
+        "Hannah Ware"
+      ],
+      "director": [
+        "James Nunn"
+      ],
+      "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+      "trailers": [
+        {
+          "source": "8PAy3i9uU0A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27419420",
+      "type": "movie",
+      "name": "Street Fighter",
+      "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+      "background": "https://images.metahub.space/background/medium/tt27419420/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "Noah Centineo",
+        "Andrew Koji",
+        "Callina Liang"
+      ],
+      "director": [
+        "Kitao Sakurai"
+      ],
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "trailers": [
+        {
+          "source": "U6sbm1OaJb8",
           "type": "Trailer"
         }
       ]
@@ -749,30 +806,30 @@
       ]
     },
     {
-      "id": "tt14173636",
+      "id": "tt37304295",
       "type": "movie",
-      "name": "The Invite",
-      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
-      "background": "https://images.metahub.space/background/medium/tt14173636/img",
+      "name": "Fatherland",
+      "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
+      "background": "https://images.metahub.space/background/medium/tt37304295/img",
       "releaseInfo": "2026",
       "genres": [
-        "Comedy",
+        "Biography",
         "Drama",
-        "Romance"
+        "History"
       ],
       "imdbRating": "7.2",
       "cast": [
-        "Seth Rogen",
-        "Olivia Wilde",
-        "Penélope Cruz"
+        "Sandra Hüller",
+        "Hanns Zischler",
+        "August Diehl"
       ],
       "director": [
-        "Olivia Wilde"
+        "Pawel Pawlikowski"
       ],
-      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "trailers": [
         {
-          "source": "nelkiuezJxg",
+          "source": "52zHLYf25M0",
           "type": "Trailer"
         }
       ]
@@ -808,175 +865,30 @@
       ]
     },
     {
-      "id": "tt29355505",
+      "id": "tt14173636",
       "type": "movie",
-      "name": "Toy Story 5",
-      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
-      "background": "https://images.metahub.space/background/medium/tt29355505/img",
+      "name": "The Invite",
+      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
+      "background": "https://images.metahub.space/background/medium/tt14173636/img",
       "releaseInfo": "2026",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Tom Hanks",
-        "Tim Allen",
-        "Joan Cusack"
-      ],
-      "director": [
-        "McKenna Harris",
-        "Andrew Stanton"
-      ],
-      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-      "trailers": [
-        {
-          "source": "QftAW9TTmuQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
-      "background": "https://images.metahub.space/background/medium/tt26657236/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Chiwetel Ejiofor",
-        "Renate Reinsve",
-        "Mark Duplass"
-      ],
-      "director": [
-        "Kane Parsons"
-      ],
-      "description": "A strange doorway appears in the basement of a furniture showroom.",
-      "trailers": [
-        {
-          "source": "0HjdiohVOik",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37304295",
-      "type": "movie",
-      "name": "Fatherland",
-      "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
-      "background": "https://images.metahub.space/background/medium/tt37304295/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
+        "Comedy",
         "Drama",
-        "History"
+        "Romance"
       ],
       "imdbRating": "7.2",
       "cast": [
-        "Sandra Hüller",
-        "Hanns Zischler",
-        "August Diehl"
+        "Seth Rogen",
+        "Olivia Wilde",
+        "Penélope Cruz"
       ],
       "director": [
-        "Pawel Pawlikowski"
+        "Olivia Wilde"
       ],
-      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
       "trailers": [
         {
-          "source": "52zHLYf25M0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
-      "background": "https://images.metahub.space/background/medium/tt15799564/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Sam Rockwell",
-        "Steve Buscemi",
-        "Parker Posey"
-      ],
-      "director": [
-        "Martin McDonagh"
-      ],
-      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "trailers": [
-        {
-          "source": "kqxuamKxRTo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt34718200",
-      "type": "movie",
-      "name": "The Debut",
-      "poster": "https://images.metahub.space/poster/medium/tt34718200/img",
-      "background": "https://images.metahub.space/background/medium/tt34718200/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Comedy",
-        "Drama"
-      ],
-      "cast": [
-        "Julianne Moore",
-        "Paul Giamatti",
-        "Halle Bailey"
-      ],
-      "director": [
-        "Jesse Eisenberg"
-      ],
-      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
-      "trailers": [
-        {
-          "source": "lF9n06SMDPU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38807532",
-      "type": "movie",
-      "name": "Batman Knightfall Part 2: Knightquest",
-      "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
-      "background": "https://images.metahub.space/background/medium/tt38807532/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Crime"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Jack Griffo",
-        "Michael Mando",
-        "Anson Mount"
-      ],
-      "director": [
-        "Jeff Wamester"
-      ],
-      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "trailers": [
-        {
-          "source": "zG8TU7GTaoo",
+          "source": "nelkiuezJxg",
           "type": "Trailer"
         }
       ]
@@ -1009,87 +921,29 @@
       ]
     },
     {
-      "id": "tt34385689",
+      "id": "tt34718200",
       "type": "movie",
-      "name": "Paper Tiger",
-      "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
-      "background": "https://images.metahub.space/background/medium/tt34385689/img",
+      "name": "The Debut",
+      "poster": "https://images.metahub.space/poster/medium/tt34718200/img",
+      "background": "https://images.metahub.space/background/medium/tt34718200/img",
       "releaseInfo": "2026",
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Adam Driver",
-        "Scarlett Johansson",
-        "Miles Teller"
-      ],
-      "director": [
-        "James Gray"
-      ],
-      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "trailers": [
-        {
-          "source": "dUxQ3ltEEwU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt33071426",
-      "type": "movie",
-      "name": "The Drama",
-      "poster": "https://images.metahub.space/poster/medium/tt33071426/img",
-      "background": "https://images.metahub.space/background/medium/tt33071426/img",
-      "releaseInfo": "2026",
-      "genres": [
+        "Music",
         "Comedy",
-        "Drama",
-        "Romance"
+        "Drama"
       ],
-      "imdbRating": "6.9",
       "cast": [
-        "Zendaya",
-        "Robert Pattinson",
-        "Alana Haim"
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Halle Bailey"
       ],
       "director": [
-        "Kristoffer Borgli"
+        "Jesse Eisenberg"
       ],
-      "description": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
       "trailers": [
         {
-          "source": "0ZDzsH3XGFA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
-      "background": "https://images.metahub.space/background/medium/tt37803364/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Jeon Do-yeon",
-        "Sul Kyung-gu",
-        "Zo In-sung"
-      ],
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
-      "trailers": [
-        {
-          "source": "zd3qXH9qN70",
+          "source": "lF9n06SMDPU",
           "type": "Trailer"
         }
       ]
@@ -1124,363 +978,204 @@
       ]
     },
     {
-      "id": "tt11378946",
+      "id": "tt27165187",
       "type": "movie",
-      "name": "Michael",
-      "poster": "https://images.metahub.space/poster/medium/tt11378946/img",
-      "background": "https://images.metahub.space/background/medium/tt11378946/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "Jaafar Jackson",
-        "Nia Long",
-        "Colman Domingo"
-      ],
-      "director": [
-        "Antoine Fuqua"
-      ],
-      "description": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-      "trailers": [
-        {
-          "source": "k-YAcjaLuSI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt33044571",
-      "type": "movie",
-      "name": "Aakasamlo Oka Tara",
-      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
-      "background": "https://images.metahub.space/background/medium/tt33044571/img",
+      "name": "The End of Oak Street",
+      "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
+      "background": "https://images.metahub.space/background/medium/tt27165187/img",
       "releaseInfo": "2026",
       "genres": [
         "Action",
         "Adventure",
-        "Drama"
+        "Mystery"
       ],
+      "imdbRating": "6.9",
       "cast": [
-        "Keshav Deepak",
-        "Shruti Haasan",
-        "Dulquer Salmaan"
+        "Anne Hathaway",
+        "Ewan McGregor",
+        "Maisy Stella"
       ],
       "director": [
-        "Pavan Sadineni"
+        "David Robert Mitchell"
       ],
-      "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
       "trailers": [
         {
-          "source": "qeKB7vEpcM8",
+          "source": "u4tgctWuHc0",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt35410859",
+      "id": "tt29355505",
       "type": "movie",
-      "name": "Fjord",
-      "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
-      "background": "https://images.metahub.space/background/medium/tt35410859/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.3",
-      "cast": [
-        "Sebastian Stan",
-        "Renate Reinsve",
-        "Lisa Carlehed"
-      ],
-      "director": [
-        "Cristian Mungiu"
-      ],
-      "description": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
-      "trailers": [
-        {
-          "source": "frg59VOungA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1756855",
-      "type": "movie",
-      "name": "Coyote vs. Acme",
-      "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
-      "background": "https://images.metahub.space/background/medium/tt1756855/img",
+      "name": "Toy Story 5",
+      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
+      "background": "https://images.metahub.space/background/medium/tt29355505/img",
       "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Adventure",
         "Comedy"
       ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack"
+      ],
+      "director": [
+        "McKenna Harris",
+        "Andrew Stanton"
+      ],
+      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+      "trailers": [
+        {
+          "source": "QftAW9TTmuQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38807532",
+      "type": "movie",
+      "name": "Batman Knightfall Part 2: Knightquest",
+      "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
+      "background": "https://images.metahub.space/background/medium/tt38807532/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Crime"
+      ],
       "imdbRating": "8.0",
       "cast": [
-        "Will Forte",
-        "Lana Condor",
-        "John Cena"
+        "Jack Griffo",
+        "Michael Mando",
+        "Anson Mount"
       ],
       "director": [
-        "Dave Green"
+        "Jeff Wamester"
       ],
-      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
       "trailers": [
         {
-          "source": "kMsiD1Nky5I",
+          "source": "zG8TU7GTaoo",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt27419420",
+      "id": "tt37803364",
       "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-      "background": "https://images.metahub.space/background/medium/tt27419420/img",
+      "name": "Possible Love",
+      "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
+      "background": "https://images.metahub.space/background/medium/tt37803364/img",
       "releaseInfo": "2026",
       "genres": [
-        "Action"
-      ],
-      "imdbRating": "6.5",
-      "cast": [
-        "Noah Centineo",
-        "Andrew Koji",
-        "Callina Liang"
-      ],
-      "director": [
-        "Kitao Sakurai"
-      ],
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "trailers": [
-        {
-          "source": "U6sbm1OaJb8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana",
-      "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
-      "background": "https://images.metahub.space/background/medium/tt27988879/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Drama",
+        "Romance"
       ],
       "imdbRating": "7.4",
       "cast": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi"
+        "Jeon Do-yeon",
+        "Sul Kyung-gu",
+        "Zo In-sung"
       ],
       "director": [
-        "Nitesh Tiwari"
+        "Lee Chang-dong"
       ],
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "description": "Documentary filmmaker Ye-ji and her wealthy husband Sang-woo cross paths with Ho-seok, a laid-off, traumatized striker, and his wife, Mi-ok. As filming pulls them together, socioeconomic imbalances and unspoken tensions put both marriages to the test.",
       "trailers": [
         {
-          "source": "AYkPRN874m8",
+          "source": "zd3qXH9qN70",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt39384188",
+      "id": "tt33071426",
       "type": "movie",
-      "name": "Revenge",
-      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
-      "background": "https://images.metahub.space/background/medium/tt39384188/img",
+      "name": "The Drama",
+      "poster": "https://images.metahub.space/poster/medium/tt33071426/img",
+      "background": "https://images.metahub.space/background/medium/tt33071426/img",
       "releaseInfo": "2026",
       "genres": [
         "Comedy",
-        "Thriller"
+        "Drama",
+        "Romance"
       ],
+      "imdbRating": "6.9",
       "cast": [
-        "Vanessa Aleksander",
-        "Izabela Kuna",
-        "Michał Żebrowski"
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim"
       ],
       "director": [
-        "Kalina Alabrudzińska"
+        "Kristoffer Borgli"
       ],
-      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
-    },
-    {
-      "id": "tt15047880",
-      "type": "movie",
-      "name": "Disclosure Day",
-      "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
-      "background": "https://images.metahub.space/background/medium/tt15047880/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.3",
-      "cast": [
-        "Emily Blunt",
-        "Josh O'Connor",
-        "Colin Firth"
-      ],
-      "director": [
-        "Steven Spielberg"
-      ],
-      "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
+      "description": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
       "trailers": [
         {
-          "source": "icDuEHSxE-w",
+          "source": "0ZDzsH3XGFA",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt36834996",
+      "id": "tt34385689",
       "type": "movie",
-      "name": "All of a Sudden",
-      "poster": "https://images.metahub.space/poster/medium/tt36834996/img",
-      "background": "https://images.metahub.space/background/medium/tt36834996/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Heidi Becker-Babel",
-        "Virginie Efira",
-        "Tao Okamoto"
-      ],
-      "director": [
-        "Ryûsuke Hamaguchi"
-      ],
-      "description": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
-      "trailers": [
-        {
-          "source": "2AxtdPvDojA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt7526136",
-      "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-      "background": "https://images.metahub.space/background/medium/tt7526136/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Brad Pitt",
-        "J.K. Simmons",
-        "Anna Lambe",
-        "Justin Melnick"
-      ],
-      "director": [
-        "David Ayer"
-      ],
-      "description": "After a plane crash in Alaska, a veteran and his dog must fight to stay alive.",
-      "trailers": [
-        {
-          "source": "UkMuGKqAux4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt36586020",
-      "type": "movie",
-      "name": "Other Mommy",
-      "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
-      "background": "https://images.metahub.space/background/medium/tt36586020/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "6.6",
-      "cast": [
-        "Jessica Chastain",
-        "Dichen Lachman",
-        "Karen Allen"
-      ],
-      "director": [
-        "Rob Savage"
-      ],
-      "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-      "trailers": [
-        {
-          "source": "-mnTITqqiT0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity",
-      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
-      "background": "https://images.metahub.space/background/medium/tt32261958/img",
+      "name": "Paper Tiger",
+      "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+      "background": "https://images.metahub.space/background/medium/tt34385689/img",
       "releaseInfo": "2026",
       "genres": [
         "Crime",
         "Drama",
-        "Mystery"
+        "Thriller"
       ],
-      "imdbRating": "6.9",
+      "imdbRating": "7.0",
       "cast": [
-        "Anne Hathaway",
-        "Dakota Johnson",
-        "Josh Hartnett"
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller"
       ],
       "director": [
-        "Michael Showalter"
+        "James Gray"
       ],
-      "description": "A struggling writer hired to finish a famous author's novels finds a disturbing manuscript in her home.",
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "trailers": [
         {
-          "source": "xdPMKhjMSFs",
+          "source": "dUxQ3ltEEwU",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt28535715",
+      "id": "tt33311069",
       "type": "movie",
-      "name": "Whalefall",
-      "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
-      "background": "https://images.metahub.space/background/medium/tt28535715/img",
+      "name": "The Furious",
+      "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
+      "background": "https://images.metahub.space/background/medium/tt33311069/img",
       "releaseInfo": "2026",
       "genres": [
-        "Adventure",
-        "Drama",
-        "Horror"
+        "Action",
+        "Crime",
+        "Thriller"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "8.1",
       "cast": [
-        "Josh Brolin",
-        "Elisabeth Shue",
-        "Emily Rudd"
+        "Miao Xie",
+        "Joe Taslim",
+        "Enyou Yang"
       ],
       "director": [
-        "Brian Duffield"
+        "Kenji Tanigaki"
       ],
-      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "description": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
       "trailers": [
         {
-          "source": "1dyCLoB0-nA",
+          "source": "Avky8dVaqAI",
           "type": "Trailer"
         }
       ]
@@ -1525,7 +1220,7 @@
         "Action",
         "Comedy"
       ],
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "cast": [
         "Cameron Diaz",
         "Sherry Cola",
@@ -1538,6 +1233,344 @@
       "trailers": [
         {
           "source": "zHSYXDLH4io",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Revenge",
+      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+      "background": "https://images.metahub.space/background/medium/tt39384188/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "cast": [
+        "Vanessa Aleksander",
+        "Izabela Kuna",
+        "Michał Żebrowski"
+      ],
+      "director": [
+        "Kalina Alabrudzińska"
+      ],
+      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
+    },
+    {
+      "id": "tt36583977",
+      "type": "movie",
+      "name": "Forgotten Island",
+      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+      "background": "https://images.metahub.space/background/medium/tt36583977/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "H.E.R.",
+        "Liza Soberano",
+        "Dave Franco"
+      ],
+      "director": [
+        "Joel Crawford",
+        "Januel P. Mercado"
+      ],
+      "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+      "trailers": [
+        {
+          "source": "PhgY8cOJiQA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana",
+      "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+      "background": "https://images.metahub.space/background/medium/tt27988879/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi"
+      ],
+      "director": [
+        "Nitesh Tiwari"
+      ],
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "trailers": [
+        {
+          "source": "AYkPRN874m8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27419466",
+      "type": "movie",
+      "name": "Moana",
+      "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+      "background": "https://images.metahub.space/background/medium/tt27419466/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Dwayne Johnson",
+        "Catherine Laga'aia",
+        "Rena Owen"
+      ],
+      "director": [
+        "Thomas Kail"
+      ],
+      "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+      "trailers": [
+        {
+          "source": "EEz5xbzYPKI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15047880",
+      "type": "movie",
+      "name": "Disclosure Day",
+      "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
+      "background": "https://images.metahub.space/background/medium/tt15047880/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Emily Blunt",
+        "Josh O'Connor",
+        "Colin Firth"
+      ],
+      "director": [
+        "Steven Spielberg"
+      ],
+      "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
+      "trailers": [
+        {
+          "source": "icDuEHSxE-w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
+      "background": "https://images.metahub.space/background/medium/tt36482679/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Karina Arroyave",
+        "Tommy Bayiokos",
+        "Steve Buscemi"
+      ],
+      "director": [
+        "Noah Segan"
+      ],
+      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "trailers": [
+        {
+          "source": "iXA7BmrBBxs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26443616",
+      "type": "movie",
+      "name": "Hoppers",
+      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+      "background": "https://images.metahub.space/background/medium/tt26443616/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm"
+      ],
+      "director": [
+        "Daniel Chong"
+      ],
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "trailers": [
+        {
+          "source": "PypDSyIRRSs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36586020",
+      "type": "movie",
+      "name": "Other Mommy",
+      "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
+      "background": "https://images.metahub.space/background/medium/tt36586020/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Jessica Chastain",
+        "Dichen Lachman",
+        "Karen Allen"
+      ],
+      "director": [
+        "Rob Savage"
+      ],
+      "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "trailers": [
+        {
+          "source": "-mnTITqqiT0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "The Man with the Bag",
+      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+      "background": "https://images.metahub.space/background/medium/tt16995302/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.4",
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Awkwafina"
+      ],
+      "director": [
+        "Adam Shankman"
+      ],
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "trailers": [
+        {
+          "source": "PEVkJHLq4rQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Marty Supreme",
+      "poster": "https://images.metahub.space/poster/medium/tt32916440/img",
+      "background": "https://images.metahub.space/background/medium/tt32916440/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Timothée Chalamet",
+        "Gwyneth Paltrow",
+        "Odessa A'zion"
+      ],
+      "director": [
+        "Josh Safdie"
+      ],
+      "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
+      "trailers": [
+        {
+          "source": "s9gSuKaKcqM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9601292",
+      "type": "movie",
+      "name": "Hotel Tehran",
+      "poster": "https://images.metahub.space/poster/medium/tt9601292/img",
+      "background": "https://images.metahub.space/background/medium/tt9601292/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "cast": [
+        "Liam Neeson",
+        "Wes Chatham",
+        "Titus Welliver"
+      ],
+      "director": [
+        "Guy Moshe"
+      ],
+      "description": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war-torn ex-CIA operatives set out to Tehran to take down a life-changing score.",
+      "trailers": [
+        {
+          "source": "l5Luvr9TRRc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14905854",
+      "type": "movie",
+      "name": "Hamnet",
+      "poster": "https://images.metahub.space/poster/medium/tt14905854/img",
+      "background": "https://images.metahub.space/background/medium/tt14905854/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Jessie Buckley",
+        "Paul Mescal",
+        "Zac Wishart"
+      ],
+      "director": [
+        "Chloé Zhao"
+      ],
+      "description": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
+      "trailers": [
+        {
+          "source": "xYcgQMxQwmk",
           "type": "Trailer"
         }
       ]
@@ -1572,60 +1605,30 @@
       ]
     },
     {
-      "id": "tt29611136",
+      "id": "tt35866986",
       "type": "movie",
-      "name": "Wicker",
-      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "background": "https://images.metahub.space/background/medium/tt29611136/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Olivia Colman",
-        "Alexander Skarsgård",
-        "Elizabeth Debicki"
-      ],
-      "director": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "trailers": [
-        {
-          "source": "kA9NfV4pM_Q",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt27419466",
-      "type": "movie",
-      "name": "Moana",
-      "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
-      "background": "https://images.metahub.space/background/medium/tt27419466/img",
+      "name": "How to Rob a Bank",
+      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+      "background": "https://images.metahub.space/background/medium/tt35866986/img",
       "releaseInfo": "2026",
       "genres": [
         "Action",
-        "Adventure",
-        "Comedy"
+        "Crime",
+        "Thriller"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "6.7",
       "cast": [
-        "Dwayne Johnson",
-        "Catherine Laga'aia",
-        "Rena Owen"
+        "Nicholas Hoult",
+        "Tati Gabrielle",
+        "John C. Reilly"
       ],
       "director": [
-        "Thomas Kail"
+        "David Leitch"
       ],
-      "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "trailers": [
         {
-          "source": "EEz5xbzYPKI",
+          "source": "MVvWKh336m4",
           "type": "Trailer"
         }
       ]
@@ -1662,60 +1665,60 @@
       ]
     },
     {
-      "id": "tt32890033",
+      "id": "tt11378946",
       "type": "movie",
-      "name": "Minions & Monsters",
-      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
-      "background": "https://images.metahub.space/background/medium/tt32890033/img",
+      "name": "Michael",
+      "poster": "https://images.metahub.space/poster/medium/tt11378946/img",
+      "background": "https://images.metahub.space/background/medium/tt11378946/img",
       "releaseInfo": "2026",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
+        "Biography",
+        "Drama",
+        "History"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "8.5",
       "cast": [
-        "Pierre Coffin",
-        "Trey Parker",
-        "Allison Janney"
+        "Jaafar Jackson",
+        "Nia Long",
+        "Colman Domingo"
       ],
       "director": [
-        "Pierre Coffin",
-        "Patrick Delage"
+        "Antoine Fuqua"
       ],
-      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+      "description": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
       "trailers": [
         {
-          "source": "V-O-uBaHk3c",
+          "source": "k-YAcjaLuSI",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt16995302",
+      "id": "tt31192372",
       "type": "movie",
-      "name": "The Man with the Bag",
-      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-      "background": "https://images.metahub.space/background/medium/tt16995302/img",
+      "name": "Fall 2: Deadpoint",
+      "poster": "https://images.metahub.space/poster/medium/tt31192372/img",
+      "background": "https://images.metahub.space/background/medium/tt31192372/img",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
+        "Adventure",
+        "Drama",
+        "Thriller"
       ],
-      "imdbRating": "6.4",
+      "imdbRating": "7.1",
       "cast": [
-        "Arnold Schwarzenegger",
-        "Alan Ritchson",
-        "Awkwafina"
+        "Harriet Slater",
+        "Arsema Thomas",
+        "Tom Brittney"
       ],
       "director": [
-        "Adam Shankman"
+        "Michael Spierig",
+        "Peter Spierig"
       ],
-      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
       "trailers": [
         {
-          "source": "PEVkJHLq4rQ",
+          "source": "Krs0VDIjhmE",
           "type": "Trailer"
         }
       ]

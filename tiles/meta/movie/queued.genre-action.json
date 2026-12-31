@@ -124,6 +124,34 @@
           ]
         },
         {
+          "id": "tt38686316",
+          "type": "movie",
+          "name": "Archangel",
+          "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
+          "background": "https://images.metahub.space/background/medium/tt38686316/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Alexej Manvelov",
+            "Jim Caviezel",
+            "Garret Dillahunt"
+          ],
+          "director": [
+            "William Eubank"
+          ],
+          "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+          "trailers": [
+            {
+              "source": "UKaWzMf9Ybc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt33764258",
           "type": "movie",
           "name": "The Odyssey",
@@ -153,58 +181,29 @@
           ]
         },
         {
-          "id": "tt38686316",
+          "id": "tt38958590",
           "type": "movie",
-          "name": "Archangel",
-          "poster": "https://images.metahub.space/poster/medium/tt38686316/img",
-          "background": "https://images.metahub.space/background/medium/tt38686316/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Drama"
-          ],
-          "imdbRating": "7.6",
-          "cast": [
-            "Alexej Manvelov",
-            "Jim Caviezel",
-            "Garret Dillahunt"
-          ],
-          "director": [
-            "William Eubank"
-          ],
-          "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-          "trailers": [
-            {
-              "source": "UKaWzMf9Ybc",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt26735127",
-          "type": "movie",
-          "name": "Jumanji: Open World",
-          "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
-          "background": "https://images.metahub.space/background/medium/tt26735127/img",
+          "name": "Mission Cross 2",
+          "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
+          "background": "https://images.metahub.space/background/medium/tt38958590/img",
           "releaseInfo": "2026",
           "genres": [
             "Action",
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "6.9",
           "cast": [
-            "Dwayne Johnson",
-            "Karen Gillan",
-            "Jack Black"
+            "Hwang Jung-min",
+            "Yum Jung-ah",
+            "Jeong Man-sik"
           ],
           "director": [
-            "Jake Kasdan"
+            "Lee Myung Hoon"
           ],
-          "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+          "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
           "trailers": [
             {
-              "source": "SLiWA0DIMQw",
+              "source": "aDrr_NnPoAY",
               "type": "Trailer"
             }
           ]
@@ -238,29 +237,30 @@
           ]
         },
         {
-          "id": "tt38958590",
+          "id": "tt26735127",
           "type": "movie",
-          "name": "Mission Cross 2",
-          "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
-          "background": "https://images.metahub.space/background/medium/tt38958590/img",
+          "name": "Jumanji: Open World",
+          "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
+          "background": "https://images.metahub.space/background/medium/tt26735127/img",
           "releaseInfo": "2026",
           "genres": [
             "Action",
             "Adventure",
             "Comedy"
           ],
+          "imdbRating": "7.0",
           "cast": [
-            "Hwang Jung-min",
-            "Yum Jung-ah",
-            "Jeong Man-sik"
+            "Dwayne Johnson",
+            "Kevin Hart",
+            "Jack Black"
           ],
           "director": [
-            "Lee Myung Hoon"
+            "Jake Kasdan"
           ],
-          "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+          "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
           "trailers": [
             {
-              "source": "aDrr_NnPoAY",
+              "source": "SLiWA0DIMQw",
               "type": "Trailer"
             }
           ]
@@ -295,30 +295,57 @@
           ]
         },
         {
-          "id": "tt38807532",
+          "id": "tt37971717",
           "type": "movie",
-          "name": "Batman Knightfall Part 2: Knightquest",
-          "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
-          "background": "https://images.metahub.space/background/medium/tt38807532/img",
+          "name": "One Last Shot",
+          "poster": "https://images.metahub.space/poster/medium/tt37971717/img",
+          "background": "https://images.metahub.space/background/medium/tt37971717/img",
           "releaseInfo": "2026",
           "genres": [
-            "Animation",
-            "Adventure",
-            "Crime"
+            "Action",
+            "Drama",
+            "Thriller"
           ],
-          "imdbRating": "7.9",
+          "imdbRating": "7.2",
           "cast": [
-            "Jack Griffo",
-            "Michael Mando",
-            "Anson Mount"
+            "Scott Adkins",
+            "Steven Cree",
+            "Hannah Ware"
           ],
           "director": [
-            "Jeff Wamester"
+            "James Nunn"
           ],
-          "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+          "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
           "trailers": [
             {
-              "source": "zG8TU7GTaoo",
+              "source": "8PAy3i9uU0A",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27419420",
+          "type": "movie",
+          "name": "Street Fighter",
+          "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+          "background": "https://images.metahub.space/background/medium/tt27419420/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Noah Centineo",
+            "Andrew Koji",
+            "Callina Liang"
+          ],
+          "director": [
+            "Kitao Sakurai"
+          ],
+          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+          "trailers": [
+            {
+              "source": "U6sbm1OaJb8",
               "type": "Trailer"
             }
           ]
@@ -353,202 +380,30 @@
           ]
         },
         {
-          "id": "tt27419420",
+          "id": "tt38807532",
           "type": "movie",
-          "name": "Street Fighter",
-          "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-          "background": "https://images.metahub.space/background/medium/tt27419420/img",
+          "name": "Batman Knightfall Part 2: Knightquest",
+          "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
+          "background": "https://images.metahub.space/background/medium/tt38807532/img",
           "releaseInfo": "2026",
           "genres": [
-            "Action"
-          ],
-          "imdbRating": "6.5",
-          "cast": [
-            "Noah Centineo",
-            "Andrew Koji",
-            "Callina Liang"
-          ],
-          "director": [
-            "Kitao Sakurai"
-          ],
-          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-          "trailers": [
-            {
-              "source": "U6sbm1OaJb8",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt27988879",
-          "type": "movie",
-          "name": "Ramayana",
-          "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
-          "background": "https://images.metahub.space/background/medium/tt27988879/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
+            "Animation",
             "Adventure",
-            "Drama"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Ranbir Kapoor",
-            "Yash",
-            "Sai Pallavi"
-          ],
-          "director": [
-            "Nitesh Tiwari"
-          ],
-          "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-          "trailers": [
-            {
-              "source": "AYkPRN874m8",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt31349844",
-          "type": "movie",
-          "name": "Runner",
-          "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
-          "background": "https://images.metahub.space/background/medium/tt31349844/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Thriller"
+            "Crime"
           ],
           "imdbRating": "8.0",
           "cast": [
-            "Alan Ritchson",
-            "Owen Wilson",
-            "Rodrigo Santoro"
+            "Jack Griffo",
+            "Michael Mando",
+            "Anson Mount"
           ],
           "director": [
-            "Scott Waugh"
+            "Jeff Wamester"
           ],
-          "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+          "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
           "trailers": [
             {
-              "source": "B6Z9MM1LhEA",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt20969586",
-          "type": "movie",
-          "name": "Thunderbolts*",
-          "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
-          "background": "https://images.metahub.space/background/medium/tt20969586/img",
-          "releaseInfo": "2025",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Crime"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Florence Pugh",
-            "Sebastian Stan",
-            "Julia Louis-Dreyfus"
-          ],
-          "director": [
-            "Jake Schreier"
-          ],
-          "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
-          "trailers": [
-            {
-              "source": "7rs_HhSA7XY",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt16995302",
-          "type": "movie",
-          "name": "The Man with the Bag",
-          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-          "background": "https://images.metahub.space/background/medium/tt16995302/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.4",
-          "cast": [
-            "Arnold Schwarzenegger",
-            "Alan Ritchson",
-            "Awkwafina"
-          ],
-          "director": [
-            "Adam Shankman"
-          ],
-          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-          "trailers": [
-            {
-              "source": "PEVkJHLq4rQ",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt35866986",
-          "type": "movie",
-          "name": "How to Rob a Bank",
-          "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-          "background": "https://images.metahub.space/background/medium/tt35866986/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
-          ],
-          "imdbRating": "6.7",
-          "cast": [
-            "Nicholas Hoult",
-            "Tati Gabrielle",
-            "John C. Reilly"
-          ],
-          "director": [
-            "David Leitch"
-          ],
-          "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-          "trailers": [
-            {
-              "source": "MVvWKh336m4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt32268691",
-          "type": "movie",
-          "name": "Onslaught",
-          "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
-          "background": "https://images.metahub.space/background/medium/tt32268691/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Horror",
-            "Sci-Fi"
-          ],
-          "imdbRating": "5.8",
-          "cast": [
-            "Adria Arjona",
-            "Dan Stevens",
-            "Eric Wareheim"
-          ],
-          "director": [
-            "Adam Wingard"
-          ],
-          "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-          "trailers": [
-            {
-              "source": "AMLCbpM1fRQ",
+              "source": "zG8TU7GTaoo",
               "type": "Trailer"
             }
           ]
@@ -583,6 +438,179 @@
           ]
         },
         {
+          "id": "tt31349844",
+          "type": "movie",
+          "name": "Runner",
+          "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
+          "background": "https://images.metahub.space/background/medium/tt31349844/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Thriller"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Alan Ritchson",
+            "Owen Wilson",
+            "Rodrigo Santoro"
+          ],
+          "director": [
+            "Scott Waugh"
+          ],
+          "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+          "trailers": [
+            {
+              "source": "B6Z9MM1LhEA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27988879",
+          "type": "movie",
+          "name": "Ramayana",
+          "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+          "background": "https://images.metahub.space/background/medium/tt27988879/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Ranbir Kapoor",
+            "Yash",
+            "Sai Pallavi"
+          ],
+          "director": [
+            "Nitesh Tiwari"
+          ],
+          "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+          "trailers": [
+            {
+              "source": "AYkPRN874m8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt16995302",
+          "type": "movie",
+          "name": "The Man with the Bag",
+          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+          "background": "https://images.metahub.space/background/medium/tt16995302/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime"
+          ],
+          "imdbRating": "6.4",
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Alan Ritchson",
+            "Awkwafina"
+          ],
+          "director": [
+            "Adam Shankman"
+          ],
+          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+          "trailers": [
+            {
+              "source": "PEVkJHLq4rQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9601292",
+          "type": "movie",
+          "name": "Hotel Tehran",
+          "poster": "https://images.metahub.space/poster/medium/tt9601292/img",
+          "background": "https://images.metahub.space/background/medium/tt9601292/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "imdbRating": "5.8",
+          "cast": [
+            "Liam Neeson",
+            "Wes Chatham",
+            "Titus Welliver"
+          ],
+          "director": [
+            "Guy Moshe"
+          ],
+          "description": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war-torn ex-CIA operatives set out to Tehran to take down a life-changing score.",
+          "trailers": [
+            {
+              "source": "l5Luvr9TRRc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt20969586",
+          "type": "movie",
+          "name": "Thunderbolts*",
+          "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
+          "background": "https://images.metahub.space/background/medium/tt20969586/img",
+          "releaseInfo": "2025",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Crime"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Florence Pugh",
+            "Sebastian Stan",
+            "Julia Louis-Dreyfus"
+          ],
+          "director": [
+            "Jake Schreier"
+          ],
+          "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+          "trailers": [
+            {
+              "source": "7rs_HhSA7XY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt35866986",
+          "type": "movie",
+          "name": "How to Rob a Bank",
+          "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+          "background": "https://images.metahub.space/background/medium/tt35866986/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdbRating": "6.7",
+          "cast": [
+            "Nicholas Hoult",
+            "Tati Gabrielle",
+            "John C. Reilly"
+          ],
+          "director": [
+            "David Leitch"
+          ],
+          "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+          "trailers": [
+            {
+              "source": "MVvWKh336m4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt32432428",
           "type": "movie",
           "name": "Violent Night 2",
@@ -611,27 +639,62 @@
           ]
         },
         {
-          "id": "tt5950044",
+          "id": "tt32268691",
           "type": "movie",
-          "name": "Superman",
-          "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
-          "background": "https://images.metahub.space/background/medium/tt5950044/img",
-          "releaseInfo": "2025",
+          "name": "Onslaught",
+          "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
+          "background": "https://images.metahub.space/background/medium/tt32268691/img",
+          "releaseInfo": "2026",
           "genres": [
             "Action",
-            "Adventure",
+            "Horror",
             "Sci-Fi"
           ],
-          "imdbRating": "7.3",
+          "imdbRating": "5.8",
           "cast": [
-            "David Corenswet",
-            "Rachel Brosnahan",
-            "Nicholas Hoult"
+            "Adria Arjona",
+            "Dan Stevens",
+            "Eric Wareheim"
           ],
           "director": [
-            "James Gunn"
+            "Adam Wingard"
           ],
-          "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
+          "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+          "trailers": [
+            {
+              "source": "AMLCbpM1fRQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt21285562",
+          "type": "movie",
+          "name": "The Dog Stars",
+          "poster": "https://images.metahub.space/poster/medium/tt21285562/img",
+          "background": "https://images.metahub.space/background/medium/tt21285562/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Jacob Elordi",
+            "Margaret Qualley",
+            "Josh Brolin"
+          ],
+          "director": [
+            "Ridley Scott"
+          ],
+          "description": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+          "trailers": [
+            {
+              "source": "-xSxaE1ClEE",
+              "type": "Trailer"
+            }
+          ]
         },
         {
           "id": "tt1375666",
@@ -1671,64 +1734,6 @@
           "trailers": [
             {
               "source": "3CqymRQ1uUU",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1392170",
-          "type": "movie",
-          "name": "The Hunger Games",
-          "poster": "https://images.metahub.space/poster/medium/tt1392170/img",
-          "background": "https://images.metahub.space/background/medium/tt1392170/img",
-          "releaseInfo": "2012",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Sci-Fi"
-          ],
-          "imdbRating": "7.2",
-          "cast": [
-            "Jennifer Lawrence",
-            "Josh Hutcherson",
-            "Liam Hemsworth"
-          ],
-          "director": [
-            "Gary Ross"
-          ],
-          "description": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
-          "trailers": [
-            {
-              "source": "wLGOaKY5STw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0478970",
-          "type": "movie",
-          "name": "Ant-Man",
-          "poster": "https://images.metahub.space/poster/medium/tt0478970/img",
-          "background": "https://images.metahub.space/background/medium/tt0478970/img",
-          "releaseInfo": "2015",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Sci-Fi"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Paul Rudd",
-            "Michael Douglas",
-            "Corey Stoll"
-          ],
-          "director": [
-            "Peyton Reed"
-          ],
-          "description": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world.",
-          "trailers": [
-            {
-              "source": "cx3joJnXydc",
               "type": "Trailer"
             }
           ]

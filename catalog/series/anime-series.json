@@ -28,31 +28,28 @@
       ]
     },
     {
-      "id": "tt0388629",
+      "id": "tt0434665",
       "type": "series",
-      "name": "One Piece",
-      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
-      "background": "https://images.metahub.space/background/medium/tt0388629/img",
-      "releaseInfo": "1999–",
+      "name": "Bleach",
+      "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
+      "background": "https://images.metahub.space/background/medium/tt0434665/img",
+      "releaseInfo": "2004–2012",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.8",
+      "imdbRating": "8.3",
       "cast": [
-        "Mayumi Tanaka",
-        "Akemi Okamura",
-        "Kazuya Nakai",
-        "Kappei Yamaguchi"
+        "Johnny Yong Bosch",
+        "Michelle Ruff",
+        "Stephanie Sheh"
       ],
-      "director": [
-        "Eiichirô Oda"
-      ],
-      "description": "A boy with a body like rubber sails with his crew in search of the greatest pirate treasure.",
+      "director": [],
+      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
       "trailers": [
         {
-          "source": "1KMcoJBMWE4",
+          "source": "0c4IoCA5fY0",
           "type": "Trailer"
         }
       ]
@@ -85,84 +82,132 @@
       ]
     },
     {
-      "id": "tt39123061",
+      "id": "tt32639706",
       "type": "series",
-      "name": "Koori no Jyouheki",
-      "poster": "https://images.metahub.space/poster/medium/tt39123061/img",
-      "background": "https://images.metahub.space/background/medium/tt39123061/img",
+      "name": "Blue Box",
+      "poster": "https://images.metahub.space/poster/medium/tt32639706/img",
+      "background": "https://images.metahub.space/background/medium/tt32639706/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Zach Aguilar",
+        "Xanthe Huynh",
+        "Reina Ueda"
+      ],
+      "director": [],
+      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+      "trailers": [
+        {
+          "source": "tcK9Eghsfq8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt43650242",
+      "type": "series",
+      "name": "Even the Student Council Has Its Holes!",
+      "poster": "https://images.metahub.space/poster/medium/tt43650242/img",
+      "background": "https://images.metahub.space/background/medium/tt43650242/img",
       "releaseInfo": "2026–",
       "genres": [
         "Animation",
-        "Romance"
+        "Comedy"
       ],
-      "imdbRating": "8.7",
       "cast": [
-        "Chiaki Kobayashi",
-        "Shoya Chiba",
-        "Anna Nagase"
+        "Yu Kobayashi",
+        "Makoto Koichi",
+        "Hitomi Ueda"
       ],
       "director": [],
-      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+      "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
       "trailers": [
         {
-          "source": "NXhYsJFZ8bE",
+          "source": "VTRVLnzhl90",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt5607616",
+      "id": "tt0388629",
       "type": "series",
-      "name": "Re: Zero - Starting Life in Another World",
-      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
-      "background": "https://images.metahub.space/background/medium/tt5607616/img",
-      "releaseInfo": "2016–",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Yusuke Kobayashi",
-        "Rie Takahashi",
-        "Rie Murakawa"
-      ],
-      "director": [],
-      "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
-      "trailers": [
-        {
-          "source": "P4l9d-rlD4o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0434665",
-      "type": "series",
-      "name": "Bleach",
-      "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
-      "background": "https://images.metahub.space/background/medium/tt0434665/img",
-      "releaseInfo": "2004–2012",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "background": "https://images.metahub.space/background/medium/tt0388629/img",
+      "releaseInfo": "1999–",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.3",
+      "imdbRating": "8.8",
       "cast": [
-        "Johnny Yong Bosch",
-        "Michelle Ruff",
-        "Stephanie Sheh"
+        "Mayumi Tanaka",
+        "Akemi Okamura",
+        "Kazuya Nakai",
+        "Kappei Yamaguchi"
       ],
-      "director": [],
-      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
+      "director": [
+        "Eiichirô Oda"
+      ],
+      "description": "A boy with a body like rubber sails with his crew in search of the greatest pirate treasure.",
       "trailers": [
         {
-          "source": "0c4IoCA5fY0",
+          "source": "1KMcoJBMWE4",
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detective Conan",
+      "poster": "https://images.metahub.space/poster/medium/tt0131179/img",
+      "background": "https://images.metahub.space/background/medium/tt0131179/img",
+      "releaseInfo": "1996–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Minami Takayama",
+        "Wakana Yamazaki",
+        "Hoang Khuyet"
+      ],
+      "director": [],
+      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+      "trailers": [
+        {
+          "source": "1xl1fQJbl1Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39394153",
+      "type": "series",
+      "name": "Firefly Wedding",
+      "poster": "https://images.metahub.space/poster/medium/tt39394153/img",
+      "background": "https://images.metahub.space/background/medium/tt39394153/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "History",
+        "Romance"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Kôki Uchiyama",
+        "Lynn"
+      ],
+      "director": [],
+      "description": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both."
     },
     {
       "id": "tt2359704",
@@ -192,75 +237,31 @@
       ]
     },
     {
-      "id": "tt39395275",
+      "id": "tt12590266",
       "type": "series",
-      "name": "Dragon Ball Super: Beerus",
-      "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
-      "background": "https://images.metahub.space/background/medium/tt39395275/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation"
-      ],
-      "imdbRating": "9.6",
-      "cast": [
-        "Kôichi Yamadera",
-        "Masako Nozawa",
-        "Ryô Horikawa"
-      ],
-      "director": [],
-      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth. Remastered and re-edited version of Dragon Ball Super.",
-      "trailers": [
-        {
-          "source": "lJMXyiENRAM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
-      "background": "https://images.metahub.space/background/medium/tt43613803/img",
-      "releaseInfo": "2026–",
+      "name": "Cyberpunk: Edgerunners",
+      "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
+      "background": "https://images.metahub.space/background/medium/tt12590266/img",
+      "releaseInfo": "2022–",
       "genres": [
         "Animation",
-        "Sci-Fi",
-        "Thriller"
+        "Action",
+        "Adventure"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "8.5",
       "cast": [
+        "Kentarô Tone",
         "Koki Uchiyama",
-        "Jun'ya Enoki",
-        "Aya Endô"
+        "Momoka Terasawa"
       ],
       "director": [],
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
       "trailers": [
         {
-          "source": "2Qg_AfPF2sM",
+          "source": "JtqIas3bYhg",
           "type": "Trailer"
         }
       ]
-    },
-    {
-      "id": "tt39394153",
-      "type": "series",
-      "name": "Firefly Wedding",
-      "poster": "https://images.metahub.space/poster/medium/tt39394153/img",
-      "background": "https://images.metahub.space/background/medium/tt39394153/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "History",
-        "Romance"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Kôki Uchiyama",
-        "Lynn"
-      ],
-      "director": [],
-      "description": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both."
     },
     {
       "id": "tt13196080",
@@ -317,31 +318,6 @@
       ]
     },
     {
-      "id": "tt43650242",
-      "type": "series",
-      "name": "Even the Student Council Has Its Holes!",
-      "poster": "https://images.metahub.space/poster/medium/tt43650242/img",
-      "background": "https://images.metahub.space/background/medium/tt43650242/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "cast": [
-        "Yu Kobayashi",
-        "Makoto Koichi",
-        "Hitomi Ueda"
-      ],
-      "director": [],
-      "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
-      "trailers": [
-        {
-          "source": "VTRVLnzhl90",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt12343534",
       "type": "series",
       "name": "Jujutsu Kaisen",
@@ -370,113 +346,28 @@
       ]
     },
     {
-      "id": "tt1480925",
+      "id": "tt43613803",
       "type": "series",
-      "name": "Bakemonogatari",
-      "poster": "https://images.metahub.space/poster/medium/tt1480925/img",
-      "background": "https://images.metahub.space/background/medium/tt1480925/img",
-      "releaseInfo": "2009–2013",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Hiroshi Kamiya",
-        "Eri Kitamura",
-        "Yuka Iguchi"
-      ],
-      "director": [],
-      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
-      "trailers": [
-        {
-          "source": "PugZi9QKL64",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt33334216",
-      "type": "series",
-      "name": "The Exiled Heavy Knight Knows How to Game the System",
-      "poster": "https://images.metahub.space/poster/medium/tt33334216/img",
-      "background": "https://images.metahub.space/background/medium/tt33334216/img",
+      "name": "Fool Night",
+      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
+      "background": "https://images.metahub.space/background/medium/tt43613803/img",
       "releaseInfo": "2026–",
       "genres": [
         "Animation",
-        "Action",
-        "Adventure"
+        "Sci-Fi",
+        "Thriller"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "8.1",
       "cast": [
-        "Takeo Otsuka",
-        "Shion Wakayama",
-        "Natsuko Abe"
+        "Koki Uchiyama",
+        "Jun'ya Enoki",
+        "Aya Endô"
       ],
       "director": [],
-      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
+      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
       "trailers": [
         {
-          "source": "mcZRE6a2XgU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt13884052",
-      "type": "series",
-      "name": "The Detective Is Already Dead",
-      "poster": "https://images.metahub.space/poster/medium/tt13884052/img",
-      "background": "https://images.metahub.space/background/medium/tt13884052/img",
-      "releaseInfo": "2021–2026",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "5.7",
-      "cast": [
-        "Arata Nagai",
-        "Austin Tindle",
-        "Akiko Tanimae"
-      ],
-      "director": [],
-      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
-      "trailers": [
-        {
-          "source": "MghFONe--0Q",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt22248376",
-      "type": "series",
-      "name": "Frieren: Beyond Journey's End",
-      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
-      "background": "https://images.metahub.space/background/medium/tt22248376/img",
-      "releaseInfo": "2023–",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "8.8",
-      "cast": [
-        "Atsumi Tanezaki",
-        "Kana Ichinose",
-        "Mallorie Rodak",
-        "Jill Harris"
-      ],
-      "director": [
-        "Tsukasa Abe",
-        "Kanehito Yamada"
-      ],
-      "description": "An elf mage who outlives her fellow heroes sets out to understand the people she lost.",
-      "trailers": [
-        {
-          "source": "qgQunxD0qCk",
+          "source": "2Qg_AfPF2sM",
           "type": "Trailer"
         }
       ]
@@ -694,33 +585,6 @@
       "trailers": [
         {
           "source": "UCFBsLagBPk",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0131179",
-      "type": "series",
-      "name": "Detective Conan",
-      "poster": "https://images.metahub.space/poster/medium/tt0131179/img",
-      "background": "https://images.metahub.space/background/medium/tt0131179/img",
-      "releaseInfo": "1996–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Minami Takayama",
-        "Wakana Yamazaki",
-        "Hoang Khuyet"
-      ],
-      "director": [],
-      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-      "trailers": [
-        {
-          "source": "1xl1fQJbl1Y",
           "type": "Trailer"
         }
       ]
@@ -1057,6 +921,37 @@
       ]
     },
     {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "background": "https://images.metahub.space/background/medium/tt22248376/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.8",
+      "cast": [
+        "Atsumi Tanezaki",
+        "Kana Ichinose",
+        "Mallorie Rodak",
+        "Jill Harris"
+      ],
+      "director": [
+        "Tsukasa Abe",
+        "Kanehito Yamada"
+      ],
+      "description": "An elf mage who outlives her fellow heroes sets out to understand the people she lost.",
+      "trailers": [
+        {
+          "source": "qgQunxD0qCk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt8433216",
       "type": "series",
       "name": "Super Dragon Ball Heroes",
@@ -1195,6 +1090,33 @@
       ]
     },
     {
+      "id": "tt5607616",
+      "type": "series",
+      "name": "Re: Zero - Starting Life in Another World",
+      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+      "background": "https://images.metahub.space/background/medium/tt5607616/img",
+      "releaseInfo": "2016–",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Yusuke Kobayashi",
+        "Rie Takahashi",
+        "Rie Murakawa"
+      ],
+      "director": [],
+      "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
+      "trailers": [
+        {
+          "source": "P4l9d-rlD4o",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt6348126",
       "type": "series",
       "name": "Beyblade Burst",
@@ -1217,33 +1139,6 @@
       "trailers": [
         {
           "source": "uH5uQAcSSz8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt12590266",
-      "type": "series",
-      "name": "Cyberpunk: Edgerunners",
-      "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
-      "background": "https://images.metahub.space/background/medium/tt12590266/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "Kentarô Tone",
-        "Koki Uchiyama",
-        "Momoka Terasawa"
-      ],
-      "director": [],
-      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
-      "trailers": [
-        {
-          "source": "JtqIas3bYhg",
           "type": "Trailer"
         }
       ]
@@ -1356,6 +1251,33 @@
       "trailers": [
         {
           "source": "cjcblaS1gwc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1480925",
+      "type": "series",
+      "name": "Bakemonogatari",
+      "poster": "https://images.metahub.space/poster/medium/tt1480925/img",
+      "background": "https://images.metahub.space/background/medium/tt1480925/img",
+      "releaseInfo": "2009–2013",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Hiroshi Kamiya",
+        "Eri Kitamura",
+        "Yuka Iguchi"
+      ],
+      "director": [],
+      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+      "trailers": [
+        {
+          "source": "PugZi9QKL64",
           "type": "Trailer"
         }
       ]
@@ -1636,6 +1558,87 @@
       "trailers": [
         {
           "source": "1fSp8NJEw34",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0421357",
+      "type": "series",
+      "name": "Fullmetal Alchemist",
+      "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
+      "background": "https://images.metahub.space/background/medium/tt0421357/img",
+      "releaseInfo": "2003–2004",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Aaron Dismuke",
+        "Romi Park",
+        "Rie Kugimiya"
+      ],
+      "director": [],
+      "description": "Two young brothers are raised as alchemists, but when they are severely injured trying to perform a forbidden act, they begin searching for the one thing that can save them; the fabled philosopher's stone.",
+      "trailers": [
+        {
+          "source": "35cs5zFr2h8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9054364",
+      "type": "series",
+      "name": "That Time I Got Reincarnated as a Slime",
+      "poster": "https://images.metahub.space/poster/medium/tt9054364/img",
+      "background": "https://images.metahub.space/background/medium/tt9054364/img",
+      "releaseInfo": "2018–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Miho Okasaki",
+        "Megumi Toyoguchi",
+        "Mao Ichimichi"
+      ],
+      "director": [],
+      "description": "Corporate worker Mikami Satoru is stabbed by a random killer, and is reborn to an alternate world. But he turns out to be reborn a slime! Thrown into this new world with the name Rimuru, he begins his quest to create a world that’s welcoming to all races.",
+      "trailers": [
+        {
+          "source": "uOzwqb74K34",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7263328",
+      "type": "series",
+      "name": "Classroom of the Elite",
+      "poster": "https://images.metahub.space/poster/medium/tt7263328/img",
+      "background": "https://images.metahub.space/background/medium/tt7263328/img",
+      "releaseInfo": "2017–",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Shoya Chiba",
+        "Akari Kitô",
+        "Nao Toyama"
+      ],
+      "director": [],
+      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system.",
+      "trailers": [
+        {
+          "source": "RTvdxGyWV6c",
           "type": "Trailer"
         }
       ]

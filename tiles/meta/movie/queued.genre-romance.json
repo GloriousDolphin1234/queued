@@ -15,13 +15,14 @@
           "background": "https://images.metahub.space/background/medium/tt34966140/img",
           "releaseInfo": "2026",
           "genres": [
-            "Comedy"
+            "Comedy",
+            "Drama"
           ],
-          "imdbRating": "6.9",
+          "imdbRating": "6.8",
           "cast": [
             "Robert De Niro",
             "Ben Stiller",
-            "Beanie Feldstein"
+            "Ariana Grande"
           ],
           "director": [
             "John Hamburg"
@@ -30,6 +31,34 @@
           "trailers": [
             {
               "source": "9CKu3WoMYCg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt33044571",
+          "type": "movie",
+          "name": "Aakasamlo Oka Tara",
+          "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
+          "background": "https://images.metahub.space/background/medium/tt33044571/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "cast": [
+            "Keshav Deepak",
+            "Shruti Haasan",
+            "Dulquer Salmaan"
+          ],
+          "director": [
+            "Pavan Sadineni"
+          ],
+          "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+          "trailers": [
+            {
+              "source": "qeKB7vEpcM8",
               "type": "Trailer"
             }
           ]
@@ -93,84 +122,33 @@
           ]
         },
         {
-          "id": "tt33044571",
+          "id": "tt14905854",
           "type": "movie",
-          "name": "Aakasamlo Oka Tara",
-          "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
-          "background": "https://images.metahub.space/background/medium/tt33044571/img",
-          "releaseInfo": "2026",
+          "name": "Hamnet",
+          "poster": "https://images.metahub.space/poster/medium/tt14905854/img",
+          "background": "https://images.metahub.space/background/medium/tt14905854/img",
+          "releaseInfo": "2025",
           "genres": [
-            "Action",
-            "Adventure",
-            "Drama"
-          ],
-          "cast": [
-            "Keshav Deepak",
-            "Shruti Haasan",
-            "Dulquer Salmaan"
-          ],
-          "director": [
-            "Pavan Sadineni"
-          ],
-          "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-          "trailers": [
-            {
-              "source": "qeKB7vEpcM8",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt29611136",
-          "type": "movie",
-          "name": "Wicker",
-          "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-          "background": "https://images.metahub.space/background/medium/tt29611136/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Comedy",
+            "Biography",
             "Drama",
-            "Fantasy"
+            "History"
           ],
-          "imdbRating": "7.4",
+          "imdbRating": "7.7",
           "cast": [
-            "Olivia Colman",
-            "Alexander Skarsgård",
-            "Elizabeth Debicki"
+            "Jessie Buckley",
+            "Paul Mescal",
+            "Zac Wishart"
           ],
           "director": [
-            "Alex Huston Fischer",
-            "Eleanor Wilson"
+            "Chloé Zhao"
           ],
-          "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+          "description": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
           "trailers": [
             {
-              "source": "kA9NfV4pM_Q",
+              "source": "xYcgQMxQwmk",
               "type": "Trailer"
             }
           ]
-        },
-        {
-          "id": "tt26439541",
-          "type": "movie",
-          "name": "Irandu Vaanam",
-          "poster": "https://images.metahub.space/poster/medium/tt26439541/img",
-          "background": "https://images.metahub.space/background/medium/tt26439541/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Romance",
-            "Fantasy",
-            "Science Fiction"
-          ],
-          "cast": [
-            "Vishnu Vishal",
-            "Mamitha Baiju",
-            "Munishkanth"
-          ],
-          "director": [
-            "Ram Kumar"
-          ],
-          "description": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love."
         },
         {
           "id": "tt0120338",
@@ -1728,6 +1706,35 @@
           "trailers": [
             {
               "source": "17KJk3ErIx0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0077631",
+          "type": "movie",
+          "name": "Grease",
+          "poster": "https://images.metahub.space/poster/medium/tt0077631/img",
+          "background": "https://images.metahub.space/background/medium/tt0077631/img",
+          "releaseInfo": "1978",
+          "genres": [
+            "Comedy",
+            "Musical",
+            "Romance"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "John Travolta",
+            "Olivia Newton-John",
+            "Stockard Channing"
+          ],
+          "director": [
+            "Randal Kleiser"
+          ],
+          "description": "Australian good girl Sandy and greaser Danny fell in love over the summer. But when they unexpectedly discover they're now in the same high school, will they be able to rekindle their romance despite their eccentric friends?",
+          "trailers": [
+            {
+              "source": "THd96gHV7Tg",
               "type": "Trailer"
             }
           ]

@@ -786,36 +786,6 @@
       ]
     },
     {
-      "id": "tt0169858",
-      "type": "movie",
-      "name": "Neon Genesis Evangelion: The End of Evangelion",
-      "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
-      "background": "https://images.metahub.space/background/medium/tt0169858/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Animation",
-        "Action",
-        "Drama"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Megumi Ogata",
-        "Megumi Hayashibara",
-        "Yûko Miyamura"
-      ],
-      "director": [
-        "Hideaki Anno",
-        "Kazuya Tsurumaki"
-      ],
-      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
-      "trailers": [
-        {
-          "source": "J8t48KMGCo4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0167404",
       "type": "movie",
       "name": "The Sixth Sense",
@@ -1040,6 +1010,36 @@
       "trailers": [
         {
           "source": "wO44qBPBG4c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+      "background": "https://images.metahub.space/background/medium/tt0169858/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Megumi Ogata",
+        "Megumi Hayashibara",
+        "Yûko Miyamura"
+      ],
+      "director": [
+        "Hideaki Anno",
+        "Kazuya Tsurumaki"
+      ],
+      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+      "trailers": [
+        {
+          "source": "J8t48KMGCo4",
           "type": "Trailer"
         }
       ]
