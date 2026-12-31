@@ -97,8 +97,10 @@ window.Studio = (() => {
   // Apps list a row as movies or series. Unless it was set by hand, that is the kind most of its titles have.
   S.kindFor = (r) => { const { o, a, g, ...x } = r, l = Q.compile({ v: 1, rows: [x] }, S.sources)[0].metas; return !l.length ? r.t : l.filter((m) => m.type === 'series').length * 2 >= l.length ? 'series' : 'movie'; }; // a tie goes to series: AIOStreams can take series for films in a movies row
   function retype(p, prev) { for (const r of p.state.rows) if (prev.has(r.i) && prev.get(r.i) !== JSON.stringify([r.s, r.m]) && !(p.kinds || {})[r.i] && r.s.every((s) => S.sources[s])) r.t = S.kindFor(r); }
+  // The order in which covers came to the screen. Older ones keep their film still when one is added (studio-covers.js).
+  function arrive(p, was) { const had = new Set(p.seen || was), fresh = p.state.rows.filter((r) => r.g && !had.has(r.i)).map((r) => r.i).sort(); if (fresh.length && (was.length || p.seen)) p.seen = [...(p.seen || was.sort()), ...fresh].slice(-600); }
   S.edit = (fn, undoText, key) => {
-    const before = snap(), was = JSON.stringify(S.profile().state); const prev = new Map(S.profile().state.rows.map((r) => [r.i, JSON.stringify([r.s, r.m])])); const old = S.profile(), had = old.state.rows.length ? S.shot(old) : null; fn(S.profile()); if (had && S.profile().id === old.id && !S.profile().state.rows.length) S.profile().last = had; retype(S.profile(), prev); S.store.profiles.forEach((p) => S.tidy(p.state));
+    const before = snap(), was = JSON.stringify(S.profile().state); const prev = new Map(S.profile().state.rows.map((r) => [r.i, JSON.stringify([r.s, r.m])])); const old = S.profile(), had = old.state.rows.length ? S.shot(old) : null; fn(S.profile()); if (had && S.profile().id === old.id && !S.profile().state.rows.length) S.profile().last = had; if (S.profile().id === old.id) arrive(old, [...prev.keys()]); retype(S.profile(), prev); S.store.profiles.forEach((p) => S.tidy(p.state));
     S.store.profiles.forEach((p) => { if (p.auto && p.id === S.store.active && JSON.stringify(p.state) !== was) delete p.auto; });
     if (snap() === before) { S.refresh(); return; }
     const joined = key && key === lastKey && Date.now() - lastAt < 1500; lastKey = key || ''; lastAt = Date.now();

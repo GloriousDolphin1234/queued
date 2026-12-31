@@ -27,7 +27,7 @@ const designs = await pages[0].evaluate(async () => {
   const all = (words) => { const p = S.profile(); for (const r of p.state.rows) if (r.g && !r.o) { const x = S.publicCover(r, p); if (!x) continue; const c = S.coverOf(r, p); if (c.community || c.photo) continue; if (words) add(c); add(S.wordless(c)); } };
   const fresh = async () => { S.seed(); S.changed(); await S.load(S.neededIds()); };
   for (const l of window.QueuedLooks.LIST) { await fresh(); await S.arrange(l); all(true); }
-  await fresh(); for (const g of S.shelfSets()) S.put(g, {}); await S.load(S.neededIds()); await wait(200); all(true);
+  await fresh(); for (const g of S.shelfSets()) S.put(g, {}); await S.load(S.neededIds()); await wait(200); all(true); S.wear(null, null, 'Original'); all(true);
   for (const t of Y.LIST) { await fresh(); S.wear(null, { theme: t.id }, t.name); all(true); for (const shape of ['wide', 'poster', 'square']) { S.edit((p) => { for (const r of p.state.rows) if (r.g) S.setShape(p.state, r.g, shape); }); all(false); } }
   return out;
 });
@@ -44,6 +44,7 @@ const todo = Object.entries(designs), total = todo.length, SIZE = { wide: [480, 
 await mkdir(OUT, { recursive: true });
 await Promise.all(pages.map(async (page) => { for (let t; (t = todo.pop());) { const [k, c] = t; try { const b = Buffer.from(await page.evaluate(draw, { c, size: SIZE[c.shape] }), 'base64'); if (b[0] !== 0xff || b.length < 900) throw new Error('blank'); await writeFile(path.join(OUT, `${k}.jpg`), b); const { seed, shape, ...look } = c; made[k] = look; bytes += b.length; } catch (e) { failed.push(`${k} ${c.theme} ${c.title}: ${String(e.message).split('\n')[0]}`); } } }));
 await browser.close(); server.close();
-const keys = Object.keys(made).sort(); for (const f of await readdir(OUT)) if (f.endsWith('.jpg') && !made[f.slice(0, -4)]) await rm(path.join(OUT, f)); // drawn by an earlier run, no longer used
-await writeFile(path.join(OUT, 'list.json'), JSON.stringify(keys) + '\n'); await writeFile(path.join(OUT, 'looks.json'), JSON.stringify(Object.fromEntries(keys.map((k) => [k, made[k]]))) + '\n');
+// Covers of earlier runs stay, files and designs both: somebody's installed screen may point at them.
+const past = JSON.parse(await readFile(path.join(OUT, 'looks.json'), 'utf8').catch(() => '{}')), files = new Set(await readdir(OUT)); for (const k in past) if (!made[k] && files.has(`${k}.jpg`)) made[k] = past[k];
+const keys = Object.keys(made).sort(); await writeFile(path.join(OUT, 'list.json'), JSON.stringify(keys) + '\n'); await writeFile(path.join(OUT, 'looks.json'), JSON.stringify(Object.fromEntries(keys.map((k) => [k, made[k]]))) + '\n');
 console.log(`${keys.length} of ${total} covers, ${(bytes / 1e6).toFixed(1)} MB`); if (failed.length) { console.error(failed.join('\n')); process.exitCode = 1; }

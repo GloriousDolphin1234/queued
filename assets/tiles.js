@@ -135,19 +135,20 @@
       const w = Math.min(Math.sqrt(area * ratio) * (o.logo || 1) * want, box.w, room * ratio), h = w / ratio, k = w / lw; // the same weight for every logo, whatever its proportions
       const sub = o.showTitle === true && o.title ? T.set(T.recase(o.title, letters), { font, w: box.w, h: Math.max(24 * u, room - h - 26 * u), max: 46 * u * want, min: 14 * u, ls, lines: 2 }) : null, sh = sub ? sub.h + 26 * u : 0;
       const [x, y] = put(w, h + sh + lh), id = K.def((q) => `<g id="${q}-logo"/>`).slice(5, -1); K.defs.pop();
-      const paint = (fill, colours) => { const own = colours && !/url/.test(fill); return `<g transform="translate(${(x - lx * k).toFixed(2)} ${(y + lh - ly * k).toFixed(2)}) scale(${k.toFixed(5)})" fill="${own ? SVC[o.service][4] || fill : fill}">${own && o.service === 'youtube' ? '<path fill="#fff" d="M9 8h7.4v8H9z"/>' : ''}${own ? body.replace(/~(\d+)/g, `${id}g$1`) : body.replace(/<defs>.*?<\/defs>/g, '').replace(/ (fill|fill-opacity|opacity)="(?!none)[^"]*"/g, '')}</g>`; };
+      const paint = (fill, colours) => { const ref = /^url\((#.+)\)$/.exec(fill); if (ref) fill = K.def((q) => `<linearGradient id="${q}" href="${ref[1]}" gradientTransform="scale(${(1 / k).toFixed(5)}) translate(${(lx * k - x).toFixed(2)} ${(ly * k - y - lh).toFixed(2)})"/>`); /* gradients are laid out on the page, a logo in its own units */ const own = colours && !/url/.test(fill); return `<g transform="translate(${(x - lx * k).toFixed(2)} ${(y + lh - ly * k).toFixed(2)}) scale(${k.toFixed(5)})" fill="${own ? SVC[o.service][4] || fill : fill}">${own && o.service === 'youtube' ? '<path fill="#fff" d="M9 8h7.4v8H9z"/>' : ''}${own ? body.replace(/~(\d+)/g, `${id}g$1`) : body.replace(/<defs>.*?<\/defs>/g, '').replace(/ (fill|fill-opacity|opacity)="(?!none)[^"]*"/g, '')}</g>`; };
       if (sub) K.fonts.add(font);
       const subEl = (fill) => (sub ? `<text font-family="${T.family(font)}" font-size="${n(sub.size)}" text-anchor="${anchor}" fill="${fill}">${sub.lines.map((l, i) => `<tspan x="${n(align === 'left' ? x : align === 'right' ? x + w : x + w / 2)}" y="${n(y + lh + h + 26 * u + (i * sub.lh + f.cap) * sub.size)}">${esc(l)}</tspan>`).join('')}</text>` : '');
       return { x, y: y + lh, w, h: h + sh, size: h, lines: [], logo: true, font, tag: (fill) => labelEl(x, y, w, fill), el: (fill, attrs = '', dx = 0, dy = 0, colours) => { const g = paint(fill, colours === true) + subEl(fill) + (colours === 'bare' ? '' : labelEl(x, y, w, d.labelFill || fill, 'opacity=".85"')); return `<g ${dx || dy ? `transform="translate(${n(dx)} ${n(dy)})"` : ''} ${attrs}>${g}</g>`; } };
     }
     const text = T.recase(o.showTitle === false ? '' : o.title || '', letters), set = (max) => T.set(text, { font, w: box.w, h: box.h - lh, max, min: 21 * u, lh: d.lh, ls, lines: d.lines });
-    let t = set(d.max * u); if (want !== 1 && t.size) t = set(t.size * want);
+    let t = set(d.max * u * Math.min(1, want)); if (want > 1 && t.size) t = set(t.size * want); // smaller lettering starts smaller, so long and short names of a set share a size
     if (t.size) K.fonts.add(font);
     const [x, y] = put(t.w, t.h + lh + f.desc * t.size * 0.35), top = y + lh, X = align === 'left' ? x : align === 'right' ? x + t.w : x + t.w / 2;
     const spans = (dx, dy) => t.lines.map((l, i) => `<tspan x="${n(X + dx + (align === 'center' ? (ls * t.size) / 2 : 0))}" y="${n(top + dy + (i * t.lh + f.cap) * t.size)}">${esc(l)}</tspan>`).join('');
     return { x, y: top, w: t.w, h: t.h, size: t.size, lines: t.lines, lh: t.lh, cap: f.cap, logo: false, font,
       tag: (fill) => labelEl(x, y, t.w, fill), el: (fill, attrs = '', dx = 0, dy = 0, bare) => (t.lines.length ? `<text font-family="${T.family(font)}" font-size="${n(t.size)}"${ls ? ` letter-spacing="${n(ls * t.size)}"` : ''} text-anchor="${anchor}" fill="${fill}" ${attrs}>${spans(dx, dy)}</text>` : '') + (bare === 'bare' ? '' : labelEl(x + dx, y + dy, t.w, d.labelFill || fill, 'opacity=".85"')) };
   }
+  const grey = (hex) => { const v = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)); return Math.max(...v) - Math.min(...v) < 28; }; // a set without colour keeps its logos plain too
   // A few words in a corner, on the side where the name is not.
   function corner(K, fill, place, y, font = 'grotesk') {
     const o = K.o, T = type(); if (!o.corner) return '';
@@ -258,7 +259,7 @@
       const nm = name(K, { x: W * 0.14, y: H * 0.24, w: W * 0.72, h: H * 0.5 }, { font: 'grotesk', max: 122, lh: 1.06, ls: -0.02, logo: 0.95, labelFill: K.c1 });
       const x = { left: nm.x, right: nm.x + nm.w - 88 * u, center: nm.x + nm.w / 2 - 44 * u }[K.o.align || 'center'], y = nm.y + nm.h + 44 * u;
       return K.rect(bg) + (pic ? G(K.rect('#000') + `<g style="mix-blend-mode:luminosity">${fill(K, pic)}</g>`, `style="isolation:isolate" opacity="${n(34 * (2 - K.v)) / 100}"`) + K.vignette(0.9, W / 2, H / 2, 0.1) : '') + K.glow(W * side, H * 1.05, W * 0.75, K.c1, 0.2 * (2 - K.v), H * 0.8) + grain(K, 0.34) + `<rect x="${n(m * 0.55)}" y="${n(m * 0.55)}" width="${n(W - m * 1.1)}" height="${n(H - m * 1.1)}" rx="${n(10 * u)}" fill="none" stroke="${ink}" stroke-opacity=".13" stroke-width="${n(1.6 * u)}"/>` +
-        nm.el(ink, '', 0, 0, true) + (nm.size ? `<rect x="${n(x)}" y="${n(y)}" width="${n(88 * u)}" height="${n(5 * u)}" fill="${K.c1}"/>` : '') + corner(K, ink, 'middle');
+        nm.el(ink, '', 0, 0, !(K.o.accent && grey(K.o.accent))) + (nm.size ? `<rect x="${n(x)}" y="${n(y)}" width="${n(88 * u)}" height="${n(5 * u)}" fill="${K.c1}"/>` : '') + corner(K, ink, 'middle');
     },
 
     // The row's own titles as a leaning wall, with a clear field of colour for the name.
@@ -285,7 +286,7 @@
     spotlight(K) {
       const { W, H, u, r } = K, pic = K.pics[0], bg = K.o.bg || '#07060a', w = wide(K);
       if (pic) {
-        const nm = name(K, { x: K.m, y: H * 0.36, w: w ? W * 0.62 : W - 2 * K.m, h: H * 0.64 - K.m }, { font: 'serif', max: 132, lh: 0.98, align: 'left', place: 'bottom', logo: 0.8 }), right = (K.o.align || 'left') === 'right', low = (K.o.place || 'bottom') !== 'top', v = K.v;
+        const nm = name(K, { x: K.m, y: H * 0.36, w: w ? W * 0.76 : W - 2 * K.m, h: H * 0.64 - K.m }, { font: 'serif', max: 132, lh: 0.98, align: 'left', place: 'bottom', logo: 0.8 }), right = (K.o.align || 'left') === 'right', low = (K.o.place || 'bottom') !== 'top', v = K.v;
         return K.rect(bg) + fill(K, pic) + K.rect(K.lin([[0, bg, 0], [0.42, bg, Math.min(1, 0.3 * v)], [1, bg, Math.min(1, 0.95 * v)]], 0, low ? H * 0.1 : H, 0, low ? H : H * 0.1)) + K.rect(K.rad(W * (right ? 0.32 : 0.68), H * 0.36, W * 0.85, [[0, bg, 0], [0.4, bg, 0], [1, bg, Math.min(1, 0.92 * v)]], H * 0.95)) + blend('soft-light', K.rect(K.lin([[0, K.c2, 0.5], [1, K.c1, 0.55]], 0, 0, W, H))) + grain(K, 0.16) +
           shadow(K, nm, 0.5) + nm.el('#fff8ee') + corner(K, '#fff8ee', 'bottom');
       }
@@ -331,7 +332,7 @@
         const bad = Math.abs(Math.log(pull / 1.18)) + (pull > 2.1 ? pull : 0); if (!best || bad < best.bad) best = { ls, sizes, pull, bad };
       }
       if (best.sizes.some((s) => s < 40 * u)) { const nm = name(K, box, { font, max: 300, letters: 'upper', lh: 0.98, plain: true }); return base + grain(K, 0.16) + nm.el(ink) + foot; }
-      const pull = Math.max(0.55, Math.min(1.95, best.pull)) * Math.min(1, want), used = best.sizes.reduce((a, s) => a + s * (f.cap + (low ? f.desc : 0)) * pull, 0) + gap * (best.ls.length - 1), place = o.place || 'bottom';
+      const pull = Math.max(0.55, Math.min(best.ls.length === 1 && best.pull < 2.7 ? 2.7 : 1.95, best.pull)) * Math.min(1, want), used = best.sizes.reduce((a, s) => a + s * (f.cap + (low ? f.desc : 0)) * pull, 0) + gap * (best.ls.length - 1), place = o.place || 'bottom';
       let y = box.y + (place === 'top' ? 0 : place === 'middle' ? (box.h - used) / 2 : box.h - used), out = ''; const y0 = y; K.fonts.add(font);
       best.ls.forEach((l, i) => { const s = best.sizes[i], h = s * f.cap * pull, sx = Math.min(1, want); out += `<text font-family="${T.family(font)}" font-size="${n(s)}" transform="translate(${n(o.align === 'right' ? box.x + box.w - wd(l) * s * sx : o.align === 'center' ? box.x + (box.w - wd(l) * s * sx) / 2 : box.x)} ${n(y + h)}) scale(${sx.toFixed(3)} ${pull.toFixed(4)})" fill="${ink}">${esc(l)}</text>`; y += s * (f.cap + (low ? f.desc : 0)) * pull + gap; });
       // Room left over is filled with the last line again, fading out of the frame.
@@ -488,6 +489,13 @@
       let out = ''; const shade = (p) => { const x = (p[0][0] + p[1][0] + p[2][0]) / 3 / W, y = (p[0][1] + p[1][1] + p[2][1]) / 3 / H, t = Math.max(0, Math.min(1, x * 0.55 + y * 0.45 + rnd(-0.13, 0.13))); return t < 0.5 ? mix(bg, c1, t * 2) : mix(c1, c2, (t - 0.5) * 2); };
       for (let j = 0; j <= rows; j++) for (let i = 0; i <= cols; i++) { const a = pt[j][i], b = pt[j][i + 1], c = pt[j + 1][i + 1], d = pt[j + 1][i]; for (const t of r() < 0.5 ? [[a, b, c], [a, c, d]] : [[a, b, d], [b, c, d]]) { const v = shade(t); out += `<path d="${poly(t)}" fill="${v}" stroke="${v}" stroke-width="1"/>`; } }
       return out + K.rect('#000', 0, 0, W, H, `opacity="${n(18 * K.v) / 100}"`) + shadow(K, hero, 0.4) + hero.el('#ffffff') + (sub ? sub.el('#ffffff') : '');
+    }, '#ffffff', 0.1],
+    '20s': ['2020s', '#ff5c8a', '#7a5cff', '#0d1030', 'wide', (W, H, w) => ({ x: W * 0.14, y: H * 0.26, w: W * 0.72, h: H * 0.48 }), 'grotesk', (K, { hero, sub, c1, c2, bg, W, H, u }) => { // glossy balls in front of soft light, the name on frosted glass
+      const k = Math.min(W, H), ball = (x, y, R, c, d) => `<circle cx="${n(x)}" cy="${n(y)}" r="${n(R)}" fill="${K.rad(x - R * 0.35, y - R * 0.42, R * 1.5, [[0, tone(c, 0.94, 0.5)], [0.28, c], [0.72, d], [1, tone(d, 0.3)]])}"/>`, mint = tone(mix(c2, '#2fe6c8', 0.85), 0.84);
+      const bx = W * 0.09, by = H * 0.2, bw = W * 0.82, bh = H * 0.6, rx = Math.min(bh / 2, k * 0.16), card = (fill, more = '') => `<rect x="${n(bx)}" y="${n(by)}" width="${n(bw)}" height="${n(bh)}" rx="${n(rx)}" fill="${fill}" ${more}/>`;
+      return K.rect(bg) + K.glow(W * 0.08, H * 0.1, W * 0.7, c2, 0.95, H * 0.95) + K.glow(W * 0.95, H * 0.95, W * 0.7, c1, 0.95, H * 0.95) + K.glow(W * 0.78, H * 0.02, W * 0.45, mint, 0.6, H * 0.6) +
+        ball(W * 0.13, H * 0.8, k * 0.2, c1, c2) + ball(W * 0.87, H * 0.23, k * 0.23, mint, c2) + ball(W * 0.6, H * 0.94, k * 0.09, '#ffc46b', c1) + ball(W * 0.36, H * 0.08, k * 0.07, '#ffc46b', c1) +
+        card(K.lin([[0, '#ffffff', 0.34], [1, '#ffffff', 0.1]], bx, by, bx + bw, by + bh), `stroke="#ffffff" stroke-opacity=".55" stroke-width="${n(3 * u)}"`) + card(tone(bg, 0.25), `opacity="${n(26 * K.v) / 100}"`) + shadow(K, hero, 0.4) + hero.el('#ffffff') + (sub ? sub.el('#ffffff') : '');
     }, '#ffffff', 0.1],
   };
   const pickEmblem = (K) => { const t = clean(K.o.title).toLowerCase().replace(/[-_/.]+/g, ' '); return (WORDS_EMBLEM.find(([, re]) => re.test(t)) || [['orbs', 'stack', 'arches', 'reel', 'prism', 'rays', 'planet'][Math.floor(K.r() * 7)]])[0]; };
@@ -716,6 +724,7 @@
     ['fantasy', /fantas|magic|dragon|fairy/], ['history', /histor|period|biograph|biopic|ancient|epics?\b/], ['adventure', /adventur|quest|treasure|explor/], ['action', /action|superhero|marvel|martial|explosi/], ['drama', /drama|tearjerker|emotional/],
   ];
   const WORDS_WALL = [['crimson', /watch ?list|my list|favou?rit|continue|must watch/], ['indigo', /trending.*(movie|film)|popular/], ['teal', /trending|top 10|tonight/], ['amber', /\bnew\b|fresh|latest|just added|releases/], ['plum', /award|oscar|critic|acclaim|best/], ['emerald', /hidden|\bgems?\b|discover|recommend|for you/], ['slate', /classic|\b(19|20)\d0s\b|decade|vintage/], ['rose', /random|surprise|mood/]];
+  const ANIME = [[/best|top/, ['#4a1c6e', '#ff9ac0'], '#c03ad0'], [/new|latest|airing/, ['#0c5a6a', '#a8f0d8'], '#0fa3a0'], [/movie|film/, ['#7a1e3c', '#ffbe8a'], '#e0506a'], [/action|adventure|shonen|sport/, ['#8a2f10', '#ffd27a'], '#e8701c'], [/roman|love|slice/, ['#8a1f5a', '#ffb8cc'], '#e83a8a'], [/fantas|magic|isekai/, ['#1c4a8a', '#a8d8ff'], '#2f7fe0'], [/comed/, ['#4a6a14', '#f4ee9a'], '#8aa81c'], [/\d0s|classic/, ['#3a2a8a', '#ffb0a0'], '#7a4ae8'], [/ghibli/, ['#14603c', '#e8f0b0'], '#1f9a5c'], [/series|show/, ['#2a3a9a', '#c8b8ff'], '#4a5af0']];
   const find = (list, text) => (list.find(([, re]) => re.test(text)) || [])[0];
   // "Netflix" or "Netflix series" is the service itself, so its logo can stand for the name; "Dad's Netflix picks" is not.
   const serviceOnly = (title) => { const t = clean(title).toLowerCase().replace(/[-_/.]+/g, ' ').trim(), hit = WORDS_SERVICE.find(([, re]) => re.test(t)); return hit && !t.replace(hit[1], ' ').replace(/\+|\bplus\b|\btv\b|\bmax\b|\bvideo\b|\boriginals?\b/g, ' ').trim() ? hit[0] : ''; };
@@ -727,12 +736,14 @@
     const make = (theme, more) => ({ theme, title, shape: theme === 'scene' ? 'poster' : 'wide', seed: title || 'tile', ...more });
     const service = (t) => { const s = find(WORDS_SERVICE, t); return s && make('service', { service: s, showTitle: false }); };
     const genre = (t) => { const s = find(WORDS_SCENE, t); return s && make('scene', { scene: s, showTitle: false }); };
-    const decade = (t) => { const m = /\b(?:19|20)?([0-9]0)'?s\b/.exec(t); return m && has(ERAS, m[1] + 's') && make('decade', { era: m[1] + 's', showTitle: true }); };
+    const decade = (t) => { const m = /\b(?:19|20)?([0-9]0)'?s\b/.exec(t); return m && !/^19[0-3]/.test(m[0]) && has(ERAS, m[1] + 's') && make('decade', { era: m[1] + 's', showTitle: true }); };
     const prize = (t) => /\boscars?\b|\bemmys?\b|award|best picture|golden globe|palme|winners?\b/.test(t) && make('laurel', { accent: /emmy|series|drama/.test(t) ? '#16264f' : '#7a1626', showTitle: true });
     const wallOf = (t) => { const s = find(WORDS_WALL, t); return s && make('wall', { accent: WALLS[s][1], showTitle: true }); };
     const same = (fn, key) => { const all = from.map(fn); return all.length && all.every((x) => x && x[key] === all[0][key]) ? all[0] : null; }; // only when every source agrees
     // A studio is not the streaming service of the same name, and one still per studio would say nothing about it: they all get their name on the same ground.
     if (from.length && from.every((f) => /^~\w+( \w+)* u [a-z0-9]/.test(f))) return make('wall', { service: 'none', showTitle: true });
+    // Under an anime heading every name is some kind of anime: one scene, each in its own evening colours, with its name on it.
+    if (/\banime\b/.test(group) && !service(text)) { const k = ANIME.findIndex(([re]) => re.test(text)), [, tint, accent] = ANIME[k < 0 ? Math.floor(random(text)() * ANIME.length) : k]; return make('scene', { scene: 'anime', tint: [...tint], accent, showTitle: true }); }
     return service(text) || decade(text) || prize(text) || genre(text) || wallOf(text) || same(service, 'service') || same(genre, 'scene') || (/genre/.test(group) ? make('shapes', { showTitle: true }) : null) || make('wall', { showTitle: true });
   }
 

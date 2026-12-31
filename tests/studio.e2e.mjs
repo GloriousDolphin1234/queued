@@ -435,6 +435,15 @@ for (const [name, width, height] of [['computer', 1440, 900], ['laptop', 1100, 7
 }, { width, height, ...(width < 900 ? { deviceScaleFactor: 2, hasTouch: true, isMobile: true } : {}) });
 test('calm: with reduced motion nothing drifts', async (page) => { assert.equal(await page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running').length), 0); }, { reducedMotion: 'reduce' });
 
+test('film stills: no film twice on the screen, and a new cover changes no other', async (page) => {
+  const got = await page.evaluate(async () => {
+    const S = window.Studio; await S.loadTags(); const pics = () => Object.fromEntries(S.profile().state.rows.filter((r) => r.g).map((r) => [r.i, (S.coverOf(r).posters || [])[0]])), names = ['Genres', 'Streaming services', 'Studios', 'Decades', 'Anime'];
+    S.empty(); for (const g of S.shelfSets().filter((x) => names.includes(x.group))) S.put({ group: g.group, shape: 'wide', rows: g.rows }, {}); await S.load(S.neededIds()); S.wear(null, { theme: 'cinema' }, 'x'); const one = pics();
+    S.put({ name: 'Action', s: S.understand('Action').s }, { group: 'Anime', index: 0 }); await S.load(S.neededIds()); const two = pics(); S.store = JSON.parse(JSON.stringify(S.store)); return { one, two, three: pics() };
+  });
+  const l = Object.values(got.two); assert.ok(l.length > 35); assert.ok(l.every(Boolean)); assert.equal(new Set(l).size, l.length); for (const [k, v] of Object.entries(got.one)) assert.equal(got.two[k], v, k); assert.deepEqual(got.three, got.two);
+});
+
 let count = 0; const total = cases.length, started = Date.now();
 await Promise.all(Array.from({ length: Number(process.env.JOBS) || 6 }, async () => {
   for (let c; (c = cases.shift());) {
