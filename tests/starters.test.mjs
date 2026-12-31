@@ -49,3 +49,16 @@ test('a hand-picked title that is in a ready-made row has the same id and kind t
   const all = new Map(REAL.catalogs.flatMap((x) => JSON.parse(readFileSync(new URL(`../${x.path}`, import.meta.url))).metas).map((m) => [m.id, m]));
   for (const s of S.LIST) for (const r of S.build(s.id, REAL).state.rows) for (const [id, name, , kind] of r.m || []) { assert.match(id, /^tt\d+$/); const m = all.get(id); if (!m) continue; /* rows change daily */ assert.equal(m.name, name); assert.equal(m.type, kind === 's' ? 'series' : 'movie'); }
 });
+
+test('community screens: only a layout, filled by rules and rows Queued has', () => {
+  const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'), text = read('assets/community-setups.json'), all = JSON.parse(text), R = require('../assets/rules.js'), head = JSON.parse(read('titles/tags.json')), pool = { movie: read('titles/movie.txt'), series: read('titles/series.txt') };
+  assert.ok(!/https?:|\/\/|@|data:|[0-9a-f]{8}-[0-9a-f]{4}|\b[0-9a-f]{20,}\b/i.test(text), 'no addresses, ids or keys'); assert.deepEqual(all.map((x) => x.id), S.COMMUNITY.map((x) => x.id)); const tags = new Set(head.tags.map((t) => t[1])), lib = new Set((REAL || FIX).catalogs.map((c) => c.id));
+  const has = (s) => (R.isRule(s) ? R.read(s).tags.every((t) => tags.has(t.replace(/^n(?=[a-z]-)/, ''))) : !REAL || lib.has(s)); let lost = 0, thin = [];
+  for (const x of all) {
+    const { state, wears } = S.community(x, has), n = x.blocks.reduce((a, b) => a + (b.row ? 1 : b.rows.length), 0); lost += n - state.rows.length; assert.equal(new Set(state.rows.map((r) => r.i)).size, state.rows.length); assert.deepEqual(Q.decodeState(Q.encodeState(state)), state);
+    for (const id of Object.keys(wears)) assert.ok(state.rows.some((r) => r.i === id), id);
+    for (const r of state.rows) if (r.s.every(R.isRule) && r.s.reduce((a, s) => a + R.choose(s, head, pool[R.read(s).kind]).length, 0) < 8) thin.push(r.n);
+  }
+  assert.ok(lost < 12, `${lost} rows lost their rule`); assert.ok(thin.length < 6, `thin: ${thin}`); // people and themes come and go a little with the daily titles
+  assert.throws(() => S.community({ id: 'nope', blocks: [] }), /starting point/);
+});

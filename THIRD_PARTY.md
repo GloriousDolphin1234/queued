@@ -6,6 +6,7 @@ These files are included in this repository. The full licence texts follow.
 | --- | --- | --- |
 | `assets/vendor/lz-string.min.js` | lz-string 1.5.0 by pieroxy, https://github.com/pieroxy/lz-string | MIT |
 | `worker/worker.js` (the `unpack` function) | A compact rewrite of lz-string's decompressor | MIT |
+| `assets/community-setups.json` | Layouts of three screens shared by the community: headings, order, subjects and shapes only. No pictures, addresses or keys were taken | Shared publicly, reported by the project owner. Makers not named yet |
 | `assets/vendor/qrcode.js` | qrcode-generator 2.0.4 by Kazuhiko Arase, https://github.com/kazuhikoarase/qrcode-generator | MIT |
 | `assets/fonts/anybody.woff2` | Anybody, by the Anybody Project Authors, packaged by Fontsource | SIL Open Font License 1.1 |
 | `assets/fonts/hanken-grotesk.woff2` | Hanken Grotesk, by the Hanken Grotesk Project Authors, packaged by Fontsource | SIL Open Font License 1.1 |
@@ -19,6 +20,8 @@ These files are included in this repository. The full licence texts follow.
 Service names and logos are trademarks of their owners and are used only to identify the service a row links to. Queued is not affiliated with or endorsed by any of them. The licences above cover the vector files, not the trademarks. The genre scenes and wall textures are original to this project. (`assets/scenes/` and the plaster in `assets/tiles.js` are drawn by `tools/bake-plates.mjs`.)
 
 The logos, film stills, actors and characters on grainy's covers, and the anime characters and studio logos on Jeor's cards, belong to their rights holders. If you hold rights to something here and want it removed, please open an issue. What was taken and what was left out is in each folder's `SOURCE.md`.
+
+If one of the community screens in `assets/community-setups.json` is yours and you want it removed, or your name on it, please open an issue too. The name goes in `maker` in `assets/starters.js`.
 
 "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
 
