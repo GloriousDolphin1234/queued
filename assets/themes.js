@@ -57,7 +57,7 @@
       run: A([['#ff3d7f', '#35d9ff', '#2a1020'], ['#ff7a2a', '#ff3d8b', '#2a1410'], ['#ffc53d', '#ff5a3a', '#2a1c10'], ['#3dffb0', '#3aa0ff', '#0c2420'], ['#35c8ff', '#ff4fa0', '#0e1c30'], ['#8f7bff', '#35e0e0', '#1a1434']]) },
     { id: 'silver', name: 'Silver screen', note: 'Film stills in black and white', stills: true, plain: true, style: 'duotone', main: 'accent', font: 'serif', fonts: ['serif', 'condensed', 'script'], set: { letters: 'none', size: 66, align: 'left', place: 'bottom', texture: 20 }, logo: { size: 80 },
       run: A([['#26241f', '#f3eee2'], ['#1e2226', '#e9edf0'], ['#2a2420', '#efe6d8']]) },
-    { id: 'twoinks', name: 'Two inks', note: 'Film stills printed in two colors', stills: true, style: 'duotone', main: 'accent', font: 'condensed', fonts: ['condensed', 'wide', 'groovy'], set: { letters: 'upper', align: 'left', place: 'bottom' }, logo: {},
+    { id: 'twoinks', name: 'Two inks', note: 'Film stills printed in two colors', stills: true, style: 'duotone', main: 'accent', font: 'condensed', fonts: ['condensed', 'wide', 'groovy'], set: { letters: 'upper', size: 70, align: 'left', place: 'bottom' }, logo: { size: 100 },
       run: A([['#1b2fb8', '#ff9a84'], ['#0a3f7a', '#ffd1c0'], ['#0c5a52', '#f2f0a0'], ['#6a3a08', '#ffd884'], ['#7a1236', '#ffc24a'], ['#5a1450', '#ffb0a0']]) },
     { id: 'cinema', name: 'Evening show', note: 'Film stills in warm light', stills: true, style: 'spotlight', main: 'accent', font: 'serif', fonts: ['serif', 'condensed', 'grotesk'], set: { align: 'left', place: 'bottom' }, logo: {},
       run: A([['#e8a23c', '#b0442a', '#0d0705'], ['#e0803c', '#8a2f3a', '#0d0606'], ['#d9604a', '#a8702a', '#0d0506'], ['#e0803c', '#6a3a5a', '#0c0608']]) },

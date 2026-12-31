@@ -134,3 +134,15 @@ test('community packs: files exist, makers are named, sets fit the rows', () => 
   const set = T.matchSet('grainy', [{ id: 'a', name: 'Netflix', s: ['streaming-netflix'] }, { id: 'b', name: 'Zebra', s: [] }]);
   assert.match(set.a.community, /^grainy\/netflix/); assert.equal(set.b, undefined);
 });
+
+test('the 2020s belong to the decades, and covers under an anime heading are told apart', () => {
+  for (const [name, era] of [['2020s', '20s'], ['Best of the 20s', '20s'], ['2010s', '10s'], ['90s', '90s']]) { const c = T.suggest({ name, group: 'Decades' }); assert.equal(c.theme, 'decade'); assert.equal(c.era, era); }
+  assert.notEqual(T.suggest({ name: '1920s' }).theme, 'decade');
+  const set = ['Best anime', 'New anime', 'Anime movies', 'Action anime', 'Romance anime', 'Fantasy anime', '90s anime', 'Studio Ghibli'].map((name) => T.suggest({ name, group: 'Anime' }));
+  assert.ok(set.every((c) => c.scene === 'anime' && c.showTitle)); assert.equal(new Set(set.map((c) => String(c.tint))).size, set.length);
+  assert.equal(T.suggest({ name: 'Crunchyroll', group: 'Anime' }).service, 'crunchyroll');
+});
+test('long and short names of a set share a size, and gold logos are shaded across the logo', () => {
+  const size = (title) => +/font-size="([\d.]+)"/.exec(T.svg({ theme: 'duotone', title, size: 66, font: 'serif', letters: 'none', shape: 'wide' }))[1]; assert.equal(size('Drama'), size('Fantasy anime'));
+  assert.match(T.svg({ theme: 'laurel', service: 'hulu', title: 'Hulu', showTitle: false, shape: 'wide' }), /<linearGradient id="[^"]+" href="#[^"]+" gradientTransform=/);
+});

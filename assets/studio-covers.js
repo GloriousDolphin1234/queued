@@ -9,17 +9,23 @@
 
   const libraryRow = (r) => (r.s.length === 1 && !r.m && S.cat(r.s[0]) ? r.s[0] : '');
   // Wide stills of the row's own titles, for the looks that are filled with pictures.
-  const stillsOf = (r) => { const out = new Set(), year = new Date().getFullYear() - 1, all = [...r.s.flatMap((s) => S.sources[s] || []), ...(r.m || []).map(Q.inlineMeta || (() => ({})))], late = (m) => +(Q.yearOf(m) || 0) >= year; // the picture host often keeps back what is brand new
-    for (const m of [...all.filter((m) => !late(m)), ...all.filter(late)]) { const u = [m.background, m.poster].find((x) => x && T.still(x)); if (u) out.add(u); if (out.size === 12) break; } return [...out]; };
-  // Tiles under one heading don't open on the same still. Settled by id, so dragging a tile never changes its picture.
-  const freshStills = (row, p) => {
-    const used = new Set();
-    for (const r of p.state.rows.filter((x) => x.g && x.g === row.g).sort((a, b) => (a.i < b.i ? -1 : 1))) {
-      const l = stillsOf(r), k = Math.max(0, l.findIndex((u) => !used.has(u))), out = [...l.slice(k), ...l.slice(0, k)];
-      if (r.i === row.i) return out;
-      if (out[0]) used.add(out[0]);
+  const stillsOf = (r, most = 12) => { const out = new Set(), year = new Date().getFullYear() - 1, all = [...r.s.flatMap((s) => S.sources[s] || []), ...(r.m || []).map(Q.inlineMeta || (() => ({})))], late = (m) => +(Q.yearOf(m) || 0) >= year; // the picture host often keeps back what is brand new
+    for (const m of [...all.filter((m) => !late(m)), ...all.filter(late)]) { const u = [m.background, m.poster].find((x) => x && T.still(x)); if (u) out.add(u); if (out.size === most) break; } return [...out]; };
+  /* No two covers on the screen show the same film while there is another to show. Each cover takes its first free title and two spares, for
+   * pictures the host keeps back. Older covers choose first (p.seen, kept by S.edit; before that by id), so a new or moved one changes no other. */
+  let settled = { key: '', by: new Map() };
+  const stillsFor = (rows, p) => {
+    const seen = new Map((p.seen || []).map((id, i) => [id, i])), at = (r) => (seen.has(r.i) ? seen.get(r.i) : seen.size), first = new Set(), spare = new Set(), by = new Map();
+    for (const r of [...rows].sort((a, b) => at(a) - at(b) || (a.i < b.i ? -1 : 1))) {
+      const l = stillsOf(r, 60), free = l.filter((u) => !first.has(u) && !spare.has(u)), lent = l.filter((u) => spare.has(u) && !first.has(u)), out = [...new Set([...free, ...lent, ...l])].slice(0, 12);
+      out.slice(0, 3).forEach((u, i) => (i ? spare : first).add(u)); by.set(r.i, out);
     }
-    return stillsOf(row);
+    return by;
+  };
+  const freshStills = (row, p) => {
+    const rows = p.state.rows.filter((x) => x.g); if (!row.g) return stillsOf(row); if (!rows.some((x) => x.i === row.i)) return stillsFor([...rows, row], { seen: [...(p.seen || rows.map((x) => x.i).sort()), row.i] }).get(row.i);
+    const key = JSON.stringify([p.seen, rows.map((r) => [r.i, r.s.map((s) => [s, (S.sources[s] || []).length]), r.m])]); if (settled.key !== key) settled = { key, by: stillsFor(rows, p) };
+    return settled.by.get(row.i);
   };
   // The full cover of a row: what the visitor chose, over a suggestion that fits the row.
   S.coverOf = (row, p = S.profile()) => {
@@ -29,7 +35,7 @@
     delete c.look; c.title = c.title && own.title ? own.title : row.n; c.seed = libraryRow(row) || row.i; c.shape = row.g ? (p.state.gs || {})[row.g] || 'wide' : own.shape || 'poster';
     if (!isPhoto(c.theme)) delete c.photo;
     delete c.posters; if ((T.USES || {})[c.theme] && !c.community) { const l = freshStills(row, p); if (l.length) c.posters = l.slice(0, 9); }
-    if (!own.accent && (own.theme || isScene(c.theme))) delete c.accent; // a suggested colour belongs to the suggested look only
+    if (own.theme && !own.tint) delete c.tint; if (!own.accent && (own.theme || (isScene(c.theme) && !c.tint))) delete c.accent; // a suggested colour belongs to the suggested look only
     return c;
   };
   // Whether the picture already says what the tile is: its name in type, a service's logo, or a community cover. Otherwise the name goes under it.
@@ -38,7 +44,7 @@
   // An untouched tile shows its ready-made picture file, which looks the same in every browser; a changed one is drawn here.
   S.tileUrl = (row, p = S.profile()) => {
     const c = S.coverOf(row, p), site = !p.covers[row.i] && S.cat(libraryRow(row));
-    return site && site.cover && (site.name === row.n || /scene|service/.test(c.theme)) ? S.pictureOf(site, c.shape) : S.coverUrl(c);
+    return site && site.cover && !c.tint && (site.name === row.n || /scene|service/.test(c.theme)) ? S.pictureOf(site, c.shape) : S.coverUrl(c);
   };
   // The picture of a tile. One that still waits for its art stays a plain card, then fades in, instead of flashing an empty design.
   S.coverImg = (row, p, src = S.tileUrl(row, p)) => {
@@ -64,7 +70,7 @@
   S.wordless = (c) => ({ ...c, theme: QUIET[c.theme] || c.theme, title: '', label: '', corner: '', showTitle: false, service: 'none' });
   // -> null: nothing chosen, the ready-made picture is right. { c, exact }: its address; not exact means the same design without the name on it. { gap }: only this page can show it.
   S.publicCover = (row, p = S.profile()) => {
-    const own = p.covers[row.i], lib = S.cat(libraryRow(row)); if (!own && lib && lib.cover && (lib.name === row.n || /scene|service/.test(S.coverOf(row, p).theme))) return null;
+    const own = p.covers[row.i], lib = S.cat(libraryRow(row)); if (!own && lib && lib.cover && !S.coverOf(row, p).tint && (lib.name === row.n || /scene|service/.test(S.coverOf(row, p).theme))) return null;
     const c = S.coverOf(row, p); if (c.community) { const m = /covers-community\/.+$/.exec(T.packUrl(c)); return m ? { c: '/' + m[0], exact: true } : { gap: true }; }
     if (c.photo || (c.picture && c.picture !== 'none')) return /^https:\/\/[^\s"'<>\\]{4,500}$/i.test(c.picture || '') ? { c: c.picture, exact: true } : { gap: true };
     for (const [k, exact] of [[S.coverKey(c), true], [S.coverKey(S.wordless(c)), false]]) if (S.drawn.has(k)) return { c: `/covers/drawn/${k}.jpg`, exact }; return { gap: true };

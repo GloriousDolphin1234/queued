@@ -27,7 +27,7 @@ const designs = await pages[0].evaluate(async () => {
   const all = (words) => { const p = S.profile(); for (const r of p.state.rows) if (r.g && !r.o) { const x = S.publicCover(r, p); if (!x) continue; const c = S.coverOf(r, p); if (c.community || c.photo) continue; if (words) add(c); add(S.wordless(c)); } };
   const fresh = async () => { S.seed(); S.changed(); await S.load(S.neededIds()); };
   for (const l of window.QueuedLooks.LIST) { await fresh(); await S.arrange(l); all(true); }
-  await fresh(); for (const g of S.shelfSets()) S.put(g, {}); await S.load(S.neededIds()); await wait(200); all(true);
+  await fresh(); for (const g of S.shelfSets()) S.put(g, {}); await S.load(S.neededIds()); await wait(200); all(true); S.wear(null, null, 'Original'); all(true);
   for (const t of Y.LIST) { await fresh(); S.wear(null, { theme: t.id }, t.name); all(true); for (const shape of ['wide', 'poster', 'square']) { S.edit((p) => { for (const r of p.state.rows) if (r.g) S.setShape(p.state, r.g, shape); }); all(false); } }
   return out;
 });
