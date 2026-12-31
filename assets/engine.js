@@ -104,18 +104,22 @@
   const toInline = (m) => [m.id, m.name, yearOf(m), m.type === 'series' ? 's' : 'm', +m.imdbRating || 0];
 
   // ---- Compile: state + { catalogId: metas[] } -> rows of metas ----
-  // A title without a rating (or year) fails an active rating (or year) filter.
+  // A title without a year fails an active year filter. One without a rating passes the rating filter: nothing is known
+  // against it. With dedupe on, a row that would lose more than half its titles to earlier rows keeps them all, so a row
+  // is never emptied by its twin.
   function compile(state, sources) {
     const s = active(state), seenAll = new Set();
     return s.rows.map((row) => {
-      const seen = s.d ? seenAll : new Set(), metas = [];
+      const seen = new Set(), all = [];
       for (const m of [...row.s.flatMap((id) => (Object.hasOwn(sources, id) ? sources[id] : null) || []), ...(row.m || []).map(inlineMeta)]) {
         if (seen.has(m.id)) continue;
-        if (s.r && !(+m.imdbRating >= s.r)) continue;
+        if (s.r && +m.imdbRating < s.r) continue;
         if (s.y) { const y = yearOf(m); if (!y || y < s.y[0] || y > s.y[1]) continue; }
         seen.add(m.id);
-        metas.push(shaped(s.k ? { ...m, poster: rpdbPoster(s.k, m.id) } : m, row.a));
+        all.push(shaped(s.k ? { ...m, poster: rpdbPoster(s.k, m.id) } : m, row.a));
       }
+      const fresh = s.d ? all.filter((m) => !seenAll.has(m.id)) : all, metas = fresh.length * 2 >= all.length ? fresh : all;
+      metas.forEach((m) => seenAll.add(m.id));
       return { id: row.i, type: row.t, name: row.n, ...(row.a ? { shape: row.a } : {}), metas };
     });
   }

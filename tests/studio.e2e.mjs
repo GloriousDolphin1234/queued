@@ -141,7 +141,7 @@ await test('A filters: no ratings means no rating filter, dedupe and years work'
   if (await page.evaluate(() => Studio.hasRatings())) return; // the library has gained ratings
   assert.equal(await page.isDisabled('#minRating'), true); assert.match(await page.locator('#rateNote').innerText(), /no ratings yet/);
   assert.ok(await page.evaluate(() => Studio.compiled().every((r) => r.metas.length > 0)));
-  await page.check('#dedupe'); assert.equal(await page.evaluate(() => Studio.compiled()[1].metas.length), 0);
+  await page.check('#dedupe'); assert.equal(await page.evaluate(() => Studio.compiled()[1].metas.length), 24);
   await page.fill('#yearFrom', '2030'); await page.fill('#yearTo', '2020'); await page.press('#yearTo', 'Tab'); assert.deepEqual((await page.profile()).state.y, [2020, 2030]);
   await page.click('text=Clear filters'); const s = (await page.profile()).state; assert.ok(!s.y && !s.d);
 });

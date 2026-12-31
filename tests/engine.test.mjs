@@ -20,10 +20,13 @@ test('dedupe removes repeats across rows, first row wins, and is off by default'
   assert.deepEqual(Q.compile(build({ d: 1 }, ...rows), src).map(ids), [[1, 2, 3], [4, 5]]);
 });
 test('a title filtered out of one row can still appear in a later one', () => {
-  assert.deepEqual(Q.compile(build({ d: 1, r: 7 }, row('x', ['a']), row('y', ['b'])), src).map(ids), [[1], [4, 5]]);
+  assert.deepEqual(Q.compile(build({ d: 1, r: 7 }, row('x', ['a']), row('y', ['b'])), src).map(ids), [[1, 3], [4, 5]]);
 });
-test('filters drop titles without a rating or a year', () => {
-  assert.deepEqual(ids(Q.compile(build({ r: 6 }, row('m', ['a', 'b'])), src)[0]), [1, 2, 4, 5]);
+test('no repeats never empties a row that shares its titles with an earlier one', () => {
+  assert.deepEqual(Q.compile(build({ d: 1 }, row('x', ['a']), row('twin', ['a']), row('y', ['b'])), src).map(ids), [[1, 2, 3], [1, 2, 3], [4, 5]]);
+});
+test('the rating filter keeps unrated titles, the year filter drops undated ones', () => {
+  assert.deepEqual(ids(Q.compile(build({ r: 6 }, row('m', ['a', 'b'])), src)[0]), [1, 2, 3, 4, 5]);
   assert.deepEqual(ids(Q.compile(build({ y: [2010, 2020] }, row('m', ['a', 'b'])), src)[0]), [2, 3]);
   assert.deepEqual(ids(Q.compile(build({ y: [2010, 0] }, row('m', ['a', 'b'])), src)[0]), [2, 3, 4]);
   assert.deepEqual(ids(Q.compile(build({ y: [0, 2000] }, row('m', ['a', 'b'])), src)[0]), [1]);
@@ -74,7 +77,7 @@ test('the validator finds broken manifests and titles', () => {
   assert.ok(Q.validateMetas([A[0]], true).length > 0);
 });
 test('health explains empty rows, Gists, http and too many sources', () => {
-  const s = build({ r: 9.9 }, row('a', ['a'])), texts = (st, url) => Q.health(st, Q.compile(st, src), addon, url).map((x) => x.text).join('\n');
+  const s = build({ y: [1950, 1951] }, row('a', ['a'])), texts = (st, url) => Q.health(st, Q.compile(st, src), addon, url).map((x) => x.text).join('\n');
   assert.match(texts(s), /empty after your filters/);
   assert.match(texts(s, 'https://gist.githubusercontent.com/u/1/raw/manifest.json'), /Gist cannot serve rows/);
   assert.match(texts(s, 'http://x.test/manifest.json'), /https/);

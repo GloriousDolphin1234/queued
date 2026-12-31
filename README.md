@@ -253,7 +253,7 @@ To run everything on your own Mac, go to the folder in Terminal, run `python3 -m
 | "This link is damaged" | The link was cut off while copying. Copy it again with the button, or publish to GitHub for a shorter address. |
 | Publishing says the token may not write | Edit the token on GitHub. It needs access to this repository, and **Contents** set to **Read and write**. |
 | An RPDB poster is missing | RPDB does not have every title, and the key must be valid. Turn RPDB off to go back to normal posters. |
-| No ratings, or the rating filter leaves rows empty | Add the [TMDB key](#add-ratings-with-a-free-tmdb-key-recommended) and run the update workflow. |
+| No ratings | Add the [TMDB key](#add-ratings-with-a-free-tmdb-key-recommended) and run the update workflow. |
 | The curator cannot open a folder | Use Chrome or Edge, and open the page from your site or from `localhost`. |
 
 ## 11. What is in the repository

@@ -113,16 +113,19 @@ function inlineMeta([id, name, year, t, rating]) {
 }
 const shaped = (m, a) => (a === 'wide' ? { ...m, ...(m.background ? { poster: m.background } : {}), posterShape: 'landscape' } : a === 'square' ? { ...m, posterShape: 'square' } : m);
 function compile(s, rows, sources) { // returns the metas of the last row; earlier rows only feed dedupe
-  const seen = new Set();
+  const seenAll = new Set();
   let metas;
   for (const row of rows) {
-    metas = [];
+    const seen = new Set(), all = [];
     for (const m of [...row.s.flatMap((id) => sources.get(id) || []), ...(row.m || []).map(inlineMeta)]) {
-      if (seen.has(m.id) || (s.r && !(+m.imdbRating >= s.r))) continue;
+      if (seen.has(m.id) || (s.r && +m.imdbRating < s.r)) continue;
       if (s.y) { const y = yearOf(m); if (!y || y < s.y[0] || y > s.y[1]) continue; }
       seen.add(m.id);
-      metas.push(shaped(s.k ? { ...m, poster: `https://api.ratingposterdb.com/${s.k}/imdb/poster-default/${m.id}.jpg` } : m, row.a));
+      all.push(shaped(s.k ? { ...m, poster: `https://api.ratingposterdb.com/${s.k}/imdb/poster-default/${m.id}.jpg` } : m, row.a));
     }
+    const fresh = s.d ? all.filter((m) => !seenAll.has(m.id)) : all;
+    metas = fresh.length * 2 >= all.length ? fresh : all; // a row is never emptied by its twin
+    metas.forEach((m) => seenAll.add(m.id));
   }
   return metas;
 }

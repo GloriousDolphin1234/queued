@@ -322,7 +322,7 @@
       if (v.name.textContent !== b.name) { v.name.textContent = b.name; v.sec.setAttribute('aria-label', b.name); v.all.setAttribute('aria-label', `See all in ${b.name}`); }
       v.all._open = b.row ? { row: b.row.id } : { group: b.rows[0].group };
       fill(v.rail, b.row ? titleItems(b.row, MAX_CARDS) : tileItems(b.rows, b.aspect));
-      const some = v.rail.children.length > 0, text = some ? '' : b.row.metas ? 'Nothing here yet. Add titles to this row, or loosen the rating and year filters.' : 'Loading titles';
+      const some = v.rail.children.length > 0, text = some ? '' : b.row.metas ? (b.row.empty || 'This row has no titles yet.') : 'Loading titles';
       v.rail.hidden = v.all.hidden = !some; v.note.hidden = some;
       if (v.note.textContent !== text) v.note.textContent = text;
     }
@@ -374,7 +374,7 @@
       const name = row ? row.name || 'Untitled row' : s.group || (s.library ? 'Library' : 'Search');
       viewName.textContent = name; view.setAttribute('aria-label', name);
       back.hidden = !!(s.library || s.search); search.hidden = !s.search;
-      let items, none = 'Nothing here yet. Add titles to this row, or loosen the rating and year filters.';
+      let items, none = 'This row has no titles yet.';
       if (row) { items = titleItems(row, MAX_GRID); if (!row.metas) none = 'Loading titles'; }
       else if (s.group) items = tileItems(state.rows.filter((r) => r.group === s.group));
       else if (s.library) items = tileItems(state.rows, 'wide');
