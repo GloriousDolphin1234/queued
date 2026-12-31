@@ -193,6 +193,15 @@ This follows the AIOStreams documentation for Jellyfin apps. It has not been tri
 1. Open **Settings**, then **Addons**, paste the ordinary address in **Addon URL** and choose **Install Addon**.
 2. For tiles, choose Nuvio under **Install** in the studio, press **Download tiles file** and import that file under **Collections** in Nuvio.
 
+### AIOMetadata
+
+Under **Install**, the **AIOMetadata** part does two things:
+
+1. **Bring my AIOMetadata groups.** Pick the file you exported from AIOMetadata's collection builder. Its groups become a screen you can restyle: covers, names, order, and what to hide. The file is read in your browser and is not saved there, because it can hold private addresses. After a reload you pick the same file again to finish.
+2. **Download the file** and import it in the collection builder. Keep your original export as a backup, and choose **Overwrite**, because Merge does not change covers that exist already.
+
+Lists and their settings go back as they were. A cover needs a public https address, so where only Queued can show one, the file keeps the original and the page names it. A screen made in Queued can be downloaded too. Its rows are then read from this site or from your Worker. Use either this file or Queued's own address, not both, or every row shows up twice.
+
 ### More apps
 
 - **Infuse, Swiftfin, Findroid, Streamyfin and Kodi** work the same way as Odin: tiles address in AIOStreams, then sign in to AIOStreams as a Jellyfin server. Some of them draw every tile as a portrait picture.

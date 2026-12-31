@@ -1,0 +1,12 @@
+/* The AIOMetadata part of the Install step. */
+#aioPart { display: grid; gap: 18px; margin-top: 64px; padding-top: 34px; border-top: 1px solid var(--edge); }
+#aioPart > * { min-width: 0; }
+#aioPart h2 { font-size: 26px; }
+#aioPart h3 { font-size: 19px; }
+.aio-box { display: grid; gap: 14px; min-width: 0; padding: 20px; border-radius: 16px; background: var(--lift); }
+.aio-drop { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 18px; border: 2px dashed rgb(255 255 255 / .24); border-radius: 14px; }
+.aio-drop.over { border-color: var(--mark); background: rgb(41 151 255 / .12); }
+.aio-drop p { margin: 0; color: var(--dim); }
+.aio-box .btn { justify-self: start; }
+.aio-names { overflow-wrap: anywhere; }
+@media (max-width: 560px) { .aio-box { padding: 16px; } .aio-drop .btn, .aio-box > .btn { justify-self: stretch; width: 100%; } .aio-drop p { display: none; } }
