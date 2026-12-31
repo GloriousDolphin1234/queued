@@ -49,7 +49,7 @@
   function show() {
     if (!open && document.activeElement !== box) return; open = true;
     const { all, text } = read(), have = new Set(S.profile().state.rows.map((r) => R.plain(r.n))); sug.hidden = false; $('askAdd').hidden = !list.some((x) => x.s.length); $('askAdd').textContent = all.length > 1 ? `Add ${list.filter((x) => x.s.length).length}` : 'Add';
-    const browse = h('div', { class: 'sug-foot' }, h('button', { type: 'button', class: 'linky', data: { k: 'browse' }, onclick: () => { close(); S.browse(S.spot); } }, 'Browse everything'), h('button', { type: 'button', class: 'linky', data: { k: 'aList' }, onclick: () => { close(); S.browse(S.spot, 'list'); } }, 'Bring a list or an AIOMetadata file'));
+    const browse = h('div', { class: 'sug-foot' }, h('button', { type: 'button', class: 'linky', data: { k: 'browse' }, onclick: () => { close(); S.browse(S.spot); } }, 'Browse everything'), h('button', { type: 'button', class: 'linky', data: { k: 'aList' }, onclick: () => { close(); S.browse(S.spot, 'list'); } }, 'Bring a list'));
     const chips = (l, t) => [t && h('p', { class: 'hint' }, t), h('div', { class: 'chips' }, l.map((w) => h('button', { type: 'button', class: 'chip', data: { k: 'i' + w }, onclick: () => { const x = S.understand(w); if (x.s.length) add([x]); } }, w)))];
     if (!text) return S.fill(sug, chips(IDEAS.filter((w) => !have.has(R.plain(w))).slice(0, 9)), browse);
     const wait = !S.tags && !list.length; if (wait) return S.fill(sug, h('p', { class: 'hint' }, 'Looking'));

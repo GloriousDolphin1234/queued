@@ -201,7 +201,7 @@
   }
 
   // ---- What a tap shows: name, look, order. Everything else waits under More. ----
-  const quick = (label, ...x) => h('div', { class: 'q' }, h('p', { class: 'label' }, label), ...x);
+  const quick = (label, ...x) => h('div', { class: 'q' }, h('p', { class: 'label' }, ...[].concat(label)), ...x);
   const moves = (i, n, go, side) => h('div', { class: 'q-acts' }, [[-1, side ? 'left' : 'up', side ? 'Move left' : 'Move up', i === 0], [1, side ? 'right' : 'down', side ? 'Move right' : 'Move down', i === n - 1]].map(([d, ic, t, no]) => h('button', { type: 'button', class: 'icon-btn round', 'aria-label': t, title: t, disabled: no, data: { k: 'mv' + d }, onclick: () => go(d) }, icon(ic))));
   const bin = (fn) => h('button', { type: 'button', class: 'icon-btn round danger', 'aria-label': 'Remove', title: 'Remove', data: { k: 'bRemove' }, onclick: fn }, icon('bin'));
   const removeRow = (r) => { S.sel = null; S.edit((p) => { p.state.rows = p.state.rows.filter((x) => x.i !== r.i); }, `Removed ${r.n}`); };
@@ -216,7 +216,7 @@
     const key = (c) => (!c ? '' : c.community || c.theme || ''), now = rows.map((r) => key(own[r.i])).join();
     return all.map(([name, covers]) => ({ name, covers, on: covers.map(key).join() === now }));
   }
-  const looks = (rows, text) => quick('Covers', h('div', { class: 'looks', role: 'group', 'aria-label': 'Cover style' }, looksFor(rows).map((l) => { const r = rows[0], p = S.profile(), pic = S.tileUrl(r, { ...p, covers: { ...p.covers, [r.i]: l.covers[0] || undefined } });
+  const looks = (rows, text) => quick(['Covers', h('button', { type: 'button', class: 'linky see-all', data: { k: 'allCovers' }, onclick: () => S.allCovers(rows[0].g, rows.length === 1 ? rows[0].i : '') }, 'See all')], h('div', { class: 'looks', role: 'group', 'aria-label': 'Cover style' }, looksFor(rows).map((l) => { const r = rows[0], p = S.profile(), pic = S.tileUrl(r, { ...p, covers: { ...p.covers, [r.i]: l.covers[0] || undefined } });
     return h('button', { type: 'button', class: 'look', 'aria-pressed': String(l.on), 'aria-label': l.name, title: l.name, data: { k: 'lk' + l.name }, onclick: () => S.edit((q) => rows.forEach((x, i) => { if (l.covers[i]) q.covers[x.i] = { ...l.covers[i] }; else delete q.covers[x.i]; }), text(l.name)) }, h('img', { alt: '', src: pic, class: S.coverOf(r).shape })); })));
 
   // Which titles a row that fills itself takes, and an offer to fill it again after a new name.

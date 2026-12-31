@@ -7,12 +7,12 @@
 <title>Queued</title>
 <meta name="description" content="Choose, order and restyle the rows on your Stremio, AIOStreams, Odin or Nuvio home screen. No account needed.">
 <meta name="theme-color" content="#000000">
-<meta name="build" content="91aa2ad9">
+<meta name="build" content="bd5d52e8">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/theme.css?v=b2b15b5e">
 <link rel="stylesheet" href="assets/preview.css?v=84848e84">
 <link rel="stylesheet" href="assets/cover-editor.css?v=8de6db4f">
-<link rel="stylesheet" href="assets/studio.css?v=6d68e8d5">
+<link rel="stylesheet" href="assets/studio.css?v=9e8a1485">
 </head>
 <body data-step="">
 <svg hidden>
@@ -100,7 +100,7 @@
       <input id="libSearch" class="field big" type="text" placeholder="trending movies, anime, 90s horror, Netflix" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="askHint">
       <p class="hint" id="askHint">Use a comma for each row. They fill themselves and update daily.</p></div>
     <div id="quick" class="stack" aria-live="polite"></div>
-    <div id="wordBox"><div class="seg" id="wordTabs" role="group" aria-label="Words to tap"></div><div class="chips" id="words"></div></div>
+    <details class="more" id="wordBox"><summary>Build a row from words</summary><div class="seg" id="wordTabs" role="group" aria-label="Words to tap"></div><div class="chips" id="words"></div></details>
     <div id="gallery" class="stack"><h3 id="galleryH">Or tap a ready-made row</h3>
       <div class="chips" id="libCats" role="group" aria-label="Category"></div>
       <div id="libList" class="stack"></div></div>
@@ -226,6 +226,14 @@
   </div>
   <div id="planReview" class="stack" tabindex="-1" hidden></div>
 </dialog>
+<dialog id="coversDlg" class="wide-dlg" aria-labelledby="coversH">
+  <div class="dlg-head"><h2 id="coversH">Covers</h2><button type="button" class="btn" data-close>Done</button></div>
+  <div id="coversFor" role="group" aria-label="Which cover to change"></div>
+  <div id="coversBar"><label class="sr-only" for="coversSearch">Search covers</label><input id="coversSearch" class="field" type="search" autocomplete="off">
+    <div class="seg" id="coversTabs" role="group" aria-label="Kind of cover"></div></div>
+  <div class="chips" id="coversKinds" role="group" aria-label="Subject" hidden></div>
+  <div id="coversBody" class="stack"></div>
+</dialog>
 <dialog id="aboutDlg" aria-labelledby="aboutH">
   <div class="dlg-head"><h2 id="aboutH">About</h2><button type="button" class="icon-btn" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
   <div id="aboutBody" class="stack"></div>
@@ -241,6 +249,7 @@
 <script src="assets/rules.js?v=488eaece"></script>
 <script src="assets/covers.js?v=8b2b5b14"></script>
 <script src="assets/tiles.js?v=39752d76"></script>
+<script src="assets/themes.js?v=7a714ce9"></script>
 <script src="assets/cover-editor.js?v=64883c04"></script>
 <script src="assets/ai.js?v=855d4dca"></script>
 <script src="assets/mood.js?v=0979d233"></script>
@@ -251,12 +260,13 @@
 <script src="assets/preview.js?v=2b3731fd"></script>
 <script src="assets/studio-core.js?v=0e96e96f"></script>
 <script src="assets/drag-sort.js?v=777fd504"></script>
-<script src="assets/studio-edit.js?v=9b9153e0"></script>
+<script src="assets/studio-edit.js?v=4916227b"></script>
 <script src="assets/studio-add.js?v=b77e1ccb"></script>
-<script src="assets/studio-home.js?v=ebed09ee"></script>
+<script src="assets/studio-home.js?v=64276ad4"></script>
 <script src="assets/studio-make.js?v=98ffeb6c"></script>
 <script src="assets/studio-plan.js?v=44de9f7e"></script>
 <script src="assets/studio-covers.js?v=d2240695"></script>
+<script src="assets/studio-gallery.js?v=15edabe4"></script>
 <script src="assets/studio-export.js?v=b424d401"></script>
 <script src="assets/studio.js?v=aa3d2f36"></script>
 </body>

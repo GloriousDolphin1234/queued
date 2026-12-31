@@ -95,7 +95,8 @@ test('local: children only see children things', () => {
 });
 
 test('local: names what the library is too small for', () => {
-  const r = local('horror and zombies and westerns'); assert.match(r.notes.join(' '), /too few titles for a row of: zombies/); assert.ok(!r.understood.includes('Zombies'));
+  const small = pool.filter((m) => !/zombie|undead|dead|28 |last of us|kingdom|busan|infect|outbreak|legend/i.test(`${m.name} ${m.description}`)), r = P.local('horror and zombies and westerns', index, small);
+  assert.match(r.notes.join(' '), /too few titles for a row of: zombies/); assert.ok(!r.understood.includes('Zombies'));
 });
 
 test('the scripts load as plain browser scripts', async () => {

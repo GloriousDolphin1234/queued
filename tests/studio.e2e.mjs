@@ -250,6 +250,15 @@ test('covers: your own picture stays on its own tile and is refused when there i
   await act(page, 'Use this style on everything'); const c = (await page.profile()).covers; assert.ok(!c['streaming-hulu'].picture && !c['streaming-hulu'].photo); const was = await held();
   await page.evaluate(() => { Studio.fits = () => false; }); await page.setInputFiles('#panelCover input[type=file]', { ...PNG, buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64') }); await page.waitForSelector('.toast >> text=no room left'); assert.equal(await held(), was);
 });
+test('covers: See all reaches every cover, for one tile or the whole heading', async (page) => {
+  await own(page, APPS); const covers = async () => (await page.profile()).covers, n = APPS.length; await tile(page, 'streaming-netflix').click(); await page.click('.see-all'); await page.waitForSelector('#coversDlg[open] .cg-card');
+  const all = await page.evaluate(() => [...document.querySelectorAll('.cg-card')].map((b) => b.dataset.k)), want = await page.evaluate(() => [...QueuedTiles.PACKS.flatMap((p) => p.items.map((i) => `cg${p.id}/${i[0]}`)), ...QueuedThemes.LIST.map((t) => 'cgt-' + t.id)]);
+  assert.deepEqual(want.filter((x) => !all.includes(x)), [], 'every community cover and theme can be reached'); await shot(page, 'covers-all');
+  await page.fill('#coversSearch', 'ghibli'); await page.waitForFunction(() => { const l = document.querySelectorAll('.cg-card'); return l.length > 0 && l.length < 20; }); await page.locator('.cg-card').first().click(); assert.ok((await covers())['streaming-netflix'].community);
+  await page.click('#coversTabs >> text=Your photo'); await page.setInputFiles('#cgFile', PNG); await page.waitForFunction(() => /^data:image/.test((Studio.profile().covers['streaming-netflix'] || {}).picture || ''));
+  await page.fill('#coversSearch', ''); await page.click('.cg-all'); await page.click('#coversTabs >> text=Themes'); await page.click('.cg-card[data-k=cgt-neon]'); const c = await covers(); assert.equal(Object.keys(c).length, n); assert.ok(Object.values(c).every((x) => x.theme === 'tube' && !x.picture)); assert.equal(await page.getAttribute('.cg-card[data-k=cgt-neon]', 'aria-pressed'), 'true');
+  await undoToast(page); assert.ok((await covers())['streaming-netflix'].picture);
+});
 test('RPDB posters are optional and the key can be forgotten', async (page) => {
   await own(page, THREE); await more(page, 'filtersDlg'); await page.click('#rpdbBox summary'); await page.fill('#rpdbKey', 't0-free-rpdb'); await page.waitForSelector('.compare figure'); await page.check('#rpdbUse');
   assert.ok(await page.evaluate(() => Studio.compiled()[0].metas[0].poster.includes('ratingposterdb.com/t0-free-rpdb'))); await page.click('#rpdbForget'); assert.ok(!(await page.stored()).includes('t0-free-rpdb'));
