@@ -17,6 +17,7 @@
           "genres": [
             "Adventure"
           ],
+          "imdbRating": "7.9",
           "cast": [
             "Harrison Ford",
             "Karen Allen",
@@ -44,6 +45,7 @@
           "genres": [
             "Adventure"
           ],
+          "imdbRating": "7.9",
           "cast": [
             "Harrison Ford",
             "Sean Connery",
@@ -72,6 +74,7 @@
             "Adventure",
             "Sci-Fi"
           ],
+          "imdbRating": "8.0",
           "cast": [
             "Sam Neill",
             "Laura Dern",
@@ -101,6 +104,7 @@
             "Adventure",
             "Fantasy"
           ],
+          "imdbRating": "7.8",
           "cast": [
             "Johnny Depp",
             "Geoffrey Rush",
@@ -130,6 +134,7 @@
             "Comedy",
             "Family"
           ],
+          "imdbRating": "7.5",
           "cast": [
             "Sean Astin",
             "Josh Brolin",
@@ -160,6 +165,7 @@
             "Comedy",
             "Family"
           ],
+          "imdbRating": "7.2",
           "cast": [
             "Robin Williams",
             "Kirsten Dunst",
@@ -190,6 +196,7 @@
             "Drama",
             "Fantasy"
           ],
+          "imdbRating": "7.4",
           "cast": [
             "Suraj Sharma",
             "Irrfan Khan",
@@ -220,6 +227,7 @@
             "Drama",
             "Romance"
           ],
+          "imdbRating": "7.7",
           "cast": [
             "Tom Hanks",
             "Helen Hunt",
@@ -248,6 +256,7 @@
             "Drama",
             "Romance"
           ],
+          "imdbRating": "7.3",
           "cast": [
             "Humphrey Bogart",
             "Katharine Hepburn",
@@ -278,6 +287,7 @@
             "Drama",
             "Sci-Fi"
           ],
+          "imdbRating": "7.7",
           "cast": [
             "Matt Damon",
             "Jessica Chastain",
@@ -306,6 +316,7 @@
             "Adventure",
             "Drama"
           ],
+          "imdbRating": "7.2",
           "cast": [
             "Russell Crowe",
             "Paul Bettany",
@@ -335,6 +346,7 @@
             "Drama",
             "Horror"
           ],
+          "imdbRating": "7.7",
           "cast": [
             "Roy Scheider",
             "Robert Shaw",
@@ -364,6 +376,7 @@
             "Adventure",
             "Romance"
           ],
+          "imdbRating": "6.9",
           "cast": [
             "Naomi Watts",
             "Jack Black",
@@ -392,6 +405,7 @@
             "Drama",
             "War"
           ],
+          "imdbRating": "7.5",
           "cast": [
             "Sean Connery",
             "Michael Caine",
@@ -422,6 +436,7 @@
             "Adventure",
             "Fantasy"
           ],
+          "imdbRating": "8.2",
           "cast": [
             "Mark Hamill",
             "Harrison Ford",
@@ -451,6 +466,7 @@
             "Adventure",
             "Drama"
           ],
+          "imdbRating": "7.8",
           "cast": [
             "Timothée Chalamet",
             "Rebecca Ferguson",
@@ -479,6 +495,7 @@
             "Adventure",
             "Comedy"
           ],
+          "imdbRating": "6.8",
           "cast": [
             "Michael Douglas",
             "Kathleen Turner",
@@ -508,6 +525,7 @@
             "Drama",
             "Western"
           ],
+          "imdbRating": "8.0",
           "cast": [
             "Humphrey Bogart",
             "Walter Huston",
@@ -537,6 +555,7 @@
             "Adventure",
             "Romance"
           ],
+          "imdbRating": "7.5",
           "cast": [
             "Errol Flynn",
             "Olivia de Havilland",
@@ -567,6 +586,7 @@
             "Adventure",
             "Fantasy"
           ],
+          "imdbRating": "7.0",
           "cast": [
             "Brendan Fraser",
             "Rachel Weisz",
@@ -596,6 +616,7 @@
             "Biography",
             "Drama"
           ],
+          "imdbRating": "6.4",
           "cast": [
             "Charlie Hunnam",
             "Robert Pattinson",

@@ -19,6 +19,7 @@
             "Adventure",
             "Drama"
           ],
+          "imdbRating": "8.1",
           "cast": [
             "Timothée Chalamet",
             "Zendaya",
@@ -48,6 +49,7 @@
             "Drama",
             "Mystery"
           ],
+          "imdbRating": "7.6",
           "cast": [
             "Harrison Ford",
             "Ryan Gosling",
@@ -76,6 +78,7 @@
             "Adventure",
             "Sci-Fi"
           ],
+          "imdbRating": "7.6",
           "cast": [
             "Tom Hardy",
             "Charlize Theron",
@@ -104,6 +107,7 @@
             "Action",
             "Drama"
           ],
+          "imdbRating": "8.1",
           "cast": [
             "Tom Cruise",
             "Jennifer Connelly",
@@ -132,6 +136,7 @@
             "Drama",
             "History"
           ],
+          "imdbRating": "8.0",
           "cast": [
             "Cillian Murphy",
             "Emily Blunt",
@@ -160,6 +165,7 @@
             "Drama",
             "War"
           ],
+          "imdbRating": "8.0",
           "cast": [
             "Dean-Charles Chapman",
             "George MacKay",
@@ -188,6 +194,7 @@
             "Adventure",
             "Sci-Fi"
           ],
+          "imdbRating": "8.5",
           "cast": [
             "Matthew McConaughey",
             "Anne Hathaway",
@@ -217,6 +224,7 @@
             "Drama",
             "Western"
           ],
+          "imdbRating": "7.5",
           "cast": [
             "Leonardo DiCaprio",
             "Tom Hardy",
@@ -244,6 +252,7 @@
             "Adventure",
             "Sci-Fi"
           ],
+          "imdbRating": "8.0",
           "cast": [
             "Keir Dullea",
             "Gary Lockwood",
@@ -273,6 +282,7 @@
             "Biography",
             "Drama"
           ],
+          "imdbRating": "8.0",
           "cast": [
             "Peter O'Toole",
             "Alec Guinness",
@@ -302,6 +312,7 @@
             "Adventure",
             "Fantasy"
           ],
+          "imdbRating": "7.6",
           "cast": [
             "Sam Worthington",
             "Zoe Saldaña",
@@ -330,6 +341,7 @@
             "Drama",
             "History"
           ],
+          "imdbRating": "7.5",
           "cast": [
             "Fionn Whitehead",
             "Barry Keoghan",
@@ -358,6 +370,7 @@
             "Sci-Fi",
             "Thriller"
           ],
+          "imdbRating": "7.2",
           "cast": [
             "Sandra Bullock",
             "George Clooney",
@@ -384,6 +397,7 @@
           "genres": [
             "Documentary"
           ],
+          "imdbRating": "8.2",
           "cast": [
             "Patrick Disanto"
           ],
@@ -409,6 +423,7 @@
             "Documentary",
             "Music"
           ],
+          "imdbRating": "8.1",
           "cast": [
             "Balinese Tari Legong Dancers",
             "Ni Made Megahadi Pratiwi",
@@ -437,6 +452,7 @@
             "Drama",
             "Fantasy"
           ],
+          "imdbRating": "7.4",
           "cast": [
             "Suraj Sharma",
             "Irrfan Khan",
@@ -467,6 +483,7 @@
             "Crime",
             "Thriller"
           ],
+          "imdbRating": "7.7",
           "cast": [
             "Keanu Reeves",
             "Laurence Fishburne",
@@ -495,6 +512,7 @@
             "Action",
             "Adventure"
           ],
+          "imdbRating": "8.3",
           "cast": [
             "Shameik Moore",
             "Hailee Steinfeld",
@@ -526,6 +544,7 @@
             "Crime",
             "Mystery"
           ],
+          "imdbRating": "7.7",
           "cast": [
             "Robert Pattinson",
             "Zoë Kravitz",
@@ -554,6 +573,7 @@
             "Mystery",
             "War"
           ],
+          "imdbRating": "8.3",
           "cast": [
             "Martin Sheen",
             "Marlon Brando",
@@ -583,6 +603,7 @@
             "Crime",
             "Drama"
           ],
+          "imdbRating": "8.0",
           "cast": [
             "Al Pacino",
             "Robert De Niro",
@@ -610,6 +631,7 @@
           "genres": [
             "Horror"
           ],
+          "imdbRating": "7.5",
           "cast": [
             "Michael B. Jordan",
             "Jack O'Connell",
@@ -637,6 +659,7 @@
             "Drama",
             "Sport"
           ],
+          "imdbRating": "7.8",
           "cast": [
             "Brad Pitt",
             "Damson Idris",

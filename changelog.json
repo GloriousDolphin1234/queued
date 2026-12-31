@@ -1,6 +1,244 @@
 {
   "entries": [
     {
+      "date": "2026-12-31T02:54:38Z",
+      "added": 0,
+      "removed": 0,
+      "healed": 722,
+      "duplicatesRemoved": 0,
+      "rows": [
+        {
+          "id": "trending-movies",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "trending-series",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "4k-showcase-movies",
+          "added": [],
+          "removed": [],
+          "healed": 23
+        },
+        {
+          "id": "4k-showcase-series",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "streaming-netflix",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "streaming-hbo-max",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "streaming-disney-plus",
+          "added": [],
+          "removed": [],
+          "healed": 20
+        },
+        {
+          "id": "streaming-prime-video",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "streaming-apple-tv",
+          "added": [],
+          "removed": [],
+          "healed": 20
+        },
+        {
+          "id": "streaming-hulu",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "streaming-paramount-plus",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "streaming-peacock",
+          "added": [],
+          "removed": [],
+          "healed": 18
+        },
+        {
+          "id": "genre-action",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "genre-adventure",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "genre-animation",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-comedy",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-crime",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-drama",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-fantasy",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "genre-horror",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-mystery",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-romance",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-thriller",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "genre-documentary",
+          "added": [],
+          "removed": [],
+          "healed": 20
+        },
+        {
+          "id": "genre-western",
+          "added": [],
+          "removed": [],
+          "healed": 20
+        },
+        {
+          "id": "anime-series",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "anime-movies",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "mind-bending-movies",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "sci-fi-series",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "a24",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "pixar",
+          "added": [],
+          "removed": [],
+          "healed": 23
+        },
+        {
+          "id": "studio-ghibli",
+          "added": [],
+          "removed": [],
+          "healed": 21
+        },
+        {
+          "id": "best-of-the-80s",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "best-of-the-90s",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "best-picture-winners",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "emmy-best-drama",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        },
+        {
+          "id": "family-movies",
+          "added": [],
+          "removed": [],
+          "healed": 24
+        },
+        {
+          "id": "kids-series",
+          "added": [],
+          "removed": [],
+          "healed": 22
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-31T01:51:24Z",
       "added": 32,
       "removed": 32,

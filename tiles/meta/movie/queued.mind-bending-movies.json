@@ -19,6 +19,7 @@
             "Sci-Fi",
             "Thriller"
           ],
+          "imdbRating": "8.4",
           "cast": [
             "Leonardo DiCaprio",
             "Joseph Gordon-Levitt",
@@ -47,6 +48,7 @@
             "Action",
             "Sci-Fi"
           ],
+          "imdbRating": "8.3",
           "cast": [
             "Keanu Reeves",
             "Laurence Fishburne",
@@ -76,6 +78,7 @@
             "Mystery",
             "Thriller"
           ],
+          "imdbRating": "8.2",
           "cast": [
             "Guy Pearce",
             "Carrie-Anne Moss",
@@ -105,6 +108,7 @@
             "Mystery",
             "Sci-Fi"
           ],
+          "imdbRating": "7.6",
           "cast": [
             "Amy Adams",
             "Jeremy Renner",
@@ -133,6 +137,7 @@
             "Sci-Fi",
             "Thriller"
           ],
+          "imdbRating": "6.7",
           "cast": [
             "Shane Carruth",
             "David Sullivan",
@@ -163,6 +168,7 @@
             "Sci-Fi",
             "Thriller"
           ],
+          "imdbRating": "7.2",
           "cast": [
             "Emily Baldoni",
             "Maury Sterling",
@@ -193,6 +199,7 @@
             "Drama",
             "Sci-Fi"
           ],
+          "imdbRating": "7.4",
           "cast": [
             "Ethan Hawke",
             "Sarah Snook",
@@ -222,6 +229,7 @@
             "Mystery",
             "Sci-Fi"
           ],
+          "imdbRating": "7.8",
           "cast": [
             "Jake Gyllenhaal",
             "Jena Malone",
@@ -250,6 +258,7 @@
             "Romance",
             "Sci-Fi"
           ],
+          "imdbRating": "8.1",
           "cast": [
             "Jim Carrey",
             "Kate Winslet",
@@ -278,6 +287,7 @@
             "Drama",
             "Horror"
           ],
+          "imdbRating": "6.5",
           "cast": [
             "Natalie Portman",
             "Jennifer Jason Leigh",
@@ -306,6 +316,7 @@
             "Mystery",
             "Sci-Fi"
           ],
+          "imdbRating": "6.9",
           "cast": [
             "Melissa George",
             "Joshua McIvor",
@@ -336,6 +347,7 @@
             "Sci-Fi",
             "Thriller"
           ],
+          "imdbRating": "7.2",
           "cast": [
             "John David Washington",
             "Robert Pattinson",
@@ -364,6 +376,7 @@
             "Mystery",
             "Thriller"
           ],
+          "imdbRating": "7.8",
           "cast": [
             "Naomi Watts",
             "Laura Harring",
@@ -394,6 +407,7 @@
             "Mystery",
             "Sci-Fi"
           ],
+          "imdbRating": "7.3",
           "cast": [
             "Rufus Sewell",
             "Kiefer Sutherland",
@@ -422,6 +436,7 @@
             "Drama",
             "Mystery"
           ],
+          "imdbRating": "7.3",
           "cast": [
             "Jake Gyllenhaal",
             "Michelle Monaghan",
@@ -450,6 +465,7 @@
             "Adventure",
             "Comedy"
           ],
+          "imdbRating": "7.7",
           "cast": [
             "Michelle Yeoh",
             "Stephanie Hsu",
@@ -478,6 +494,7 @@
             "Mystery",
             "Thriller"
           ],
+          "imdbRating": "8.2",
           "cast": [
             "Leonardo DiCaprio",
             "Emily Mortimer",
@@ -505,6 +522,7 @@
           "genres": [
             "Drama"
           ],
+          "imdbRating": "7.5",
           "cast": [
             "Philip Seymour Hoffman",
             "Samantha Morton",
@@ -535,6 +553,7 @@
             "Horror",
             "Sci-Fi"
           ],
+          "imdbRating": "7.2",
           "cast": [
             "James Woods",
             "Debbie Harry",
@@ -565,6 +584,7 @@
             "Drama",
             "Mystery"
           ],
+          "imdbRating": "7.7",
           "cast": [
             "Natalya Bondarchuk",
             "Donatas Banionis",
@@ -592,6 +612,7 @@
             "Drama",
             "Sci-Fi"
           ],
+          "imdbRating": "8.1",
           "cast": [
             "Alisa Freyndlikh",
             "Aleksandr Kaydanovskiy",
@@ -622,6 +643,7 @@
             "Drama",
             "Fantasy"
           ],
+          "imdbRating": "7.4",
           "cast": [
             "John Cusack",
             "Cameron Diaz",
@@ -652,6 +674,7 @@
             "Drama",
             "Sci-Fi"
           ],
+          "imdbRating": "6.9",
           "cast": [
             "Joseph Gordon-Levitt",
             "Bruce Willis",
@@ -681,6 +704,7 @@
             "Mystery",
             "Sci-Fi"
           ],
+          "imdbRating": "7.6",
           "cast": [
             "Sam Rockwell",
             "Kevin Spacey",
