@@ -9,7 +9,8 @@
 
   const libraryRow = (r) => (r.s.length === 1 && !r.m && S.cat(r.s[0]) ? r.s[0] : '');
   // Wide stills of the row's own titles, for the looks that are filled with pictures.
-  const stillsOf = (r) => { const out = new Set(); for (const m of [...r.s.flatMap((s) => S.sources[s] || []), ...(r.m || []).map(Q.inlineMeta || (() => ({})))]) { const u = [m.background, m.poster].find((x) => x && T.still(x)); if (u) out.add(u); if (out.size === 12) break; } return [...out]; };
+  const stillsOf = (r) => { const out = new Set(), year = new Date().getFullYear() - 1, all = [...r.s.flatMap((s) => S.sources[s] || []), ...(r.m || []).map(Q.inlineMeta || (() => ({})))], late = (m) => +(Q.yearOf(m) || 0) >= year; // the picture host often keeps back what is brand new
+    for (const m of [...all.filter((m) => !late(m)), ...all.filter(late)]) { const u = [m.background, m.poster].find((x) => x && T.still(x)); if (u) out.add(u); if (out.size === 12) break; } return [...out]; };
   // Tiles under one heading don't open on the same still. Settled by id, so dragging a tile never changes its picture.
   const freshStills = (row, p) => {
     const used = new Set();

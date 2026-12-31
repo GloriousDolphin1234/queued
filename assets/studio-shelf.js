@@ -21,17 +21,17 @@
     ['Actors', 'poster', ['Tom Hanks', 'Zendaya', 'Denzel Washington', 'Margot Robbie', 'Leonardo DiCaprio', 'Meryl Streep', 'Pedro Pascal', 'Nicole Kidman', 'Samuel L. Jackson', 'Jackie Chan']],
     ['Directors', 'poster', ['Christopher Nolan', 'Martin Scorsese', 'Steven Spielberg', 'Quentin Tarantino', 'Wes Anderson', 'Hayao Miyazaki']],
     ['Studios', 'wide', ['A24', 'Studio Ghibli', 'Pixar', 'Marvel', 'Disney', 'Warner Bros.', 'Universal', 'BBC']],
-    ['Anime', 'wide', ['Best anime', 'New anime', 'Anime movies', 'Action anime', 'Romance anime', 'Fantasy anime', '90s anime', 'Studio Ghibli']],
+    ['Anime', 'wide', ['Best anime', 'New anime', 'Anime movies', 'Action anime', 'Romance anime', 'Fantasy anime', '90s anime', 'Studio Ghibli'], 'gradient'],
     ['Around the world', 'wide', ['Korean', 'Japanese', 'French', 'Spanish', 'Indian', 'British', 'Italian']],
     ['Moods', 'wide', ['Cozy', 'Feel good', 'Mind-bending', 'Tearjerkers', 'Scary', 'Dark comedy', 'Romantic']],
   ];
-  S.shelfSets = () => SETS.map(([group, shape, w]) => ({ group, shape, rows: w.map(itemOf).filter(Boolean) }));
+  S.shelfSets = () => SETS.map(([group, shape, w, wear]) => ({ group, shape, wear, rows: w.map(itemOf).filter(Boolean) }));
   const memo = new Map();
   const itemOf = (text) => { if (memo.has(text)) return memo.get(text); const x = S.understand(text), ok = x.s.length && !(x.left || []).length ? { name: text, s: x.s } : null; if (S.tags) memo.set(text, ok); return ok; };
-  const pictureOf = (x, group = '', shape = 'wide') => { const c = x.s.length === 1 ? S.cat(x.s[0]) : S.index.catalogs.find((k) => k.name === x.name); return c && c.cover ? S.pictureOf(c, shape) : S.coverUrl({ ...T.suggest({ name: x.name, sources: x.s, group }), title: x.name, seed: x.name, shape, showTitle: true }); };
+  const pictureOf = (x, group = '', shape = 'wide', wear) => { if (wear) return S.coverUrl({ ...S.dressed({ i: x.name, n: x.name, s: x.s, g: group }, { theme: wear }, [Math.max(0, (SETS.find((q) => q[0] === group) || [0, 0, []])[2].indexOf(x.name)), 8]), title: x.name, shape }); const c = x.s.length === 1 ? S.cat(x.s[0]) : S.index.catalogs.find((k) => k.name === x.name); return c && c.cover ? S.pictureOf(c, shape) : S.coverUrl({ ...T.suggest({ name: x.name, sources: x.s, group }), title: x.name, seed: x.name, shape, showTitle: true }); };
   // Rows put aside by "Like Netflix" and the others, unless they are back on the screen.
   const mine = () => { const p = S.profile(), m = p.mine; if (!m) return []; const on = new Set(p.state.rows.map((r) => S.sameRow(r))), piece = (r) => ({ name: r.n, s: r.s, whole: r, cover: (m.covers || {})[r.i] }); return S.blocks(m).filter((b) => !b.rows.every((r) => on.has(S.sameRow(r)))).map((b) => (b.kind === 'row' ? piece(b.rows[0]) : { group: b.title, shape: b.aspect, rows: b.rows.map(piece) })); };
-  const pic = (x, group, shape) => h('img', { alt: '', draggable: 'false', class: shape || 'wide', src: pictureOf(x, group, shape) });
+  const pic = (x, group, shape, wear) => h('img', { alt: '', draggable: 'false', class: shape || 'wide', src: pictureOf(x, group, shape, wear) });
 
   // Where a tap puts things: the "+" that was pressed, the heading that is open, below the open row, or the end.
   function spotNow(asRow) {
@@ -47,7 +47,7 @@
   // ---- Add ----
   function addTab() {
     const l = LISTS[kind], words = typeof l === 'function' ? l() : l, items = (words || []).map(itemOf).filter(Boolean), few = all ? items : items.slice(0, 8), into = (S.spot || {}).group;
-    const sets = SETS.map(([group, shape, w]) => ({ group, shape, rows: w.map(itemOf).filter(Boolean) })).filter((g) => g.rows.length > 2);
+    const sets = S.shelfSets().filter((g) => g.rows.length > 2);
     return [
       h('div', { class: 'chips snug', role: 'group', 'aria-label': 'Kind of row' }, Object.keys(LISTS).map((k) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(k === kind), data: { k: 'sk' + k }, onclick: () => { kind = k; all = false; draw(); } }, k))),
       !S.tags && h('p', { class: 'hint' }, 'Getting the lists'),
@@ -63,7 +63,7 @@
       h('p', { class: 'sug-foot' }, h('button', { type: 'button', class: 'linky', data: { k: 'sB' }, onclick: () => { sheetOff(); S.browse(S.spot); } }, 'Browse everything'), h('button', { type: 'button', class: 'linky', data: { k: 'sL' }, onclick: () => { sheetOff(); S.browse(S.spot, 'list'); } }, 'Bring a list')),
     ];
   }
-  const fan = (g) => h('span', { class: `fan ${g.shape}` }, g.rows.slice(0, 3).map((x) => pic(x, g.group, g.shape)));
+  const fan = (g) => h('span', { class: `fan ${g.shape}` }, g.rows.slice(0, 3).map((x) => pic(x, g.group, g.shape, g.wear)));
 
   // ---- Style ----
   const arrange = (p) => [h('h3', null, 'Arrange my screen like'), h('div', { class: 'pieces three' },

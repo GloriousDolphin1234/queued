@@ -73,7 +73,7 @@
       run: A([['#b8352c'], ['#c9691f'], ['#c9952a'], ['#4a7a44'], ['#1f6f7b'], ['#2f4f8b'], ['#7a3a6a']]) },
     { id: 'gala', name: 'Gala', note: 'Gold laurels on velvet', style: 'laurel', main: 'accent', keep: ['accent2'], font: 'serif', fonts: ['serif', 'script', 'condensed'], set: {}, logo: {},
       run: A([['#143c30', '#e2c372'], ['#143a4a', '#e6c98a'], ['#1a2a55', '#e6c98a'], ['#3a1a4a', '#e8c88a'], ['#6a1626', '#e6bd5c'], ['#4a2414', '#e6c07a']]) },
-    { id: 'blackout', name: 'Blackout', note: 'Small white type on black', plain: true, style: 'grain', main: 'accent', font: 'grotesk', fonts: ['grotesk', 'mono', 'serif', 'wide'], set: { size: 74, align: 'left', place: 'bottom', texture: 35 }, logo: { size: 85, align: 'center', place: 'middle' },
+    { id: 'blackout', name: 'Blackout', note: 'Small white type on black', plain: true, style: 'grain', main: 'accent', font: 'grotesk', fonts: ['grotesk', 'mono', 'serif', 'wide'], set: { size: 74, align: 'left', place: 'bottom', texture: 35 }, logo: { size: 85, align: 'left', place: 'bottom' },
       run: A([['#ffffff', '', '#0e0e10'], ['#a3abba', '', '#15171b'], ['#dcdfe6', '', '#111113']]) },
   ];
   const byId = new Map(LIST.map((t) => [t.id, t]));
@@ -105,7 +105,7 @@
   const read = (row, d) => {
     const name = String((row && (row.name || row.n)) || d.title || '').trim(), s = (row && row.s) || (row && row.id ? [row.id] : []), T = tiles();
     const got = d.theme || d.service || d.scene ? d : T && T.suggest ? T.suggest({ name, sources: s, group: (row && (row.group || row.g)) || '' }) : {};
-    return { name, service: got.service && got.service !== 'none' ? got.service : (T && T.serviceOnly && T.serviceOnly(name)) || '', scene: got.scene || '' };
+    return { name, plain: got.service === 'none', service: got.service === 'none' ? '' : got.service ? got.service : (T && T.serviceOnly && T.serviceOnly(name)) || '', scene: got.scene || '' };
   };
   const STILLS = { collage: 1, spotlight: 1, duotone: 1 };
   const CASELESS = { script: 1, groovy: 1 }; // capitals of these are not made to stand side by side
@@ -117,7 +117,7 @@
     const me = read(row, opt.defaults || {}), at = Number.isInteger(i) ? i : 0, colour = opt.colour || look.colour, font = opt.font || look.font;
     if (look.theme === 'match' && look.cover) return match(look.cover, me, at, { ...opt, colour, font });
     const t = byId.get(look.theme) || LIST[0], run = isHex(colour) ? recolour(t, colour) : t.run;
-    let c = { theme: t.style, font: t.font, ...t.set, ...run[walk(at, run.length)], ...(me.service ? { ...t.logo, service: me.service } : {}), showTitle: !me.service };
+    let c = { theme: t.style, font: t.font, ...t.set, ...run[walk(at, run.length)], ...(me.service ? { ...t.logo, service: me.service } : me.plain ? { service: 'none' } : {}), showTitle: !me.service };
     if (isFont(font)) c.font = font;
     if (CASELESS[c.font]) c.letters = 'none';
     if (t.style === 'bigtype' && c.letters === 'none' && !me.service) Object.assign(c, { size: 86, align: 'center', place: 'middle' }); // slanted letters need air at the edges

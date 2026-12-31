@@ -18,7 +18,7 @@
   S.open = (key) => {
     const fresh = S.sel !== key; S.sel = key; if (fresh) { more = ''; cameFrom = key; }
     if (S.step !== 'edit') S.go('edit'); if (S.prefs.view !== 'plain') setView('plain');
-    drawPanel(); mark(); if (!fresh) return;
+    drawPanel(); mark(); if (!fresh || S.design) return;
     panel.scrollTop = 0; $('panelScroll').scrollTop = 0; $('panelH').focus({ preventScroll: true });
     requestAnimationFrame(() => { // keep the thing itself above the bar
       const el = find(key); if (!el) return; const tile = el.matches('.tile'), box = (tile ? el : el.closest('.sec')).getBoundingClientRect(), low = S.wide() ? innerHeight - 40 : panel.getBoundingClientRect().top - 22, high = tile ? 150 : 84;
@@ -134,7 +134,7 @@
     if (e.target.closest('.switch, .nudge')) return;
     const tile = e.target.closest('.tile'), sec = e.target.closest('.sec'); if (!sec) return;
     if (e.target.closest('.type-over')) return;
-    if (tile) S.carryTile(e, tile); else if (e.target.closest('.sec-head')) drag(e, sec, 'y', (to) => moveBlock(sec.dataset.key, 0, to), 'sec');
+    if (tile) S.carryTile(e, tile); else if (S.design) { if (!e.target.closest('.add-tile')) S.carryRow(e, sec); } else if (e.target.closest('.sec-head')) drag(e, sec, 'y', (to) => moveBlock(sec.dataset.key, 0, to), 'sec');
   });
   // Always there, so the browser asks before it starts to scroll. A listener added during the touch comes too late.
   canvas.addEventListener('touchmove', (e) => { if ((moving || S.carrying) && e.cancelable) e.preventDefault(); }, { passive: false });
@@ -293,9 +293,9 @@
   }
   // Beside the name of a row or heading, or above a cover; always inside the screen.
   function placeTools() {
-    const el = S.sel && S.wide() && !panel.hidden && find(S.sel); bubble.hidden = !el || !!S.carrying; if (bubble.hidden) return;
+    const el = S.sel && (S.design ? S.step === 'edit' && S.prefs.view === 'plain' : S.wide() && !panel.hidden) && find(S.sel); bubble.hidden = !el || !!S.carrying; if (bubble.hidden) return;
     const w = bubble.offsetWidth, hi = bubble.offsetHeight, e = $('edit').getBoundingClientRect(), left = Math.max(12, e.left + 12), right = Math.min(innerWidth, e.right) - 12 - w; let x, y;
-    if (el.matches('.tile')) { const c = el.querySelector('.cover').getBoundingClientRect(); x = c.left + c.width / 2 - w / 2; y = c.top - hi - 10; if (y < 78) y = c.bottom + 10; } else { const c = (el.querySelector('.type-over') || el.querySelector('.sec-name')).getBoundingClientRect(); x = c.right + 18; y = c.top + c.height / 2 - hi / 2; }
+    if (el.matches('.tile')) { const c = el.querySelector('.cover').getBoundingClientRect(); x = c.left + c.width / 2 - w / 2; y = S.design ? c.bottom + 10 : c.top - hi - 10; if (y < 78) y = c.bottom + 10; } else { const c = (el.querySelector('.type-over') || el.querySelector('.sec-name')).getBoundingClientRect(); x = c.right + 18; y = c.top + c.height / 2 - hi / 2; }
     bubble.style.transform = `translate(${Math.round(Math.max(left, Math.min(right, x)))}px, ${Math.round(y)}px)`; bubble.classList.toggle('away', y < 64 || y > innerHeight - 50);
   }
   let late = 0; const soon = () => { if (!late) late = requestAnimationFrame(() => { late = 0; placeTools(); }); }; addEventListener('scroll', soon, { passive: true, capture: true }); addEventListener('resize', soon); S.placeTools = soon;
@@ -332,6 +332,7 @@
   function drawPanel() {
     const all = S.blocks(S.profile().state), k = S.sel, r = k && k[0] === 'r' && rowById(k.slice(2)), b = k && k[0] === 'g' && all.find((x) => keyOf(x) === k);
     const open = !!(r || b) && S.step === 'edit'; if (k && !r && !b) S.sel = null;
+    if (S.design) { S.design(S.step === 'edit' ? { r: b ? null : r || null, b: b || null, all } : null); if (open) { S.fill(bubble, S.deskTools(b ? null : r, b)); placeTools(); } else bubble.hidden = true; return; }
     panel.hidden = !open; document.body.classList.toggle('panel-open', open); S.drawAsk(); S.drawShelf(); if (!open) { designing = false; bubble.hidden = true; S.closeCover(); return; }
     drawTools(b ? null : r, b, all); placeTools();
     const f = document.activeElement; $('panelH').textContent = b ? `${b.title}, covers` : r.g ? `${r.n}, a cover in ${r.g}` : `${r.n}, a row`;
@@ -359,6 +360,7 @@
   }
   S.initEdit = () => setView('plain');
 
+  S.ui = { part, lines, inks, looksFor, shapes, setShape, flipRow, flipGroup, removeRow, removeHead, combined, metasOf, moveBlock, moveTile, rowActions, toTile, find, mark, copyRow, keyOf, quick };
   S.split = split; S.copyRow = copyRow; S.freeHeading = freeHeading; S.setShape = setShape;
 
   wideScreen.addEventListener('change', () => S.refresh());

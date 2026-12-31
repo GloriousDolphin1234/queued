@@ -76,3 +76,7 @@ test('codes are short, exact and safe on garbage', () => {
   for (const x of [null, 'neon', {}, { theme: 'nope' }, { theme: 'match' }, { theme: 'match', cover: { theme: 'x' } }]) assert.equal(Y.pack(x), '');
   for (const x of [null, undefined, 'nope', {}, { theme: 'match' }]) assert.ok(Y.coverFor(x, null, NaN, 0).theme);
 });
+test('a studio keeps its own name and its neighbours\' look; the streaming service keeps its logo', () => {
+  const T = require('../assets/tiles.js'), r = { id: 'x', name: 'Disney', s: ['~movie.u-disney'], g: 'Studios' }, d = T.suggest({ name: r.name, sources: r.s, group: r.g }); assert.equal(d.service, 'none'); assert.equal(d.theme, T.suggest({ name: 'A24', sources: ['~movie.u-a24'], group: 'Studios' }).theme);
+  for (const id of ids) { const c = Y.coverFor(id, r, 0, 4, { defaults: d }); assert.equal(c.service, 'none', id); assert.equal(c.showTitle, true, id); } assert.equal(T.suggest({ name: 'Disney', sources: ['streaming-disney-plus'], group: 'Streaming services' }).service, 'disney');
+});

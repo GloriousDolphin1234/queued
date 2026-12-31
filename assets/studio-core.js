@@ -41,9 +41,10 @@ window.Studio = (() => {
   S.art = (meta, shape, letters) => S.h('span', { class: 'art', 'aria-hidden': 'true' }, window.QueuedPreview.poster(meta, { wide: shape === 'wide', square: shape === 'square', letters }));
 
   // ---- Storage ----
-  const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } };
+  const own = document.documentElement.dataset.store || ''; // a try-out page reads what is there but keeps its changes to itself
+  const read = (k, d) => { try { return JSON.parse((own && localStorage.getItem(own + k)) || localStorage.getItem(k)) || d; } catch { return d; } };
   let warned = false;
-  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { if (!warned) { warned = true; S.toast('This browser is not saving changes. Make a backup under Share before you leave.'); } return false; } };
+  const write = (k, v) => { try { localStorage.setItem(own + k, JSON.stringify(v)); return true; } catch { if (!warned) { warned = true; S.toast('This browser is not saving changes. Make a backup under Share before you leave.'); } return false; } };
   S.prefs = Object.assign({ view: 'plain', hinted: false, provider: 'gemini', models: {}, worker: '', gh: {}, seen: false, app: '', way: 'mood' }, read('queued.prefs', {}));
   S.savePrefs = () => write('queued.prefs', S.prefs);
   S.keys = read('queued.keys', {});

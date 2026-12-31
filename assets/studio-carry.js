@@ -17,7 +17,7 @@
       else { const r = moved ? { ...moved } : row(item, spot.group); if (spot.group) r.g = spot.group; else delete r.g; l = [r]; sel = 'r:' + r.i; }
       if (spot.group) { const b = all.find((x) => x.title === spot.group); let at = spot.index == null ? b.rows.length : spot.index; const was = moved ? b.rows.findIndex((r) => r.i === moved.i) : -1; if (was >= 0) b.rows.splice(was, 1); b.rows.splice(at, 0, ...l); if (moved && was < 0) for (const x of all) if (x !== b) x.rows = x.rows.filter((r) => r.i !== moved.i); }
       else { const at = spot.at == null ? all.length : spot.at; if (moved) for (const x of all) x.rows = x.rows.filter((r) => r.i !== moved.i); all.splice(at, 0, { rows: l }); }
-      p.state.rows = all.flatMap((b) => b.rows); (moved ? [] : item.rows || [item]).forEach((x, i) => { if (x.cover) p.covers[l[i].i] = { ...x.cover }; }); l.forEach((r) => S.matchNew(p, r.i, l.map((x) => x.i)));
+      p.state.rows = all.flatMap((b) => b.rows); (moved ? [] : item.rows || [item]).forEach((x, i) => { if (x.cover) p.covers[l[i].i] = { ...x.cover }; }); if (item.wear && !p.look) l.forEach((r, i) => { p.covers[r.i] = S.dressed(r, { theme: item.wear }, [i, l.length]); }); l.forEach((r) => S.matchNew(p, r.i, l.map((x) => x.i)));
     }, text);
     if (made.length) S.load(made).then(S.refresh); return sel;
   };
@@ -54,7 +54,7 @@
       if (o.kind === 'style') {
         if (!s.head || py < s.top) return py < secs[0].top ? { all: true } : { none: true }; const cx = x - s.left + s.rail.scrollLeft, t = s.rail.getBoundingClientRect().top <= y && s.tiles.find((t) => cx >= t.x && cx <= t.x + t.w); return t ? { tile: t.el, sec: s } : { sec: s };
       }
-      if (o.kind !== 'group' && s.head && py > s.top + 8 && py < s.bottom - 4) {
+      if (o.kind !== 'group' && o.kind !== 'move' && s.head && py > s.top + 8 && py < s.bottom - 4) {
         const cx = x - dx + gw / 2 - s.left + s.rail.scrollLeft, l = s.tiles.filter((t) => t.el !== own); let k = l.findIndex((t) => cx < t.x + t.w / 2); if (k < 0) k = l.length; return { sec: s, index: k };
       }
       return { at: py > (s.top + s.bottom) / 2 ? i + 1 : i };
@@ -74,6 +74,7 @@
     }
     // Held still over a cover or a row for half a second: it lights up in another colour, and letting go combines the two.
     function under() {
+      if (S.design) return null; // combining is a choice with a button there, never a pause
       if (o.kind !== 'cover' && o.kind !== 'row') return null; if (S.wide() && x > $('edit').getBoundingClientRect().right) return null; const py = y + scrollY, s = secs.find((q) => py > q.top + 10 && py < q.bottom - 10); if (!s) return null; if (!s.head) return { el: s.el, key: s.key };
       const cx = x - s.left + s.rail.scrollLeft, from = own ? s.tiles.findIndex((t) => t.el === own) : -1, t = s.tiles.find((t, i) => { const left = t.x - (from >= 0 && i > from ? own.offsetWidth + 14 : 0); return t.el !== own && cx > left + 6 && cx < left + t.w - 6; }); return t ? { el: t.el, key: t.el.dataset.key, sec: s } : null;
     }
@@ -102,7 +103,7 @@
       const ok = f && !f.none, missed = S.missed; S.missed = false; let key = own ? own.dataset.key : '';
       if (ok && o.kind === 'style') { const ids = f.all ? null : (f.tile ? [f.tile] : f.sec.tiles.map((t) => t.el)).map((t) => t.dataset.key.slice(2)); S.wear(ids, o.look, o.name); key = ''; }
       else if (ok && f.onto) { ghost.remove(); key = S.combine(own ? { row: own.dataset.key.slice(2) } : o.item, f.onto); if (key) S.open(key); }
-      else if (ok) { const at = f.at, place = f.sec ? { group: f.sec.key.slice(2), index: f.index } : { at }; const was = own && f.sec && f.sec.el === home && secs.find((s) => s.el === home).tiles.findIndex((t) => t.el === own) === f.index; if (!was) key = S.put(own ? { row: own.dataset.key.slice(2) } : o.item, place); if (S.sel && own) S.open(key); }
+      else if (ok) { const at = f.at, place = f.sec ? { group: f.sec.key.slice(2), index: f.index } : { at }; if (o.kind === 'move') { const i = secs.findIndex((s) => s.key === o.key); S.ui.moveBlock(o.key, 0, at > i ? at - 1 : at); key = o.key; } const was = own && f.sec && f.sec.el === home && secs.find((s) => s.el === home).tiles.findIndex((t) => t.el === own) === f.index; if (!was && o.kind !== 'move') key = S.put(own ? { row: own.dataset.key.slice(2) } : o.item, place); if (S.sel && own) S.open(key); }
       if (missed) S.refresh(); S.placeTools();
       const end = key && canvas.querySelector(`[data-key="${CSS.escape(key)}"]`), pic = end && (end.matches('.tile') ? end.querySelector('.cover') : end);
       if (!pic || calm.matches || o.kind === 'style' || (f && f.onto)) { ghost.remove(); return; }
@@ -112,6 +113,9 @@
   }
   S.carry = carry;
   S.carryTile = (e, tile) => carry(e, { kind: 'cover', el: tile, ghost: () => h('img', { alt: '', src: tile.querySelector('.cover').src }) });
+
+  // A whole row, by any part of it. The page keeps its size; a line shows where it lands.
+  S.carryRow = (e, sec) => { const pics = [...sec.querySelectorAll('.cover, .art img')].slice(0, 3).map((i) => h('img', { alt: '', src: i.src })); carry(e, { kind: 'move', key: sec.dataset.key, el: sec, ghost: () => h('div', { class: 'row-ghost' }, h('strong', null, sec.getAttribute('aria-label')), h('div', null, pics)), begin: () => sec.classList.add('going'), quiet: () => sec.classList.remove('going') }); };
 
   // ---- Photos dropped from the desktop ----
   const files = (e) => e.dataTransfer && [...e.dataTransfer.types].includes('Files'); let lit = null; const light = (t) => { if (lit !== t) { if (lit) lit.classList.remove('landing'); lit = t; if (t) t.classList.add('landing'); } };

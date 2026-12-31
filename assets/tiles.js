@@ -654,11 +654,11 @@
     if (o.theme === 'scene') return [[sceneUrl(typeof o.scene === 'string' && has(SCN, o.scene) ? o.scene : 'drama'), 'l']];
     const list = rowPictures(o), size = o.quick ? 's' : USES[o.theme] || 'l';
     if (o.theme === 'collage') return list.slice(0, 9).map((u) => [u, 's']);
-    return (isRemote(o.picture) && TAKES[o.theme] ? [o.picture] : !o.picture && USES[o.theme] ? list.slice(0, 1) : []).map((u) => [u, size]);
+    return (isRemote(o.picture) && TAKES[o.theme] ? [o.picture] : !o.picture && USES[o.theme] ? list.filter((u) => !(ART.get(artId(u, size)) || {}).failed).concat(list).slice(0, 1) : []).map((u) => [u, size]); // a picture the host keeps back gives way to the next title's
   }
   function rowPictures(o) { if (o.picture === 'none') return []; const l = (Array.isArray(o.posters) ? o.posters : []).filter(isRemote), k = l.length ? (o.shuffle || 0) % l.length : 0; return [...l.slice(k), ...l.slice(0, k)]; }
   // Load what a cover needs. Resolves to { ok, missing }: missing counts pictures that may not be used, and the cover then draws itself without them.
-  const prepare = async (cover) => { const all = await Promise.all(wants(cover || {}).map(([u, s]) => load(u, s))); return { ok: all.every(Boolean), missing: all.filter((a) => !a).length }; };
+  const prepare = async (cover) => { let all, tries = 0; do all = await Promise.all(wants(cover || {}).map(([u, s]) => load(u, s))); while (USES[(cover || {}).theme] && all.some((a) => !a) && ++tries < 9); return { ok: all.every(Boolean), missing: all.filter((a) => !a).length }; };
   const artKey = (o) => wants(o).map(([u, s]) => { const a = ART.get(artId(u, s)); return a ? (a.src ? 1 : a.failed ? 2 : 0) : 0; }).join('');
 
   // A genre scene needs a genre. Without one it comes from the name, and a name without a genre gets another style, so that rows never share a scene that fits none of them.
@@ -731,6 +731,8 @@
     const prize = (t) => /\boscars?\b|\bemmys?\b|award|best picture|golden globe|palme|winners?\b/.test(t) && make('laurel', { accent: /emmy|series|drama/.test(t) ? '#16264f' : '#7a1626', showTitle: true });
     const wallOf = (t) => { const s = find(WORDS_WALL, t); return s && make('wall', { accent: WALLS[s][1], showTitle: true }); };
     const same = (fn, key) => { const all = from.map(fn); return all.length && all.every((x) => x && x[key] === all[0][key]) ? all[0] : null; }; // only when every source agrees
+    // A studio is not the streaming service of the same name, and one still per studio would say nothing about it: they all get their name on the same ground.
+    if (from.length && from.every((f) => /^~\w+( \w+)* u [a-z0-9]/.test(f))) return make('wall', { service: 'none', showTitle: true });
     return service(text) || decade(text) || prize(text) || genre(text) || wallOf(text) || same(service, 'service') || same(genre, 'scene') || (/genre/.test(group) ? make('shapes', { showTitle: true }) : null) || make('wall', { showTitle: true });
   }
 
@@ -1022,7 +1024,7 @@
   let timer = 0;
   function tell() { // art arrived: once things are quiet, swap the pictures that waited for it
     if (timer) return; timer = setTimeout(() => {
-      timer = 0; const done = [...waiting].filter(([, o]) => wants(o).every(([p, s]) => { const a = ART.get(artId(p, s)); return a && !a.job; })); if (!done.length) return;
+      timer = 0; waiting.forEach((o) => wants(o).forEach(([p, s]) => { if (!ART.has(artId(p, s))) load(p, s); })); const done = [...waiting].filter(([, o]) => wants(o).every(([p, s]) => { const a = ART.get(artId(p, s)); return a && !a.job; })); if (!done.length) return;
       const next = new Map(done.map(([u, o]) => { waiting.delete(u); return [u, o]; }));
       for (const img of document.querySelectorAll('img[src^="blob:"]')) if (next.has(img.src)) img.src = url(next.get(img.src));
       listeners.forEach((fn) => { try { fn(); } catch (e) { /* one listener must not stop the others */ } });
