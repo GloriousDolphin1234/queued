@@ -38,11 +38,11 @@
 
   // A mood dresses the whole screen: rows for the top, and one style on every cover.
   const MOODS = [
-    { id: 'cozy', words: /\b(cozy|cosy|rain|rainy|snow|snowy|blanket|comfort|comfy|lazy sunday|warm)\b/, rows: ['Cozy', 'Feel good'], theme: 'cinema' },
+    { id: 'cozy', words: /\b(cozy|cosy|rain|rainy|snow|snowy|blanket|comfort|comfy|lazy sunday|warm)\b/, rows: ['Cozy', 'Mystery'], theme: 'cinema' },
     { id: 'scary', words: /\b(halloween|spooky|scary|creepy|haunted)\b/, rows: ['Scary', '90s horror'], theme: 'blackout' },
     { id: 'romantic', words: /\b(date night|romantic|romance|valentines?)\b/, rows: ['Romantic', 'Rom coms'], theme: 'twoinks' },
-    { id: 'family', words: /\b(kids?|children|family|bright and friendly)\b/, rows: ['Family', 'Animation'], theme: 'pastel' },
-    { id: 'party', words: /\b(party|fun|friends|laugh|cheer me up|happy)\b/, rows: ['Comedy', 'Feel good'], theme: 'poster' },
+    { id: 'family', words: /\b(kids?|children|family|bright and friendly)\b/, rows: ['Family', 'Pixar'], theme: 'pastel' },
+    { id: 'party', words: /\b(party|fun|friends|laugh|cheer me up|happy)\b/, rows: ['Comedy', 'Heist'], theme: 'poster' },
     { id: 'sad', words: /\b(sad|cry|tearjerkers?)\b/, rows: ['Tearjerkers'], theme: 'silver' },
     { id: 'classy', words: /\b(classy|elegant|awards?|oscars?|fancy)\b/, rows: ['Best picture winners'], theme: 'gala' },
     { id: 'night', words: /\b(movie night|cinema|theater|theatre)\b/, rows: ['Trending movies', 'Hidden gems'], theme: 'cinema' },
