@@ -1,31 +1,163 @@
 {
   "metas": [
     {
-      "id": "tt11280740",
+      "id": "tt32375763",
       "type": "series",
-      "name": "Severance",
-      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
-      "background": "https://images.metahub.space/background/medium/tt11280740/img",
-      "releaseInfo": "2022–",
+      "name": "12 12 12",
+      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+      "background": "https://images.metahub.space/background/medium/tt32375763/img",
+      "releaseInfo": "2026–",
       "genres": [
+        "Crime",
         "Drama",
-        "Mystery",
-        "Sci-Fi"
+        "Thriller"
       ],
-      "imdbRating": "8.4",
+      "imdbRating": "6.3",
       "cast": [
-        "Adam Scott",
-        "Britt Lower",
-        "Zach Cherry",
-        "Tramell Tillman"
+        "Anthony Mackie",
+        "Jamie Dornan",
+        "Julius Feldmeier"
       ],
-      "director": [
-        "Dan Erickson"
-      ],
-      "description": "Office workers have their memories surgically divided between work and home.",
+      "director": [],
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "trailers": [
         {
-          "source": "xEQP4VVuyrY",
+          "source": "pWdt8WMCqnc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+      "background": "https://images.metahub.space/background/medium/tt26598805/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Liev Schreiber",
+        "Zazie Beetz",
+        "Stephen Graham"
+      ],
+      "director": [],
+      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "trailers": [
+        {
+          "source": "AaEy1f2Dgys",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31710249",
+      "type": "series",
+      "name": "Stick",
+      "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+      "background": "https://images.metahub.space/background/medium/tt31710249/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Comedy",
+        "Sport"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Owen Wilson",
+        "Lilli Kay",
+        "Mariana Treviño"
+      ],
+      "director": [],
+      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+      "trailers": [
+        {
+          "source": "72oB_zVF_6o",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+      "background": "https://images.metahub.space/background/medium/tt15203646/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Vince Vaughn",
+        "Natalie Martinez",
+        "L. Scott Caldwell"
+      ],
+      "director": [],
+      "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+      "trailers": [
+        {
+          "source": "RokJ4M2UjNc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Rebecca Ferguson",
+        "Shane McRae",
+        "Common",
+        "Tim Robbins"
+      ],
+      "director": [],
+      "description": "The last ten thousand people on Earth live underground, and no one is allowed to ask why.",
+      "trailers": [
+        {
+          "source": "8ZYhuvIv1pA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt33332385",
+      "type": "series",
+      "name": "Widow's Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
+      "background": "https://images.metahub.space/background/medium/tt33332385/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Matthew Rhys",
+        "Kate O'Flynn",
+        "Kevin Carroll"
+      ],
+      "director": [],
+      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
+      "trailers": [
+        {
+          "source": "VcpYPxKeGAc",
           "type": "Trailer"
         }
       ]
@@ -61,6 +193,36 @@
       ]
     },
     {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Adam Scott",
+        "Britt Lower",
+        "Zach Cherry",
+        "Tramell Tillman"
+      ],
+      "director": [
+        "Dan Erickson"
+      ],
+      "description": "Office workers have their memories surgically divided between work and home.",
+      "trailers": [
+        {
+          "source": "xEQP4VVuyrY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt5875444",
       "type": "series",
       "name": "Slow Horses",
@@ -87,56 +249,57 @@
       ]
     },
     {
-      "id": "tt14688458",
+      "id": "tt7949218",
       "type": "series",
-      "name": "Silo",
-      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
-      "background": "https://images.metahub.space/background/medium/tt14688458/img",
-      "releaseInfo": "2023–",
+      "name": "See",
+      "poster": "https://images.metahub.space/poster/medium/tt7949218/img",
+      "background": "https://images.metahub.space/background/medium/tt7949218/img",
+      "releaseInfo": "2019–2022",
       "genres": [
-        "Adventure",
+        "Action",
         "Drama",
-        "Mystery"
+        "Sci-Fi"
       ],
-      "imdbRating": "8.2",
+      "imdbRating": "8.1",
       "cast": [
-        "Rebecca Ferguson",
-        "Shane McRae",
-        "Common",
-        "Tim Robbins"
+        "Jason Momoa",
+        "Sylvia Hoeks",
+        "Hera Hilmar"
       ],
       "director": [],
-      "description": "The last ten thousand people on Earth live underground, and no one is allowed to ask why.",
+      "description": "A virus has decimated humankind. Those who survived emerged blind. Centuries later when twins are born with the mythic ability to see, their father must protect his tribe against a threatened queen.",
       "trailers": [
         {
-          "source": "8ZYhuvIv1pA",
+          "source": "03RAKJipMeM",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt22202452",
+      "id": "tt0804484",
       "type": "series",
-      "name": "Pluribus",
-      "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
-      "background": "https://images.metahub.space/background/medium/tt22202452/img",
-      "releaseInfo": "2025–",
+      "name": "Foundation",
+      "poster": "https://images.metahub.space/poster/medium/tt0804484/img",
+      "background": "https://images.metahub.space/background/medium/tt0804484/img",
+      "releaseInfo": "2021–",
       "genres": [
         "Drama",
         "Sci-Fi"
       ],
-      "imdbRating": "7.9",
+      "imdbRating": "7.7",
       "cast": [
-        "Rhea Seehorn",
-        "Karolina Wydra",
-        "Carlos-Manuel Vesga",
-        "Samba Schutte"
+        "Lou Llobell",
+        "Jared Harris",
+        "Lee Pace"
       ],
-      "director": [],
-      "description": "One of the unhappiest people on Earth must save the world from happiness.",
+      "director": [
+        "David S. Goyer",
+        "Josh Friedman"
+      ],
+      "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
       "trailers": [
         {
-          "source": "a6lzvWby9UE",
+          "source": "X4QYV5GTz7c",
           "type": "Trailer"
         }
       ]
@@ -172,30 +335,82 @@
       ]
     },
     {
-      "id": "tt0804484",
+      "id": "tt17220216",
       "type": "series",
-      "name": "Foundation",
-      "poster": "https://images.metahub.space/poster/medium/tt0804484/img",
-      "background": "https://images.metahub.space/background/medium/tt0804484/img",
-      "releaseInfo": "2021–",
+      "name": "Monarch: Legacy of Monsters",
+      "poster": "https://images.metahub.space/poster/medium/tt17220216/img",
+      "background": "https://images.metahub.space/background/medium/tt17220216/img",
+      "releaseInfo": "2023–",
       "genres": [
-        "Drama",
+        "Action",
+        "Adventure",
         "Sci-Fi"
       ],
       "imdbRating": "7.7",
       "cast": [
-        "Lou Llobell",
-        "Jared Harris",
-        "Lee Pace"
+        "Anna Sawai",
+        "Kiersey Clemons",
+        "Ren Watabe"
       ],
-      "director": [
-        "David S. Goyer",
-        "Josh Friedman"
-      ],
-      "description": "Exiles work to save the knowledge of humanity as a galactic empire falls.",
+      "director": [],
+      "description": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch.",
       "trailers": [
         {
-          "source": "X4QYV5GTz7c",
+          "source": "oNjnEFEheh4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt22202452",
+      "type": "series",
+      "name": "Pluribus",
+      "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
+      "background": "https://images.metahub.space/background/medium/tt22202452/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Rhea Seehorn",
+        "Karolina Wydra",
+        "Carlos-Manuel Vesga",
+        "Samba Schutte"
+      ],
+      "director": [],
+      "description": "One of the unhappiest people on Earth must save the world from happiness.",
+      "trailers": [
+        {
+          "source": "a6lzvWby9UE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9737326",
+      "type": "series",
+      "name": "Invasion",
+      "poster": "https://images.metahub.space/poster/medium/tt9737326/img",
+      "background": "https://images.metahub.space/background/medium/tt9737326/img",
+      "releaseInfo": "2021–2025",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Golshifteh Farahani",
+        "Shioli Kutsuna",
+        "Shamier Anderson"
+      ],
+      "director": [],
+      "description": "Earth is visited by an alien species that threatens humanity's existence. Events unfold in real time through the eyes of five ordinary people across the globe as they struggle to make sense of the chaos unraveling around them.",
+      "trailers": [
+        {
+          "source": "DlaHxL3mHAU",
           "type": "Trailer"
         }
       ]
@@ -224,6 +439,33 @@
       "trailers": [
         {
           "source": "iJjp5p51Cow",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt19231492",
+      "type": "series",
+      "name": "Dark Matter",
+      "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
+      "background": "https://images.metahub.space/background/medium/tt19231492/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Joel Edgerton",
+        "Jennifer Connelly",
+        "Alice Braga"
+      ],
+      "director": [],
+      "description": "A physicist is abducted into another version of his life and tries to get back to his family.",
+      "trailers": [
+        {
+          "source": "g8p9o-qAdKQ",
           "type": "Trailer"
         }
       ]
@@ -259,34 +501,6 @@
       ]
     },
     {
-      "id": "tt23649128",
-      "type": "series",
-      "name": "The Studio",
-      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
-      "background": "https://images.metahub.space/background/medium/tt23649128/img",
-      "releaseInfo": "2025–",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Seth Rogen",
-        "Catherine O'Hara",
-        "Ike Barinholtz",
-        "Chase Sui Wonders",
-        "Kathryn Hahn"
-      ],
-      "director": [],
-      "description": "The new head of a Hollywood studio tries to make great films and keep the money flowing.",
-      "trailers": [
-        {
-          "source": "EIQuE7JGXU8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt4301160",
       "type": "series",
       "name": "Black Bird",
@@ -311,139 +525,6 @@
       "trailers": [
         {
           "source": "aH1FOkJys3Y",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt8888462",
-      "type": "series",
-      "name": "Pachinko",
-      "poster": "https://images.metahub.space/poster/medium/tt8888462/img",
-      "background": "https://images.metahub.space/background/medium/tt8888462/img",
-      "releaseInfo": "2022–2024",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Lee Min-ho",
-        "Jin Ha",
-        "Kim Min-ha"
-      ],
-      "director": [],
-      "description": "Four generations of a Korean family search for a home in Korea, Japan and America.",
-      "trailers": [
-        {
-          "source": "O1r5XXJOYNA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt15469618",
-      "type": "series",
-      "name": "Bad Sisters",
-      "poster": "https://images.metahub.space/poster/medium/tt15469618/img",
-      "background": "https://images.metahub.space/background/medium/tt15469618/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Sharon Horgan",
-        "Eve Hewson",
-        "Sarah Greene"
-      ],
-      "director": [],
-      "description": "Five Irish sisters are investigated after the death of one's abusive husband.",
-      "trailers": [
-        {
-          "source": "IZUrhfCl0Xc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt19231492",
-      "type": "series",
-      "name": "Dark Matter",
-      "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
-      "background": "https://images.metahub.space/background/medium/tt19231492/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Joel Edgerton",
-        "Jennifer Connelly",
-        "Alice Braga"
-      ],
-      "director": [],
-      "description": "A physicist is abducted into another version of his life and tries to get back to his family.",
-      "trailers": [
-        {
-          "source": "g8p9o-qAdKQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt17677860",
-      "type": "series",
-      "name": "Presumed Innocent",
-      "poster": "https://images.metahub.space/poster/medium/tt17677860/img",
-      "background": "https://images.metahub.space/background/medium/tt17677860/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Jake Gyllenhaal",
-        "Ruth Negga",
-        "Bill Camp"
-      ],
-      "director": [],
-      "description": "A prosecutor becomes the chief suspect in the murder of a colleague he was having an affair with.",
-      "trailers": [
-        {
-          "source": "ZNSY3lMioHs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2640044",
-      "type": "series",
-      "name": "Masters of the Air",
-      "poster": "https://images.metahub.space/poster/medium/tt2640044/img",
-      "background": "https://images.metahub.space/background/medium/tt2640044/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Action",
-        "Drama",
-        "History"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Callum Turner",
-        "Austin Butler",
-        "Matt Gavan"
-      ],
-      "director": [],
-      "description": "American bomber crews fly deadly daytime missions over Germany in the Second World War.",
-      "trailers": [
-        {
-          "source": "lA-1JCRguZ0",
           "type": "Trailer"
         }
       ]
@@ -475,28 +556,55 @@
       ]
     },
     {
-      "id": "tt15203646",
+      "id": "tt8518136",
       "type": "series",
-      "name": "Bad Monkey",
-      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
-      "background": "https://images.metahub.space/background/medium/tt15203646/img",
-      "releaseInfo": "2024–",
+      "name": "Dickinson",
+      "poster": "https://images.metahub.space/poster/medium/tt8518136/img",
+      "background": "https://images.metahub.space/background/medium/tt8518136/img",
+      "releaseInfo": "2019–2021",
       "genres": [
+        "Biography",
         "Comedy",
-        "Crime",
         "Drama"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "8.5",
       "cast": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "L. Scott Caldwell"
+        "Hailee Steinfeld",
+        "Adrian Enscoe",
+        "Anna Baryshnikov"
       ],
       "director": [],
-      "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+      "description": "Emily Dickinson. Poet. Daughter. Total rebel. In this coming-of-age story, Emily’s determined to become the world's greatest poet.",
       "trailers": [
         {
-          "source": "RokJ4M2UjNc",
+          "source": "6DiO48qkKmg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2304589",
+      "type": "series",
+      "name": "Defending Jacob",
+      "poster": "https://images.metahub.space/poster/medium/tt2304589/img",
+      "background": "https://images.metahub.space/background/medium/tt2304589/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Chris Evans",
+        "Michelle Dockery",
+        "Jaeden Martell"
+      ],
+      "director": [],
+      "description": "A family's lives are irreparably disrupted when the 14-year-old son is accused of murdering a fellow classmate.",
+      "trailers": [
+        {
+          "source": "XQfeoRLvfqU",
           "type": "Trailer"
         }
       ]
@@ -531,6 +639,221 @@
       ]
     },
     {
+      "id": "tt16418808",
+      "type": "series",
+      "name": "Sugar",
+      "poster": "https://images.metahub.space/poster/medium/tt16418808/img",
+      "background": "https://images.metahub.space/background/medium/tt16418808/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Colin Farrell",
+        "Kirby Howell-Baptiste",
+        "James Cromwell"
+      ],
+      "director": [],
+      "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
+      "trailers": [
+        {
+          "source": "twvPGxuEOEA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt17677860",
+      "type": "series",
+      "name": "Presumed Innocent",
+      "poster": "https://images.metahub.space/poster/medium/tt17677860/img",
+      "background": "https://images.metahub.space/background/medium/tt17677860/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Ruth Negga",
+        "Bill Camp"
+      ],
+      "director": [],
+      "description": "A prosecutor becomes the chief suspect in the murder of a colleague he was having an affair with.",
+      "trailers": [
+        {
+          "source": "ZNSY3lMioHs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8879940",
+      "type": "series",
+      "name": "Mythic Quest",
+      "poster": "https://images.metahub.space/poster/medium/tt8879940/img",
+      "background": "https://images.metahub.space/background/medium/tt8879940/img",
+      "releaseInfo": "2020–2025",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Rob Mac",
+        "Charlotte Nicdao",
+        "Ashly Burch"
+      ],
+      "director": [],
+      "description": "Meet the team behind the biggest multiplayer video game of all time. But in a workplace focused on building worlds, molding heroes, and creating legends, the most hard-fought battles don’t occur in the game—they happen in the office.",
+      "trailers": [
+        {
+          "source": "50Yz1apB7iw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Seth Rogen",
+        "Catherine O'Hara",
+        "Ike Barinholtz",
+        "Chase Sui Wonders",
+        "Kathryn Hahn"
+      ],
+      "director": [],
+      "description": "The new head of a Hollywood studio tries to make great films and keep the money flowing.",
+      "trailers": [
+        {
+          "source": "EIQuE7JGXU8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10577736",
+      "type": "series",
+      "name": "Tehran",
+      "poster": "https://images.metahub.space/poster/medium/tt10577736/img",
+      "background": "https://images.metahub.space/background/medium/tt10577736/img",
+      "releaseInfo": "2020–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Niv Sultan",
+        "Shaun Toub",
+        "Shila Ommi"
+      ],
+      "director": [],
+      "description": "Tamar is a Mossad hacker-agent who infiltrates Tehran under a false identity to help destroy Iran's nuclear reactor. But when her mission fails, Tamar must plan an operation that will place everyone dear to her in jeopardy.",
+      "trailers": [
+        {
+          "source": "Hm_vHTy9IYA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34675596",
+      "type": "series",
+      "name": "Cape Fear",
+      "poster": "https://images.metahub.space/poster/medium/tt34675596/img",
+      "background": "https://images.metahub.space/background/medium/tt34675596/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Amy Adams",
+        "Javier Bardem",
+        "Patrick Wilson"
+      ],
+      "director": [],
+      "description": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
+      "trailers": [
+        {
+          "source": "FZ3sN5E-mBU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2640044",
+      "type": "series",
+      "name": "Masters of the Air",
+      "poster": "https://images.metahub.space/poster/medium/tt2640044/img",
+      "background": "https://images.metahub.space/background/medium/tt2640044/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Callum Turner",
+        "Austin Butler",
+        "Matt Gavan"
+      ],
+      "director": [],
+      "description": "American bomber crews fly deadly daytime missions over Germany in the Second World War.",
+      "trailers": [
+        {
+          "source": "lA-1JCRguZ0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt30444310",
+      "type": "series",
+      "name": "Murderbot",
+      "poster": "https://images.metahub.space/poster/medium/tt30444310/img",
+      "background": "https://images.metahub.space/background/medium/tt30444310/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Alexander Skarsgård",
+        "Noma Dumezweni",
+        "David Dastmalchian"
+      ],
+      "director": [],
+      "description": "In a high-tech future, a rogue security robot secretly gains free will. To stay hidden, it reluctantly joins a new mission protecting scientists on a dangerous planet... even though it just wants to binge soap operas.",
+      "trailers": [
+        {
+          "source": "vEioDeOiqEs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt30459041",
       "type": "series",
       "name": "Your Friends & Neighbors",
@@ -552,6 +875,748 @@
       "trailers": [
         {
           "source": "iVRFMd6dEOE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10324164",
+      "type": "series",
+      "name": "Prehistoric Planet",
+      "poster": "https://images.metahub.space/poster/medium/tt10324164/img",
+      "background": "https://images.metahub.space/background/medium/tt10324164/img",
+      "releaseInfo": "2022–2025",
+      "genres": [
+        "Documentary",
+        "Animation",
+        "Family"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "David Attenborough",
+        "Tom Hiddleston",
+        "Ella Gilbert"
+      ],
+      "director": [],
+      "description": "A natural history series that shows how dinosaurs lived 66 million years ago.",
+      "trailers": [
+        {
+          "source": "w7EvnNIV8_0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14417718",
+      "type": "series",
+      "name": "The Crowded Room",
+      "poster": "https://images.metahub.space/poster/medium/tt14417718/img",
+      "background": "https://images.metahub.space/background/medium/tt14417718/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Tom Holland",
+        "Amanda Seyfried",
+        "Sasha Lane"
+      ],
+      "director": [],
+      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
+      "trailers": [
+        {
+          "source": "4w1xZA7pX2c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt19395018",
+      "type": "series",
+      "name": "Constellation",
+      "poster": "https://images.metahub.space/poster/medium/tt19395018/img",
+      "background": "https://images.metahub.space/background/medium/tt19395018/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Noomi Rapace",
+        "Jonathan Banks",
+        "James D'Arcy"
+      ],
+      "director": [],
+      "description": "When a fatal accident occurs on board the International Space Station, a lone astronaut makes the heroic journey back to Earth, only to discover key pieces of her life—including her young daughter—have changed.",
+      "trailers": [
+        {
+          "source": "4dAaLbsQSzI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34866681",
+      "type": "series",
+      "name": "Lucky",
+      "poster": "https://images.metahub.space/poster/medium/tt34866681/img",
+      "background": "https://images.metahub.space/background/medium/tt34866681/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Anya Taylor-Joy",
+        "Annette Bening",
+        "Clifton Collins Jr."
+      ],
+      "director": [],
+      "description": "When a multi-million-dollar heist goes sideways, con artist Lucky is forced to go on the run. Pursued by both the FBI and a ruthless crime boss, Lucky must fight for her life—and a way out.",
+      "trailers": [
+        {
+          "source": "GAbT5qCTXR8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13911628",
+      "type": "series",
+      "name": "Lessons in Chemistry",
+      "poster": "https://images.metahub.space/poster/medium/tt13911628/img",
+      "background": "https://images.metahub.space/background/medium/tt13911628/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Brie Larson",
+        "Lewis Pullman",
+        "Aja Naomi King"
+      ],
+      "director": [],
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere. She accepts a job on a TV cooking show and sets out to teach a nation of overlooked housewives way more than recipes.",
+      "trailers": [
+        {
+          "source": "-1PuK8mxASE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13567344",
+      "type": "series",
+      "name": "Acapulco",
+      "poster": "https://images.metahub.space/poster/medium/tt13567344/img",
+      "background": "https://images.metahub.space/background/medium/tt13567344/img",
+      "releaseInfo": "2021–2025",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Enrique Arrizon",
+        "Fernando Carsa",
+        "Camila Perez"
+      ],
+      "director": [],
+      "description": "In 1984, Maximo Gallardo's dream comes true when he gets the job of a lifetime at Acapulco's hottest resort, Las Colinas. But he soon realizes that working there will be far more complicated than he ever imagined.",
+      "trailers": [
+        {
+          "source": "e8YKi_05emo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15469618",
+      "type": "series",
+      "name": "Bad Sisters",
+      "poster": "https://images.metahub.space/poster/medium/tt15469618/img",
+      "background": "https://images.metahub.space/background/medium/tt15469618/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Sharon Horgan",
+        "Eve Hewson",
+        "Sarah Greene"
+      ],
+      "director": [],
+      "description": "Five Irish sisters are investigated after the death of one's abusive husband.",
+      "trailers": [
+        {
+          "source": "IZUrhfCl0Xc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8888462",
+      "type": "series",
+      "name": "Pachinko",
+      "poster": "https://images.metahub.space/poster/medium/tt8888462/img",
+      "background": "https://images.metahub.space/background/medium/tt8888462/img",
+      "releaseInfo": "2022–2024",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Lee Min-ho",
+        "Jin Ha",
+        "Kim Min-ha"
+      ],
+      "director": [],
+      "description": "Four generations of a Korean family search for a home in Korea, Japan and America.",
+      "trailers": [
+        {
+          "source": "O1r5XXJOYNA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7821582",
+      "type": "series",
+      "name": "Truth Be Told",
+      "poster": "https://images.metahub.space/poster/medium/tt7821582/img",
+      "background": "https://images.metahub.space/background/medium/tt7821582/img",
+      "releaseInfo": "2019–2023",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Octavia Spencer",
+        "Mekhi Phifer",
+        "Ron Cephas Jones"
+      ],
+      "director": [],
+      "description": "Descend into the world of true-crime podcasts with Poppy Parnell, who risks everything—including her life—to pursue truth and justice.",
+      "trailers": [
+        {
+          "source": "HjGm7JUc04E",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5165368",
+      "type": "series",
+      "name": "Amazing Stories",
+      "poster": "https://images.metahub.space/poster/medium/tt5165368/img",
+      "background": "https://images.metahub.space/background/medium/tt5165368/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Dylan O'Brien",
+        "Robert Forster",
+        "Austin Stowell"
+      ],
+      "director": [],
+      "description": "This reimagining of the classic anthology series transports everyday characters into worlds of wonder, possibility, and imagination.",
+      "trailers": [
+        {
+          "source": "8sa8EDeb3eQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16294384",
+      "type": "series",
+      "name": "Disclaimer",
+      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
+      "background": "https://images.metahub.space/background/medium/tt16294384/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Cate Blanchett",
+        "Kevin Kline",
+        "Sacha Baron Cohen"
+      ],
+      "director": [],
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret.",
+      "trailers": [
+        {
+          "source": "so6XoqZgbVM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13366604",
+      "type": "series",
+      "name": "Platonic",
+      "poster": "https://images.metahub.space/poster/medium/tt13366604/img",
+      "background": "https://images.metahub.space/background/medium/tt13366604/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Seth Rogen",
+        "Rose Byrne",
+        "Luke Macfarlane"
+      ],
+      "director": [],
+      "description": "A platonic pair of former best friends approaching midlife reconnect after a long rift. The duo’s friendship becomes more consuming—and destabilizes their lives in a hilarious way.",
+      "trailers": [
+        {
+          "source": "Nnn02jJf5ys",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31137273",
+      "type": "series",
+      "name": "Margo's Got Money Troubles",
+      "poster": "https://images.metahub.space/poster/medium/tt31137273/img",
+      "background": "https://images.metahub.space/background/medium/tt31137273/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Elle Fanning",
+        "Nick Offerman",
+        "Greg Kinnear"
+      ],
+      "director": [],
+      "description": "The daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to pay them, Margo must find a way forward.",
+      "trailers": [
+        {
+          "source": "AjI52haEerU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0085017",
+      "type": "series",
+      "name": "Fraggle Rock",
+      "poster": "https://images.metahub.space/poster/medium/tt0085017/img",
+      "background": "https://images.metahub.space/background/medium/tt0085017/img",
+      "releaseInfo": "1983–1987",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Karen Prell",
+        "Gerard Parkes",
+        "Kathryn Mullen"
+      ],
+      "director": [],
+      "description": "The Fraggles are a fun-loving community of creatures who live in a subterranean fantasy land where they love to play, sing and dance their cares away, sharing their world with the tiny Doozers and the giant Gorgs. The series teaches empathy and tolerance and encourages children to understand people different from themselves.",
+      "trailers": [
+        {
+          "source": "ykPv8L-aBLU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14271498",
+      "type": "series",
+      "name": "Loot",
+      "poster": "https://images.metahub.space/poster/medium/tt14271498/img",
+      "background": "https://images.metahub.space/background/medium/tt14271498/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Maya Rudolph",
+        "Michaela Jaé (MJ) Rodriguez",
+        "Joel Kim Booster"
+      ],
+      "director": [],
+      "description": "After divorcing her husband of 20 years, Molly Novak must figure out what to do with her $87 billion settlement. She decides to reengage with her charitable foundation and reconnect with the real world—finding herself along the way.",
+      "trailers": [
+        {
+          "source": "ktzAq7wjJgs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6053512",
+      "type": "series",
+      "name": "Home Before Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt6053512/img",
+      "background": "https://images.metahub.space/background/medium/tt6053512/img",
+      "releaseInfo": "2020–2021",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Jim Sturgess",
+        "Brooklynn Prince",
+        "Abby Miller"
+      ],
+      "director": [],
+      "description": "Young investigative journalist Hilde Lisko moves with her family to the small town her father left behind, only to unearth shocking secrets in her pursuit of the truth.",
+      "trailers": [
+        {
+          "source": "jsONbsXCuSg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt19381692",
+      "type": "series",
+      "name": "Chief of War",
+      "poster": "https://images.metahub.space/poster/medium/tt19381692/img",
+      "background": "https://images.metahub.space/background/medium/tt19381692/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Jason Momoa",
+        "Luciane Buchanan",
+        "Te Ao o Hinepehinga"
+      ],
+      "director": [],
+      "description": "With Hawaii's four kingdoms divided by war, the ferocious warrior Kaʻiana embarks on an epic mission to unite his people—as an existential threat approaches their shores.",
+      "trailers": [
+        {
+          "source": "owdGcwufWK8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12614214",
+      "type": "series",
+      "name": "The Afterparty",
+      "poster": "https://images.metahub.space/poster/medium/tt12614214/img",
+      "background": "https://images.metahub.space/background/medium/tt12614214/img",
+      "releaseInfo": "2022–2023",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Tiffany Haddish",
+        "Sam Richardson",
+        "Zoë Chao"
+      ],
+      "director": [],
+      "description": "Nothing is as it seems in this hilarious murder mystery where each suspect's story is told through a different film genre.",
+      "trailers": [
+        {
+          "source": "BaeDDpJkCWY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26862142",
+      "type": "series",
+      "name": "The Last Frontier",
+      "poster": "https://images.metahub.space/poster/medium/tt26862142/img",
+      "background": "https://images.metahub.space/background/medium/tt26862142/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Jason Clarke",
+        "Dominic Cooper",
+        "Haley Bennett"
+      ],
+      "director": [],
+      "description": "When a prison transport plane crashes in the remote Alaskan wilderness—freeing dozens of violent inmates—the region's lone marshal must protect the town he's vowed to keep safe.",
+      "trailers": [
+        {
+          "source": "Y_O7puXja-E",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12005128",
+      "type": "series",
+      "name": "WeCrashed",
+      "poster": "https://images.metahub.space/poster/medium/tt12005128/img",
+      "background": "https://images.metahub.space/background/medium/tt12005128/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Jared Leto",
+        "Anne Hathaway",
+        "Kyle Marvin"
+      ],
+      "director": [],
+      "description": "Inspired by actual events—and the love story at the center of it all. WeWork grew from a single coworking space into a global brand worth $47 billion in under a decade. Then, in less than a year, its valuation dropped $40 billion. What happened?",
+      "trailers": [
+        {
+          "source": "UREIAoL0Spk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2953250",
+      "type": "series",
+      "name": "Shining Girls",
+      "poster": "https://images.metahub.space/poster/medium/tt2953250/img",
+      "background": "https://images.metahub.space/background/medium/tt2953250/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Elisabeth Moss",
+        "Wagner Moura",
+        "Phillipa Soo"
+      ],
+      "director": [],
+      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
+      "trailers": [
+        {
+          "source": "GiNCIA4kszw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11041132",
+      "type": "series",
+      "name": "The Mosquito Coast",
+      "poster": "https://images.metahub.space/poster/medium/tt11041132/img",
+      "background": "https://images.metahub.space/background/medium/tt11041132/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Justin Theroux",
+        "Melissa George",
+        "Logan Polish"
+      ],
+      "director": [],
+      "description": "Allie Fox—a brilliant inventor and stubborn idealist—uproots his family for a dangerous quest through Mexico to flee the U.S. government and find safety.",
+      "trailers": [
+        {
+          "source": "-L7JUzwyNDs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13745850",
+      "type": "series",
+      "name": "The Last Thing He Told Me",
+      "poster": "https://images.metahub.space/poster/medium/tt13745850/img",
+      "background": "https://images.metahub.space/background/medium/tt13745850/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Jennifer Garner",
+        "Nikolaj Coster-Waldau",
+        "Angourie Rice"
+      ],
+      "director": [],
+      "description": "A woman must forge a relationship with her teenage stepdaughter in order to find her husband, who has mysteriously disappeared.",
+      "trailers": [
+        {
+          "source": "9TIZZhFOY6E",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8005626",
+      "type": "series",
+      "name": "Swagger",
+      "poster": "https://images.metahub.space/poster/medium/tt8005626/img",
+      "background": "https://images.metahub.space/background/medium/tt8005626/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "O'Shea Jackson Jr.",
+        "Isaiah R. Hill",
+        "Shinelle Azoroh"
+      ],
+      "director": [],
+      "description": "A basketball prodigy must navigate a maze of pressure if he's going to overcome the odds against him and learn what it truly means to have swagger.",
+      "trailers": [
+        {
+          "source": "87A_aLJOY4g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0429087",
+      "type": "series",
+      "name": "Shantaram",
+      "poster": "https://images.metahub.space/poster/medium/tt0429087/img",
+      "background": "https://images.metahub.space/background/medium/tt0429087/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Charlie Hunnam",
+        "Fayssal Bazzi",
+        "Sujaya Dasgupta"
+      ],
+      "director": [],
+      "description": "Escaped convict Lin Ford flees to the teeming streets of 1980s Bombay, looking to disappear. Working as a medic for the city's poor and neglected, Lin finds unexpected love, connection, and courage on the long road to redemption.",
+      "trailers": [
+        {
+          "source": "9SSHhQRsYcM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11808942",
+      "type": "series",
+      "name": "Schmigadoon!",
+      "poster": "https://images.metahub.space/poster/medium/tt11808942/img",
+      "background": "https://images.metahub.space/background/medium/tt11808942/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Musical"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Keegan-Michael Key",
+        "Cecily Strong",
+        "Dove Cameron"
+      ],
+      "director": [],
+      "description": "Josh and Melissa are a struggling couple whose lives are transformed when they get trapped in a magical musical town—with a mission they must complete.",
+      "trailers": [
+        {
+          "source": "yKG0RodrzVo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11828492",
+      "type": "series",
+      "name": "Physical",
+      "poster": "https://images.metahub.space/poster/medium/tt11828492/img",
+      "background": "https://images.metahub.space/background/medium/tt11828492/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "Rose Byrne",
+        "Rory Scovel",
+        "Dierdre Friel"
+      ],
+      "director": [],
+      "description": "Sheila Rubin is a quietly tormented housewife in ’80s San Diego. Behind closed doors, she battles extreme personal demons and a vicious inner voice. But things change when she discovers aerobics, sparking a journey toward empowerment and success.",
+      "trailers": [
+        {
+          "source": "PQTFdslwJYo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9327706",
+      "type": "series",
+      "name": "Calls",
+      "poster": "https://images.metahub.space/poster/medium/tt9327706/img",
+      "background": "https://images.metahub.space/background/medium/tt9327706/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Aubrey Plaza",
+        "Clancy Brown",
+        "Nika Futterman"
+      ],
+      "director": [],
+      "description": "Interconnected phone conversations chronicle the mysterious story of a group of strangers whose lives are thrown into disarray in the lead-up to an apocalyptic event.",
+      "trailers": [
+        {
+          "source": "RfpzdSJlv6o",
           "type": "Trailer"
         }
       ]

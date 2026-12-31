@@ -1,6 +1,398 @@
 {
   "metas": [
     {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "background": "https://images.metahub.space/background/medium/tt36408401/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "trailers": [
+        {
+          "source": "fJH-wfSXnWg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+      "background": "https://images.metahub.space/background/medium/tt18270542/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits"
+      ],
+      "director": [
+        "Brad Bird"
+      ],
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "trailers": [
+        {
+          "source": "oAmCTknTA6I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34206385",
+      "type": "movie",
+      "name": "Primetime",
+      "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
+      "background": "https://images.metahub.space/background/medium/tt34206385/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Robert Pattinson",
+        "Merritt Wever",
+        "Skyler Gisondo"
+      ],
+      "director": [
+        "Lance Oppenheim"
+      ],
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+      "trailers": [
+        {
+          "source": "C0NZa01qTRU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
+      "background": "https://images.metahub.space/background/medium/tt15799564/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Sam Rockwell",
+        "Steve Buscemi",
+        "Parker Posey"
+      ],
+      "director": [
+        "Martin McDonagh"
+      ],
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "trailers": [
+        {
+          "source": "kqxuamKxRTo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "En nombre de otro",
+      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+      "background": "https://images.metahub.space/background/medium/tt38973703/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Josep Maria Alejandre",
+        "Mario Casas",
+        "Eduard Fernández"
+      ],
+      "director": [
+        "Oriol Paulo"
+      ],
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "trailers": [
+        {
+          "source": "drVqSxPSa6w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+      "background": "https://images.metahub.space/background/medium/tt34385689/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller"
+      ],
+      "director": [
+        "James Gray"
+      ],
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "trailers": [
+        {
+          "source": "dUxQ3ltEEwU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Revenge",
+      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+      "background": "https://images.metahub.space/background/medium/tt39384188/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "cast": [
+        "Vanessa Aleksander",
+        "Izabela Kuna",
+        "Michał Żebrowski"
+      ],
+      "director": [
+        "Kalina Alabrudzińska"
+      ],
+      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+      "background": "https://images.metahub.space/background/medium/tt35866986/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Nicholas Hoult",
+        "Tati Gabrielle",
+        "John C. Reilly"
+      ],
+      "director": [
+        "David Leitch"
+      ],
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "trailers": [
+        {
+          "source": "MVvWKh336m4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt33311069",
+      "type": "movie",
+      "name": "The Furious",
+      "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
+      "background": "https://images.metahub.space/background/medium/tt33311069/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Miao Xie",
+        "Joe Taslim",
+        "Enyou Yang"
+      ],
+      "director": [
+        "Kenji Tanigaki"
+      ],
+      "description": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
+      "trailers": [
+        {
+          "source": "Avky8dVaqAI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
+      "background": "https://images.metahub.space/background/medium/tt36482679/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Karina Arroyave",
+        "Tommy Bayiokos",
+        "Steve Buscemi"
+      ],
+      "director": [
+        "Noah Segan"
+      ],
+      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "trailers": [
+        {
+          "source": "iXA7BmrBBxs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1375666",
+      "type": "movie",
+      "name": "Inception",
+      "poster": "https://images.metahub.space/poster/medium/tt1375666/img",
+      "background": "https://images.metahub.space/background/medium/tt1375666/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "A thief who steals secrets from dreams is hired to plant an idea instead.",
+      "trailers": [
+        {
+          "source": "cdx31ak4KbQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0468569",
+      "type": "movie",
+      "name": "The Dark Knight",
+      "poster": "https://images.metahub.space/poster/medium/tt0468569/img",
+      "background": "https://images.metahub.space/background/medium/tt0468569/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "Batman faces the Joker, a criminal who wants to prove that anyone can be corrupted.",
+      "trailers": [
+        {
+          "source": "_PZpmTj1Q8Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0111161",
+      "type": "movie",
+      "name": "The Shawshank Redemption",
+      "poster": "https://images.metahub.space/poster/medium/tt0111161/img",
+      "background": "https://images.metahub.space/background/medium/tt0111161/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Tim Robbins",
+        "Morgan Freeman",
+        "Bob Gunton"
+      ],
+      "director": [
+        "Frank Darabont"
+      ],
+      "description": "A banker sentenced to life for murder finds friendship and quiet hope inside a brutal prison.",
+      "trailers": [
+        {
+          "source": "PLl99DlL6b4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1345836",
+      "type": "movie",
+      "name": "The Dark Knight Rises",
+      "poster": "https://images.metahub.space/poster/medium/tt1345836/img",
+      "background": "https://images.metahub.space/background/medium/tt1345836/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Christian Bale",
+        "Tom Hardy",
+        "Anne Hathaway"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+      "trailers": [
+        {
+          "source": "GAjBzu8ggi0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0068646",
       "type": "movie",
       "name": "The Godfather",
@@ -30,6 +422,233 @@
       ]
     },
     {
+      "id": "tt0372784",
+      "type": "movie",
+      "name": "Batman Begins",
+      "poster": "https://images.metahub.space/poster/medium/tt0372784/img",
+      "background": "https://images.metahub.space/background/medium/tt0372784/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Crime"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Christian Bale",
+        "Michael Caine",
+        "Ken Watanabe"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City. Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+      "trailers": [
+        {
+          "source": "lirBhHXvDSg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0110912",
+      "type": "movie",
+      "name": "Pulp Fiction",
+      "poster": "https://images.metahub.space/poster/medium/tt0110912/img",
+      "background": "https://images.metahub.space/background/medium/tt0110912/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "John Travolta",
+        "Uma Thurman",
+        "Samuel L. Jackson",
+        "Tim Roth"
+      ],
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "description": "Hitmen, a boxer and a pair of diner robbers cross paths in several tales of the Los Angeles underworld.",
+      "trailers": [
+        {
+          "source": "tGpTpVyI_OQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7286456",
+      "type": "movie",
+      "name": "Joker",
+      "poster": "https://images.metahub.space/poster/medium/tt7286456/img",
+      "background": "https://images.metahub.space/background/medium/tt7286456/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Joaquin Phoenix",
+        "Robert De Niro",
+        "Zazie Beetz"
+      ],
+      "director": [
+        "Todd Phillips"
+      ],
+      "description": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
+      "trailers": [
+        {
+          "source": "-RFFRxcoKfA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114369",
+      "type": "movie",
+      "name": "Seven",
+      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
+      "background": "https://images.metahub.space/background/medium/tt0114369/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Kevin Spacey"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "Two detectives track a killer who bases his murders on the seven deadly sins.",
+      "trailers": [
+        {
+          "source": "Z86bQ-Arguc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0993846",
+      "type": "movie",
+      "name": "The Wolf of Wall Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0993846/img",
+      "background": "https://images.metahub.space/background/medium/tt0993846/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Jonah Hill",
+        "Margot Robbie"
+      ],
+      "director": [
+        "Martin Scorsese"
+      ],
+      "description": "A New York stockbroker refuses to cooperate in a large securities fraud case involving corruption on Wall Street, corporate banking world and mob infiltration. Based on Jordan Belfort's autobiography.",
+      "trailers": [
+        {
+          "source": "Slj4-Sv-YNA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "name": "Shutter Island",
+      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "background": "https://images.metahub.space/background/medium/tt1130884/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Emily Mortimer",
+        "Mark Ruffalo"
+      ],
+      "director": [
+        "Martin Scorsese"
+      ],
+      "description": "A US marshal looks for a missing patient at a hospital for the criminally insane.",
+      "trailers": [
+        {
+          "source": "qdPw9x9h5CY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0120689",
+      "type": "movie",
+      "name": "The Green Mile",
+      "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
+      "background": "https://images.metahub.space/background/medium/tt0120689/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Tom Hanks",
+        "Michael Clarke Duncan",
+        "David Morse"
+      ],
+      "director": [
+        "Frank Darabont"
+      ],
+      "description": "Prison guards on death row discover that a gentle giant awaiting execution has a miraculous gift.",
+      "trailers": [
+        {
+          "source": "Bg7epsq0OIQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1877830",
+      "type": "movie",
+      "name": "The Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt1877830/img",
+      "background": "https://images.metahub.space/background/medium/tt1877830/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Robert Pattinson",
+        "Zoë Kravitz",
+        "Jeffrey Wright"
+      ],
+      "director": [
+        "Matt Reeves"
+      ],
+      "description": "In his second year as Batman, Bruce Wayne tracks a killer who targets the powerful of Gotham.",
+      "trailers": [
+        {
+          "source": "vc7_mH2PWHs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0071562",
       "type": "movie",
       "name": "The Godfather Part II",
@@ -54,6 +673,94 @@
       "trailers": [
         {
           "source": "7pfqivkYUlE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0266697",
+      "type": "movie",
+      "name": "Kill Bill: Vol. 1",
+      "poster": "https://images.metahub.space/poster/medium/tt0266697/img",
+      "background": "https://images.metahub.space/background/medium/tt0266697/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Uma Thurman",
+        "David Carradine",
+        "Daryl Hannah"
+      ],
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "description": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+      "trailers": [
+        {
+          "source": "sXwXk3jcrfU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0110413",
+      "type": "movie",
+      "name": "Léon: The Professional",
+      "poster": "https://images.metahub.space/poster/medium/tt0110413/img",
+      "background": "https://images.metahub.space/background/medium/tt0110413/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Jean Reno",
+        "Gary Oldman",
+        "Natalie Portman"
+      ],
+      "director": [
+        "Luc Besson"
+      ],
+      "description": "Léon, the top hit man in New York, has earned a rep as an effective \"cleaner\". But when his next-door neighbors are wiped out by a loose-cannon DEA agent, he becomes the unwilling custodian of 12-year-old Mathilda. Before long, Mathilda's thoughts turn to revenge, and she considers following in Léon's footsteps.",
+      "trailers": [
+        {
+          "source": "DD-6bmOY__g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1323594",
+      "type": "movie",
+      "name": "Despicable Me",
+      "poster": "https://images.metahub.space/poster/medium/tt1323594/img",
+      "background": "https://images.metahub.space/background/medium/tt1323594/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Steve Carell",
+        "Jason Segel",
+        "Russell Brand"
+      ],
+      "director": [
+        "Pierre Coffin",
+        "Chris Renaud"
+      ],
+      "description": "Determined to prove he's the world's greatest supervillain, Gru hatches an audacious plan to steal the Moon. To pull it off, he adopts three orphaned girls—Margo, Edith, and Agnes—intending to use them as pawns in his scheme. But the unexpected bond they form forces him to question the criminal life he's always known.",
+      "trailers": [
+        {
+          "source": "zzCZ1W_CUoI",
           "type": "Trailer"
         }
       ]
@@ -89,30 +796,31 @@
       ]
     },
     {
-      "id": "tt0110912",
+      "id": "tt0264464",
       "type": "movie",
-      "name": "Pulp Fiction",
-      "poster": "https://images.metahub.space/poster/medium/tt0110912/img",
-      "background": "https://images.metahub.space/background/medium/tt0110912/img",
-      "releaseInfo": "1994",
+      "name": "Catch Me If You Can",
+      "poster": "https://images.metahub.space/poster/medium/tt0264464/img",
+      "background": "https://images.metahub.space/background/medium/tt0264464/img",
+      "releaseInfo": "2002",
       "genres": [
+        "Biography",
         "Crime",
         "Drama"
       ],
-      "imdbRating": "8.5",
+      "imdbRating": "8.0",
       "cast": [
-        "John Travolta",
-        "Uma Thurman",
-        "Samuel L. Jackson",
-        "Tim Roth"
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Christopher Walken",
+        "Martin Sheen"
       ],
       "director": [
-        "Quentin Tarantino"
+        "Steven Spielberg"
       ],
-      "description": "Hitmen, a boxer and a pair of diner robbers cross paths in several tales of the Los Angeles underworld.",
+      "description": "A teenage con man poses as a pilot, a doctor and a lawyer while an FBI agent chases him.",
       "trailers": [
         {
-          "source": "tGpTpVyI_OQ",
+          "source": "71rDQ7z4eFg",
           "type": "Trailer"
         }
       ]
@@ -148,180 +856,30 @@
       ]
     },
     {
-      "id": "tt0113277",
+      "id": "tt8946378",
       "type": "movie",
-      "name": "Heat",
-      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
-      "background": "https://images.metahub.space/background/medium/tt0113277/img",
-      "releaseInfo": "1995",
+      "name": "Knives Out",
+      "poster": "https://images.metahub.space/poster/medium/tt8946378/img",
+      "background": "https://images.metahub.space/background/medium/tt8946378/img",
+      "releaseInfo": "2019",
       "genres": [
-        "Action",
+        "Comedy",
         "Crime",
         "Drama"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Al Pacino",
-        "Robert De Niro",
-        "Val Kilmer",
-        "Jon Voight"
-      ],
-      "director": [
-        "Michael Mann"
-      ],
-      "description": "A master thief and a driven detective circle each other across Los Angeles.",
-      "trailers": [
-        {
-          "source": "14oNcFxiVaQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0112641",
-      "type": "movie",
-      "name": "Casino",
-      "poster": "https://images.metahub.space/poster/medium/tt0112641/img",
-      "background": "https://images.metahub.space/background/medium/tt0112641/img",
-      "releaseInfo": "1995",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Robert De Niro",
-        "Sharon Stone",
-        "Joe Pesci",
-        "James Woods"
-      ],
-      "director": [
-        "Martin Scorsese"
-      ],
-      "description": "A gambling expert runs a Las Vegas casino for the mob until friendship, marriage and greed undo him.",
-      "trailers": [
-        {
-          "source": "zFUKn_75m1o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0317248",
-      "type": "movie",
-      "name": "City of God",
-      "poster": "https://images.metahub.space/poster/medium/tt0317248/img",
-      "background": "https://images.metahub.space/background/medium/tt0317248/img",
-      "releaseInfo": "2002",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Alexandre Rodrigues",
-        "Leandro Firmino",
-        "Matheus Nachtergaele"
-      ],
-      "director": [
-        "Kátia Lund",
-        "Fernando Meirelles"
-      ],
-      "description": "Two boys growing up in a violent Rio de Janeiro favela take very different paths.",
-      "trailers": [
-        {
-          "source": "dcUOO4Itgmw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0119488",
-      "type": "movie",
-      "name": "L.A. Confidential",
-      "poster": "https://images.metahub.space/poster/medium/tt0119488/img",
-      "background": "https://images.metahub.space/background/medium/tt0119488/img",
-      "releaseInfo": "1997",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
       ],
       "imdbRating": "7.8",
       "cast": [
-        "Kevin Spacey",
-        "Russell Crowe",
-        "Guy Pearce",
-        "James Cromwell"
+        "Daniel Craig",
+        "Chris Evans",
+        "Ana de Armas"
       ],
       "director": [
-        "Curtis Hanson"
+        "Rian Johnson"
       ],
-      "description": "Three very different detectives uncover corruption in 1950s Los Angeles.",
+      "description": "A detective investigates the death of a crime novelist and his quarrelsome family.",
       "trailers": [
         {
-          "source": "QeIoelqDzsA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0071315",
-      "type": "movie",
-      "name": "Chinatown",
-      "poster": "https://images.metahub.space/poster/medium/tt0071315/img",
-      "background": "https://images.metahub.space/background/medium/tt0071315/img",
-      "releaseInfo": "1974",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Jack Nicholson",
-        "Faye Dunaway",
-        "John Huston",
-        "Perry Lopez"
-      ],
-      "director": [
-        "Roman Polanski"
-      ],
-      "description": "A private eye hired for a routine case uncovers a conspiracy over the water of Los Angeles.",
-      "trailers": [
-        {
-          "source": "RKdXf-fiBcw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0116282",
-      "type": "movie",
-      "name": "Fargo",
-      "poster": "https://images.metahub.space/poster/medium/tt0116282/img",
-      "background": "https://images.metahub.space/background/medium/tt0116282/img",
-      "releaseInfo": "1996",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "William H. Macy",
-        "Frances McDormand",
-        "Steve Buscemi",
-        "Peter Stormare"
-      ],
-      "director": [
-        "Joel Coen",
-        "Ethan Coen"
-      ],
-      "description": "A car salesman's clumsy kidnapping scheme brings a pregnant police chief to his door.",
-      "trailers": [
-        {
-          "source": "Y4h7NITkNG0",
+          "source": "qOg3AoRc4nI",
           "type": "Trailer"
         }
       ]
@@ -358,6 +916,236 @@
       ]
     },
     {
+      "id": "tt0086250",
+      "type": "movie",
+      "name": "Scarface",
+      "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
+      "background": "https://images.metahub.space/background/medium/tt0086250/img",
+      "releaseInfo": "1983",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Al Pacino",
+        "Michelle Pfeiffer",
+        "Steven Bauer"
+      ],
+      "director": [
+        "Brian De Palma"
+      ],
+      "description": "A Cuban refugee claws his way to the top of Miami's cocaine trade.",
+      "trailers": [
+        {
+          "source": "lZMIrD36MG8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2802144",
+      "type": "movie",
+      "name": "Kingsman: The Secret Service",
+      "poster": "https://images.metahub.space/poster/medium/tt2802144/img",
+      "background": "https://images.metahub.space/background/medium/tt2802144/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Colin Firth",
+        "Taron Egerton",
+        "Samuel L. Jackson"
+      ],
+      "director": [
+        "Matthew Vaughn"
+      ],
+      "description": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius.",
+      "trailers": [
+        {
+          "source": "Th_KrhqmHk8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1392214",
+      "type": "movie",
+      "name": "Prisoners",
+      "poster": "https://images.metahub.space/poster/medium/tt1392214/img",
+      "background": "https://images.metahub.space/background/medium/tt1392214/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Hugh Jackman",
+        "Jake Gyllenhaal",
+        "Viola Davis"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise.",
+      "trailers": [
+        {
+          "source": "yszyHq-S9W8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0240772",
+      "type": "movie",
+      "name": "Ocean's Eleven",
+      "poster": "https://images.metahub.space/poster/medium/tt0240772/img",
+      "background": "https://images.metahub.space/background/medium/tt0240772/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "George Clooney",
+        "Brad Pitt",
+        "Julia Roberts"
+      ],
+      "director": [
+        "Steven Soderbergh"
+      ],
+      "description": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess.",
+      "trailers": [
+        {
+          "source": "n3epi9hPbqQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2872718",
+      "type": "movie",
+      "name": "Nightcrawler",
+      "poster": "https://images.metahub.space/poster/medium/tt2872718/img",
+      "background": "https://images.metahub.space/background/medium/tt2872718/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Rene Russo",
+        "Bill Paxton"
+      ],
+      "director": [
+        "Dan Gilroy"
+      ],
+      "description": "A drifter in Los Angeles finds work filming crime scenes and stops caring about the line.",
+      "trailers": [
+        {
+          "source": "7uaYhPpV7G4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0381061",
+      "type": "movie",
+      "name": "Casino Royale",
+      "poster": "https://images.metahub.space/poster/medium/tt0381061/img",
+      "background": "https://images.metahub.space/background/medium/tt0381061/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Daniel Craig",
+        "Eva Green",
+        "Judi Dench"
+      ],
+      "director": [
+        "Martin Campbell"
+      ],
+      "description": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career.",
+      "trailers": [
+        {
+          "source": "p7D4U5YsZlM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3890160",
+      "type": "movie",
+      "name": "Baby Driver",
+      "poster": "https://images.metahub.space/poster/medium/tt3890160/img",
+      "background": "https://images.metahub.space/background/medium/tt3890160/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Ansel Elgort",
+        "Jon Bernthal",
+        "Jon Hamm"
+      ],
+      "director": [
+        "Edgar Wright"
+      ],
+      "description": "After being coerced into working for a crime boss, a young getaway driver finds himself taking part in a heist doomed to fail.",
+      "trailers": [
+        {
+          "source": "jGGptGEAo2U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1670345",
+      "type": "movie",
+      "name": "Now You See Me",
+      "poster": "https://images.metahub.space/poster/medium/tt1670345/img",
+      "background": "https://images.metahub.space/background/medium/tt1670345/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Jesse Eisenberg",
+        "Common",
+        "Mark Ruffalo"
+      ],
+      "director": [
+        "Louis Leterrier"
+      ],
+      "description": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money.",
+      "trailers": [
+        {
+          "source": "DaavRAV8a0A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0105236",
       "type": "movie",
       "name": "Reservoir Dogs",
@@ -382,6 +1170,382 @@
       "trailers": [
         {
           "source": "2KLZ4fSXtgI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4425200",
+      "type": "movie",
+      "name": "John Wick: Chapter 2",
+      "poster": "https://images.metahub.space/poster/medium/tt4425200/img",
+      "background": "https://images.metahub.space/background/medium/tt4425200/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Keanu Reeves",
+        "Riccardo Scamarcio",
+        "Ian McShane"
+      ],
+      "director": [
+        "Chad Stahelski"
+      ],
+      "description": "John Wick is forced out of retirement by a former associate looking to seize control of a shadowy international assassins’ guild. Bound by a blood oath to aid him, Wick travels to Rome and does battle against some of the world’s most dangerous killers.",
+      "trailers": [
+        {
+          "source": "LZrX9mffH8Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0066921",
+      "type": "movie",
+      "name": "A Clockwork Orange",
+      "poster": "https://images.metahub.space/poster/medium/tt0066921/img",
+      "background": "https://images.metahub.space/background/medium/tt0066921/img",
+      "releaseInfo": "1972",
+      "genres": [
+        "Crime",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Malcolm McDowell",
+        "Patrick Magee",
+        "Michael Bates"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?",
+      "trailers": [
+        {
+          "source": "2meAsIclTzQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0780504",
+      "type": "movie",
+      "name": "Drive",
+      "poster": "https://images.metahub.space/poster/medium/tt0780504/img",
+      "background": "https://images.metahub.space/background/medium/tt0780504/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Ryan Gosling",
+        "Carey Mulligan",
+        "Bryan Cranston"
+      ],
+      "director": [
+        "Nicolas Winding Refn"
+      ],
+      "description": "A skilled Hollywood stuntman moonlights as a getaway driver for criminals while maintaining an icy exterior. He gradually warms up to his neighbor Irene and her young son, Benicio. When Irene's husband is released from prison, he enlists the stuntman's help in a million-dollar heist that goes horribly wrong, putting their lives in danger.",
+      "trailers": [
+        {
+          "source": "inTc4Q_gEWQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0144084",
+      "type": "movie",
+      "name": "American Psycho",
+      "poster": "https://images.metahub.space/poster/medium/tt0144084/img",
+      "background": "https://images.metahub.space/background/medium/tt0144084/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Christian Bale",
+        "Justin Theroux",
+        "Josh Lucas"
+      ],
+      "director": [
+        "Mary Harron"
+      ],
+      "description": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
+      "trailers": [
+        {
+          "source": "81mibtQWWBg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0443706",
+      "type": "movie",
+      "name": "Zodiac",
+      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
+      "background": "https://images.metahub.space/background/medium/tt0443706/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "A cartoonist becomes obsessed with identifying the killer who taunts San Francisco with coded letters.",
+      "trailers": [
+        {
+          "source": "yNncHPl1UXg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114814",
+      "type": "movie",
+      "name": "The Usual Suspects",
+      "poster": "https://images.metahub.space/poster/medium/tt0114814/img",
+      "background": "https://images.metahub.space/background/medium/tt0114814/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Kevin Spacey",
+        "Gabriel Byrne",
+        "Chazz Palminteri"
+      ],
+      "director": [
+        "Bryan Singer"
+      ],
+      "description": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all.",
+      "trailers": [
+        {
+          "source": "jM3jrHGAsIE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0110475",
+      "type": "movie",
+      "name": "The Mask",
+      "poster": "https://images.metahub.space/poster/medium/tt0110475/img",
+      "background": "https://images.metahub.space/background/medium/tt0110475/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Fantasy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Jim Carrey",
+        "Cameron Diaz",
+        "Peter Riegert"
+      ],
+      "director": [
+        "Chuck Russell"
+      ],
+      "description": "Timid bank clerk Stanley Ipkiss discovers a magical mask infused with the spirit of the Norse god Loki. Donning it transforms him into an unrestrained, green-faced, cartoon-like wild man. While the mask grants him the confidence to woo a local singer, it also makes him the target of a ruthless mobster.",
+      "trailers": [
+        {
+          "source": "uPrUiKgQVQk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3397884",
+      "type": "movie",
+      "name": "Sicario",
+      "poster": "https://images.metahub.space/poster/medium/tt3397884/img",
+      "background": "https://images.metahub.space/background/medium/tt3397884/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Emily Blunt",
+        "Josh Brolin",
+        "Benicio Del Toro"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "An idealistic FBI agent is enlisted by a government task force to aid in the escalating war against drugs at the border area between the U.S. and Mexico.",
+      "trailers": [
+        {
+          "source": "Yfhu5JIxnZc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Heat",
+      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
+      "background": "https://images.metahub.space/background/medium/tt0113277/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Val Kilmer",
+        "Jon Voight"
+      ],
+      "director": [
+        "Michael Mann"
+      ],
+      "description": "A master thief and a driven detective circle each other across Los Angeles.",
+      "trailers": [
+        {
+          "source": "14oNcFxiVaQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10366206",
+      "type": "movie",
+      "name": "John Wick: Chapter 4",
+      "poster": "https://images.metahub.space/poster/medium/tt10366206/img",
+      "background": "https://images.metahub.space/background/medium/tt10366206/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "George Georgiou"
+      ],
+      "director": [
+        "Chad Stahelski"
+      ],
+      "description": "John Wick fights for his freedom from the High Table in cities around the world.",
+      "trailers": [
+        {
+          "source": "yjRHZEUamCc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0378194",
+      "type": "movie",
+      "name": "Kill Bill: Vol. 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0378194/img",
+      "background": "https://images.metahub.space/background/medium/tt0378194/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Uma Thurman",
+        "David Carradine",
+        "Michael Madsen"
+      ],
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "description": "The Bride unwaveringly continues on her roaring rampage of revenge against the band of assassins who had tried to kill her and her unborn child. She visits each of her former associates one-by-one, checking off the victims on her Death List Five until there's nothing left to do … but kill Bill.",
+      "trailers": [
+        {
+          "source": "q2h6EFk36kI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0988045",
+      "type": "movie",
+      "name": "Sherlock Holmes",
+      "poster": "https://images.metahub.space/poster/medium/tt0988045/img",
+      "background": "https://images.metahub.space/background/medium/tt0988045/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Robert Downey Jr.",
+        "Jude Law",
+        "Rachel McAdams"
+      ],
+      "director": [
+        "Guy Ritchie"
+      ],
+      "description": "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
+      "trailers": [
+        {
+          "source": "zBQfbc1t_I8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0118715",
+      "type": "movie",
+      "name": "The Big Lebowski",
+      "poster": "https://images.metahub.space/poster/medium/tt0118715/img",
+      "background": "https://images.metahub.space/background/medium/tt0118715/img",
+      "releaseInfo": "1998",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Jeff Bridges",
+        "John Goodman",
+        "Julianne Moore"
+      ],
+      "director": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "description": "Jeffrey 'The Dude' Lebowski, a Los Angeles slacker who only wants to bowl and drink White Russians, is mistaken for another Jeffrey Lebowski, a wheelchair-bound millionaire, and finds himself dragged into a strange series of events involving nihilists, adult film producers, ferrets, errant toes, and large sums of money.",
+      "trailers": [
+        {
+          "source": "GiwMMziJdqg",
           "type": "Trailer"
         }
       ]
@@ -416,238 +1580,145 @@
       ]
     },
     {
-      "id": "tt0765429",
+      "id": "tt0455944",
       "type": "movie",
-      "name": "American Gangster",
-      "poster": "https://images.metahub.space/poster/medium/tt0765429/img",
-      "background": "https://images.metahub.space/background/medium/tt0765429/img",
-      "releaseInfo": "2007",
-      "genres": [
-        "Biography",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Denzel Washington",
-        "Russell Crowe",
-        "Chiwetel Ejiofor",
-        "Josh Brolin",
-        "Lymari Nadal"
-      ],
-      "director": [
-        "Ridley Scott"
-      ],
-      "description": "A detective closes in on Frank Lucas, who imports heroin straight from Southeast Asia to Harlem.",
-      "trailers": [
-        {
-          "source": "BV_nssS6Zkg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0119008",
-      "type": "movie",
-      "name": "Donnie Brasco",
-      "poster": "https://images.metahub.space/poster/medium/tt0119008/img",
-      "background": "https://images.metahub.space/background/medium/tt0119008/img",
-      "releaseInfo": "1997",
-      "genres": [
-        "Biography",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Al Pacino",
-        "Johnny Depp",
-        "Michael Madsen"
-      ],
-      "director": [
-        "Mike Newell"
-      ],
-      "description": "An undercover FBI agent wins the trust of an ageing mobster and starts to lose himself.",
-      "trailers": [
-        {
-          "source": "TDWkpydv51k",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0067116",
-      "type": "movie",
-      "name": "The French Connection",
-      "poster": "https://images.metahub.space/poster/medium/tt0067116/img",
-      "background": "https://images.metahub.space/background/medium/tt0067116/img",
-      "releaseInfo": "1971",
+      "name": "The Equalizer",
+      "poster": "https://images.metahub.space/poster/medium/tt0455944/img",
+      "background": "https://images.metahub.space/background/medium/tt0455944/img",
+      "releaseInfo": "2014",
       "genres": [
         "Action",
         "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Gene Hackman",
-        "Roy Scheider",
-        "Fernando Rey",
-        "Tony Lo Bianco"
-      ],
-      "director": [
-        "William Friedkin"
-      ],
-      "description": "Two New York detectives chase a huge heroin shipment arriving from Marseille.",
-      "trailers": [
-        {
-          "source": "T76K3RxJY0A",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0087843",
-      "type": "movie",
-      "name": "Once Upon a Time in America",
-      "poster": "https://images.metahub.space/poster/medium/tt0087843/img",
-      "background": "https://images.metahub.space/background/medium/tt0087843/img",
-      "releaseInfo": "1984",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Robert De Niro",
-        "James Woods",
-        "Elizabeth McGovern",
-        "Treat Williams"
-      ],
-      "director": [
-        "Sergio Leone"
-      ],
-      "description": "A former gangster returns to New York to face the friendships and betrayals of his youth.",
-      "trailers": [
-        {
-          "source": "lFw062jAYR0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0086250",
-      "type": "movie",
-      "name": "Scarface",
-      "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
-      "background": "https://images.metahub.space/background/medium/tt0086250/img",
-      "releaseInfo": "1983",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Al Pacino",
-        "Michelle Pfeiffer",
-        "Steven Bauer"
-      ],
-      "director": [
-        "Brian De Palma"
-      ],
-      "description": "A Cuban refugee claws his way to the top of Miami's cocaine trade.",
-      "trailers": [
-        {
-          "source": "lZMIrD36MG8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2582782",
-      "type": "movie",
-      "name": "Hell or High Water",
-      "poster": "https://images.metahub.space/poster/medium/tt2582782/img",
-      "background": "https://images.metahub.space/background/medium/tt2582782/img",
-      "releaseInfo": "2016",
-      "genres": [
-        "Crime",
-        "Drama",
         "Thriller"
       ],
       "imdbRating": "7.3",
       "cast": [
-        "Chris Pine",
-        "Ben Foster",
-        "Jeff Bridges",
-        "Gil Birmingham",
-        "Dale Dickey"
+        "Denzel Washington",
+        "Marton Csokas",
+        "Chloë Grace Moretz"
       ],
       "director": [
-        "David Mackenzie"
+        "Antoine Fuqua"
       ],
-      "description": "Two brothers rob branches of the bank that is about to take their family ranch.",
+      "description": "McCall believes he has put his mysterious past behind him and dedicated himself to beginning a new, quiet life. But when he meets Teri, a young girl under the control of ultra-violent Russian gangsters, he can’t stand idly by – he has to help her. Armed with hidden skills that allow him to serve vengeance against anyone who would brutalize the helpless, McCall comes out of his self-imposed retirement and finds his desire for justice reawakened. If someone has a problem, if the odds are stacked against them, if they have nowhere else to turn, McCall will help. He is The Equalizer.",
       "trailers": [
         {
-          "source": "igD-fXiHRRY",
+          "source": "BP_FwE0Z7no",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0264464",
+      "id": "tt5433140",
       "type": "movie",
-      "name": "Catch Me If You Can",
-      "poster": "https://images.metahub.space/poster/medium/tt0264464/img",
-      "background": "https://images.metahub.space/background/medium/tt0264464/img",
-      "releaseInfo": "2002",
+      "name": "Fast X",
+      "poster": "https://images.metahub.space/poster/medium/tt5433140/img",
+      "background": "https://images.metahub.space/background/medium/tt5433140/img",
+      "releaseInfo": "2023",
       "genres": [
-        "Biography",
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Vin Diesel",
+        "Michelle Rodriguez",
+        "Jason Statham"
+      ],
+      "director": [
+        "Louis Leterrier"
+      ],
+      "description": "Over many missions and against impossible odds, Dom Toretto and his family have outsmarted, out-nerved and outdriven every foe in their path. Now, they confront the most lethal opponent they've ever faced: A terrifying threat emerging from the shadows of the past who's fueled by blood revenge, and who is determined to shatter this family and destroy everything—and everyone—that Dom loves, forever.",
+      "trailers": [
+        {
+          "source": "eoOaKN4qCKw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6146586",
+      "type": "movie",
+      "name": "John Wick: Chapter 3 - Parabellum",
+      "poster": "https://images.metahub.space/poster/medium/tt6146586/img",
+      "background": "https://images.metahub.space/background/medium/tt6146586/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Keanu Reeves",
+        "Halle Berry",
+        "Ian McShane"
+      ],
+      "director": [
+        "Chad Stahelski"
+      ],
+      "description": "Super-assassin John Wick returns with a $14 million price tag on his head and an army of bounty-hunting killers on his trail. After killing a member of the shadowy international assassin’s guild, the High Table, John Wick is excommunicado, but the world’s most ruthless hit men and women await his every turn.",
+      "trailers": [
+        {
+          "source": "pU8-7BX9uxs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2820852",
+      "type": "movie",
+      "name": "Furious 7",
+      "poster": "https://images.metahub.space/poster/medium/tt2820852/img",
+      "background": "https://images.metahub.space/background/medium/tt2820852/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Vin Diesel",
+        "Paul Walker",
+        "Dwayne Johnson"
+      ],
+      "director": [
+        "James Wan"
+      ],
+      "description": "Deckard Shaw seeks revenge against Dominic Toretto and his family for his comatose brother.",
+      "trailers": [
+        {
+          "source": "B3Ms2yFvus0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0117951",
+      "type": "movie",
+      "name": "Trainspotting",
+      "poster": "https://images.metahub.space/poster/medium/tt0117951/img",
+      "background": "https://images.metahub.space/background/medium/tt0117951/img",
+      "releaseInfo": "1996",
+      "genres": [
         "Crime",
         "Drama"
       ],
       "imdbRating": "8.0",
       "cast": [
-        "Leonardo DiCaprio",
-        "Tom Hanks",
-        "Christopher Walken",
-        "Martin Sheen"
+        "Ewan McGregor",
+        "Ewen Bremner",
+        "Jonny Lee Miller"
       ],
       "director": [
-        "Steven Spielberg"
+        "Danny Boyle"
       ],
-      "description": "A teenage con man poses as a pilot, a doctor and a lawyer while an FBI agent chases him.",
+      "description": "A young heroin addict in Edinburgh tries to leave the drug and his friends behind.",
       "trailers": [
         {
-          "source": "71rDQ7z4eFg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1302006",
-      "type": "movie",
-      "name": "The Irishman",
-      "poster": "https://images.metahub.space/poster/medium/tt1302006/img",
-      "background": "https://images.metahub.space/background/medium/tt1302006/img",
-      "releaseInfo": "2019",
-      "genres": [
-        "Biography",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Robert De Niro",
-        "Al Pacino",
-        "Joe Pesci"
-      ],
-      "director": [
-        "Martin Scorsese"
-      ],
-      "description": "An ageing hitman looks back on his years with the mob and with union boss Jimmy Hoffa.",
-      "trailers": [
-        {
-          "source": "RS3aHkkfuEI",
+          "source": "bKrbNruyFVE",
           "type": "Trailer"
         }
       ]

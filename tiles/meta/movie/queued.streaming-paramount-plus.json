@@ -8,32 +8,31 @@
     "collection": {
       "items": [
         {
-          "id": "tt12327578",
+          "id": "tt33043892",
           "type": "series",
-          "name": "Star Trek: Strange New Worlds",
-          "poster": "https://images.metahub.space/poster/medium/tt12327578/img",
-          "background": "https://images.metahub.space/background/medium/tt12327578/img",
-          "releaseInfo": "2022–2027",
+          "name": "Dexter: Resurrection",
+          "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+          "background": "https://images.metahub.space/background/medium/tt33043892/img",
+          "releaseInfo": "2025–",
           "genres": [
-            "Action",
-            "Adventure",
-            "Sci-Fi"
+            "Crime",
+            "Drama",
+            "Mystery"
           ],
-          "imdbRating": "7.9",
+          "imdbRating": "8.6",
           "cast": [
-            "Melissa Navia",
-            "Anson Mount",
-            "Ethan Peck"
+            "Michael C. Hall",
+            "Uma Thurman",
+            "Jack Alcott",
+            "Ntare Guma Mbaho Mwine"
           ],
           "director": [
-            "Akiva Goldsman",
-            "Alex Kurtzman",
-            "Jenny Lumet"
+            "Clyde Phillips"
           ],
-          "description": "Captain Pike, Spock and Number One explore space in the years before Kirk took command.",
+          "description": "Dexter Morgan survives a gunshot and heads to New York to look for his son.",
           "trailers": [
             {
-              "source": "XL4iCAB6MFo",
+              "source": "84o1Q6fB20k",
               "type": "Trailer"
             }
           ]
@@ -69,29 +68,236 @@
           ]
         },
         {
-          "id": "tt14186672",
+          "id": "tt0121955",
           "type": "series",
-          "name": "Landman",
-          "poster": "https://images.metahub.space/poster/medium/tt14186672/img",
-          "background": "https://images.metahub.space/background/medium/tt14186672/img",
+          "name": "South Park",
+          "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+          "background": "https://images.metahub.space/background/medium/tt0121955/img",
+          "releaseInfo": "1997–",
+          "genres": [
+            "Animation",
+            "Comedy"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Trey Parker",
+            "Matt Stone",
+            "Isaac Hayes"
+          ],
+          "director": [],
+          "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
+          "trailers": [
+            {
+              "source": "uLrlLDLJpMo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31510819",
+          "type": "series",
+          "name": "MobLand",
+          "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+          "background": "https://images.metahub.space/background/medium/tt31510819/img",
+          "releaseInfo": "2025–",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "8.7",
+          "cast": [
+            "Tom Hardy",
+            "Pierce Brosnan",
+            "Paddy Considine"
+          ],
+          "director": [],
+          "description": "A fixer is caught in the middle as two London crime families go to war.",
+          "trailers": [
+            {
+              "source": "qKGgw7Ob5f4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0206512",
+          "type": "series",
+          "name": "SpongeBob SquarePants",
+          "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+          "background": "https://images.metahub.space/background/medium/tt0206512/img",
+          "releaseInfo": "1999–",
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Family"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Tom Kenny",
+            "Rodger Bumpass",
+            "Bill Fagerbakke"
+          ],
+          "director": [],
+          "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
+        },
+        {
+          "id": "tt13875494",
+          "type": "series",
+          "name": "Tracker",
+          "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
+          "background": "https://images.metahub.space/background/medium/tt13875494/img",
           "releaseInfo": "2024–",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Justin Hartley",
+            "Fiona Rene",
+            "Chris Lee"
+          ],
+          "director": [],
+          "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
+          "trailers": [
+            {
+              "source": "Hw6RlFyPbNM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0773262",
+          "type": "series",
+          "name": "Dexter",
+          "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+          "background": "https://images.metahub.space/background/medium/tt0773262/img",
+          "releaseInfo": "2006–2013",
           "genres": [
             "Crime",
             "Drama",
-            "Western"
+            "Mystery"
           ],
           "imdbRating": "8.2",
           "cast": [
-            "Billy Bob Thornton",
-            "Ali Larter",
-            "Demi Moore",
-            "Jacob Lofland"
+            "Michael C. Hall",
+            "Jennifer Carpenter",
+            "David Zayas"
           ],
           "director": [],
-          "description": "A crisis manager keeps an oil company running in the boomtowns of West Texas.",
+          "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
           "trailers": [
             {
-              "source": "wXzhEhCOlnM",
+              "source": "YQeUmSD1c3g",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0452046",
+          "type": "series",
+          "name": "Criminal Minds",
+          "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+          "background": "https://images.metahub.space/background/medium/tt0452046/img",
+          "releaseInfo": "2005–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Kirsten Vangsness",
+            "A.J. Cook",
+            "Matthew Gray Gubler"
+          ],
+          "director": [],
+          "description": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
+          "trailers": [
+            {
+              "source": "NTYxiJBbEZk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0364845",
+          "type": "series",
+          "name": "NCIS",
+          "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+          "background": "https://images.metahub.space/background/medium/tt0364845/img",
+          "releaseInfo": "2003–",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Sean Murray",
+            "David McCallum",
+            "Mark Harmon"
+          ],
+          "director": [],
+          "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+          "trailers": [
+            {
+              "source": "BhtDgn31XZo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0247082",
+          "type": "series",
+          "name": "CSI: Crime Scene Investigation",
+          "poster": "https://images.metahub.space/poster/medium/tt0247082/img",
+          "background": "https://images.metahub.space/background/medium/tt0247082/img",
+          "releaseInfo": "2000–2015",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "William Petersen",
+            "Laurence Fishburne",
+            "Ted Danson"
+          ],
+          "director": [],
+          "description": "A Las Vegas team of forensic investigators are trained to solve criminal cases by scouring the crime scene, collecting irrefutable evidence and finding the missing pieces that solve the mystery.",
+          "trailers": [
+            {
+              "source": "ApT1EYvrwuk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1600194",
+          "type": "series",
+          "name": "Hawaii Five-0",
+          "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+          "background": "https://images.metahub.space/background/medium/tt1600194/img",
+          "releaseInfo": "2010–2020",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Alex O'Loughlin",
+            "Scott Caan",
+            "Taylor Wily"
+          ],
+          "director": [],
+          "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
+          "trailers": [
+            {
+              "source": "xy30TGdaEAE",
               "type": "Trailer"
             }
           ]
@@ -127,145 +333,416 @@
           ]
         },
         {
-          "id": "tt31510819",
+          "id": "tt0313043",
           "type": "series",
-          "name": "MobLand",
-          "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
-          "background": "https://images.metahub.space/background/medium/tt31510819/img",
-          "releaseInfo": "2025–",
+          "name": "CSI: Miami",
+          "poster": "https://images.metahub.space/poster/medium/tt0313043/img",
+          "background": "https://images.metahub.space/background/medium/tt0313043/img",
+          "releaseInfo": "2002–2012",
           "genres": [
+            "Action",
             "Crime",
             "Drama"
           ],
-          "imdbRating": "8.7",
+          "imdbRating": "7.7",
           "cast": [
-            "Tom Hardy",
-            "Pierce Brosnan",
-            "Paddy Considine"
+            "David Caruso",
+            "Emily Procter",
+            "Adam Rodriguez"
           ],
           "director": [],
-          "description": "A fixer is caught in the middle as two London crime families go to war.",
-          "trailers": [
-            {
-              "source": "qKGgw7Ob5f4",
-              "type": "Trailer"
-            }
-          ]
+          "description": "The show follows Crime Scene Investigators working for the Miami-Dade Police Department as they use physical evidence, similar to their Las Vegas counterparts, to solve grisly murders. The series mixes deduction, gritty subject matter, and character-driven drama in the same vein as the original series in the CSI franchise, except that the Miami CSIs are cops first, scientists second."
         },
         {
-          "id": "tt11712058",
+          "id": "tt3514324",
           "type": "series",
-          "name": "Mayor of Kingstown",
-          "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
-          "background": "https://images.metahub.space/background/medium/tt11712058/img",
-          "releaseInfo": "2021–",
+          "name": "Scorpion",
+          "poster": "https://images.metahub.space/poster/medium/tt3514324/img",
+          "background": "https://images.metahub.space/background/medium/tt3514324/img",
+          "releaseInfo": "2014–2018",
           "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdbRating": "7.9",
-          "cast": [
-            "Jeremy Renner",
-            "Hugh Dillon",
-            "Tobi Bamtefa"
-          ],
-          "director": [
-            "Hugh Dillon",
-            "Taylor Sheridan"
-          ],
-          "description": "A power broker keeps the peace in a Michigan town whose main business is prisons.",
-          "trailers": [
-            {
-              "source": "VkQzvwxOp0s",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt13991232",
-          "type": "series",
-          "name": "1883",
-          "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
-          "background": "https://images.metahub.space/background/medium/tt13991232/img",
-          "releaseInfo": "2021–2022",
-          "genres": [
-            "Drama",
-            "Western"
-          ],
-          "imdbRating": "8.3",
-          "cast": [
-            "Tim McGraw",
-            "Sam Elliott",
-            "Faith Hill",
-            "Isabel May"
-          ],
-          "director": [
-            "Taylor Sheridan"
-          ],
-          "description": "The Dutton family crosses the Great Plains in search of a new home in the West.",
-          "trailers": [
-            {
-              "source": "Y2Q7Kwz4fU0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt18335752",
-          "type": "series",
-          "name": "1923",
-          "poster": "https://images.metahub.space/poster/medium/tt18335752/img",
-          "background": "https://images.metahub.space/background/medium/tt18335752/img",
-          "releaseInfo": "2022–2025",
-          "genres": [
-            "Drama",
-            "Western"
-          ],
-          "imdbRating": "8.3",
-          "cast": [
-            "Harrison Ford",
-            "Helen Mirren",
-            "Brandon Sklenar"
-          ],
-          "director": [
-            "Taylor Sheridan"
-          ],
-          "description": "The Dutton family defends its Montana ranch against drought, rivals and hard times.",
-          "trailers": [
-            {
-              "source": "7SIXEy4cwiw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt13111040",
-          "type": "series",
-          "name": "The Offer",
-          "poster": "https://images.metahub.space/poster/medium/tt13111040/img",
-          "background": "https://images.metahub.space/background/medium/tt13111040/img",
-          "releaseInfo": "2022",
-          "genres": [
-            "Biography",
+            "Action",
             "Crime",
             "Drama"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Elyes Gabel",
+            "Katharine McPhee",
+            "Eddie Kaye Thomas"
+          ],
+          "director": [],
+          "description": "Eccentric genius Walter O’Brien and his team of brilliant misfits comprise the last line of defense against complex, high-tech threats of the modern age. As Homeland Security’s new think tank, O’Brien’s “Scorpion” team includes Toby Curtis, an expert behaviorist who can read anyone; Happy Quinn, a mechanical prodigy; and Sylvester Dodd, a statistics guru.",
+          "trailers": [
+            {
+              "source": "U402uMSRq1g",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0098936",
+          "type": "series",
+          "name": "Twin Peaks",
+          "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
+          "background": "https://images.metahub.space/background/medium/tt0098936/img",
+          "releaseInfo": "1990–1991",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Kyle MacLachlan",
+            "Michael Ontkean",
+            "Mädchen Amick"
+          ],
+          "director": [],
+          "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
+          "trailers": [
+            {
+              "source": "GLnkfajitpQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0092455",
+          "type": "series",
+          "name": "Star Trek: The Next Generation",
+          "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
+          "background": "https://images.metahub.space/background/medium/tt0092455/img",
+          "releaseInfo": "1987–1994",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "8.4",
+          "cast": [
+            "Patrick Stewart",
+            "Brent Spiner",
+            "Jonathan Frakes"
+          ],
+          "director": [],
+          "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds.",
+          "trailers": [
+            {
+              "source": "HnDtvZXYHgE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0417299",
+          "type": "series",
+          "name": "Avatar: The Last Airbender",
+          "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
+          "background": "https://images.metahub.space/background/medium/tt0417299/img",
+          "releaseInfo": "2005–2008",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.8",
+          "cast": [
+            "Dee Bradley Baker",
+            "Zach Tyler Eisen",
+            "Mae Whitman"
+          ],
+          "director": [],
+          "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
+          "trailers": [
+            {
+              "source": "IyZ0xetSb9s",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt6473344",
+          "type": "series",
+          "name": "SEAL Team",
+          "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
+          "background": "https://images.metahub.space/background/medium/tt6473344/img",
+          "releaseInfo": "2017–2024",
+          "genres": [
+            "Action",
+            "Drama",
+            "War"
           ],
           "imdbRating": "8.0",
           "cast": [
-            "Miles Teller",
-            "Matthew Goode",
-            "Dan Fogler",
-            "Burn Gorman"
+            "David Boreanaz",
+            "Neil Brown Jr.",
+            "A.J. Buckley"
           ],
-          "director": [
-            "Leslie Greif",
-            "Michael Tolkin"
-          ],
-          "description": "Producer Albert S. Ruddy fights the studio, the mob and the clock to make The Godfather.",
+          "director": [],
+          "description": "Military drama following the professional and personal lives of the most elite unit of Navy SEALs as they train, plan and execute the most dangerous, high stakes missions our country can ask of them.",
           "trailers": [
             {
-              "source": "iowLzO9-aew",
+              "source": "3k9o6y-wjMg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0060028",
+          "type": "series",
+          "name": "Star Trek",
+          "poster": "https://images.metahub.space/poster/medium/tt0060028/img",
+          "background": "https://images.metahub.space/background/medium/tt0060028/img",
+          "releaseInfo": "1966–1969",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "William Shatner",
+            "Leonard Nimoy",
+            "DeForest Kelley"
+          ],
+          "director": [],
+          "description": "Space. The Final Frontier. The U.S.S. Enterprise embarks on a five year mission to explore the galaxy. The Enterprise is under the command of Captain James T. Kirk with First Officer Mr. Spock, from the planet Vulcan. With a determined crew, the Enterprise encounters Klingons, Romulans, time paradoxes, tribbles and genetic supermen led by Khan Noonian Singh. Their mission is to explore strange new worlds, to seek new life and new civilizations, and to boldly go where no man has gone before."
+        },
+        {
+          "id": "tt1595859",
+          "type": "series",
+          "name": "Blue Bloods",
+          "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+          "background": "https://images.metahub.space/background/medium/tt1595859/img",
+          "releaseInfo": "2010–2024",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Donnie Wahlberg",
+            "Bridget Moynahan",
+            "Will Estes"
+          ],
+          "director": [],
+          "description": "A drama about a multi-generational family of cops dedicated to New York City law enforcement. Frank Reagan is the New York Police Commissioner and heads both the police force and the Reagan brood. He runs his department as diplomatically as he runs his family, even when dealing with the politics that plagued his unapologetically bold father, Henry, during his stint as Chief.",
+          "trailers": [
+            {
+              "source": "mi6USkjUWv4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7491982",
+          "type": "series",
+          "name": "FBI",
+          "poster": "https://images.metahub.space/poster/medium/tt7491982/img",
+          "background": "https://images.metahub.space/background/medium/tt7491982/img",
+          "releaseInfo": "2018–",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Missy Peregrym",
+            "Zeeko Zaki",
+            "Jeremy Sisto"
+          ],
+          "director": [],
+          "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe."
+        },
+        {
+          "id": "tt1695360",
+          "type": "series",
+          "name": "The Legend of Korra",
+          "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+          "background": "https://images.metahub.space/background/medium/tt1695360/img",
+          "releaseInfo": "2012–2014",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Janet Varney",
+            "P.J. Byrne",
+            "David Faustino"
+          ],
+          "director": [],
+          "description": "Avatar Korra, a headstrong, rebellious, feisty young woman who continually challenges and breaks with tradition, is on her quest to become a fully realized Avatar. In this story, the Avatar struggles to find balance within herself.",
+          "trailers": [
+            {
+              "source": "obb1e7fiGLw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5555260",
+          "type": "series",
+          "name": "This Is Us",
+          "poster": "https://images.metahub.space/poster/medium/tt5555260/img",
+          "background": "https://images.metahub.space/background/medium/tt5555260/img",
+          "releaseInfo": "2016–2022",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Milo Ventimiglia",
+            "Mandy Moore",
+            "Sterling K. Brown"
+          ],
+          "director": [],
+          "description": "Follows the lives and families of three adults living and growing up in the United States of America in present and past times. As their paths cross and their life stories intertwine in curious ways, we find that several of them share the same birthday - and so much more than anyone would expect.",
+          "trailers": [
+            {
+              "source": "ViBgNO0FpmE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0972534",
+          "type": "series",
+          "name": "iCarly",
+          "poster": "https://images.metahub.space/poster/medium/tt0972534/img",
+          "background": "https://images.metahub.space/background/medium/tt0972534/img",
+          "releaseInfo": "2007–2012",
+          "genres": [
+            "Comedy",
+            "Family",
+            "Romance"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Miranda Cosgrove",
+            "Jennette McCurdy",
+            "Nathan Kress"
+          ],
+          "director": [],
+          "description": "Watch Carly, Sam, and Freddie, as they try to balance their everyday 8th grade lives with their newfound fame managing and starring in the most awesome show on the web.",
+          "trailers": [
+            {
+              "source": "UZPdQyXl-Lo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0106004",
+          "type": "series",
+          "name": "Frasier",
+          "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+          "background": "https://images.metahub.space/background/medium/tt0106004/img",
+          "releaseInfo": "1993–2004",
+          "genres": [
+            "Comedy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Kelsey Grammer",
+            "Jane Leeves",
+            "David Hyde Pierce"
+          ],
+          "director": [],
+          "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty.",
+          "trailers": [
+            {
+              "source": "d6rIzxICCio",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3121722",
+          "type": "series",
+          "name": "PAW Patrol",
+          "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
+          "background": "https://images.metahub.space/background/medium/tt3121722/img",
+          "releaseInfo": "2013–",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Ron Pardo",
+            "Lilly Noelle Bartlam",
+            "Justin Paul Kelly"
+          ],
+          "director": [],
+          "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+          "trailers": [
+            {
+              "source": "L7jRlusWNzg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1553656",
+          "type": "series",
+          "name": "Under the Dome",
+          "poster": "https://images.metahub.space/poster/medium/tt1553656/img",
+          "background": "https://images.metahub.space/background/medium/tt1553656/img",
+          "releaseInfo": "2013–2015",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Mike Vogel",
+            "Rachelle Lefevre",
+            "Alexander Koch"
+          ],
+          "director": [],
+          "description": "A small town is suddenly and inexplicably sealed off from the rest of the world by an enormous transparent dome. While military forces, the government and the media positioned outside of this surrounding barrier attempt to break it down, a small group of people inside attempt to figure out what the dome is, where it came from, and when (and if) it will go away.",
+          "trailers": [
+            {
+              "source": "f_Y5YeYrqUk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2934286",
+          "type": "series",
+          "name": "Halo",
+          "poster": "https://images.metahub.space/poster/medium/tt2934286/img",
+          "background": "https://images.metahub.space/background/medium/tt2934286/img",
+          "releaseInfo": "2022–2024",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Pablo Schreiber",
+            "Shabana Azmi",
+            "Natascha McElhone"
+          ],
+          "director": [
+            "Steven Kane",
+            "Kyle Killen"
+          ],
+          "description": "A super soldier leads humanity's fight against an alien alliance known as the Covenant.",
+          "trailers": [
+            {
+              "source": "5KZ3MKraNKY",
               "type": "Trailer"
             }
           ]
@@ -302,6 +779,357 @@
           ]
         },
         {
+          "id": "tt0112178",
+          "type": "series",
+          "name": "Star Trek: Voyager",
+          "poster": "https://images.metahub.space/poster/medium/tt0112178/img",
+          "background": "https://images.metahub.space/background/medium/tt0112178/img",
+          "releaseInfo": "1995–2001",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Kate Mulgrew",
+            "Robert Beltran",
+            "Roxann Dawson"
+          ],
+          "director": [],
+          "description": "Pulled to the far side of the galaxy, where the Federation is 75 years away at maximum warp speed, a Starfleet ship must cooperate with Maquis rebels to find a way home.",
+          "trailers": [
+            {
+              "source": "b1PX9E2RsgU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0366005",
+          "type": "series",
+          "name": "Danny Phantom",
+          "poster": "https://images.metahub.space/poster/medium/tt0366005/img",
+          "background": "https://images.metahub.space/background/medium/tt0366005/img",
+          "releaseInfo": "2003–2007",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "David Kaufman",
+            "Rickey D'Shon Collins",
+            "Grey DeLisle"
+          ],
+          "director": [],
+          "description": "Danny Fenton was once your typical kid until he accidentally blew up his parents' laboratory and became ghost-hunting superhero Danny Phantom. Now half-ghost, Danny's picked up paranormal powers, but only his sister, Jazz, and best friends, Samantha and Tucker, know his secret. Danny's busy fighting ghosts, saving Casper High and hiding his new identity all while trying to graduate."
+        },
+        {
+          "id": "tt0235918",
+          "type": "series",
+          "name": "The Fairly OddParents",
+          "poster": "https://images.metahub.space/poster/medium/tt0235918/img",
+          "background": "https://images.metahub.space/background/medium/tt0235918/img",
+          "releaseInfo": "2001–2017",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Tara Strong",
+            "Daran Norris",
+            "Susanne Blakeslee"
+          ],
+          "director": [],
+          "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
+        },
+        {
+          "id": "tt4270492",
+          "type": "series",
+          "name": "Billions",
+          "poster": "https://images.metahub.space/poster/medium/tt4270492/img",
+          "background": "https://images.metahub.space/background/medium/tt4270492/img",
+          "releaseInfo": "2016–2023",
+          "genres": [
+            "Drama"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Paul Giamatti",
+            "Damian Lewis",
+            "Maggie Siff"
+          ],
+          "director": [],
+          "description": "Shrewd, savvy U.S. Attorney Chuck Rhoades and the brilliant, ambitious hedge fund king Bobby \"Axe\" Axelrod are on an explosive collision course, with each using all of his considerable smarts, power and influence to outmaneuver the other. The stakes are in the billions in this timely, provocative series.",
+          "trailers": [
+            {
+              "source": "_raEUMLL-ZI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0407362",
+          "type": "series",
+          "name": "Battlestar Galactica",
+          "poster": "https://images.metahub.space/poster/medium/tt0407362/img",
+          "background": "https://images.metahub.space/background/medium/tt0407362/img",
+          "releaseInfo": "2004–2009",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Edward James Olmos",
+            "Mary McDonnell",
+            "Jamie Bamber"
+          ],
+          "director": [],
+          "description": "When an old enemy, the Cylons, resurface and obliterate the 12 colonies, the crew of the aged Galactica protect a small civilian fleet - the last of humanity - as they journey toward the fabled 13th colony, Earth.",
+          "trailers": [
+            {
+              "source": "q2x14ZhEc9k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1604099",
+          "type": "series",
+          "name": "Victorious",
+          "poster": "https://images.metahub.space/poster/medium/tt1604099/img",
+          "background": "https://images.metahub.space/background/medium/tt1604099/img",
+          "releaseInfo": "2010–2013",
+          "genres": [
+            "Comedy",
+            "Family",
+            "Music"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Victoria Justice",
+            "Leon Thomas III",
+            "Matt Bennett"
+          ],
+          "director": [],
+          "description": "Aspiring singer Tori Vega navigates life while attending a performing arts high school called Hollywood Arts.",
+          "trailers": [
+            {
+              "source": "XwoSe9OfM9Y",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt11041332",
+          "type": "series",
+          "name": "Yellowjackets",
+          "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+          "background": "https://images.metahub.space/background/medium/tt11041332/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Drama",
+            "Horror",
+            "Mystery"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Melanie Lynskey",
+            "Sophie Nélisse",
+            "Jasmin Savoy Brown"
+          ],
+          "director": [],
+          "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+          "trailers": [
+            {
+              "source": "Axx9Qhct49w",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0439100",
+          "type": "series",
+          "name": "Weeds",
+          "poster": "https://images.metahub.space/poster/medium/tt0439100/img",
+          "background": "https://images.metahub.space/background/medium/tt0439100/img",
+          "releaseInfo": "2005–2012",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Mary-Louise Parker",
+            "Hunter Parrish",
+            "Alexander Gould"
+          ],
+          "director": [],
+          "description": "After the unexpected death of her husband, a suburban mom resorts to selling weed to support her family.",
+          "trailers": [
+            {
+              "source": "qZDIH2gbJMM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0106145",
+          "type": "series",
+          "name": "Star Trek: Deep Space Nine",
+          "poster": "https://images.metahub.space/poster/medium/tt0106145/img",
+          "background": "https://images.metahub.space/background/medium/tt0106145/img",
+          "releaseInfo": "1993–1999",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Avery Brooks",
+            "Rene Auberjonois",
+            "Alexander Siddig"
+          ],
+          "director": [],
+          "description": "At Deep Space Nine, a space station located next to a wormhole in the vicinity of the liberated planet of Bajor, Commander Sisko and crew welcome alien visitors, root out evildoers and solve all types of unexpected problems that come their way.",
+          "trailers": [
+            {
+              "source": "cwNFUgYWGG4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0088559",
+          "type": "series",
+          "name": "MacGyver",
+          "poster": "https://images.metahub.space/poster/medium/tt0088559/img",
+          "background": "https://images.metahub.space/background/medium/tt0088559/img",
+          "releaseInfo": "1985–1992",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Crime"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Richard Dean Anderson",
+            "Dana Elcar",
+            "Bruce McGill"
+          ],
+          "director": [],
+          "description": "He's everyone's favorite action hero... but he's a hero with a difference. Angus MacGyver is a secret agent whose wits are his deadliest weapon. Armed with only a knapsack filled with everyday items he picks up along the way, he improvises his way out of every peril the bad guys throw at him. Making a bomb out of chewing gum? Fixing a speeding car's brakes... while he's riding in it? Using soda pop to cook up tear gas? That's all in a day's adventures for MacGyver. He's part Boy Scout, part genius. And all hero."
+        },
+        {
+          "id": "tt0098749",
+          "type": "series",
+          "name": "Beverly Hills, 90210",
+          "poster": "https://images.metahub.space/poster/medium/tt0098749/img",
+          "background": "https://images.metahub.space/background/medium/tt0098749/img",
+          "releaseInfo": "1990–2000",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdbRating": "7.2",
+          "cast": [
+            "Jason Priestley",
+            "Shannen Doherty",
+            "Luke Perry"
+          ],
+          "director": [],
+          "description": "Follow the lives of a group of teenagers living in the upscale, star-studded community of Beverly Hills, California and attending the fictitious West Beverly Hills High School and, subsequently, the fictitious California University after graduation.",
+          "trailers": [
+            {
+              "source": "_sRP_5S2zWY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0426769",
+          "type": "series",
+          "name": "Peppa Pig",
+          "poster": "https://images.metahub.space/poster/medium/tt0426769/img",
+          "background": "https://images.metahub.space/background/medium/tt0426769/img",
+          "releaseInfo": "2004–",
+          "genres": [
+            "Animation",
+            "Short",
+            "Adventure"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "John Sparkes",
+            "Morwenna Banks",
+            "Oliver May"
+          ],
+          "director": [],
+          "description": "A little pig enjoys everyday adventures with her family and friends.",
+          "trailers": [
+            {
+              "source": "1dLn60P4ncI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1442462",
+          "type": "series",
+          "name": "The Good Wife",
+          "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
+          "background": "https://images.metahub.space/background/medium/tt1442462/img",
+          "releaseInfo": "2009–2016",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Julianna Margulies",
+            "Chris Noth",
+            "Josh Charles"
+          ],
+          "director": [],
+          "description": "Alicia Florrick boldly assumes full responsibility for her family and re-enters the workforce after her husband's very public sex and political corruption scandal lands him in jail.",
+          "trailers": [
+            {
+              "source": "bybDgWgp-Vo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0112022",
+          "type": "series",
+          "name": "JAG",
+          "poster": "https://images.metahub.space/poster/medium/tt0112022/img",
+          "background": "https://images.metahub.space/background/medium/tt0112022/img",
+          "releaseInfo": "1995–2005",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.2",
+          "cast": [
+            "David James Elliott",
+            "Catherine Bell",
+            "Patrick Labyorteaux"
+          ],
+          "director": [],
+          "description": "Harmon \"Harm\" Rabb Jr. is a former pilot turned lawyer working for the military's JAG (Judge Advocate General) division, the elite legal wing of officers that prosecutes and defends those accused of military-related crimes. He works closely with Lt. Col. Sarah Mackenzie, and together they do what needs to be done to find the truth."
+        },
+        {
           "id": "tt8806524",
           "type": "series",
           "name": "Star Trek: Picard",
@@ -333,205 +1161,410 @@
           ]
         },
         {
-          "id": "tt9184820",
+          "id": "tt0904208",
           "type": "series",
-          "name": "Star Trek: Lower Decks",
-          "poster": "https://images.metahub.space/poster/medium/tt9184820/img",
-          "background": "https://images.metahub.space/background/medium/tt9184820/img",
-          "releaseInfo": "2020–2024",
+          "name": "Californication",
+          "poster": "https://images.metahub.space/poster/medium/tt0904208/img",
+          "background": "https://images.metahub.space/background/medium/tt0904208/img",
+          "releaseInfo": "2007–2014",
           "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
+            "Comedy",
+            "Drama"
           ],
-          "imdbRating": "7.7",
+          "imdbRating": "7.6",
           "cast": [
-            "Tawny Newsome",
-            "Jack Quaid",
-            "Noël Wells"
+            "David Duchovny",
+            "Natascha McElhone",
+            "Evan Handler"
           ],
-          "director": [
-            "Mike McMahan"
-          ],
-          "description": "The support crew on one of Starfleet's least important ships deals with the jobs no one else wants.",
+          "director": [],
+          "description": "A self-loathing, alcoholic writer attempts to repair his damaged relationships with his daughter and her mother while combating sex addiction, a budding drug problem, and the seeming inability to avoid making bad decisions.",
           "trailers": [
             {
-              "source": "V3RkBKedKWw",
+              "source": "gQ7yaQhXJAI",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt33043892",
+          "id": "tt3596174",
           "type": "series",
-          "name": "Dexter: Resurrection",
-          "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
-          "background": "https://images.metahub.space/background/medium/tt33043892/img",
-          "releaseInfo": "2025–",
+          "name": "Henry Danger",
+          "poster": "https://images.metahub.space/poster/medium/tt3596174/img",
+          "background": "https://images.metahub.space/background/medium/tt3596174/img",
+          "releaseInfo": "2014–2020",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Drama"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Jace Norman",
+            "Cooper Barnes",
+            "Riele Downs"
+          ],
+          "director": [],
+          "description": "When 13-year-old Henry Hart lands a job as Danger, the sidekick-in-training to superhero Captain Man, he must learn to navigate a double life balancing the challenges of 8th grade with the crazy adventures of a real-life crime fighter!",
+          "trailers": [
+            {
+              "source": "KACpd-9ON2M",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0101188",
+          "type": "series",
+          "name": "Rugrats",
+          "poster": "https://images.metahub.space/poster/medium/tt0101188/img",
+          "background": "https://images.metahub.space/background/medium/tt0101188/img",
+          "releaseInfo": "1991–2003",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Elizabeth Daily",
+            "Christine Cavanaugh",
+            "Nancy Cartwright"
+          ],
+          "director": [],
+          "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings."
+        },
+        {
+          "id": "tt0083399",
+          "type": "series",
+          "name": "Cheers",
+          "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+          "background": "https://images.metahub.space/background/medium/tt0083399/img",
+          "releaseInfo": "1982–1993",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Ted Danson",
+            "Rhea Perlman",
+            "John Ratzenberger"
+          ],
+          "director": [],
+          "description": "The story about a blue-collar Boston bar run by former sports star Sam Malone and the quirky and wonderful people who worked and drank there.",
+          "trailers": [
+            {
+              "source": "mLW-vr1-n7o",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0412175",
+          "type": "series",
+          "name": "Medium",
+          "poster": "https://images.metahub.space/poster/medium/tt0412175/img",
+          "background": "https://images.metahub.space/background/medium/tt0412175/img",
+          "releaseInfo": "2005–2011",
           "genres": [
             "Crime",
             "Drama",
-            "Mystery"
+            "Fantasy"
           ],
-          "imdbRating": "8.6",
+          "imdbRating": "7.5",
           "cast": [
-            "Michael C. Hall",
-            "Uma Thurman",
-            "Jack Alcott",
-            "Ntare Guma Mbaho Mwine"
+            "Patricia Arquette",
+            "Miguel Sandoval",
+            "Jake Weber"
           ],
-          "director": [
-            "Clyde Phillips"
+          "director": [],
+          "description": "Allison Dubois works in the District Attorney’s office using her natural intuition about people and her ability to communicate with the dead to help to solve crimes. Her dreams often give her clues to the whereabouts of missing people."
+        },
+        {
+          "id": "tt0363328",
+          "type": "series",
+          "name": "Drake & Josh",
+          "poster": "https://images.metahub.space/poster/medium/tt0363328/img",
+          "background": "https://images.metahub.space/background/medium/tt0363328/img",
+          "releaseInfo": "2004–2007",
+          "genres": [
+            "Comedy",
+            "Family"
           ],
-          "description": "Dexter Morgan survives a gunshot and heads to New York to look for his son.",
+          "imdbRating": "8.4",
+          "cast": [
+            "Drake Bell",
+            "Josh Peck",
+            "Nancy Sullivan"
+          ],
+          "director": [],
+          "description": "Fifteen-year-old Drake and Josh are schoolmates, but not close friends. Drake views Josh as weird and a bit of a goof. So, imagine Drake's shock when he finds out that this \"goof\" is about to become his new step-brother and roommate when his mother marries Josh's father. A spin off of The Amanda Show.",
           "trailers": [
             {
-              "source": "84o1Q6fB20k",
+              "source": "NEKpuyOj4kI",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt5853176",
+          "id": "tt0115341",
           "type": "series",
-          "name": "The Good Fight",
-          "poster": "https://images.metahub.space/poster/medium/tt5853176/img",
-          "background": "https://images.metahub.space/background/medium/tt5853176/img",
-          "releaseInfo": "2017–2022",
+          "name": "Sabrina the Teenage Witch",
+          "poster": "https://images.metahub.space/poster/medium/tt0115341/img",
+          "background": "https://images.metahub.space/background/medium/tt0115341/img",
+          "releaseInfo": "1996–2003",
           "genres": [
-            "Crime",
+            "Comedy",
+            "Drama",
+            "Family"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Melissa Joan Hart",
+            "Caroline Rhea",
+            "Beth Broderick"
+          ],
+          "director": [],
+          "description": "On her sixteenth birthday, Sabrina Spellman discovers she has magical powers. She lives with her 600-year-old aunts Hilda and Zelda as well as talking cat Salem in the fictional town of Westbridge, Massachusetts.",
+          "trailers": [
+            {
+              "source": "LwwSOH6dWUw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0052520",
+          "type": "series",
+          "name": "The Twilight Zone",
+          "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+          "background": "https://images.metahub.space/background/medium/tt0052520/img",
+          "releaseInfo": "1959–1964",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Horror"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Rod Serling",
+            "Robert McCord",
+            "Jay Overholts"
+          ],
+          "director": [],
+          "description": "An anthology series containing drama, psychological thriller, fantasy, science fiction, suspense, and/or horror, often concluding with a macabre or unexpected twist.",
+          "trailers": [
+            {
+              "source": "G11AhAIf18A",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0244365",
+          "type": "series",
+          "name": "Star Trek: Enterprise",
+          "poster": "https://images.metahub.space/poster/medium/tt0244365/img",
+          "background": "https://images.metahub.space/background/medium/tt0244365/img",
+          "releaseInfo": "2001–2005",
+          "genres": [
+            "Action",
+            "Adventure",
             "Drama"
           ],
           "imdbRating": "7.5",
           "cast": [
-            "Christine Baranski",
-            "Sarah Steele",
-            "Nyambi Nyambi"
+            "Scott Bakula",
+            "John Billingsley",
+            "Jolene"
           ],
-          "director": [
-            "Michelle King",
-            "Robert King",
-            "Phil Alden Robinson"
+          "director": [],
+          "description": "During the mid-22nd century, a century before Captain Kirk's five-year mission, Jonathan Archer captains the United Earth ship Enterprise during the early years of Starfleet, leading up to the Earth-Romulan War and the formation of the Federation."
+        },
+        {
+          "id": "tt0115200",
+          "type": "series",
+          "name": "Hey Arnold!",
+          "poster": "https://images.metahub.space/poster/medium/tt0115200/img",
+          "background": "https://images.metahub.space/background/medium/tt0115200/img",
+          "releaseInfo": "1996–2004",
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Family"
           ],
-          "description": "Lawyer Diane Lockhart starts again at a new Chicago firm after losing her savings.",
+          "imdbRating": "8.0",
+          "cast": [
+            "Francesca Marie Smith",
+            "Jamil Walker Smith",
+            "Dan Castellaneta"
+          ],
+          "director": [],
+          "description": "The daily life of Arnold--a fourth-grader with a wild imagination, street smarts and a head shaped like a football.",
           "trailers": [
             {
-              "source": "tBZpCjzc_oM",
+              "source": "CWviLPQ-snU",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt2934286",
+          "id": "tt1399045",
           "type": "series",
-          "name": "Halo",
-          "poster": "https://images.metahub.space/poster/medium/tt2934286/img",
-          "background": "https://images.metahub.space/background/medium/tt2934286/img",
-          "releaseInfo": "2022–2024",
+          "name": "MacGyver",
+          "poster": "https://images.metahub.space/poster/medium/tt1399045/img",
+          "background": "https://images.metahub.space/background/medium/tt1399045/img",
+          "releaseInfo": "2016–2021",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Lucas Till",
+            "Tristin Mays",
+            "Justin Hires"
+          ],
+          "director": [],
+          "description": "20-something Angus MacGyver creates a clandestine organization where he uses his knack for solving problems in unconventional ways to help prevent disasters from happening.",
+          "trailers": [
+            {
+              "source": "1L_Y4ayKTbg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1837576",
+          "type": "series",
+          "name": "Scandal",
+          "poster": "https://images.metahub.space/poster/medium/tt1837576/img",
+          "background": "https://images.metahub.space/background/medium/tt1837576/img",
+          "releaseInfo": "2012–2018",
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "imdbRating": "7.2",
+          "cast": [
+            "Kerry Washington",
+            "Darby Stanchfield",
+            "Katie Lowes"
+          ],
+          "director": [],
+          "description": "Everyone has secrets and Olivia Pope has dedicated her life to protecting and defending the public images of the elite by keeping those secrets under wraps. Pope and her team are at the top of their game when it comes to getting the job done for their clients, but it becomes apparent that these \"gladiators in suits,\" who specialize in fixing the lives of other people, have trouble fixing those closest at hand -- their own.",
+          "trailers": [
+            {
+              "source": "PhOR6DIS_Ho",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt12327578",
+          "type": "series",
+          "name": "Star Trek: Strange New Worlds",
+          "poster": "https://images.metahub.space/poster/medium/tt12327578/img",
+          "background": "https://images.metahub.space/background/medium/tt12327578/img",
+          "releaseInfo": "2022–2027",
           "genres": [
             "Action",
             "Adventure",
             "Sci-Fi"
           ],
-          "imdbRating": "8.2",
+          "imdbRating": "7.9",
           "cast": [
-            "Pablo Schreiber",
-            "Shabana Azmi",
-            "Natascha McElhone"
+            "Melissa Navia",
+            "Anson Mount",
+            "Ethan Peck"
           ],
           "director": [
-            "Steven Kane",
-            "Kyle Killen"
+            "Akiva Goldsman",
+            "Alex Kurtzman",
+            "Jenny Lumet"
           ],
-          "description": "A super soldier leads humanity's fight against an alien alliance known as the Covenant.",
+          "description": "Captain Pike, Spock and Number One explore space in the years before Kirk took command.",
           "trailers": [
             {
-              "source": "5KZ3MKraNKY",
+              "source": "XL4iCAB6MFo",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt21057450",
+          "id": "tt0758790",
           "type": "series",
-          "name": "School Spirits",
-          "poster": "https://images.metahub.space/poster/medium/tt21057450/img",
-          "background": "https://images.metahub.space/background/medium/tt21057450/img",
-          "releaseInfo": "2023–",
+          "name": "The Tudors",
+          "poster": "https://images.metahub.space/poster/medium/tt0758790/img",
+          "background": "https://images.metahub.space/background/medium/tt0758790/img",
+          "releaseInfo": "2007–2010",
           "genres": [
             "Drama",
-            "Fantasy",
-            "Mystery"
+            "History",
+            "Romance"
           ],
           "imdbRating": "7.8",
           "cast": [
-            "Peyton List",
-            "Kristian Ventura",
-            "Spencer Macpherson"
+            "Jonathan Rhys Meyers",
+            "Henry Cavill",
+            "James Frain"
           ],
-          "director": [
-            "Megan Trinrud",
-            "Nate Trinrud"
-          ],
-          "description": "A teenager stuck in her high school's afterlife tries to solve her own disappearance.",
+          "director": [],
+          "description": "The Tudors is a history-based drama series following the young, vibrant King Henry VIII, a competitive and lustful monarch who navigates the intrigues of the English court and the human heart with equal vigor and justifiable suspicion.",
           "trailers": [
             {
-              "source": "nB2w3OuaP64",
+              "source": "qTiL8pgNqhs",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt15399640",
+          "id": "tt0165581",
           "type": "series",
-          "name": "Lawmen: Bass Reeves",
-          "poster": "https://images.metahub.space/poster/medium/tt15399640/img",
-          "background": "https://images.metahub.space/background/medium/tt15399640/img",
-          "releaseInfo": "2023",
+          "name": "The King of Queens",
+          "poster": "https://images.metahub.space/poster/medium/tt0165581/img",
+          "background": "https://images.metahub.space/background/medium/tt0165581/img",
+          "releaseInfo": "1998–2007",
           "genres": [
-            "Biography",
-            "Drama",
-            "Western"
+            "Comedy"
           ],
-          "imdbRating": "7.0",
+          "imdbRating": "7.1",
           "cast": [
-            "David Oyelowo",
-            "Lauren E. Banks",
-            "Demi Singleton"
+            "Kevin James",
+            "Leah Remini",
+            "Jerry Stiller"
           ],
-          "director": [
-            "Chad Feehan"
-          ],
-          "description": "A formerly enslaved man becomes one of the first Black deputy US marshals west of the Mississippi.",
-          "trailers": [
-            {
-              "source": "ehkbn36ohCY",
-              "type": "Trailer"
-            }
-          ]
+          "director": [],
+          "description": "Life’s good for deliveryman Doug Heffernan, until his newly widowed father-in-law, Arthur, moves in with him and his wife Carrie. Doug is no longer the king of his domain, and instead of having a big screen television in his recently renovated basement, he now has a crazy old man."
         },
         {
-          "id": "tt26656917",
+          "id": "tt11712058",
           "type": "series",
-          "name": "The Agency",
-          "poster": "https://images.metahub.space/poster/medium/tt26656917/img",
-          "background": "https://images.metahub.space/background/medium/tt26656917/img",
-          "releaseInfo": "2024–",
+          "name": "Mayor of Kingstown",
+          "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
+          "background": "https://images.metahub.space/background/medium/tt11712058/img",
+          "releaseInfo": "2021–",
           "genres": [
+            "Crime",
             "Drama",
             "Thriller"
           ],
-          "imdbRating": "7.3",
+          "imdbRating": "7.9",
           "cast": [
-            "Michael Fassbender",
-            "Jeffrey Wright",
-            "Jodie Turner-Smith"
+            "Jeremy Renner",
+            "Hugh Dillon",
+            "Tobi Bamtefa"
           ],
-          "director": [],
-          "description": "A CIA officer called back from years undercover meets the woman he had to leave behind.",
+          "director": [
+            "Hugh Dillon",
+            "Taylor Sheridan"
+          ],
+          "description": "A power broker keeps the peace in a Michigan town whose main business is prisons.",
           "trailers": [
             {
-              "source": "zv817ouw7qE",
+              "source": "VkQzvwxOp0s",
               "type": "Trailer"
             }
           ]

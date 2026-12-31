@@ -1,272 +1,169 @@
 {
   "metas": [
     {
-      "id": "tt0034583",
+      "id": "tt34966140",
       "type": "movie",
-      "name": "Casablanca",
-      "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
-      "background": "https://images.metahub.space/background/medium/tt0034583/img",
-      "releaseInfo": "1942",
+      "name": "Focker-In-Law",
+      "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+      "background": "https://images.metahub.space/background/medium/tt34966140/img",
+      "releaseInfo": "2026",
       "genres": [
-        "Drama",
-        "Romance",
-        "War"
+        "Comedy"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "6.9",
       "cast": [
-        "Humphrey Bogart",
-        "Ingrid Bergman",
-        "Paul Henreid",
-        "Claude Rains"
+        "Robert De Niro",
+        "Ben Stiller",
+        "Beanie Feldstein"
       ],
       "director": [
-        "Michael Curtiz"
+        "John Hamburg"
       ],
-      "description": "In wartime Morocco, a cynical bar owner must choose between an old love and the resistance.",
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "trailers": [
         {
-          "source": "MF7JH_54d8c",
+          "source": "9CKu3WoMYCg",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0112471",
+      "id": "tt14173636",
       "type": "movie",
-      "name": "Before Sunrise",
-      "poster": "https://images.metahub.space/poster/medium/tt0112471/img",
-      "background": "https://images.metahub.space/background/medium/tt0112471/img",
-      "releaseInfo": "1995",
+      "name": "The Invite",
+      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
+      "background": "https://images.metahub.space/background/medium/tt14173636/img",
+      "releaseInfo": "2026",
       "genres": [
         "Comedy",
         "Drama",
         "Romance"
       ],
-      "imdbRating": "8.0",
+      "imdbRating": "7.2",
       "cast": [
-        "Ethan Hawke",
-        "Julie Delpy",
-        "Andrea Eckert",
-        "Hanno Pöschl"
+        "Seth Rogen",
+        "Olivia Wilde",
+        "Penélope Cruz"
       ],
       "director": [
-        "Richard Linklater"
+        "Olivia Wilde"
       ],
-      "description": "An American man and a French woman meet on a train and spend one night walking around Vienna.",
+      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
       "trailers": [
         {
-          "source": "jGvcbSabADM",
+          "source": "nelkiuezJxg",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0381681",
+      "id": "tt33071426",
       "type": "movie",
-      "name": "Before Sunset",
-      "poster": "https://images.metahub.space/poster/medium/tt0381681/img",
-      "background": "https://images.metahub.space/background/medium/tt0381681/img",
-      "releaseInfo": "2004",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Ethan Hawke",
-        "Julie Delpy",
-        "Vernon Dobtcheff",
-        "Louise Lemoine Torrès"
-      ],
-      "director": [
-        "Richard Linklater"
-      ],
-      "description": "Nine years after one night in Vienna, Jesse and Celine meet again in Paris.",
-      "trailers": [
-        {
-          "source": "jx0UWbMMZOQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0338013",
-      "type": "movie",
-      "name": "Eternal Sunshine of the Spotless Mind",
-      "poster": "https://images.metahub.space/poster/medium/tt0338013/img",
-      "background": "https://images.metahub.space/background/medium/tt0338013/img",
-      "releaseInfo": "2004",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sci-Fi"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Jim Carrey",
-        "Kate Winslet",
-        "Tom Wilkinson"
-      ],
-      "director": [
-        "Michel Gondry"
-      ],
-      "description": "After a painful breakup, a couple have their memories of each other erased.",
-      "trailers": [
-        {
-          "source": "c2e-bj6qy8Y",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0332280",
-      "type": "movie",
-      "name": "The Notebook",
-      "poster": "https://images.metahub.space/poster/medium/tt0332280/img",
-      "background": "https://images.metahub.space/background/medium/tt0332280/img",
-      "releaseInfo": "2004",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Gena Rowlands",
-        "James Garner",
-        "Rachel McAdams"
-      ],
-      "director": [
-        "Nick Cassavetes"
-      ],
-      "description": "A mill worker and a rich young woman fall in love one summer and are pulled apart.",
-      "trailers": [
-        {
-          "source": "FC6biTjEyZw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0414387",
-      "type": "movie",
-      "name": "Pride & Prejudice",
-      "poster": "https://images.metahub.space/poster/medium/tt0414387/img",
-      "background": "https://images.metahub.space/background/medium/tt0414387/img",
-      "releaseInfo": "2005",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Keira Knightley",
-        "Matthew Macfadyen",
-        "Brenda Blethyn",
-        "Donald Sutherland",
-        "Talulah Riley"
-      ],
-      "director": [
-        "Joe Wright"
-      ],
-      "description": "Elizabeth Bennet clashes with the proud Mr Darcy in Georgian England.",
-      "trailers": [
-        {
-          "source": "tbW-pmLT5UU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0098635",
-      "type": "movie",
-      "name": "When Harry Met Sally...",
-      "poster": "https://images.metahub.space/poster/medium/tt0098635/img",
-      "background": "https://images.metahub.space/background/medium/tt0098635/img",
-      "releaseInfo": "1989",
+      "name": "The Drama",
+      "poster": "https://images.metahub.space/poster/medium/tt33071426/img",
+      "background": "https://images.metahub.space/background/medium/tt33071426/img",
+      "releaseInfo": "2026",
       "genres": [
         "Comedy",
         "Drama",
         "Romance"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim"
+      ],
+      "director": [
+        "Kristoffer Borgli"
+      ],
+      "description": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "trailers": [
+        {
+          "source": "0ZDzsH3XGFA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt33044571",
+      "type": "movie",
+      "name": "Aakasamlo Oka Tara",
+      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
+      "background": "https://images.metahub.space/background/medium/tt33044571/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Keshav Deepak",
+        "Shruti Haasan",
+        "Dulquer Salmaan"
+      ],
+      "director": [
+        "Pavan Sadineni"
+      ],
+      "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "trailers": [
+        {
+          "source": "qeKB7vEpcM8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "Wicker",
+      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+      "background": "https://images.metahub.space/background/medium/tt29611136/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
       ],
       "imdbRating": "7.4",
       "cast": [
-        "Billy Crystal",
-        "Meg Ryan",
-        "Carrie Fisher",
-        "Bruno Kirby",
-        "Steven Ford"
+        "Olivia Colman",
+        "Alexander Skarsgård",
+        "Elizabeth Debicki"
       ],
       "director": [
-        "Rob Reiner"
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
       ],
-      "description": "Over twelve years, two friends keep asking whether men and women can be just friends.",
+      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "trailers": [
         {
-          "source": "Lv8W7PPpkdo",
+          "source": "kA9NfV4pM_Q",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0125439",
+      "id": "tt26439541",
       "type": "movie",
-      "name": "Notting Hill",
-      "poster": "https://images.metahub.space/poster/medium/tt0125439/img",
-      "background": "https://images.metahub.space/background/medium/tt0125439/img",
-      "releaseInfo": "1999",
+      "name": "Irandu Vaanam",
+      "poster": "https://images.metahub.space/poster/medium/tt26439541/img",
+      "background": "https://images.metahub.space/background/medium/tt26439541/img",
+      "releaseInfo": "2026",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
+        "Romance",
+        "Fantasy",
+        "Science Fiction"
       ],
-      "imdbRating": "7.3",
       "cast": [
-        "Hugh Grant",
-        "Julia Roberts",
-        "Richard McCabe",
-        "Rhys Ifans",
-        "James Dreyfus"
+        "Vishnu Vishal",
+        "Mamitha Baiju",
+        "Munishkanth"
       ],
       "director": [
-        "Roger Michell"
+        "Ram Kumar"
       ],
-      "description": "A London bookshop owner falls for a famous American film star.",
-      "trailers": [
-        {
-          "source": "sn-m50RUf_Q",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0118694",
-      "type": "movie",
-      "name": "In the Mood for Love",
-      "poster": "https://images.metahub.space/poster/medium/tt0118694/img",
-      "background": "https://images.metahub.space/background/medium/tt0118694/img",
-      "releaseInfo": "2000",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Tony Leung Chiu-wai",
-        "Maggie Cheung",
-        "Ping-Lam Siu",
-        "Tung Cho 'Joe' Cheung",
-        "Rebecca Pan"
-      ],
-      "director": [
-        "Wong Kar-Wai"
-      ],
-      "description": "In 1960s Hong Kong, two neighbours grow close after realising their spouses are having an affair.",
-      "trailers": [
-        {
-          "source": "rc3QleuaQMw",
-          "type": "Trailer"
-        }
-      ]
+      "description": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love."
     },
     {
       "id": "tt0120338",
@@ -292,6 +189,34 @@
       "trailers": [
         {
           "source": "wO44qBPBG4c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0109830",
+      "type": "movie",
+      "name": "Forrest Gump",
+      "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
+      "background": "https://images.metahub.space/background/medium/tt0109830/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "description": "A kind man with a low IQ drifts through decades of American history, always thinking of his childhood love.",
+      "trailers": [
+        {
+          "source": "0jKUpBmYO1Q",
           "type": "Trailer"
         }
       ]
@@ -326,30 +251,407 @@
       ]
     },
     {
-      "id": "tt2194499",
+      "id": "tt5311514",
       "type": "movie",
-      "name": "About Time",
-      "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
-      "background": "https://images.metahub.space/background/medium/tt2194499/img",
-      "releaseInfo": "2013",
+      "name": "Your Name.",
+      "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
+      "background": "https://images.metahub.space/background/medium/tt5311514/img",
+      "releaseInfo": "2017",
       "genres": [
-        "Comedy",
+        "Animation",
         "Drama",
         "Fantasy"
       ],
-      "imdbRating": "7.9",
+      "imdbRating": "8.5",
       "cast": [
-        "Domhnall Gleeson",
-        "Rachel McAdams",
-        "Bill Nighy"
+        "Ryûnosuke Kamiki",
+        "Mone Kamishiraishi",
+        "Ryo Narita"
+      ],
+      "director": [
+        "Makoto Shinkai"
+      ],
+      "description": "A city boy and a country girl who have never met begin to swap bodies.",
+      "trailers": [
+        {
+          "source": "TYku4P7MHdo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "poster": "https://images.metahub.space/poster/medium/tt0338013/img",
+      "background": "https://images.metahub.space/background/medium/tt0338013/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Jim Carrey",
+        "Kate Winslet",
+        "Tom Wilkinson"
+      ],
+      "director": [
+        "Michel Gondry"
+      ],
+      "description": "After a painful breakup, a couple have their memories of each other erased.",
+      "trailers": [
+        {
+          "source": "c2e-bj6qy8Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1099212",
+      "type": "movie",
+      "name": "Twilight",
+      "poster": "https://images.metahub.space/poster/medium/tt1099212/img",
+      "background": "https://images.metahub.space/background/medium/tt1099212/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.3",
+      "cast": [
+        "Kristen Stewart",
+        "Robert Pattinson",
+        "Billy Burke"
+      ],
+      "director": [
+        "Catherine Hardwicke"
+      ],
+      "description": "When Bella Swan moves to a small town in the Pacific Northwest, she falls in love with Edward Cullen, a mysterious classmate who reveals himself to be a 108-year-old vampire. Despite Edward's repeated cautions, Bella can't stay away from him, a fatal move that endangers her own life.",
+      "trailers": [
+        {
+          "source": "uxjNDE2fMjI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0314331",
+      "type": "movie",
+      "name": "Love Actually",
+      "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
+      "background": "https://images.metahub.space/background/medium/tt0314331/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Hugh Grant",
+        "Martine McCutcheon",
+        "Liam Neeson"
       ],
       "director": [
         "Richard Curtis"
       ],
-      "description": "A young man learns that the men in his family can travel in time and uses it to find love.",
+      "description": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas.",
       "trailers": [
         {
-          "source": "7OIFdWk83no",
+          "source": "r3mJrSA1x5s",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2771200",
+      "type": "movie",
+      "name": "Beauty and the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt2771200/img",
+      "background": "https://images.metahub.space/background/medium/tt2771200/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Emma Watson",
+        "Dan Stevens",
+        "Luke Evans"
+      ],
+      "director": [
+        "Bill Condon"
+      ],
+      "description": "A live-action adaptation of Disney's version of the classic tale of a cursed prince and a beautiful young woman who helps him break the spell.",
+      "trailers": [
+        {
+          "source": "hYO2Ga4WDk4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1798709",
+      "type": "movie",
+      "name": "Her",
+      "poster": "https://images.metahub.space/poster/medium/tt1798709/img",
+      "background": "https://images.metahub.space/background/medium/tt1798709/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Joaquin Phoenix",
+        "Amy Adams",
+        "Scarlett Johansson"
+      ],
+      "director": [
+        "Spike Jonze"
+      ],
+      "description": "In the not so distant future, Theodore, a lonely writer, purchases a newly developed operating system designed to meet the user's every need. To Theodore's surprise, a romantic relationship develops between him and his operating system. This unconventional love story blends science fiction and romance in a sweet tale that explores the nature of love and the ways that technology isolates and connects us all.",
+      "trailers": [
+        {
+          "source": "ne6p6MfLBxc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0298148",
+      "type": "movie",
+      "name": "Shrek 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0298148/img",
+      "background": "https://images.metahub.space/background/medium/tt0298148/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Cameron Diaz"
+      ],
+      "director": [
+        "Andrew Adamson",
+        "Kelly Asbury",
+        "Conrad Vernon"
+      ],
+      "description": "Happily ever after never seemed so far far away when a trip to meet the in-laws turns into a hilariously twisted adventure for Shrek and Fiona. With the help of ever-faithful Donkey, Shrek takes on the potion-brewing Fairy Godmother, pompous Prince Charming, and infamous ogre-killer Puss In Boots.",
+      "trailers": [
+        {
+          "source": "xBgSfhp5Fxo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0332280",
+      "type": "movie",
+      "name": "The Notebook",
+      "poster": "https://images.metahub.space/poster/medium/tt0332280/img",
+      "background": "https://images.metahub.space/background/medium/tt0332280/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Gena Rowlands",
+        "James Garner",
+        "Rachel McAdams"
+      ],
+      "director": [
+        "Nick Cassavetes"
+      ],
+      "description": "A mill worker and a rich young woman fall in love one summer and are pulled apart.",
+      "trailers": [
+        {
+          "source": "FC6biTjEyZw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0211915",
+      "type": "movie",
+      "name": "Amélie",
+      "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
+      "background": "https://images.metahub.space/background/medium/tt0211915/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Audrey Tautou",
+        "Mathieu Kassovitz",
+        "Rufus",
+        "Lorella Cravotta"
+      ],
+      "director": [
+        "Jean-Pierre Jeunet"
+      ],
+      "description": "A shy Paris waitress secretly sets out to improve the lives of the people around her.",
+      "trailers": [
+        {
+          "source": "555A7T_kmIc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2322441",
+      "type": "movie",
+      "name": "Fifty Shades of Grey",
+      "poster": "https://images.metahub.space/poster/medium/tt2322441/img",
+      "background": "https://images.metahub.space/background/medium/tt2322441/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "cast": [
+        "Dakota Johnson",
+        "Jamie Dornan",
+        "Jennifer Ehle"
+      ],
+      "director": [
+        "Sam Taylor-Johnson"
+      ],
+      "description": "When college senior Anastasia Steele steps in for her sick roommate to interview prominent businessman Christian Grey for their campus paper, little does she realize the path her life will take. Christian, as enigmatic as he is rich and powerful, finds himself strangely drawn to Ana, and she to him. Though sexually inexperienced, Ana plunges headlong into an affair -- and learns that Christian's true sexual proclivities push the boundaries of pain and pleasure.",
+      "trailers": [
+        {
+          "source": "6FDTMRK7-24",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0103639",
+      "type": "movie",
+      "name": "Aladdin",
+      "poster": "https://images.metahub.space/poster/medium/tt0103639/img",
+      "background": "https://images.metahub.space/background/medium/tt0103639/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Scott Weinger",
+        "Robin Williams",
+        "Linda Larkin"
+      ],
+      "director": [
+        "Ron Clements",
+        "John Musker"
+      ],
+      "description": "In the boorish city of Agrabah, kind-hearted street urchin Aladdin and Princess Jasmine fall in love, although she can only marry a prince. He and power-hungry Grand Vizier Jafar vie for a magic lamp that can fulfill their wishes.",
+      "trailers": [
+        {
+          "source": "XBrfbWtmvWs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0457939",
+      "type": "movie",
+      "name": "The Holiday",
+      "poster": "https://images.metahub.space/poster/medium/tt0457939/img",
+      "background": "https://images.metahub.space/background/medium/tt0457939/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Kate Winslet",
+        "Cameron Diaz",
+        "Jude Law"
+      ],
+      "director": [
+        "Nancy Meyers"
+      ],
+      "description": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
+      "trailers": [
+        {
+          "source": "NLVLsyE4uUA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0099487",
+      "type": "movie",
+      "name": "Edward Scissorhands",
+      "poster": "https://images.metahub.space/poster/medium/tt0099487/img",
+      "background": "https://images.metahub.space/background/medium/tt0099487/img",
+      "releaseInfo": "1990",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Johnny Depp",
+        "Winona Ryder",
+        "Dianne Wiest"
+      ],
+      "director": [
+        "Tim Burton"
+      ],
+      "description": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward.",
+      "trailers": [
+        {
+          "source": "S8bBjpUBbro",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2674426",
+      "type": "movie",
+      "name": "Me Before You",
+      "poster": "https://images.metahub.space/poster/medium/tt2674426/img",
+      "background": "https://images.metahub.space/background/medium/tt2674426/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Emilia Clarke",
+        "Sam Claflin",
+        "Janet McTeer"
+      ],
+      "director": [
+        "Thea Sharrock"
+      ],
+      "description": "Lou Clark, a directionless 26-year-old from the English countryside, takes a job at the local castle as a caregiver and companion to a wealthy young banker, Will Traynor. Wheelchair-bound from an accident two years prior, the once adventurous Will has all but given up — that is until Lou determines to show him that life is worth living.",
+      "trailers": [
+        {
+          "source": "T0MmkG_nG1U",
           "type": "Trailer"
         }
       ]
@@ -385,119 +687,379 @@
       ]
     },
     {
-      "id": "tt8613070",
+      "id": "tt0110475",
       "type": "movie",
-      "name": "Portrait of a Lady on Fire",
-      "poster": "https://images.metahub.space/poster/medium/tt8613070/img",
-      "background": "https://images.metahub.space/background/medium/tt8613070/img",
+      "name": "The Mask",
+      "poster": "https://images.metahub.space/poster/medium/tt0110475/img",
+      "background": "https://images.metahub.space/background/medium/tt0110475/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Fantasy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Jim Carrey",
+        "Cameron Diaz",
+        "Peter Riegert"
+      ],
+      "director": [
+        "Chuck Russell"
+      ],
+      "description": "Timid bank clerk Stanley Ipkiss discovers a magical mask infused with the spirit of the Norse god Loki. Donning it transforms him into an unrestrained, green-faced, cartoon-like wild man. While the mask grants him the confidence to woo a local singer, it also makes him the target of a ruthless mobster.",
+      "trailers": [
+        {
+          "source": "uPrUiKgQVQk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0101414",
+      "type": "movie",
+      "name": "Beauty and the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt0101414/img",
+      "background": "https://images.metahub.space/background/medium/tt0101414/img",
+      "releaseInfo": "1991",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Paige O'Hara",
+        "Robby Benson",
+        "Jesse Corti"
+      ],
+      "director": [
+        "Gary Trousdale",
+        "Kirk Wise"
+      ],
+      "description": "A young woman takes her father's place as prisoner in the castle of an enchanted beast.",
+      "trailers": [
+        {
+          "source": "0QwuPbbT_zk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0092099",
+      "type": "movie",
+      "name": "Top Gun",
+      "poster": "https://images.metahub.space/poster/medium/tt0092099/img",
+      "background": "https://images.metahub.space/background/medium/tt0092099/img",
+      "releaseInfo": "1986",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Tom Cruise",
+        "Tim Robbins",
+        "Kelly McGillis"
+      ],
+      "director": [
+        "Tony Scott"
+      ],
+      "description": "For Lieutenant Pete 'Maverick' Mitchell and his friend and co-pilot Nick 'Goose' Bradshaw, being accepted into an elite training school for fighter pilots is a dream come true. But a tragedy, as well as personal demons, will threaten Pete's dreams of becoming an ace pilot.",
+      "trailers": [
+        {
+          "source": "Klc__shdj88",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0421715",
+      "type": "movie",
+      "name": "The Curious Case of Benjamin Button",
+      "poster": "https://images.metahub.space/poster/medium/tt0421715/img",
+      "background": "https://images.metahub.space/background/medium/tt0421715/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Brad Pitt",
+        "Cate Blanchett",
+        "Tilda Swinton"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "Born under unusual circumstances, Benjamin Button springs into being as an elderly man in a New Orleans nursing home and ages in reverse. Twelve years after his birth, he meets Daisy, a child who flits in and out of his life as she grows up to be a dancer. Though he has all sorts of unusual adventures over the course of his life, it is his relationship with Daisy, and the hope that they will come together at the right time, that drives Benjamin forward.",
+      "trailers": [
+        {
+          "source": "lqijVXvw7_E",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1587310",
+      "type": "movie",
+      "name": "Maleficent",
+      "poster": "https://images.metahub.space/poster/medium/tt1587310/img",
+      "background": "https://images.metahub.space/background/medium/tt1587310/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Angelina Jolie",
+        "Elle Fanning",
+        "Sharlto Copley"
+      ],
+      "director": [
+        "Robert Stromberg"
+      ],
+      "description": "A beautiful, pure-hearted young woman, Maleficent has an idyllic life growing up in a peaceable forest kingdom, until one day when an invading army threatens the harmony of the land. She rises to be the land's fiercest protector, but she ultimately suffers a ruthless betrayal – an act that begins to turn her heart into stone. Bent on revenge, Maleficent faces an epic battle with the invading King's successor and, as a result, places a curse upon his newborn infant Aurora. As the child grows, Maleficent realizes that Aurora holds the key to peace in the kingdom – and to Maleficent's true happiness as well.",
+      "trailers": [
+        {
+          "source": "28U4LxdkNWI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1343092",
+      "type": "movie",
+      "name": "The Great Gatsby",
+      "poster": "https://images.metahub.space/poster/medium/tt1343092/img",
+      "background": "https://images.metahub.space/background/medium/tt1343092/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Carey Mulligan",
+        "Joel Edgerton"
+      ],
+      "director": [
+        "Baz Luhrmann"
+      ],
+      "description": "Nick Carraway arrives in New York in 1922, an era of loose morals, glittering jazz and bootleg kings. Chasing his own American Dream, Nick encounters the mysterious millionaire Gatsby and his bewitching cousin Daisy. Soon, Nick is drawn into the captivating world of the super-rich, their illusions, loves and deceits. Bearing witness to this new world, Nick pens a tale of impossible love, incorruptible dreams and unforgettable tragedy -- mirroring our own times and struggles.​",
+      "trailers": [
+        {
+          "source": "l6yANES3TMM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "A Beautiful Mind",
+      "poster": "https://images.metahub.space/poster/medium/tt0268978/img",
+      "background": "https://images.metahub.space/background/medium/tt0268978/img",
+      "releaseInfo": "2002",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Russell Crowe",
+        "Ed Harris",
+        "Jennifer Connelly"
+      ],
+      "director": [
+        "Ron Howard"
+      ],
+      "description": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+      "trailers": [
+        {
+          "source": "WFJgUm7iOKw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0121164",
+      "type": "movie",
+      "name": "Corpse Bride",
+      "poster": "https://images.metahub.space/poster/medium/tt0121164/img",
+      "background": "https://images.metahub.space/background/medium/tt0121164/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Johnny Depp",
+        "Helena Bonham Carter",
+        "Emily Watson"
+      ],
+      "director": [
+        "Tim Burton",
+        "Mike Johnson"
+      ],
+      "description": "In a 19th-century European village, a young man about to be married is whisked away to the underworld and wed to a mysterious corpse bride, while his real bride waits bereft in the land of the living.",
+      "trailers": [
+        {
+          "source": "BgwJEpmPKk8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0414387",
+      "type": "movie",
+      "name": "Pride & Prejudice",
+      "poster": "https://images.metahub.space/poster/medium/tt0414387/img",
+      "background": "https://images.metahub.space/background/medium/tt0414387/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Keira Knightley",
+        "Matthew Macfadyen",
+        "Brenda Blethyn",
+        "Donald Sutherland",
+        "Talulah Riley"
+      ],
+      "director": [
+        "Joe Wright"
+      ],
+      "description": "Elizabeth Bennet clashes with the proud Mr Darcy in Georgian England.",
+      "trailers": [
+        {
+          "source": "tbW-pmLT5UU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5580390",
+      "type": "movie",
+      "name": "The Shape of Water",
+      "poster": "https://images.metahub.space/poster/medium/tt5580390/img",
+      "background": "https://images.metahub.space/background/medium/tt5580390/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Sally Hawkins",
+        "Octavia Spencer",
+        "Michael Shannon"
+      ],
+      "director": [
+        "Guillermo del Toro"
+      ],
+      "description": "A mute cleaner in a secret 1960s laboratory falls in love with the creature held there.",
+      "trailers": [
+        {
+          "source": "oRKnlUanptY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6139732",
+      "type": "movie",
+      "name": "Aladdin",
+      "poster": "https://images.metahub.space/poster/medium/tt6139732/img",
+      "background": "https://images.metahub.space/background/medium/tt6139732/img",
       "releaseInfo": "2019",
       "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Noémie Merlant",
-        "Adèle Haenel",
-        "Luàna Bajrami",
-        "Valeria Golino",
-        "Christel Baras"
-      ],
-      "director": [
-        "Céline Sciamma"
-      ],
-      "description": "In 18th-century France, a painter falls in love with the woman whose wedding portrait she must paint in secret.",
-      "trailers": [
-        {
-          "source": "R-fQPTwma9o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0211915",
-      "type": "movie",
-      "name": "Amélie",
-      "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
-      "background": "https://images.metahub.space/background/medium/tt0211915/img",
-      "releaseInfo": "2001",
-      "genres": [
+        "Adventure",
         "Comedy",
-        "Romance"
+        "Family"
       ],
-      "imdbRating": "7.9",
+      "imdbRating": "7.1",
       "cast": [
-        "Audrey Tautou",
-        "Mathieu Kassovitz",
-        "Rufus",
-        "Lorella Cravotta"
+        "Will Smith",
+        "Mena Massoud",
+        "Naomi Scott"
       ],
       "director": [
-        "Jean-Pierre Jeunet"
+        "Guy Ritchie"
       ],
-      "description": "A shy Paris waitress secretly sets out to improve the lives of the people around her.",
+      "description": "A kindhearted street urchin named Aladdin embarks on a magical adventure after finding a lamp that releases a wisecracking genie while a power-hungry Grand Vizier vies for the same lamp that has the power to make their deepest wishes come true.",
       "trailers": [
         {
-          "source": "555A7T_kmIc",
+          "source": "h44kpghglWw",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0046250",
+      "id": "tt2194499",
       "type": "movie",
-      "name": "Roman Holiday",
-      "poster": "https://images.metahub.space/poster/medium/tt0046250/img",
-      "background": "https://images.metahub.space/background/medium/tt0046250/img",
-      "releaseInfo": "1953",
+      "name": "About Time",
+      "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
+      "background": "https://images.metahub.space/background/medium/tt2194499/img",
+      "releaseInfo": "2013",
       "genres": [
         "Comedy",
         "Drama",
-        "Romance"
+        "Fantasy"
       ],
       "imdbRating": "7.9",
       "cast": [
-        "Gregory Peck",
-        "Audrey Hepburn",
-        "Eddie Albert",
-        "Hartley Power",
-        "Harcourt Williams"
+        "Domhnall Gleeson",
+        "Rachel McAdams",
+        "Bill Nighy"
       ],
       "director": [
-        "William Wyler"
+        "Richard Curtis"
       ],
-      "description": "A princess slips away from her duties for a day in Rome with an American reporter.",
+      "description": "A young man learns that the men in his family can travel in time and uses it to find love.",
       "trailers": [
         {
-          "source": "2vm2FdHg7Io",
+          "source": "7OIFdWk83no",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0100405",
+      "id": "tt0107048",
       "type": "movie",
-      "name": "Pretty Woman",
-      "poster": "https://images.metahub.space/poster/medium/tt0100405/img",
-      "background": "https://images.metahub.space/background/medium/tt0100405/img",
-      "releaseInfo": "1990",
+      "name": "Groundhog Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+      "background": "https://images.metahub.space/background/medium/tt0107048/img",
+      "releaseInfo": "1993",
       "genres": [
         "Comedy",
-        "Romance"
+        "Drama",
+        "Fantasy"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "7.6",
       "cast": [
-        "Richard Gere",
-        "Julia Roberts",
-        "Jason Alexander"
+        "Bill Murray",
+        "Andie MacDowell",
+        "Chris Elliott"
       ],
       "director": [
-        "Garry Marshall"
+        "Harold Ramis"
       ],
-      "description": "A wealthy businessman hires an escort for a week in Los Angeles, and neither expects to fall in love.",
+      "description": "A cynical TV weatherman, along with his idealistic producer and his sardonic cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over.",
       "trailers": [
         {
-          "source": "2EBAVoN8L_U",
+          "source": "_ADlbEQG_VA",
           "type": "Trailer"
         }
       ]
@@ -532,11 +1094,94 @@
       ]
     },
     {
-      "id": "tt13238346",
+      "id": "tt0100405",
       "type": "movie",
-      "name": "Past Lives",
-      "poster": "https://images.metahub.space/poster/medium/tt13238346/img",
-      "background": "https://images.metahub.space/background/medium/tt13238346/img",
+      "name": "Pretty Woman",
+      "poster": "https://images.metahub.space/poster/medium/tt0100405/img",
+      "background": "https://images.metahub.space/background/medium/tt0100405/img",
+      "releaseInfo": "1990",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Richard Gere",
+        "Julia Roberts",
+        "Jason Alexander"
+      ],
+      "director": [
+        "Garry Marshall"
+      ],
+      "description": "A wealthy businessman hires an escort for a week in Los Angeles, and neither expects to fall in love.",
+      "trailers": [
+        {
+          "source": "2EBAVoN8L_U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0163651",
+      "type": "movie",
+      "name": "American Pie",
+      "poster": "https://images.metahub.space/poster/medium/tt0163651/img",
+      "background": "https://images.metahub.space/background/medium/tt0163651/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Jason Biggs",
+        "Chris Klein",
+        "Thomas Ian Nicholas"
+      ],
+      "director": [
+        "Paul Weitz"
+      ],
+      "description": "At a high-school party, four friends find that losing their collective virginity isn't as easy as they had thought. But they still believe that they need to do so before college. To motivate themselves, they enter a pact to all \"score\" by their senior prom.",
+      "trailers": [
+        {
+          "source": "ACDrQ2p5kAM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3281548",
+      "type": "movie",
+      "name": "Little Women",
+      "poster": "https://images.metahub.space/poster/medium/tt3281548/img",
+      "background": "https://images.metahub.space/background/medium/tt3281548/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Saoirse Ronan",
+        "Emma Watson",
+        "Florence Pugh"
+      ],
+      "director": [
+        "Greta Gerwig"
+      ],
+      "description": "Four sisters come of age in America in the aftermath of the Civil War.",
+      "trailers": [
+        {
+          "source": "AST2-4db4ic",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt21909764",
+      "type": "movie",
+      "name": "My Fault",
+      "poster": "https://images.metahub.space/poster/medium/tt21909764/img",
+      "background": "https://images.metahub.space/background/medium/tt21909764/img",
       "releaseInfo": "2023",
       "genres": [
         "Drama",
@@ -544,47 +1189,190 @@
       ],
       "imdbRating": "7.7",
       "cast": [
-        "Greta Lee",
-        "Teo Yoo",
-        "John Magaro"
+        "Nicole Wallace",
+        "Gabriel Guevara",
+        "Marta Hazas"
       ],
       "director": [
-        "Celine Song"
+        "Domingo González"
       ],
-      "description": "Two childhood friends from Seoul meet again in New York after twenty years apart.",
+      "description": "Noah must leave her city, boyfriend, and friends to move into William Leister's mansion, the flashy and wealthy husband of her mother Rafaela. As a proud and independent 17 year old, Noah resists living in a mansion surrounded by luxury. However, it is there where she meets Nick, her new stepbrother, and the clash of their strong personalities becomes evident from the very beginning.",
       "trailers": [
         {
-          "source": "kA244xewjcI",
+          "source": "xY-qRGC6Yu0",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt2402927",
+      "id": "tt1355644",
       "type": "movie",
-      "name": "Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt2402927/img",
-      "background": "https://images.metahub.space/background/medium/tt2402927/img",
-      "releaseInfo": "2015",
+      "name": "Passengers",
+      "poster": "https://images.metahub.space/poster/medium/tt1355644/img",
+      "background": "https://images.metahub.space/background/medium/tt1355644/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Jennifer Lawrence",
+        "Chris Pratt",
+        "Michael Sheen"
+      ],
+      "director": [
+        "Morten Tyldum"
+      ],
+      "description": "A spacecraft traveling to a distant colony planet and transporting thousands of people has a malfunction in its sleep chambers. As a result, two passengers are awakened 90 years early.",
+      "trailers": [
+        {
+          "source": "sipflRaq2vg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1045658",
+      "type": "movie",
+      "name": "Silver Linings Playbook",
+      "poster": "https://images.metahub.space/poster/medium/tt1045658/img",
+      "background": "https://images.metahub.space/background/medium/tt1045658/img",
+      "releaseInfo": "2012",
       "genres": [
         "Drama",
         "Romance"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.2",
       "cast": [
-        "Cate Blanchett",
-        "Rooney Mara",
-        "Sarah Paulson",
-        "Kyle Chandler",
-        "Jake Lacy"
+        "Bradley Cooper",
+        "Jennifer Lawrence",
+        "Robert De Niro"
       ],
       "director": [
-        "Todd Haynes"
+        "David O. Russell"
       ],
-      "description": "In 1950s New York, a shop clerk and an older married woman fall in love.",
+      "description": "After losing his job and wife, and spending time in an institution, a former teacher winds up living with his parents. He wants to rebuild his life and reconcile with his wife, but his father would be happy if he shared his obsession with the Philadelphia Eagles. Things get complicated when he meets Tiffany Maxwell who offers to help him reconnect with his wife if he will do something very important for her in exchange.",
       "trailers": [
         {
-          "source": "Y6ekAV16RIs",
+          "source": "EI_3ywJLQio",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1022603",
+      "type": "movie",
+      "name": "500 Days of Summer",
+      "poster": "https://images.metahub.space/poster/medium/tt1022603/img",
+      "background": "https://images.metahub.space/background/medium/tt1022603/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Zooey Deschanel",
+        "Joseph Gordon-Levitt",
+        "Geoffrey Arend"
+      ],
+      "director": [
+        "Marc Webb"
+      ],
+      "description": "Tom, greeting-card writer and hopeless romantic, is caught completely off-guard when his girlfriend, Summer, suddenly dumps him. He reflects on their 500 days together to try to figure out where their love affair went sour, and in doing so, Tom rediscovers his true passions in life.",
+      "trailers": [
+        {
+          "source": "oBxR8cEt2xM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0335266",
+      "type": "movie",
+      "name": "Lost in Translation",
+      "poster": "https://images.metahub.space/poster/medium/tt0335266/img",
+      "background": "https://images.metahub.space/background/medium/tt0335266/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Bill Murray",
+        "Scarlett Johansson",
+        "Giovanni Ribisi"
+      ],
+      "director": [
+        "Sofia Coppola"
+      ],
+      "description": "Two lost souls visiting Tokyo -- the young, neglected wife of a photographer and a washed-up movie star shooting a TV commercial -- find an odd solace and pensive freedom to be real in each other's company, away from their lives in America.",
+      "trailers": [
+        {
+          "source": "1s4YQqnbnM8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4477536",
+      "type": "movie",
+      "name": "Fifty Shades Freed",
+      "poster": "https://images.metahub.space/poster/medium/tt4477536/img",
+      "background": "https://images.metahub.space/background/medium/tt4477536/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Dakota Johnson",
+        "Jamie Dornan",
+        "Eric Johnson"
+      ],
+      "director": [
+        "James Foley"
+      ],
+      "description": "Believing they have left behind shadowy figures from their past, newlyweds Christian and Ana fully embrace an inextricable connection and shared life of luxury. But just as she steps into her role as Mrs. Grey and he relaxes into an unfamiliar stability, new threats could jeopardize their happy ending before it even begins.",
+      "trailers": [
+        {
+          "source": "nJCc5HRPxYA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0119282",
+      "type": "movie",
+      "name": "Hercules",
+      "poster": "https://images.metahub.space/poster/medium/tt0119282/img",
+      "background": "https://images.metahub.space/background/medium/tt0119282/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Tate Donovan",
+        "Susan Egan",
+        "James Woods"
+      ],
+      "director": [
+        "Ron Clements",
+        "John Musker"
+      ],
+      "description": "Bestowed with superhuman strength, a young mortal named Hercules sets out to prove himself a hero in the eyes of his father, the great god Zeus. Along with his friends Pegasus, a flying horse, and Phil, a personal trainer, Hercules is tricked by the hilarious, hotheaded villain Hades, who's plotting to take over Mount Olympus!",
+      "trailers": [
+        {
+          "source": "mXRDoJqg5Oo",
           "type": "Trailer"
         }
       ]
@@ -618,32 +1406,321 @@
       ]
     },
     {
-      "id": "tt0092890",
+      "id": "tt1661199",
       "type": "movie",
-      "name": "Dirty Dancing",
-      "poster": "https://images.metahub.space/poster/medium/tt0092890/img",
-      "background": "https://images.metahub.space/background/medium/tt0092890/img",
-      "releaseInfo": "1987",
+      "name": "Cinderella",
+      "poster": "https://images.metahub.space/poster/medium/tt1661199/img",
+      "background": "https://images.metahub.space/background/medium/tt1661199/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Lily James",
+        "Cate Blanchett",
+        "Richard Madden"
+      ],
+      "director": [
+        "Kenneth Branagh"
+      ],
+      "description": "When her father unexpectedly passes away, young Ella finds herself at the mercy of her cruel stepmother and her daughters. Never one to give up hope, Ella's fortunes begin to change after meeting a dashing stranger in the woods.",
+      "trailers": [
+        {
+          "source": "n44EWI92Tc8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4016934",
+      "type": "movie",
+      "name": "The Handmaiden",
+      "poster": "https://images.metahub.space/poster/medium/tt4016934/img",
+      "background": "https://images.metahub.space/background/medium/tt4016934/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Kim Min-hee",
+        "Ha Jung-woo",
+        "Cho Jin-woong"
+      ],
+      "director": [
+        "Park Chan-wook"
+      ],
+      "description": "In 1930s Korea, during the Japanese occupation, Sook-hee is hired as a handmaiden to a Japanese heiress, Hideko, who lives a secluded life on a large countryside estate with her domineering Uncle Kouzuki. But the young maid has a secret.",
+      "trailers": [
+        {
+          "source": "wYsdzNIcJNc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1517451",
+      "type": "movie",
+      "name": "A Star Is Born",
+      "poster": "https://images.metahub.space/poster/medium/tt1517451/img",
+      "background": "https://images.metahub.space/background/medium/tt1517451/img",
+      "releaseInfo": "2018",
       "genres": [
         "Drama",
         "Music",
         "Romance"
       ],
-      "imdbRating": "7.3",
+      "imdbRating": "7.5",
       "cast": [
-        "Patrick Swayze",
-        "Jennifer Grey",
-        "Jerry Orbach",
-        "Cynthia Rhodes",
-        "Jack Weston"
+        "Lady Gaga",
+        "Bradley Cooper",
+        "Sam Elliott"
       ],
       "director": [
-        "Emile Ardolino"
+        "Bradley Cooper"
       ],
-      "description": "On holiday with her parents, a young woman falls for the resort's dance instructor.",
+      "description": "Seasoned musician Jackson Maine discovers — and falls in love with — struggling artist Ally. She has just about given up on her dream to make it big as a singer — until Jack coaxes her into the spotlight. But even as Ally's career takes off, the personal side of their relationship is breaking down, as Jack fights an ongoing battle with his own internal demons.",
       "trailers": [
         {
-          "source": "IJlyeKCn3PQ",
+          "source": "UywJmJ6ohvc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1010048",
+      "type": "movie",
+      "name": "Slumdog Millionaire",
+      "poster": "https://images.metahub.space/poster/medium/tt1010048/img",
+      "background": "https://images.metahub.space/background/medium/tt1010048/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Dev Patel",
+        "Freida Pinto",
+        "Saurabh Shukla"
+      ],
+      "director": [
+        "Danny Boyle",
+        "Loveleen Tandan"
+      ],
+      "description": "A young man from the Mumbai slums is one question away from a fortune and is accused of cheating.",
+      "trailers": [
+        {
+          "source": "AIzbwV7on6Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1259571",
+      "type": "movie",
+      "name": "The Twilight Saga: New Moon",
+      "poster": "https://images.metahub.space/poster/medium/tt1259571/img",
+      "background": "https://images.metahub.space/background/medium/tt1259571/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "6.0",
+      "cast": [
+        "Kristen Stewart",
+        "Robert Pattinson",
+        "Taylor Lautner"
+      ],
+      "director": [
+        "Chris Weitz"
+      ],
+      "description": "Forks, Washington resident Bella Swan is reeling from the departure of her vampire love, Edward Cullen, and finds comfort in her friendship with Jacob Black, a werewolf. But before she knows it, she's thrust into a centuries-old conflict, and her desire to be with Edward at any cost leads her to take greater and greater risks.",
+      "trailers": [
+        {
+          "source": "q58iQSHhZGg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1570728",
+      "type": "movie",
+      "name": "Crazy, Stupid, Love.",
+      "poster": "https://images.metahub.space/poster/medium/tt1570728/img",
+      "background": "https://images.metahub.space/background/medium/tt1570728/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Steve Carell",
+        "Ryan Gosling",
+        "Julianne Moore"
+      ],
+      "director": [
+        "Glenn Ficarra",
+        "John Requa"
+      ],
+      "description": "Cal Weaver is living the American dream. He has a good job, a beautiful house, great children and a beautiful wife, named Emily. Cal's seemingly perfect life unravels, however, when he learns that Emily has been unfaithful and wants a divorce. Over 40 and suddenly single, Cal is adrift in the fickle world of dating. Enter, Jacob Palmer, a self-styled player who takes Cal under his wing and teaches him how to be a hit with the ladies.",
+      "trailers": [
+        {
+          "source": "W7U03cW7k-Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1673434",
+      "type": "movie",
+      "name": "The Twilight Saga: Breaking Dawn - Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt1673434/img",
+      "background": "https://images.metahub.space/background/medium/tt1673434/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "6.4",
+      "cast": [
+        "Kristen Stewart",
+        "Robert Pattinson",
+        "Taylor Lautner"
+      ],
+      "director": [
+        "Bill Condon"
+      ],
+      "description": "After the birth of Renesmee, the Cullens gather other vampire clans in order to protect the child from a false allegation that puts the family in front of the Volturi.",
+      "trailers": [
+        {
+          "source": "bUXjqQ4GKRg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1324999",
+      "type": "movie",
+      "name": "The Twilight Saga: Breaking Dawn - Part 1",
+      "poster": "https://images.metahub.space/poster/medium/tt1324999/img",
+      "background": "https://images.metahub.space/background/medium/tt1324999/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "cast": [
+        "Kristen Stewart",
+        "Robert Pattinson",
+        "Taylor Lautner"
+      ],
+      "director": [
+        "Bill Condon"
+      ],
+      "description": "Bella Swan and Edward Cullen's honeymoon phase is abruptly disrupted by betrayals and unforeseen tragedies that endanger their world.",
+      "trailers": [
+        {
+          "source": "PQNLfo-SOR4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0446029",
+      "type": "movie",
+      "name": "Scott Pilgrim vs. the World",
+      "poster": "https://images.metahub.space/poster/medium/tt0446029/img",
+      "background": "https://images.metahub.space/background/medium/tt0446029/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Michael Cera",
+        "Mary Elizabeth Winstead",
+        "Kieran Culkin"
+      ],
+      "director": [
+        "Edgar Wright"
+      ],
+      "description": "As bass guitarist for a garage-rock band, Scott Pilgrim has never had trouble getting a girlfriend; usually, the problem is getting rid of them. But when Ramona Flowers skates into his heart, he finds she has the most troublesome baggage of all: an army of ex-boyfriends who will stop at nothing to eliminate him from her list of suitors.",
+      "trailers": [
+        {
+          "source": "5wL2I_JVzgw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4126476",
+      "type": "movie",
+      "name": "After",
+      "poster": "https://images.metahub.space/poster/medium/tt4126476/img",
+      "background": "https://images.metahub.space/background/medium/tt4126476/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Josephine Langford",
+        "Hero Fiennes Tiffin",
+        "Khadijha Red Thunder"
+      ],
+      "director": [
+        "Jenny Gage"
+      ],
+      "description": "Tessa Young is a dedicated student, dutiful daughter and loyal girlfriend to her high school sweetheart. Entering her first semester of college, Tessa's guarded world opens up when she meets Hardin Scott, a mysterious and brooding rebel who makes her question all she thought she knew about herself -- and what she wants out of life.",
+      "trailers": [
+        {
+          "source": "2ZAdcWHuCmY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0343660",
+      "type": "movie",
+      "name": "50 First Dates",
+      "poster": "https://images.metahub.space/poster/medium/tt0343660/img",
+      "background": "https://images.metahub.space/background/medium/tt0343660/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Adam Sandler",
+        "Drew Barrymore",
+        "Rob Schneider"
+      ],
+      "director": [
+        "Peter Segal"
+      ],
+      "description": "Henry is a player skilled at seducing women. But when this veterinarian meets Lucy, a girl with a quirky problem when it comes to total recall, he realizes it's possible to fall in love all over again…and again, and again. That's because the delightful Lucy has no short-term memory, so Henry must woo her day after day until he finally sweeps her off her feet.",
+      "trailers": [
+        {
+          "source": "17KJk3ErIx0",
           "type": "Trailer"
         }
       ]

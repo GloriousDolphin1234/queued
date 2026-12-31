@@ -8,418 +8,1192 @@
     "collection": {
       "items": [
         {
-          "id": "tt0082971",
+          "id": "tt21357150",
           "type": "movie",
-          "name": "Raiders of the Lost Ark",
-          "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
-          "background": "https://images.metahub.space/background/medium/tt0082971/img",
-          "releaseInfo": "1981",
+          "name": "Avengers: Doomsday",
+          "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
+          "background": "https://images.metahub.space/background/medium/tt21357150/img",
+          "releaseInfo": "2026",
           "genres": [
-            "Adventure"
-          ],
-          "imdbRating": "7.9",
-          "cast": [
-            "Harrison Ford",
-            "Karen Allen",
-            "Paul Freeman",
-            "Ronald Lacey"
-          ],
-          "director": [
-            "Steven Spielberg"
-          ],
-          "description": "Archaeologist Indiana Jones races the Nazis to find the Ark of the Covenant.",
-          "trailers": [
-            {
-              "source": "0xQSIdSRlAk",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0097576",
-          "type": "movie",
-          "name": "Indiana Jones and the Last Crusade",
-          "poster": "https://images.metahub.space/poster/medium/tt0097576/img",
-          "background": "https://images.metahub.space/background/medium/tt0097576/img",
-          "releaseInfo": "1989",
-          "genres": [
-            "Adventure"
-          ],
-          "imdbRating": "7.9",
-          "cast": [
-            "Harrison Ford",
-            "Sean Connery",
-            "Alison Doody",
-            "Denholm Elliott"
-          ],
-          "director": [
-            "Steven Spielberg"
-          ],
-          "description": "Indiana Jones searches for his missing father and for the Holy Grail.",
-          "trailers": [
-            {
-              "source": "GRfckj3ETh0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0107290",
-          "type": "movie",
-          "name": "Jurassic Park",
-          "poster": "https://images.metahub.space/poster/medium/tt0107290/img",
-          "background": "https://images.metahub.space/background/medium/tt0107290/img",
-          "releaseInfo": "1993",
-          "genres": [
+            "Action",
             "Adventure",
             "Sci-Fi"
           ],
-          "imdbRating": "8.0",
+          "imdbRating": "6.5",
           "cast": [
-            "Sam Neill",
-            "Laura Dern",
-            "Jeff Goldblum",
-            "Richard Attenborough"
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Chris Hemsworth"
           ],
           "director": [
-            "Steven Spielberg"
+            "Anthony Russo",
+            "Joe Russo"
           ],
-          "description": "Visitors to an island park of cloned dinosaurs must survive when the fences fail.",
+          "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
           "trailers": [
             {
-              "source": "bx46tthKXmc",
+              "source": "Wb8Tq_HD4E8",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0325980",
+          "id": "tt32558705",
           "type": "movie",
-          "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
-          "poster": "https://images.metahub.space/poster/medium/tt0325980/img",
-          "background": "https://images.metahub.space/background/medium/tt0325980/img",
-          "releaseInfo": "2003",
+          "name": "The Hunger Games: Sunrise on the Reaping",
+          "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
+          "background": "https://images.metahub.space/background/medium/tt32558705/img",
+          "releaseInfo": "2026",
           "genres": [
             "Action",
             "Adventure",
             "Fantasy"
           ],
-          "imdbRating": "7.8",
+          "imdbRating": "7.6",
           "cast": [
-            "Johnny Depp",
-            "Geoffrey Rush",
-            "Orlando Bloom",
-            "Keira Knightley"
+            "Joseph Zada",
+            "Jesse Plemons",
+            "Ralph Fiennes"
           ],
           "director": [
-            "Gore Verbinski"
+            "Francis Lawrence"
           ],
-          "description": "A blacksmith teams up with the eccentric Captain Jack Sparrow to rescue a governor's daughter.",
+          "description": "Twenty-four years before Katniss, young Haymitch Abernathy is chosen for the 50th Hunger Games.",
           "trailers": [
             {
-              "source": "-9HT0l9HV4c",
+              "source": "Dr060OLTodE",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0089218",
+          "id": "tt22084616",
           "type": "movie",
-          "name": "The Goonies",
-          "poster": "https://images.metahub.space/poster/medium/tt0089218/img",
-          "background": "https://images.metahub.space/background/medium/tt0089218/img",
-          "releaseInfo": "1985",
+          "name": "Spider-Man: Brand New Day",
+          "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
+          "background": "https://images.metahub.space/background/medium/tt22084616/img",
+          "releaseInfo": "2026",
           "genres": [
-            "Adventure",
-            "Comedy",
-            "Family"
+            "Action",
+            "Adventure"
           ],
-          "imdbRating": "7.5",
+          "imdbRating": "8.4",
           "cast": [
-            "Sean Astin",
-            "Josh Brolin",
-            "Jeff Cohen",
-            "Corey Feldman",
-            "Kerri Green"
+            "Tom Holland",
+            "Zendaya",
+            "Mark Ruffalo"
           ],
           "director": [
-            "Richard Donner"
+            "Destin Daniel Cretton"
           ],
-          "description": "A group of friends follow a pirate's map in the hope of saving their homes.",
+          "description": "With the world no longer knowing Peter Parker, Spider-Man works alone until a new threat appears.",
           "trailers": [
             {
-              "source": "lYLAGAwcpSQ",
+              "source": "P3uI5sLosKU",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0113497",
+          "id": "tt33764258",
           "type": "movie",
-          "name": "Jumanji",
-          "poster": "https://images.metahub.space/poster/medium/tt0113497/img",
-          "background": "https://images.metahub.space/background/medium/tt0113497/img",
-          "releaseInfo": "1995",
-          "genres": [
-            "Adventure",
-            "Comedy",
-            "Family"
-          ],
-          "imdbRating": "7.2",
-          "cast": [
-            "Robin Williams",
-            "Kirsten Dunst",
-            "Bonnie Hunt",
-            "Jonathan Hyde",
-            "Bradley Pierce"
-          ],
-          "director": [
-            "Joe Johnston"
-          ],
-          "description": "Two children free a man trapped for decades in a board game, along with the jungle inside it.",
-          "trailers": [
-            {
-              "source": "veszTagaXik",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0454876",
-          "type": "movie",
-          "name": "Life of Pi",
-          "poster": "https://images.metahub.space/poster/medium/tt0454876/img",
-          "background": "https://images.metahub.space/background/medium/tt0454876/img",
-          "releaseInfo": "2012",
-          "genres": [
-            "Adventure",
-            "Drama",
-            "Fantasy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Suraj Sharma",
-            "Irrfan Khan",
-            "Adil Hussain",
-            "Tabu",
-            "Ayush Tandon"
-          ],
-          "director": [
-            "Ang Lee"
-          ],
-          "description": "After a shipwreck, a teenage boy shares a lifeboat with a Bengal tiger.",
-          "trailers": [
-            {
-              "source": "j9Hjrs6WQ8M",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0162222",
-          "type": "movie",
-          "name": "Cast Away",
-          "poster": "https://images.metahub.space/poster/medium/tt0162222/img",
-          "background": "https://images.metahub.space/background/medium/tt0162222/img",
-          "releaseInfo": "2000",
-          "genres": [
-            "Adventure",
-            "Drama",
-            "Romance"
-          ],
-          "imdbRating": "7.7",
-          "cast": [
-            "Tom Hanks",
-            "Helen Hunt",
-            "Paul Sanchez"
-          ],
-          "director": [
-            "Robert Zemeckis"
-          ],
-          "description": "A delivery company executive survives a plane crash and must live alone on a desert island.",
-          "trailers": [
-            {
-              "source": "2dZvTscDGek",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0043265",
-          "type": "movie",
-          "name": "The African Queen",
-          "poster": "https://images.metahub.space/poster/medium/tt0043265/img",
-          "background": "https://images.metahub.space/background/medium/tt0043265/img",
-          "releaseInfo": "1951",
-          "genres": [
-            "Adventure",
-            "Drama",
-            "Romance"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Humphrey Bogart",
-            "Katharine Hepburn",
-            "Robert Morley",
-            "Peter Bull",
-            "Theodore Bikel"
-          ],
-          "director": [
-            "John Huston"
-          ],
-          "description": "A gruff riverboat captain and a prim missionary take on a German warship in East Africa.",
-          "trailers": [
-            {
-              "source": "sFVu74-A6kI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt3659388",
-          "type": "movie",
-          "name": "The Martian",
-          "poster": "https://images.metahub.space/poster/medium/tt3659388/img",
-          "background": "https://images.metahub.space/background/medium/tt3659388/img",
-          "releaseInfo": "2015",
-          "genres": [
-            "Adventure",
-            "Drama",
-            "Sci-Fi"
-          ],
-          "imdbRating": "7.7",
-          "cast": [
-            "Matt Damon",
-            "Jessica Chastain",
-            "Kristen Wiig"
-          ],
-          "director": [
-            "Ridley Scott"
-          ],
-          "description": "Stranded on Mars, an astronaut must grow his own food until a rescue can reach him.",
-          "trailers": [
-            {
-              "source": "ej3ioOneTy8",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0311113",
-          "type": "movie",
-          "name": "Master and Commander: The Far Side of the World",
-          "poster": "https://images.metahub.space/poster/medium/tt0311113/img",
-          "background": "https://images.metahub.space/background/medium/tt0311113/img",
-          "releaseInfo": "2003",
+          "name": "The Odyssey",
+          "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+          "background": "https://images.metahub.space/background/medium/tt33764258/img",
+          "releaseInfo": "2026",
           "genres": [
             "Action",
             "Adventure",
             "Drama"
           ],
-          "imdbRating": "7.2",
+          "imdbRating": "8.0",
           "cast": [
-            "Russell Crowe",
-            "Paul Bettany",
-            "Billy Boyd",
-            "James D'Arcy"
+            "Matt Damon",
+            "Tom Holland",
+            "Anne Hathaway"
           ],
           "director": [
-            "Peter Weir"
+            "Christopher Nolan"
           ],
-          "description": "During the Napoleonic Wars, a British captain pursues a stronger French ship around South America.",
+          "description": "After the Trojan War, Odysseus faces gods and monsters on the long voyage home to Ithaca.",
           "trailers": [
             {
-              "source": "tHTHCNYiiHk",
+              "source": "AyIZ9tiiN8I",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0073195",
+          "id": "tt2056785",
           "type": "movie",
-          "name": "Jaws",
-          "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
-          "background": "https://images.metahub.space/background/medium/tt0073195/img",
-          "releaseInfo": "1975",
+          "name": "Wildwood",
+          "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+          "background": "https://images.metahub.space/background/medium/tt2056785/img",
+          "releaseInfo": "2026",
           "genres": [
+            "Animation",
             "Adventure",
-            "Drama",
-            "Horror"
+            "Fantasy"
           ],
-          "imdbRating": "7.7",
+          "imdbRating": "8.2",
           "cast": [
-            "Roy Scheider",
-            "Robert Shaw",
-            "Richard Dreyfuss",
-            "Lorraine Gary"
+            "Peyton Elizabeth Lee",
+            "Jacob Tremblay",
+            "Carey Mulligan"
           ],
           "director": [
-            "Steven Spielberg"
+            "Travis Knight"
           ],
-          "description": "A police chief, a scientist and a fisherman go after the great white shark terrorising a beach town.",
+          "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
           "trailers": [
             {
-              "source": "N9hzLQUGr34",
+              "source": "bJQGtSeLPII",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0360717",
+          "id": "tt35538033",
           "type": "movie",
-          "name": "King Kong",
-          "poster": "https://images.metahub.space/poster/medium/tt0360717/img",
-          "background": "https://images.metahub.space/background/medium/tt0360717/img",
-          "releaseInfo": "2005",
+          "name": "Resident Evil",
+          "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
+          "background": "https://images.metahub.space/background/medium/tt35538033/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Horror",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Austin Abrams",
+            "Paul Walter Hauser",
+            "Zach Cherry"
+          ],
+          "director": [
+            "Zach Cregger"
+          ],
+          "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+          "trailers": [
+            {
+              "source": "mNd1gb19A-c",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt26735127",
+          "type": "movie",
+          "name": "Jumanji: Open World",
+          "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
+          "background": "https://images.metahub.space/background/medium/tt26735127/img",
+          "releaseInfo": "2026",
           "genres": [
             "Action",
             "Adventure",
-            "Romance"
+            "Comedy"
           ],
           "imdbRating": "6.9",
           "cast": [
-            "Naomi Watts",
-            "Jack Black",
-            "Adrien Brody"
+            "Dwayne Johnson",
+            "Karen Gillan",
+            "Jack Black"
+          ],
+          "director": [
+            "Jake Kasdan"
+          ],
+          "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+          "trailers": [
+            {
+              "source": "SLiWA0DIMQw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt12042730",
+          "type": "movie",
+          "name": "Project Hail Mary",
+          "poster": "https://images.metahub.space/poster/medium/tt12042730/img",
+          "background": "https://images.metahub.space/background/medium/tt12042730/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.6",
+          "cast": [
+            "Ryan Gosling",
+            "Sandra Hüller",
+            "James Ortiz"
+          ],
+          "director": [
+            "Phil Lord",
+            "Christopher Miller"
+          ],
+          "description": "A science teacher wakes alone on a spaceship and slowly remembers he was sent to save the Sun.",
+          "trailers": [
+            {
+              "source": "Q2UjkMU_ZWQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2321555",
+          "type": "movie",
+          "name": "The Cat in the Hat",
+          "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+          "background": "https://images.metahub.space/background/medium/tt2321555/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Bill Hader",
+            "Mayabella Sage Mccrillis",
+            "Johnny Haemmerle"
+          ],
+          "director": [
+            "Alessandro Carloni",
+            "Erica Rivinoja"
+          ],
+          "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+          "trailers": [
+            {
+              "source": "tkZpcypT8Z4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt29355505",
+          "type": "movie",
+          "name": "Toy Story 5",
+          "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
+          "background": "https://images.metahub.space/background/medium/tt29355505/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Tom Hanks",
+            "Tim Allen",
+            "Joan Cusack"
+          ],
+          "director": [
+            "McKenna Harris",
+            "Andrew Stanton"
+          ],
+          "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+          "trailers": [
+            {
+              "source": "QftAW9TTmuQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt38807532",
+          "type": "movie",
+          "name": "Batman Knightfall Part 2: Knightquest",
+          "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
+          "background": "https://images.metahub.space/background/medium/tt38807532/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Crime"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Jack Griffo",
+            "Michael Mando",
+            "Anson Mount"
+          ],
+          "director": [
+            "Jeff Wamester"
+          ],
+          "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+          "trailers": [
+            {
+              "source": "zG8TU7GTaoo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1756855",
+          "type": "movie",
+          "name": "Coyote vs. Acme",
+          "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
+          "background": "https://images.metahub.space/background/medium/tt1756855/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Will Forte",
+            "Lana Condor",
+            "John Cena"
+          ],
+          "director": [
+            "Dave Green"
+          ],
+          "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+          "trailers": [
+            {
+              "source": "kMsiD1Nky5I",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27988879",
+          "type": "movie",
+          "name": "Ramayana",
+          "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+          "background": "https://images.metahub.space/background/medium/tt27988879/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Ranbir Kapoor",
+            "Yash",
+            "Sai Pallavi"
+          ],
+          "director": [
+            "Nitesh Tiwari"
+          ],
+          "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+          "trailers": [
+            {
+              "source": "AYkPRN874m8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7526136",
+          "type": "movie",
+          "name": "Heart of the Beast",
+          "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+          "background": "https://images.metahub.space/background/medium/tt7526136/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Brad Pitt",
+            "J.K. Simmons",
+            "Anna Lambe"
+          ],
+          "director": [
+            "David Ayer"
+          ],
+          "description": "After a plane crash in Alaska, a veteran and his dog must fight to stay alive.",
+          "trailers": [
+            {
+              "source": "UkMuGKqAux4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt20969586",
+          "type": "movie",
+          "name": "Thunderbolts*",
+          "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
+          "background": "https://images.metahub.space/background/medium/tt20969586/img",
+          "releaseInfo": "2025",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Crime"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Florence Pugh",
+            "Sebastian Stan",
+            "Julia Louis-Dreyfus"
+          ],
+          "director": [
+            "Jake Schreier"
+          ],
+          "description": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+          "trailers": [
+            {
+              "source": "7rs_HhSA7XY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27419466",
+          "type": "movie",
+          "name": "Moana",
+          "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+          "background": "https://images.metahub.space/background/medium/tt27419466/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Dwayne Johnson",
+            "Catherine Laga'aia",
+            "Rena Owen"
+          ],
+          "director": [
+            "Thomas Kail"
+          ],
+          "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+          "trailers": [
+            {
+              "source": "EEz5xbzYPKI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt28650488",
+          "type": "movie",
+          "name": "The Super Mario Galaxy Movie",
+          "poster": "https://images.metahub.space/poster/medium/tt28650488/img",
+          "background": "https://images.metahub.space/background/medium/tt28650488/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Brie Larson",
+            "Virginia Dare Jelenic",
+            "Benny Safdie"
+          ],
+          "director": [
+            "Aaron Horvath",
+            "Michael Jelenic",
+            "Pierre Leduc"
+          ],
+          "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
+          "trailers": [
+            {
+              "source": "En5QZmL5R1s",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt32890033",
+          "type": "movie",
+          "name": "Minions & Monsters",
+          "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
+          "background": "https://images.metahub.space/background/medium/tt32890033/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Pierre Coffin",
+            "Trey Parker",
+            "Allison Janney"
+          ],
+          "director": [
+            "Pierre Coffin",
+            "Patrick Delage"
+          ],
+          "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+          "trailers": [
+            {
+              "source": "V-O-uBaHk3c",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt38077943",
+          "type": "movie",
+          "name": "Hexed",
+          "poster": "https://images.metahub.space/poster/medium/tt38077943/img",
+          "background": "https://images.metahub.space/background/medium/tt38077943/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Hailee Steinfeld",
+            "Rashida Jones",
+            "Jim Hanks"
+          ],
+          "director": [
+            "Jason Hand",
+            "Josie Trinidad"
+          ],
+          "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+          "trailers": [
+            {
+              "source": "9ke5KSOUl-U",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5950044",
+          "type": "movie",
+          "name": "Superman",
+          "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
+          "background": "https://images.metahub.space/background/medium/tt5950044/img",
+          "releaseInfo": "2025",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "David Corenswet",
+            "Rachel Brosnahan",
+            "Nicholas Hoult"
+          ],
+          "director": [
+            "James Gunn"
+          ],
+          "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
+        },
+        {
+          "id": "tt36583977",
+          "type": "movie",
+          "name": "Forgotten Island",
+          "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+          "background": "https://images.metahub.space/background/medium/tt36583977/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "H.E.R.",
+            "Liza Soberano",
+            "Dave Franco"
+          ],
+          "director": [
+            "Joel Crawford",
+            "Januel P. Mercado"
+          ],
+          "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+          "trailers": [
+            {
+              "source": "PhgY8cOJiQA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1757678",
+          "type": "movie",
+          "name": "Avatar: Fire and Ash",
+          "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
+          "background": "https://images.metahub.space/background/medium/tt1757678/img",
+          "releaseInfo": "2025",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Sam Worthington",
+            "Zoe Saldaña",
+            "Sigourney Weaver"
+          ],
+          "director": [
+            "James Cameron"
+          ],
+          "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
+          "trailers": [
+            {
+              "source": "Ma1x7ikpid8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0241527",
+          "type": "movie",
+          "name": "Harry Potter and the Sorcerer's Stone",
+          "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
+          "background": "https://images.metahub.space/background/medium/tt0241527/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Daniel Radcliffe",
+            "Rupert Grint",
+            "Emma Watson"
+          ],
+          "director": [
+            "Chris Columbus"
+          ],
+          "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+          "trailers": [
+            {
+              "source": "l91Km49W9qI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0816692",
+          "type": "movie",
+          "name": "Interstellar",
+          "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
+          "background": "https://images.metahub.space/background/medium/tt0816692/img",
+          "releaseInfo": "2014",
+          "genres": [
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Matthew McConaughey",
+            "Anne Hathaway",
+            "Jessica Chastain"
+          ],
+          "director": [
+            "Christopher Nolan"
+          ],
+          "description": "With Earth failing, a former pilot travels through a wormhole to look for a new home for humanity.",
+          "trailers": [
+            {
+              "source": "LY19rHKAaAg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0848228",
+          "type": "movie",
+          "name": "The Avengers",
+          "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
+          "background": "https://images.metahub.space/background/medium/tt0848228/img",
+          "releaseInfo": "2012",
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Scarlett Johansson"
+          ],
+          "director": [
+            "Joss Whedon"
+          ],
+          "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+          "trailers": [
+            {
+              "source": "hIR8Ar-Z4hw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4154756",
+          "type": "movie",
+          "name": "Avengers: Infinity War",
+          "poster": "https://images.metahub.space/poster/medium/tt4154756/img",
+          "background": "https://images.metahub.space/background/medium/tt4154756/img",
+          "releaseInfo": "2018",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Robert Downey Jr.",
+            "Chris Hemsworth",
+            "Mark Ruffalo"
+          ],
+          "director": [
+            "Anthony Russo",
+            "Joe Russo"
+          ],
+          "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+          "trailers": [
+            {
+              "source": "QwievZ1Tx-8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0371746",
+          "type": "movie",
+          "name": "Iron Man",
+          "poster": "https://images.metahub.space/poster/medium/tt0371746/img",
+          "background": "https://images.metahub.space/background/medium/tt0371746/img",
+          "releaseInfo": "2008",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Robert Downey Jr.",
+            "Gwyneth Paltrow",
+            "Terrence Howard"
+          ],
+          "director": [
+            "Jon Favreau"
+          ],
+          "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+          "trailers": [
+            {
+              "source": "8ugaeA-nMTc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4154796",
+          "type": "movie",
+          "name": "Avengers: Endgame",
+          "poster": "https://images.metahub.space/poster/medium/tt4154796/img",
+          "background": "https://images.metahub.space/background/medium/tt4154796/img",
+          "releaseInfo": "2019",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Mark Ruffalo"
+          ],
+          "director": [
+            "Anthony Russo",
+            "Joe Russo"
+          ],
+          "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+          "trailers": [
+            {
+              "source": "L2NAh3CIdig",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1160419",
+          "type": "movie",
+          "name": "Dune",
+          "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+          "background": "https://images.metahub.space/background/medium/tt1160419/img",
+          "releaseInfo": "2021",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Timothée Chalamet",
+            "Rebecca Ferguson",
+            "Zendaya"
+          ],
+          "director": [
+            "Denis Villeneuve"
+          ],
+          "description": "A young nobleman's family takes control of the desert planet that holds the most valuable substance in space.",
+          "trailers": [
+            {
+              "source": "w0HgHet0sxg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt15239678",
+          "type": "movie",
+          "name": "Dune: Part Two",
+          "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+          "background": "https://images.metahub.space/background/medium/tt15239678/img",
+          "releaseInfo": "2024",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Timothée Chalamet",
+            "Zendaya",
+            "Rebecca Ferguson"
+          ],
+          "director": [
+            "Denis Villeneuve"
+          ],
+          "description": "Paul Atreides joins the Fremen and leads their war against the family that destroyed his own.",
+          "trailers": [
+            {
+              "source": "U2Qp5pL3ovA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0120737",
+          "type": "movie",
+          "name": "The Lord of the Rings: The Fellowship of the Ring",
+          "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+          "background": "https://images.metahub.space/background/medium/tt0120737/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Elijah Wood",
+            "Ian McKellen",
+            "Orlando Bloom"
           ],
           "director": [
             "Peter Jackson"
           ],
-          "description": "A film crew sails to an uncharted island and finds a giant ape who takes to their leading lady.",
+          "description": "A young hobbit inherits a dangerous ring and sets out with eight companions to destroy it.",
           "trailers": [
             {
-              "source": "9extfjDZCts",
+              "source": "_nZdmwHrcnw",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0073341",
+          "id": "tt10872600",
           "type": "movie",
-          "name": "The Man Who Would Be King",
-          "poster": "https://images.metahub.space/poster/medium/tt0073341/img",
-          "background": "https://images.metahub.space/background/medium/tt0073341/img",
-          "releaseInfo": "1975",
+          "name": "Spider-Man: No Way Home",
+          "poster": "https://images.metahub.space/poster/medium/tt10872600/img",
+          "background": "https://images.metahub.space/background/medium/tt10872600/img",
+          "releaseInfo": "2021",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Tom Holland",
+            "Zendaya",
+            "Benedict Cumberbatch"
+          ],
+          "director": [
+            "Jon Watts"
+          ],
+          "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+          "trailers": [
+            {
+              "source": "1mTjfMFyPi8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0499549",
+          "type": "movie",
+          "name": "Avatar",
+          "poster": "https://images.metahub.space/poster/medium/tt0499549/img",
+          "background": "https://images.metahub.space/background/medium/tt0499549/img",
+          "releaseInfo": "2009",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Sam Worthington",
+            "Zoe Saldaña",
+            "Sigourney Weaver"
+          ],
+          "director": [
+            "James Cameron"
+          ],
+          "description": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization.",
+          "trailers": [
+            {
+              "source": "jm2sNLIPPvA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0167260",
+          "type": "movie",
+          "name": "The Lord of the Rings: The Return of the King",
+          "poster": "https://images.metahub.space/poster/medium/tt0167260/img",
+          "background": "https://images.metahub.space/background/medium/tt0167260/img",
+          "releaseInfo": "2003",
           "genres": [
             "Adventure",
             "Drama",
-            "War"
+            "Fantasy"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Elijah Wood",
+            "Viggo Mortensen",
+            "Ian McKellen"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "Frodo and Sam near Mount Doom while their friends make a last stand against Sauron.",
+          "trailers": [
+            {
+              "source": "zckJCxYxn1g",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2395427",
+          "type": "movie",
+          "name": "Avengers: Age of Ultron",
+          "poster": "https://images.metahub.space/poster/medium/tt2395427/img",
+          "background": "https://images.metahub.space/background/medium/tt2395427/img",
+          "releaseInfo": "2015",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Mark Ruffalo"
+          ],
+          "director": [
+            "Joss Whedon"
+          ],
+          "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
+          "trailers": [
+            {
+              "source": "JAUoeqvedMo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0295297",
+          "type": "movie",
+          "name": "Harry Potter and the Chamber of Secrets",
+          "poster": "https://images.metahub.space/poster/medium/tt0295297/img",
+          "background": "https://images.metahub.space/background/medium/tt0295297/img",
+          "releaseInfo": "2002",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Daniel Radcliffe",
+            "Rupert Grint",
+            "Emma Watson"
+          ],
+          "director": [
+            "Chris Columbus"
+          ],
+          "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
+          "trailers": [
+            {
+              "source": "nE11U5iBnH0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0304141",
+          "type": "movie",
+          "name": "Harry Potter and the Prisoner of Azkaban",
+          "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
+          "background": "https://images.metahub.space/background/medium/tt0304141/img",
+          "releaseInfo": "2004",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Daniel Radcliffe",
+            "Emma Watson",
+            "Rupert Grint"
+          ],
+          "director": [
+            "Alfonso Cuarón"
+          ],
+          "description": "In his third year at Hogwarts, Harry learns that an escaped prisoner may be coming for him.",
+          "trailers": [
+            {
+              "source": "VwErvYgoH70",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1431045",
+          "type": "movie",
+          "name": "Deadpool",
+          "poster": "https://images.metahub.space/poster/medium/tt1431045/img",
+          "background": "https://images.metahub.space/background/medium/tt1431045/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Ryan Reynolds",
+            "Morena Baccarin",
+            "T.J. Miller"
+          ],
+          "director": [
+            "Tim Miller"
+          ],
+          "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
+          "trailers": [
+            {
+              "source": "9vN6DHB6bJc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0167261",
+          "type": "movie",
+          "name": "The Lord of the Rings: The Two Towers",
+          "poster": "https://images.metahub.space/poster/medium/tt0167261/img",
+          "background": "https://images.metahub.space/background/medium/tt0167261/img",
+          "releaseInfo": "2002",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "imdbRating": "8.4",
+          "cast": [
+            "Elijah Wood",
+            "Ian McKellen",
+            "Viggo Mortensen"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "The broken fellowship fights on separate fronts as Frodo and Sam are led toward Mordor by Gollum.",
+          "trailers": [
+            {
+              "source": "nuTU5XcZTLA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3498820",
+          "type": "movie",
+          "name": "Captain America: Civil War",
+          "poster": "https://images.metahub.space/poster/medium/tt3498820/img",
+          "background": "https://images.metahub.space/background/medium/tt3498820/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Action",
+            "Sci-Fi"
           ],
           "imdbRating": "7.5",
           "cast": [
-            "Sean Connery",
-            "Michael Caine",
-            "Christopher Plummer",
-            "Saeed Jaffrey",
-            "Larbi Doghmi"
+            "Chris Evans",
+            "Robert Downey Jr.",
+            "Scarlett Johansson"
           ],
           "director": [
-            "John Huston"
+            "Anthony Russo",
+            "Joe Russo"
           ],
-          "description": "Two former British soldiers set out to make themselves kings of a remote mountain land.",
+          "description": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies.",
           "trailers": [
             {
-              "source": "pJA9HIPbERk",
+              "source": "dKrVegVI0Us",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2250912",
+          "type": "movie",
+          "name": "Spider-Man: Homecoming",
+          "poster": "https://images.metahub.space/poster/medium/tt2250912/img",
+          "background": "https://images.metahub.space/background/medium/tt2250912/img",
+          "releaseInfo": "2017",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Tom Holland",
+            "Michael Keaton",
+            "Robert Downey Jr."
+          ],
+          "director": [
+            "Jon Watts"
+          ],
+          "description": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
+          "trailers": [
+            {
+              "source": "xEvV3OsE2WM",
               "type": "Trailer"
             }
           ]
@@ -455,182 +1229,527 @@
           ]
         },
         {
-          "id": "tt1160419",
+          "id": "tt0330373",
           "type": "movie",
-          "name": "Dune",
-          "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
-          "background": "https://images.metahub.space/background/medium/tt1160419/img",
-          "releaseInfo": "2021",
+          "name": "Harry Potter and the Goblet of Fire",
+          "poster": "https://images.metahub.space/poster/medium/tt0330373/img",
+          "background": "https://images.metahub.space/background/medium/tt0330373/img",
+          "releaseInfo": "2005",
           "genres": [
-            "Action",
             "Adventure",
-            "Drama"
+            "Family",
+            "Fantasy"
           ],
           "imdbRating": "7.8",
           "cast": [
-            "Timothée Chalamet",
-            "Rebecca Ferguson",
-            "Zendaya"
+            "Daniel Radcliffe",
+            "Emma Watson",
+            "Rupert Grint"
           ],
           "director": [
-            "Denis Villeneuve"
+            "Mike Newell"
           ],
-          "description": "A young nobleman's family takes control of the desert planet that holds the most valuable substance in space.",
+          "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
           "trailers": [
             {
-              "source": "w0HgHet0sxg",
+              "source": "4xkFJgcCQRE",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0088011",
+          "id": "tt1201607",
           "type": "movie",
-          "name": "Romancing the Stone",
-          "poster": "https://images.metahub.space/poster/medium/tt0088011/img",
-          "background": "https://images.metahub.space/background/medium/tt0088011/img",
-          "releaseInfo": "1984",
+          "name": "Harry Potter and the Deathly Hallows: Part 2",
+          "poster": "https://images.metahub.space/poster/medium/tt1201607/img",
+          "background": "https://images.metahub.space/background/medium/tt1201607/img",
+          "releaseInfo": "2011",
           "genres": [
-            "Action",
             "Adventure",
-            "Comedy"
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Daniel Radcliffe",
+            "Emma Watson",
+            "Rupert Grint"
+          ],
+          "director": [
+            "David Yates"
+          ],
+          "description": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills.",
+          "trailers": [
+            {
+              "source": "kwM3kN8PNOc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2380307",
+          "type": "movie",
+          "name": "Coco",
+          "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
+          "background": "https://images.metahub.space/background/medium/tt2380307/img",
+          "releaseInfo": "2017",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Anthony Gonzalez",
+            "Gael García Bernal",
+            "Benjamin Bratt"
+          ],
+          "director": [
+            "Adrian Molina",
+            "Lee Unkrich"
+          ],
+          "description": "A boy who longs to be a musician is swept into the Land of the Dead.",
+          "trailers": [
+            {
+              "source": "Rvr68u6k5sI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0245429",
+          "type": "movie",
+          "name": "Spirited Away",
+          "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+          "background": "https://images.metahub.space/background/medium/tt0245429/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Family"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Miyu Irino",
+            "Rumi Hiiragi",
+            "Mari Natsuki"
+          ],
+          "director": [
+            "Hayao Miyazaki"
+          ],
+          "description": "A girl must work in a bathhouse for spirits to free her parents, who have been turned into pigs.",
+          "trailers": [
+            {
+              "source": "GAp2_0JJskk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0104431",
+          "type": "movie",
+          "name": "Home Alone 2: Lost in New York",
+          "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+          "background": "https://images.metahub.space/background/medium/tt0104431/img",
+          "releaseInfo": "1992",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Crime"
           ],
           "imdbRating": "6.8",
           "cast": [
-            "Michael Douglas",
-            "Kathleen Turner",
-            "Danny DeVito",
-            "Zack Norman"
+            "Macaulay Culkin",
+            "Joe Pesci",
+            "Daniel Stern"
+          ],
+          "director": [
+            "Chris Columbus"
+          ],
+          "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+          "trailers": [
+            {
+              "source": "k0kJieJ1k6k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1392190",
+          "type": "movie",
+          "name": "Mad Max: Fury Road",
+          "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
+          "background": "https://images.metahub.space/background/medium/tt1392190/img",
+          "releaseInfo": "2015",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Tom Hardy",
+            "Charlize Theron",
+            "Nicholas Hoult"
+          ],
+          "director": [
+            "George Miller"
+          ],
+          "description": "In a desert wasteland, a rebel driver flees a tyrant with his captive wives and a reluctant drifter.",
+          "trailers": [
+            {
+              "source": "MonFNCgK4WE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2096673",
+          "type": "movie",
+          "name": "Inside Out",
+          "poster": "https://images.metahub.space/poster/medium/tt2096673/img",
+          "background": "https://images.metahub.space/background/medium/tt2096673/img",
+          "releaseInfo": "2015",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Amy Poehler",
+            "Bill Hader",
+            "Lewis Black"
+          ],
+          "director": [
+            "Ronnie Del Carmen",
+            "Pete Docter"
+          ],
+          "description": "The emotions in a young girl's mind struggle to cope when her family moves to a new city.",
+          "trailers": [
+            {
+              "source": "1HFv47QHWJU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1228705",
+          "type": "movie",
+          "name": "Iron Man 2",
+          "poster": "https://images.metahub.space/poster/medium/tt1228705/img",
+          "background": "https://images.metahub.space/background/medium/tt1228705/img",
+          "releaseInfo": "2010",
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "imdbRating": "6.9",
+          "cast": [
+            "Robert Downey Jr.",
+            "Mickey Rourke",
+            "Gwyneth Paltrow"
+          ],
+          "director": [
+            "Jon Favreau"
+          ],
+          "description": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies.",
+          "trailers": [
+            {
+              "source": "BoohRoVA9WQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0088763",
+          "type": "movie",
+          "name": "Back to the Future",
+          "poster": "https://images.metahub.space/poster/medium/tt0088763/img",
+          "background": "https://images.metahub.space/background/medium/tt0088763/img",
+          "releaseInfo": "1985",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Michael J. Fox",
+            "Christopher Lloyd",
+            "Lea Thompson"
           ],
           "director": [
             "Robert Zemeckis"
           ],
-          "description": "A shy romance novelist heads to Colombia to save her sister and lands in an adventure of her own.",
+          "description": "A teenager is sent back to 1955 in a DeLorean and must make sure his parents fall in love.",
           "trailers": [
             {
-              "source": "DL40GuLfxA8",
+              "source": "ez6WQ7IX72U",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0040897",
+          "id": "tt0373889",
           "type": "movie",
-          "name": "The Treasure of the Sierra Madre",
-          "poster": "https://images.metahub.space/poster/medium/tt0040897/img",
-          "background": "https://images.metahub.space/background/medium/tt0040897/img",
-          "releaseInfo": "1948",
+          "name": "Harry Potter and the Order of the Phoenix",
+          "poster": "https://images.metahub.space/poster/medium/tt0373889/img",
+          "background": "https://images.metahub.space/background/medium/tt0373889/img",
+          "releaseInfo": "2007",
           "genres": [
             "Adventure",
-            "Drama",
-            "Western"
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Daniel Radcliffe",
+            "Emma Watson",
+            "Rupert Grint"
+          ],
+          "director": [
+            "David Yates"
+          ],
+          "description": "Returning for his fifth year at Hogwarts, Harry is stunned to find that his warnings about the return of Lord Voldemort have been ignored. Left with no choice, Harry takes matters into his own hands, training a small group of motivated students to defend themselves against the Dark Arts.",
+          "trailers": [
+            {
+              "source": "47PHbQTmw5g",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0926084",
+          "type": "movie",
+          "name": "Harry Potter and the Deathly Hallows: Part 1",
+          "poster": "https://images.metahub.space/poster/medium/tt0926084/img",
+          "background": "https://images.metahub.space/background/medium/tt0926084/img",
+          "releaseInfo": "2010",
+          "genres": [
+            "Adventure",
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Daniel Radcliffe",
+            "Emma Watson",
+            "Rupert Grint"
+          ],
+          "director": [
+            "David Yates"
+          ],
+          "description": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality. But with Harry's beloved Dumbledore dead and Voldemort's unscrupulous Death Eaters on the loose, the world is more dangerous than ever.",
+          "trailers": [
+            {
+              "source": "Su1LOpjvdZ4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0114709",
+          "type": "movie",
+          "name": "Toy Story",
+          "poster": "https://images.metahub.space/poster/medium/tt0114709/img",
+          "background": "https://images.metahub.space/background/medium/tt0114709/img",
+          "releaseInfo": "1995",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
           ],
           "imdbRating": "8.0",
           "cast": [
-            "Humphrey Bogart",
-            "Walter Huston",
-            "Tim Holt",
-            "Bruce Bennett"
+            "Tom Hanks",
+            "Tim Allen",
+            "Don Rickles"
           ],
           "director": [
-            "John Huston"
+            "John Lasseter"
           ],
-          "description": "Two down-on-their-luck Americans go prospecting for gold in Mexico and learn what greed does to men.",
+          "description": "A cowboy doll feels threatened when a flashy space toy becomes his owner's new favourite.",
           "trailers": [
             {
-              "source": "1DwXNmorsa0",
+              "source": "CxwTLktovTU",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0029843",
+          "id": "tt2948356",
           "type": "movie",
-          "name": "The Adventures of Robin Hood",
-          "poster": "https://images.metahub.space/poster/medium/tt0029843/img",
-          "background": "https://images.metahub.space/background/medium/tt0029843/img",
-          "releaseInfo": "1938",
+          "name": "Zootopia",
+          "poster": "https://images.metahub.space/poster/medium/tt2948356/img",
+          "background": "https://images.metahub.space/background/medium/tt2948356/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Ginnifer Goodwin",
+            "Jason Bateman",
+            "Idris Elba"
+          ],
+          "director": [
+            "Jared Bush",
+            "Byron Howard",
+            "Rich Moore"
+          ],
+          "description": "A rabbit police officer and a fox con artist work together to solve a string of disappearances.",
+          "trailers": [
+            {
+              "source": "jWM0ct-OLsM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4633694",
+          "type": "movie",
+          "name": "Spider-Man: Into the Spider-Verse",
+          "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
+          "background": "https://images.metahub.space/background/medium/tt4633694/img",
+          "releaseInfo": "2018",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.4",
+          "cast": [
+            "Shameik Moore",
+            "Jake Johnson",
+            "Hailee Steinfeld"
+          ],
+          "director": [
+            "Bob Persichetti",
+            "Peter Ramsey",
+            "Rodney Rothman"
+          ],
+          "description": "Teenager Miles Morales gains spider powers and meets heroes from other dimensions.",
+          "trailers": [
+            {
+              "source": "tg52up16eq0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1825683",
+          "type": "movie",
+          "name": "Black Panther",
+          "poster": "https://images.metahub.space/poster/medium/tt1825683/img",
+          "background": "https://images.metahub.space/background/medium/tt1825683/img",
+          "releaseInfo": "2018",
           "genres": [
             "Action",
             "Adventure",
-            "Romance"
+            "Sci-Fi"
           ],
-          "imdbRating": "7.5",
+          "imdbRating": "7.4",
           "cast": [
-            "Errol Flynn",
-            "Olivia de Havilland",
-            "Basil Rathbone",
-            "Claude Rains"
+            "Chadwick Boseman",
+            "Michael B. Jordan",
+            "Lupita Nyong'o"
           ],
           "director": [
-            "Michael Curtiz",
-            "William Keighley"
+            "Ryan Coogler"
           ],
-          "description": "An outlawed nobleman robs the rich and fights a usurping prince while King Richard is away.",
+          "description": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
           "trailers": [
             {
-              "source": "dwzLBwPLB_E",
+              "source": "xjDjIWPwcPU",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt0120616",
+          "id": "tt1211837",
           "type": "movie",
-          "name": "The Mummy",
-          "poster": "https://images.metahub.space/poster/medium/tt0120616/img",
-          "background": "https://images.metahub.space/background/medium/tt0120616/img",
-          "releaseInfo": "1999",
+          "name": "Doctor Strange",
+          "poster": "https://images.metahub.space/poster/medium/tt1211837/img",
+          "background": "https://images.metahub.space/background/medium/tt1211837/img",
+          "releaseInfo": "2016",
           "genres": [
             "Action",
             "Adventure",
             "Fantasy"
           ],
-          "imdbRating": "7.0",
+          "imdbRating": "7.4",
           "cast": [
-            "Brendan Fraser",
-            "Rachel Weisz",
-            "John Hannah",
-            "Arnold Vosloo"
+            "Benedict Cumberbatch",
+            "Chiwetel Ejiofor",
+            "Rachel McAdams"
           ],
           "director": [
-            "Stephen Sommers"
+            "Scott Derrickson"
           ],
-          "description": "Treasure hunters in 1920s Egypt wake a cursed priest who has been buried for three thousand years.",
+          "description": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
           "trailers": [
             {
-              "source": "OGOBz4t7OXs",
+              "source": "h7gvFravm4A",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt1212428",
+          "id": "tt1300854",
           "type": "movie",
-          "name": "The Lost City of Z",
-          "poster": "https://images.metahub.space/poster/medium/tt1212428/img",
-          "background": "https://images.metahub.space/background/medium/tt1212428/img",
-          "releaseInfo": "2016",
+          "name": "Iron Man 3",
+          "poster": "https://images.metahub.space/poster/medium/tt1300854/img",
+          "background": "https://images.metahub.space/background/medium/tt1300854/img",
+          "releaseInfo": "2013",
           "genres": [
-            "Adventure",
-            "Biography",
-            "Drama"
+            "Action",
+            "Adventure"
           ],
-          "imdbRating": "6.4",
+          "imdbRating": "6.9",
           "cast": [
-            "Charlie Hunnam",
-            "Robert Pattinson",
-            "Sienna Miller",
-            "Tom Holland",
-            "Edward Ashley"
+            "Robert Downey Jr.",
+            "Guy Pearce",
+            "Gwyneth Paltrow"
           ],
           "director": [
-            "James Gray"
+            "Shane Black"
           ],
-          "description": "British explorer Percy Fawcett keeps returning to the Amazon in search of an ancient city.",
+          "description": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
           "trailers": [
             {
-              "source": "Yixiv6A0BbU",
+              "source": "YLorLVa95Xo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3896198",
+          "type": "movie",
+          "name": "Guardians of the Galaxy: Vol. 2",
+          "poster": "https://images.metahub.space/poster/medium/tt3896198/img",
+          "background": "https://images.metahub.space/background/medium/tt3896198/img",
+          "releaseInfo": "2017",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Chris Pratt",
+            "Zoe Saldaña",
+            "Dave Bautista"
+          ],
+          "director": [
+            "James Gunn"
+          ],
+          "description": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
+          "trailers": [
+            {
+              "source": "wUn05hdkhjM",
               "type": "Trailer"
             }
           ]

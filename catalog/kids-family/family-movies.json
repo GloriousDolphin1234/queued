@@ -1,230 +1,279 @@
 {
   "metas": [
     {
-      "id": "tt4468740",
+      "id": "tt2056785",
       "type": "movie",
-      "name": "Paddington 2",
-      "poster": "https://images.metahub.space/poster/medium/tt4468740/img",
-      "background": "https://images.metahub.space/background/medium/tt4468740/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Ben Whishaw",
-        "Hugh Grant",
-        "Hugh Bonneville",
-        "Sally Hawkins",
-        "Michael Gambon"
-      ],
-      "director": [
-        "Paul King"
-      ],
-      "description": "Sent to prison for a theft he did not commit, Paddington relies on his friends to clear his name.",
-      "trailers": [
-        {
-          "source": "07Um1PY_P4o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt29623480",
-      "type": "movie",
-      "name": "The Wild Robot",
-      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
-      "background": "https://images.metahub.space/background/medium/tt29623480/img",
-      "releaseInfo": "2024",
+      "name": "Wildwood",
+      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+      "background": "https://images.metahub.space/background/medium/tt2056785/img",
+      "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Adventure",
-        "Family"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Lupita Nyong'o",
-        "Pedro Pascal",
-        "Kit Connor",
-        "Bill Nighy"
-      ],
-      "director": [
-        "Chris Sanders"
-      ],
-      "description": "A robot stranded on a wild island becomes the guardian of an orphaned gosling.",
-      "trailers": [
-        {
-          "source": "VUCNBAmse04",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0126029",
-      "type": "movie",
-      "name": "Shrek",
-      "poster": "https://images.metahub.space/poster/medium/tt0126029/img",
-      "background": "https://images.metahub.space/background/medium/tt0126029/img",
-      "releaseInfo": "2001",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Mike Myers",
-        "Eddie Murphy",
-        "Cameron Diaz"
-      ],
-      "director": [
-        "Andrew Adamson",
-        "Vicky Jenson"
-      ],
-      "description": "A grumpy ogre agrees to rescue a princess so he can have his swamp back.",
-      "trailers": [
-        {
-          "source": "ppDwfm6e498",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0892769",
-      "type": "movie",
-      "name": "How to Train Your Dragon",
-      "poster": "https://images.metahub.space/poster/medium/tt0892769/img",
-      "background": "https://images.metahub.space/background/medium/tt0892769/img",
-      "releaseInfo": "2010",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Jay Baruchel",
-        "Gerard Butler",
-        "Christopher Mintz-Plasse",
-        "Craig Ferguson"
-      ],
-      "director": [
-        "Dean DeBlois",
-        "Chris Sanders"
-      ],
-      "description": "A Viking teenager who is supposed to kill dragons befriends one instead.",
-      "trailers": [
-        {
-          "source": "KZtbJ_I9IFM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0110357",
-      "type": "movie",
-      "name": "The Lion King",
-      "poster": "https://images.metahub.space/poster/medium/tt0110357/img",
-      "background": "https://images.metahub.space/background/medium/tt0110357/img",
-      "releaseInfo": "1994",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Drama"
+        "Fantasy"
       ],
       "imdbRating": "8.2",
       "cast": [
-        "Matthew Broderick",
-        "Jeremy Irons",
-        "James Earl Jones",
-        "Rowan Atkinson"
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
       ],
       "director": [
-        "Roger Allers",
-        "Rob Minkoff"
+        "Travis Knight"
       ],
-      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return.",
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "trailers": [
         {
-          "source": "UgjEj5mXLlk",
+          "source": "bJQGtSeLPII",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt3521164",
+      "id": "tt2321555",
       "type": "movie",
-      "name": "Moana",
-      "poster": "https://images.metahub.space/poster/medium/tt3521164/img",
-      "background": "https://images.metahub.space/background/medium/tt3521164/img",
-      "releaseInfo": "2016",
+      "name": "The Cat in the Hat",
+      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+      "background": "https://images.metahub.space/background/medium/tt2321555/img",
+      "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Adventure",
         "Comedy"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "7.1",
       "cast": [
-        "Auli'i Cravalho",
-        "Dwayne Johnson",
-        "Rachel House",
-        "Temuera Morrison",
-        "Jemaine Clement"
+        "Bill Hader",
+        "Mayabella Sage Mccrillis",
+        "Johnny Haemmerle"
       ],
       "director": [
-        "Ron Clements",
-        "John Musker",
-        "Don Hall"
+        "Alessandro Carloni",
+        "Erica Rivinoja"
       ],
-      "description": "A chief's daughter sails across the ocean with a demigod to save her island.",
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "trailers": [
         {
-          "source": "LKFuXETZUsI",
+          "source": "tkZpcypT8Z4",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt4633694",
+      "id": "tt29355505",
       "type": "movie",
-      "name": "Spider-Man: Into the Spider-Verse",
-      "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
-      "background": "https://images.metahub.space/background/medium/tt4633694/img",
-      "releaseInfo": "2018",
+      "name": "Toy Story 5",
+      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
+      "background": "https://images.metahub.space/background/medium/tt29355505/img",
+      "releaseInfo": "2026",
       "genres": [
         "Animation",
-        "Action",
-        "Adventure"
+        "Adventure",
+        "Comedy"
       ],
-      "imdbRating": "8.4",
+      "imdbRating": "8.2",
       "cast": [
-        "Shameik Moore",
-        "Jake Johnson",
-        "Hailee Steinfeld",
-        "Mahershala Ali"
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack"
       ],
       "director": [
-        "Bob Persichetti",
-        "Peter Ramsey",
-        "Rodney Rothman"
+        "McKenna Harris",
+        "Andrew Stanton"
       ],
-      "description": "Teenager Miles Morales gains spider powers and meets heroes from other dimensions.",
+      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
       "trailers": [
         {
-          "source": "tg52up16eq0",
+          "source": "QftAW9TTmuQ",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0129167",
+      "id": "tt1756855",
       "type": "movie",
-      "name": "The Iron Giant",
-      "poster": "https://images.metahub.space/poster/medium/tt0129167/img",
-      "background": "https://images.metahub.space/background/medium/tt0129167/img",
-      "releaseInfo": "1999",
+      "name": "Coyote vs. Acme",
+      "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
+      "background": "https://images.metahub.space/background/medium/tt1756855/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Will Forte",
+        "Lana Condor",
+        "John Cena"
+      ],
+      "director": [
+        "Dave Green"
+      ],
+      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+      "trailers": [
+        {
+          "source": "kMsiD1Nky5I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27419466",
+      "type": "movie",
+      "name": "Moana",
+      "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+      "background": "https://images.metahub.space/background/medium/tt27419466/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Dwayne Johnson",
+        "Catherine Laga'aia",
+        "Rena Owen"
+      ],
+      "director": [
+        "Thomas Kail"
+      ],
+      "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+      "trailers": [
+        {
+          "source": "EEz5xbzYPKI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt28650488",
+      "type": "movie",
+      "name": "The Super Mario Galaxy Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt28650488/img",
+      "background": "https://images.metahub.space/background/medium/tt28650488/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Brie Larson",
+        "Virginia Dare Jelenic",
+        "Benny Safdie"
+      ],
+      "director": [
+        "Aaron Horvath",
+        "Michael Jelenic",
+        "Pierre Leduc"
+      ],
+      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
+      "trailers": [
+        {
+          "source": "En5QZmL5R1s",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32890033",
+      "type": "movie",
+      "name": "Minions & Monsters",
+      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
+      "background": "https://images.metahub.space/background/medium/tt32890033/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Pierre Coffin",
+        "Trey Parker",
+        "Allison Janney"
+      ],
+      "director": [
+        "Pierre Coffin",
+        "Patrick Delage"
+      ],
+      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+      "trailers": [
+        {
+          "source": "V-O-uBaHk3c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "The Man with the Bag",
+      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+      "background": "https://images.metahub.space/background/medium/tt16995302/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.4",
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Awkwafina"
+      ],
+      "director": [
+        "Adam Shankman"
+      ],
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "trailers": [
+        {
+          "source": "PEVkJHLq4rQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38077943",
+      "type": "movie",
+      "name": "Hexed",
+      "poster": "https://images.metahub.space/poster/medium/tt38077943/img",
+      "background": "https://images.metahub.space/background/medium/tt38077943/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "Hailee Steinfeld",
+        "Rashida Jones",
+        "Jim Hanks"
+      ],
+      "director": [
+        "Jason Hand",
+        "Josie Trinidad"
+      ],
+      "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "trailers": [
+        {
+          "source": "9ke5KSOUl-U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36583977",
+      "type": "movie",
+      "name": "Forgotten Island",
+      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+      "background": "https://images.metahub.space/background/medium/tt36583977/img",
+      "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Action",
@@ -232,49 +281,18 @@
       ],
       "imdbRating": "8.0",
       "cast": [
-        "Eli Marienthal",
-        "Harry Connick Jr.",
-        "Jennifer Aniston",
-        "Vin Diesel"
+        "H.E.R.",
+        "Liza Soberano",
+        "Dave Franco"
       ],
       "director": [
-        "Brad Bird"
+        "Joel Crawford",
+        "Januel P. Mercado"
       ],
-      "description": "In 1957, a boy befriends a giant robot from space while a government agent hunts for it.",
+      "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
       "trailers": [
         {
-          "source": "fLbS3KJI0lE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0112431",
-      "type": "movie",
-      "name": "Babe",
-      "poster": "https://images.metahub.space/poster/medium/tt0112431/img",
-      "background": "https://images.metahub.space/background/medium/tt0112431/img",
-      "releaseInfo": "1995",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "6.3",
-      "cast": [
-        "James Cromwell",
-        "Magda Szubanski",
-        "Christine Cavanaugh",
-        "Miriam Margolyes",
-        "Danny Mann"
-      ],
-      "director": [
-        "Chris Noonan"
-      ],
-      "description": "An orphaned piglet on a sheep farm decides he wants to herd like the dogs.",
-      "trailers": [
-        {
-          "source": "tVxeoUtVF0o",
+          "source": "PhgY8cOJiQA",
           "type": "Trailer"
         }
       ]
@@ -304,345 +322,6 @@
       "trailers": [
         {
           "source": "sptc2IcHnc4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1490017",
-      "type": "movie",
-      "name": "The Lego Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt1490017/img",
-      "background": "https://images.metahub.space/background/medium/tt1490017/img",
-      "releaseInfo": "2014",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Chris Pratt",
-        "Will Ferrell",
-        "Elizabeth Banks",
-        "Will Arnett"
-      ],
-      "director": [
-        "Phil Lord",
-        "Christopher Miller"
-      ],
-      "description": "An ordinary Lego figure is mistaken for the hero who will stop an evil tyrant.",
-      "trailers": [
-        {
-          "source": "fZ_JOBCLF-I",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt4729430",
-      "type": "movie",
-      "name": "Klaus",
-      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
-      "background": "https://images.metahub.space/background/medium/tt4729430/img",
-      "releaseInfo": "2019",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Jason Schwartzman",
-        "J.K. Simmons",
-        "Rashida Jones",
-        "Will Sasso"
-      ],
-      "director": [
-        "Carlos Martínez López",
-        "Sergio Pablos"
-      ],
-      "description": "A lazy postman and a reclusive toymaker bring joy back to a feuding town in the far north.",
-      "trailers": [
-        {
-          "source": "taE3PwurhYM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0970179",
-      "type": "movie",
-      "name": "Hugo",
-      "poster": "https://images.metahub.space/poster/medium/tt0970179/img",
-      "background": "https://images.metahub.space/background/medium/tt0970179/img",
-      "releaseInfo": "2011",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Asa Butterfield",
-        "Chloë Grace Moretz",
-        "Christopher Lee",
-        "Ben Kingsley",
-        "Sacha Baron Cohen"
-      ],
-      "director": [
-        "Martin Scorsese"
-      ],
-      "description": "An orphan living in a Paris station uncovers a secret tied to his father's broken automaton.",
-      "trailers": [
-        {
-          "source": "nZGyAx7YyYM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0117008",
-      "type": "movie",
-      "name": "Matilda",
-      "poster": "https://images.metahub.space/poster/medium/tt0117008/img",
-      "background": "https://images.metahub.space/background/medium/tt0117008/img",
-      "releaseInfo": "1996",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Danny DeVito",
-        "Rhea Perlman",
-        "Mara Wilson",
-        "Embeth Davidtz",
-        "Pam Ferris"
-      ],
-      "director": [
-        "Danny DeVito"
-      ],
-      "description": "A brilliant girl with neglectful parents uses her special powers against a cruel headmistress.",
-      "trailers": [
-        {
-          "source": "c2DK0o-uEnU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0093779",
-      "type": "movie",
-      "name": "The Princess Bride",
-      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
-      "background": "https://images.metahub.space/background/medium/tt0093779/img",
-      "releaseInfo": "1987",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Cary Elwes",
-        "Mandy Patinkin",
-        "Robin Wright"
-      ],
-      "director": [
-        "Rob Reiner"
-      ],
-      "description": "A farm boy turned pirate sets out to rescue his true love from a scheming prince.",
-      "trailers": [
-        {
-          "source": "ltpgBg-duQE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0241527",
-      "type": "movie",
-      "name": "Harry Potter and the Sorcerer's Stone",
-      "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
-      "background": "https://images.metahub.space/background/medium/tt0241527/img",
-      "releaseInfo": "2001",
-      "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Richard Harris"
-      ],
-      "director": [
-        "Chris Columbus"
-      ],
-      "description": "An orphan learns he is a wizard and begins his first year at Hogwarts.",
-      "trailers": [
-        {
-          "source": "l91Km49W9qI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0058331",
-      "type": "movie",
-      "name": "Mary Poppins",
-      "poster": "https://images.metahub.space/poster/medium/tt0058331/img",
-      "background": "https://images.metahub.space/background/medium/tt0058331/img",
-      "releaseInfo": "1964",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Julie Andrews",
-        "Dick Van Dyke",
-        "David Tomlinson",
-        "Glynis Johns",
-        "Hermione Baddeley"
-      ],
-      "director": [
-        "Robert Stevenson"
-      ],
-      "description": "A magical nanny floats into a London household and changes how the family sees each other.",
-      "trailers": [
-        {
-          "source": "H54Ft85U2RA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0032138",
-      "type": "movie",
-      "name": "The Wizard of Oz",
-      "poster": "https://images.metahub.space/poster/medium/tt0032138/img",
-      "background": "https://images.metahub.space/background/medium/tt0032138/img",
-      "releaseInfo": "1939",
-      "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Judy Garland",
-        "Frank Morgan",
-        "Ray Bolger",
-        "Bert Lahr"
-      ],
-      "director": [
-        "Victor Fleming",
-        "George Cukor",
-        "Norman Taurog"
-      ],
-      "description": "A tornado carries a Kansas farm girl to a magical land, and a yellow brick road may lead her home.",
-      "trailers": [
-        {
-          "source": "b_A2twyZevo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0441773",
-      "type": "movie",
-      "name": "Kung Fu Panda",
-      "poster": "https://images.metahub.space/poster/medium/tt0441773/img",
-      "background": "https://images.metahub.space/background/medium/tt0441773/img",
-      "releaseInfo": "2008",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.3",
-      "cast": [
-        "Jack Black",
-        "Ian McShane",
-        "Angelina Jolie"
-      ],
-      "director": [
-        "Mark Osborne",
-        "John Stevenson"
-      ],
-      "description": "A clumsy panda is chosen to become the Dragon Warrior.",
-      "trailers": [
-        {
-          "source": "TD0YUZw_oHY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3915174",
-      "type": "movie",
-      "name": "Puss in Boots: The Last Wish",
-      "poster": "https://images.metahub.space/poster/medium/tt3915174/img",
-      "background": "https://images.metahub.space/background/medium/tt3915174/img",
-      "releaseInfo": "2022",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Antonio Banderas",
-        "Salma Hayek",
-        "Harvey Guillén",
-        "Florence Pugh",
-        "Olivia Colman"
-      ],
-      "director": [
-        "Joel Crawford",
-        "Januel P. Mercado"
-      ],
-      "description": "Down to the last of his nine lives, Puss in Boots goes in search of a wishing star.",
-      "trailers": [
-        {
-          "source": "tHb7WlgyaUc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2948356",
-      "type": "movie",
-      "name": "Zootopia",
-      "poster": "https://images.metahub.space/poster/medium/tt2948356/img",
-      "background": "https://images.metahub.space/background/medium/tt2948356/img",
-      "releaseInfo": "2016",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Ginnifer Goodwin",
-        "Jason Bateman",
-        "Idris Elba"
-      ],
-      "director": [
-        "Byron Howard",
-        "Rich Moore",
-        "Jared Bush"
-      ],
-      "description": "A rabbit police officer and a fox con artist work together to solve a string of disappearances.",
-      "trailers": [
-        {
-          "source": "jWM0ct-OLsM",
           "type": "Trailer"
         }
       ]
@@ -679,41 +358,341 @@
       ]
     },
     {
-      "id": "tt4772188",
+      "id": "tt0245429",
       "type": "movie",
-      "name": "Flow",
-      "poster": "https://images.metahub.space/poster/medium/tt4772188/img",
-      "background": "https://images.metahub.space/background/medium/tt4772188/img",
-      "releaseInfo": "2024",
+      "name": "Spirited Away",
+      "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+      "background": "https://images.metahub.space/background/medium/tt0245429/img",
+      "releaseInfo": "2003",
       "genres": [
         "Animation",
         "Adventure",
         "Family"
       ],
-      "imdbRating": "8.0",
+      "imdbRating": "8.5",
       "cast": [
-        "Gints Zilbalodis",
-        "Thomas Oldman",
-        "Alexander David Bobson"
+        "Miyu Irino",
+        "Rumi Hiiragi",
+        "Mari Natsuki"
       ],
       "director": [
-        "Gints Zilbalodis"
+        "Hayao Miyazaki"
       ],
-      "description": "A cat and a boatload of other animals must work together after a great flood.",
+      "description": "A girl must work in a bathhouse for spirits to free her parents, who have been turned into pigs.",
       "trailers": [
         {
-          "source": "shsVQvHUTxw",
+          "source": "GAp2_0JJskk",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0312004",
+      "id": "tt0104431",
       "type": "movie",
-      "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
-      "poster": "https://images.metahub.space/poster/medium/tt0312004/img",
-      "background": "https://images.metahub.space/background/medium/tt0312004/img",
-      "releaseInfo": "2005",
+      "name": "Home Alone 2: Lost in New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+      "background": "https://images.metahub.space/background/medium/tt0104431/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern"
+      ],
+      "director": [
+        "Chris Columbus"
+      ],
+      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+      "trailers": [
+        {
+          "source": "k0kJieJ1k6k",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2096673",
+      "type": "movie",
+      "name": "Inside Out",
+      "poster": "https://images.metahub.space/poster/medium/tt2096673/img",
+      "background": "https://images.metahub.space/background/medium/tt2096673/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Amy Poehler",
+        "Bill Hader",
+        "Lewis Black"
+      ],
+      "director": [
+        "Ronnie Del Carmen",
+        "Pete Docter"
+      ],
+      "description": "The emotions in a young girl's mind struggle to cope when her family moves to a new city.",
+      "trailers": [
+        {
+          "source": "1HFv47QHWJU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0910970",
+      "type": "movie",
+      "name": "WALL·E",
+      "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
+      "background": "https://images.metahub.space/background/medium/tt0910970/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Ben Burtt",
+        "Elissa Knight",
+        "Jeff Garlin"
+      ],
+      "director": [
+        "Andrew Stanton"
+      ],
+      "description": "A lonely clean-up robot on a deserted Earth follows a sleek visitor into space.",
+      "trailers": [
+        {
+          "source": "Tbr_L9Gap_M",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114709",
+      "type": "movie",
+      "name": "Toy Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0114709/img",
+      "background": "https://images.metahub.space/background/medium/tt0114709/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Don Rickles"
+      ],
+      "director": [
+        "John Lasseter"
+      ],
+      "description": "A cowboy doll feels threatened when a flashy space toy becomes his owner's new favourite.",
+      "trailers": [
+        {
+          "source": "CxwTLktovTU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2948356",
+      "type": "movie",
+      "name": "Zootopia",
+      "poster": "https://images.metahub.space/poster/medium/tt2948356/img",
+      "background": "https://images.metahub.space/background/medium/tt2948356/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Ginnifer Goodwin",
+        "Jason Bateman",
+        "Idris Elba"
+      ],
+      "director": [
+        "Byron Howard",
+        "Rich Moore",
+        "Jared Bush"
+      ],
+      "description": "A rabbit police officer and a fox con artist work together to solve a string of disappearances.",
+      "trailers": [
+        {
+          "source": "jWM0ct-OLsM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1049413",
+      "type": "movie",
+      "name": "Up",
+      "poster": "https://images.metahub.space/poster/medium/tt1049413/img",
+      "background": "https://images.metahub.space/background/medium/tt1049413/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Edward Asner",
+        "Jordan Nagai",
+        "John Ratzenberger"
+      ],
+      "director": [
+        "Pete Docter",
+        "Bob Peterson"
+      ],
+      "description": "A widower ties balloons to his house to fly to South America, with a young stowaway on board.",
+      "trailers": [
+        {
+          "source": "Ajcdb4FAL7A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0266543",
+      "type": "movie",
+      "name": "Finding Nemo",
+      "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
+      "background": "https://images.metahub.space/background/medium/tt0266543/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Albert Brooks",
+        "Ellen DeGeneres",
+        "Alexander Gould"
+      ],
+      "director": [
+        "Andrew Stanton",
+        "Lee Unkrich"
+      ],
+      "description": "A nervous clownfish crosses the ocean to find his captured son.",
+      "trailers": [
+        {
+          "source": "ZS_8btMjx2U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0198781",
+      "type": "movie",
+      "name": "Monsters, Inc.",
+      "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
+      "background": "https://images.metahub.space/background/medium/tt0198781/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Billy Crystal",
+        "John Goodman",
+        "Mary Gibbs"
+      ],
+      "director": [
+        "Pete Docter",
+        "David Silverman",
+        "Lee Unkrich"
+      ],
+      "description": "Two monsters whose job is scaring children must return a little girl to her world.",
+      "trailers": [
+        {
+          "source": "GnuQH_ASzu8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0110357",
+      "type": "movie",
+      "name": "The Lion King",
+      "poster": "https://images.metahub.space/poster/medium/tt0110357/img",
+      "background": "https://images.metahub.space/background/medium/tt0110357/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Matthew Broderick",
+        "Jeremy Irons",
+        "James Earl Jones",
+        "Rowan Atkinson"
+      ],
+      "director": [
+        "Roger Allers",
+        "Rob Minkoff"
+      ],
+      "description": "A lion cub flees his kingdom after his father's death and must find the courage to return.",
+      "trailers": [
+        {
+          "source": "UgjEj5mXLlk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0126029",
+      "type": "movie",
+      "name": "Shrek",
+      "poster": "https://images.metahub.space/poster/medium/tt0126029/img",
+      "background": "https://images.metahub.space/background/medium/tt0126029/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Cameron Diaz"
+      ],
+      "director": [
+        "Andrew Adamson",
+        "Vicky Jenson"
+      ],
+      "description": "A grumpy ogre agrees to rescue a princess so he can have his swamp back.",
+      "trailers": [
+        {
+          "source": "ppDwfm6e498",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2294629",
+      "type": "movie",
+      "name": "Frozen",
+      "poster": "https://images.metahub.space/poster/medium/tt2294629/img",
+      "background": "https://images.metahub.space/background/medium/tt2294629/img",
+      "releaseInfo": "2013",
       "genres": [
         "Animation",
         "Adventure",
@@ -721,20 +700,1088 @@
       ],
       "imdbRating": "7.2",
       "cast": [
-        "Peter Sallis",
-        "Helena Bonham Carter",
-        "Ralph Fiennes",
-        "Peter Kay",
-        "Nicholas Smith"
+        "Kristen Bell",
+        "Idina Menzel",
+        "Jonathan Groff"
       ],
       "director": [
-        "Steve Box",
-        "Nick Park"
+        "Chris Buck",
+        "Jennifer Lee"
       ],
-      "description": "Inventor Wallace and his dog Gromit hunt a giant rabbit that is raiding the village vegetables.",
+      "description": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa’s coronation. Fate takes her on a dangerous journey in an attempt to end the eternal winter that has fallen over the kingdom. She's accompanied by ice delivery man Kristoff, his reindeer Sven, and snowman Olaf. On an adventure where she will find out what friendship, courage, family, and true love really means.",
       "trailers": [
         {
-          "source": "BXYNHHj4KDw",
+          "source": "TbQm5doF_Uc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0317705",
+      "type": "movie",
+      "name": "The Incredibles",
+      "poster": "https://images.metahub.space/poster/medium/tt0317705/img",
+      "background": "https://images.metahub.space/background/medium/tt0317705/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Craig T. Nelson",
+        "Samuel L. Jackson",
+        "Holly Hunter"
+      ],
+      "director": [
+        "Brad Bird"
+      ],
+      "description": "A family of retired superheroes is drawn back into action.",
+      "trailers": [
+        {
+          "source": "sJCjKQQOqT0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0382932",
+      "type": "movie",
+      "name": "Ratatouille",
+      "poster": "https://images.metahub.space/poster/medium/tt0382932/img",
+      "background": "https://images.metahub.space/background/medium/tt0382932/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Brad Garrett",
+        "Lou Romano",
+        "Patton Oswalt"
+      ],
+      "director": [
+        "Brad Bird",
+        "Jan Pinkava"
+      ],
+      "description": "A rat with a gift for cooking teams up with a kitchen worker at a famous Paris restaurant.",
+      "trailers": [
+        {
+          "source": "NgsQ8mVkN8w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0120363",
+      "type": "movie",
+      "name": "Toy Story 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0120363/img",
+      "background": "https://images.metahub.space/background/medium/tt0120363/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack"
+      ],
+      "director": [
+        "Ash Brannon",
+        "John Lasseter",
+        "Lee Unkrich"
+      ],
+      "description": "When Woody is stolen by a toy collector, Buzz and his friends set out to bring him home.",
+      "trailers": [
+        {
+          "source": "xNWSGRD5CzU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2245084",
+      "type": "movie",
+      "name": "Big Hero 6",
+      "poster": "https://images.metahub.space/poster/medium/tt2245084/img",
+      "background": "https://images.metahub.space/background/medium/tt2245084/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Ryan Potter",
+        "Scott Adsit",
+        "Jamie Chung"
+      ],
+      "director": [
+        "Don Hall",
+        "Chris Williams"
+      ],
+      "description": "A special bond develops between plus-sized inflatable robot Baymax, and prodigy Hiro Hamada, who team up with a group of friends to form a band of high-tech heroes.",
+      "trailers": [
+        {
+          "source": "8IdMPpKMdcc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1323594",
+      "type": "movie",
+      "name": "Despicable Me",
+      "poster": "https://images.metahub.space/poster/medium/tt1323594/img",
+      "background": "https://images.metahub.space/background/medium/tt1323594/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Steve Carell",
+        "Jason Segel",
+        "Russell Brand"
+      ],
+      "director": [
+        "Pierre Coffin",
+        "Chris Renaud"
+      ],
+      "description": "Determined to prove he's the world's greatest supervillain, Gru hatches an audacious plan to steal the Moon. To pull it off, he adopts three orphaned girls—Margo, Edith, and Agnes—intending to use them as pawns in his scheme. But the unexpected bond they form forces him to question the criminal life he's always known.",
+      "trailers": [
+        {
+          "source": "zzCZ1W_CUoI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0435761",
+      "type": "movie",
+      "name": "Toy Story 3",
+      "poster": "https://images.metahub.space/poster/medium/tt0435761/img",
+      "background": "https://images.metahub.space/background/medium/tt0435761/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack"
+      ],
+      "director": [
+        "Lee Unkrich"
+      ],
+      "description": "With Andy leaving for college, his toys end up at a day-care centre that is not what it seems.",
+      "trailers": [
+        {
+          "source": "6c3K7LhA9Yc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0170016",
+      "type": "movie",
+      "name": "How the Grinch Stole Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
+      "background": "https://images.metahub.space/background/medium/tt0170016/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Kelley"
+      ],
+      "director": [
+        "Ron Howard"
+      ],
+      "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+      "trailers": [
+        {
+          "source": "UnyPPS1Z-Vs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0892769",
+      "type": "movie",
+      "name": "How to Train Your Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt0892769/img",
+      "background": "https://images.metahub.space/background/medium/tt0892769/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Jay Baruchel",
+        "Gerard Butler",
+        "Christopher Mintz-Plasse",
+        "Craig Ferguson"
+      ],
+      "director": [
+        "Dean DeBlois",
+        "Chris Sanders"
+      ],
+      "description": "A Viking teenager who is supposed to kill dragons befriends one instead.",
+      "trailers": [
+        {
+          "source": "KZtbJ_I9IFM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0268380",
+      "type": "movie",
+      "name": "Ice Age",
+      "poster": "https://images.metahub.space/poster/medium/tt0268380/img",
+      "background": "https://images.metahub.space/background/medium/tt0268380/img",
+      "releaseInfo": "2002",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Denis Leary",
+        "John Leguizamo",
+        "Ray Romano"
+      ],
+      "director": [
+        "Carlos Saldanha",
+        "Chris Wedge"
+      ],
+      "description": "Manny the mammoth, Sid the loquacious sloth, and Diego the sabre-toothed tiger go on a comical quest to return a human baby back to his father, across a world on the brink of an ice age.",
+      "trailers": [
+        {
+          "source": "i4noiCRJRoE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0363771",
+      "type": "movie",
+      "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "poster": "https://images.metahub.space/poster/medium/tt0363771/img",
+      "background": "https://images.metahub.space/background/medium/tt0363771/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Tilda Swinton",
+        "Georgie Henley",
+        "William Moseley"
+      ],
+      "director": [
+        "Andrew Adamson"
+      ],
+      "description": "Four children walk through a wardrobe into a land frozen by a witch.",
+      "trailers": [
+        {
+          "source": "3mKPrxjwF7A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2948372",
+      "type": "movie",
+      "name": "Soul",
+      "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
+      "background": "https://images.metahub.space/background/medium/tt2948372/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Jamie Foxx",
+        "Tina Fey",
+        "Graham Norton"
+      ],
+      "director": [
+        "Pete Docter",
+        "Kemp Powers"
+      ],
+      "description": "A music teacher's soul is separated from his body just before his big break.",
+      "trailers": [
+        {
+          "source": "Gs--6c7Hn_A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt29623480",
+      "type": "movie",
+      "name": "The Wild Robot",
+      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
+      "background": "https://images.metahub.space/background/medium/tt29623480/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Lupita Nyong'o",
+        "Pedro Pascal",
+        "Kit Connor",
+        "Bill Nighy"
+      ],
+      "director": [
+        "Chris Sanders"
+      ],
+      "description": "A robot stranded on a wild island becomes the guardian of an orphaned gosling.",
+      "trailers": [
+        {
+          "source": "VUCNBAmse04",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0367594",
+      "type": "movie",
+      "name": "Charlie and the Chocolate Factory",
+      "poster": "https://images.metahub.space/poster/medium/tt0367594/img",
+      "background": "https://images.metahub.space/background/medium/tt0367594/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Johnny Depp",
+        "Freddie Highmore",
+        "David Kelly"
+      ],
+      "director": [
+        "Tim Burton"
+      ],
+      "description": "A young boy wins a tour through the most magnificent chocolate factory in the world, led by the world's most unusual candy maker.",
+      "trailers": [
+        {
+          "source": "mitOwvo5O60",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2771200",
+      "type": "movie",
+      "name": "Beauty and the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt2771200/img",
+      "background": "https://images.metahub.space/background/medium/tt2771200/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Emma Watson",
+        "Dan Stevens",
+        "Luke Evans"
+      ],
+      "director": [
+        "Bill Condon"
+      ],
+      "description": "A live-action adaptation of Disney's version of the classic tale of a cursed prince and a beautiful young woman who helps him break the spell.",
+      "trailers": [
+        {
+          "source": "hYO2Ga4WDk4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1217209",
+      "type": "movie",
+      "name": "Brave",
+      "poster": "https://images.metahub.space/poster/medium/tt1217209/img",
+      "background": "https://images.metahub.space/background/medium/tt1217209/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Kelly Macdonald",
+        "Billy Connolly",
+        "Emma Thompson"
+      ],
+      "director": [
+        "Mark Andrews",
+        "Brenda Chapman",
+        "Steve Purcell"
+      ],
+      "description": "A headstrong Scottish princess makes a wish that puts a curse on her family.",
+      "trailers": [
+        {
+          "source": "OKdLpBLp3nM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0298148",
+      "type": "movie",
+      "name": "Shrek 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0298148/img",
+      "background": "https://images.metahub.space/background/medium/tt0298148/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Cameron Diaz"
+      ],
+      "director": [
+        "Andrew Adamson",
+        "Kelly Asbury",
+        "Conrad Vernon"
+      ],
+      "description": "Happily ever after never seemed so far far away when a trip to meet the in-laws turns into a hilariously twisted adventure for Shrek and Fiona. With the help of ever-faithful Donkey, Shrek takes on the potion-brewing Fairy Godmother, pompous Prince Charming, and infamous ogre-killer Puss In Boots.",
+      "trailers": [
+        {
+          "source": "xBgSfhp5Fxo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0441773",
+      "type": "movie",
+      "name": "Kung Fu Panda",
+      "poster": "https://images.metahub.space/poster/medium/tt0441773/img",
+      "background": "https://images.metahub.space/background/medium/tt0441773/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Jack Black",
+        "Ian McShane",
+        "Angelina Jolie"
+      ],
+      "director": [
+        "Mark Osborne",
+        "John Stevenson"
+      ],
+      "description": "A clumsy panda is chosen to become the Dragon Warrior.",
+      "trailers": [
+        {
+          "source": "TD0YUZw_oHY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0398286",
+      "type": "movie",
+      "name": "Tangled",
+      "poster": "https://images.metahub.space/poster/medium/tt0398286/img",
+      "background": "https://images.metahub.space/background/medium/tt0398286/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Mandy Moore",
+        "Zachary Levi",
+        "Donna Murphy"
+      ],
+      "director": [
+        "Nathan Greno",
+        "Byron Howard"
+      ],
+      "description": "Feisty teenager Rapunzel, who has long and magical hair, wants to go and see sky lanterns on her eighteenth birthday, but she's bound to a tower by her overprotective mother. She strikes a deal with Flynn Rider, a charming wanted thief, and the duo set off on an action-packed escapade.",
+      "trailers": [
+        {
+          "source": "gsYKF8ecC8g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0103639",
+      "type": "movie",
+      "name": "Aladdin",
+      "poster": "https://images.metahub.space/poster/medium/tt0103639/img",
+      "background": "https://images.metahub.space/background/medium/tt0103639/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Scott Weinger",
+        "Robin Williams",
+        "Linda Larkin"
+      ],
+      "director": [
+        "Ron Clements",
+        "John Musker"
+      ],
+      "description": "In the boorish city of Agrabah, kind-hearted street urchin Aladdin and Princess Jasmine fall in love, although she can only marry a prince. He and power-hungry Grand Vizier Jafar vie for a magic lamp that can fulfill their wishes.",
+      "trailers": [
+        {
+          "source": "XBrfbWtmvWs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0327597",
+      "type": "movie",
+      "name": "Coraline",
+      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+      "background": "https://images.metahub.space/background/medium/tt0327597/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Dakota Fanning",
+        "Teri Hatcher",
+        "John Hodgman"
+      ],
+      "director": [
+        "Henry Selick"
+      ],
+      "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
+      "trailers": [
+        {
+          "source": "T6iQnnHNF50",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0317219",
+      "type": "movie",
+      "name": "Cars",
+      "poster": "https://images.metahub.space/poster/medium/tt0317219/img",
+      "background": "https://images.metahub.space/background/medium/tt0317219/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Owen Wilson",
+        "Bonnie Hunt",
+        "Paul Newman"
+      ],
+      "director": [
+        "John Lasseter",
+        "Joe Ranft"
+      ],
+      "description": "A self-centred race car is stranded in a forgotten town on Route 66.",
+      "trailers": [
+        {
+          "source": "XszNWHhpaTc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1014759",
+      "type": "movie",
+      "name": "Alice in Wonderland",
+      "poster": "https://images.metahub.space/poster/medium/tt1014759/img",
+      "background": "https://images.metahub.space/background/medium/tt1014759/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Mia Wasikowska",
+        "Johnny Depp",
+        "Helena Bonham Carter"
+      ],
+      "director": [
+        "Tim Burton"
+      ],
+      "description": "Alice, now 19 years old, returns to the whimsical world she first entered as a child and embarks on a journey to discover her true destiny.",
+      "trailers": [
+        {
+          "source": "9POCgSRVvf0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3606756",
+      "type": "movie",
+      "name": "Incredibles 2",
+      "poster": "https://images.metahub.space/poster/medium/tt3606756/img",
+      "background": "https://images.metahub.space/background/medium/tt3606756/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Craig T. Nelson",
+        "Holly Hunter",
+        "Sarah Vowell"
+      ],
+      "director": [
+        "Brad Bird"
+      ],
+      "description": "Helen fights crime in the spotlight while Bob stays at home with the children.",
+      "trailers": [
+        {
+          "source": "i5qOzqD9Rms",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1772341",
+      "type": "movie",
+      "name": "Wreck-It Ralph",
+      "poster": "https://images.metahub.space/poster/medium/tt1772341/img",
+      "background": "https://images.metahub.space/background/medium/tt1772341/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "John C. Reilly",
+        "Jack McBrayer",
+        "Jane Lynch"
+      ],
+      "director": [
+        "Rich Moore"
+      ],
+      "description": "Wreck-It Ralph is the 9-foot-tall, 643-pound villain of an arcade video game named Fix-It Felix Jr., in which the game's titular hero fixes buildings that Ralph destroys. Wanting to prove he can be a good guy and not just a villain, Ralph escapes his game and lands in Hero's Duty, a first-person shooter where he helps the game's hero battle against alien invaders. He later enters Sugar Rush, a kart racing game set on tracks made of candies, cookies and other sweets. There, Ralph meets Vanellope von Schweetz who has learned that her game is faced with a dire threat that could affect the entire arcade, and one that Ralph may have inadvertently started.",
+      "trailers": [
+        {
+          "source": "87E6N7ToCxs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0083866",
+      "type": "movie",
+      "name": "E.T. the Extra-Terrestrial",
+      "poster": "https://images.metahub.space/poster/medium/tt0083866/img",
+      "background": "https://images.metahub.space/background/medium/tt0083866/img",
+      "releaseInfo": "1982",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Henry Thomas",
+        "Drew Barrymore",
+        "Peter Coyote"
+      ],
+      "director": [
+        "Steven Spielberg"
+      ],
+      "description": "A lonely boy hides a stranded alien and tries to help him get home.",
+      "trailers": [
+        {
+          "source": "NsvdZ_z56c0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1690953",
+      "type": "movie",
+      "name": "Despicable Me 2",
+      "poster": "https://images.metahub.space/poster/medium/tt1690953/img",
+      "background": "https://images.metahub.space/background/medium/tt1690953/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Steve Carell",
+        "Kristen Wiig",
+        "Benjamin Bratt"
+      ],
+      "director": [
+        "Pierre Coffin",
+        "Chris Renaud"
+      ],
+      "description": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
+      "trailers": [
+        {
+          "source": "EK3j98PHaGM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0351283",
+      "type": "movie",
+      "name": "Madagascar",
+      "poster": "https://images.metahub.space/poster/medium/tt0351283/img",
+      "background": "https://images.metahub.space/background/medium/tt0351283/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Chris Rock",
+        "Ben Stiller",
+        "David Schwimmer"
+      ],
+      "director": [
+        "Eric Darnell",
+        "Tom McGrath"
+      ],
+      "description": "Four animal friends get a taste of the wild life when they break out of captivity at the Central Park Zoo and wash ashore on the island of Madagascar.",
+      "trailers": [
+        {
+          "source": "dm-eiFVtRws",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6718170",
+      "type": "movie",
+      "name": "The Super Mario Bros. Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt6718170/img",
+      "background": "https://images.metahub.space/background/medium/tt6718170/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Chris Pratt",
+        "Anya Taylor-Joy",
+        "Charlie Day"
+      ],
+      "director": [
+        "Aaron Horvath",
+        "Michael Jelenic",
+        "Pierre Leduc"
+      ],
+      "description": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi.",
+      "trailers": [
+        {
+          "source": "RjNcTBXTk4I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1979376",
+      "type": "movie",
+      "name": "Toy Story 4",
+      "poster": "https://images.metahub.space/poster/medium/tt1979376/img",
+      "background": "https://images.metahub.space/background/medium/tt1979376/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Annie Potts"
+      ],
+      "director": [
+        "Josh Cooley"
+      ],
+      "description": "On a road trip, Woody meets an old friend and a homemade toy who thinks he belongs in the bin.",
+      "trailers": [
+        {
+          "source": "Pl9JS8-gnWQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0101414",
+      "type": "movie",
+      "name": "Beauty and the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt0101414/img",
+      "background": "https://images.metahub.space/background/medium/tt0101414/img",
+      "releaseInfo": "1991",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Paige O'Hara",
+        "Robby Benson",
+        "Jesse Corti"
+      ],
+      "director": [
+        "Gary Trousdale",
+        "Kirk Wise"
+      ],
+      "description": "A young woman takes her father's place as prisoner in the castle of an enchanted beast.",
+      "trailers": [
+        {
+          "source": "0QwuPbbT_zk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0107688",
+      "type": "movie",
+      "name": "The Nightmare Before Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
+      "background": "https://images.metahub.space/background/medium/tt0107688/img",
+      "releaseInfo": "1993",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Danny Elfman",
+        "Chris Sarandon",
+        "Catherine O'Hara"
+      ],
+      "director": [
+        "Henry Selick"
+      ],
+      "description": "The Pumpkin King of Halloween Town discovers Christmas and decides to run it himself.",
+      "trailers": [
+        {
+          "source": "IoYahD_xNR0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4520988",
+      "type": "movie",
+      "name": "Frozen II",
+      "poster": "https://images.metahub.space/poster/medium/tt4520988/img",
+      "background": "https://images.metahub.space/background/medium/tt4520988/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Kristen Bell",
+        "Idina Menzel",
+        "Josh Gad"
+      ],
+      "director": [
+        "Chris Buck",
+        "Jennifer Lee"
+      ],
+      "description": "Elsa, Anna, Kristoff and Olaf head far into the forest to learn the truth about an ancient mystery of their kingdom.",
+      "trailers": [
+        {
+          "source": "vSKlICmmi98",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2953050",
+      "type": "movie",
+      "name": "Encanto",
+      "poster": "https://images.metahub.space/poster/medium/tt2953050/img",
+      "background": "https://images.metahub.space/background/medium/tt2953050/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Stephanie Beatriz",
+        "María Cecilia Botero",
+        "John Leguizamo"
+      ],
+      "director": [
+        "Jared Bush",
+        "Byron Howard",
+        "Charise Castro Smith"
+      ],
+      "description": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto. The magic of the Encanto has blessed every child in the family—every child except one, Mirabel. But when she discovers that the magic surrounding the Encanto is in danger, Mirabel decides that she, the only ordinary Madrigal, might just be her exceptional family's last hope.",
+      "trailers": [
+        {
+          "source": "CaimKeDcudo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
+      "background": "https://images.metahub.space/background/medium/tt0096283/img",
+      "releaseInfo": "1990",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Hitoshi Takagi",
+        "Noriko Hidaka",
+        "Chika Sakamoto"
+      ],
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "description": "Two sisters move to the countryside and befriend the gentle spirits of the forest.",
+      "trailers": [
+        {
+          "source": "_nv94fL_IA8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt22022452",
+      "type": "movie",
+      "name": "Inside Out 2",
+      "poster": "https://images.metahub.space/poster/medium/tt22022452/img",
+      "background": "https://images.metahub.space/background/medium/tt22022452/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Amy Poehler",
+        "Maya Hawke",
+        "Kensington Tallman"
+      ],
+      "director": [
+        "Kelsey Mann"
+      ],
+      "description": "Riley becomes a teenager, and new emotions led by Anxiety take over headquarters.",
+      "trailers": [
+        {
+          "source": "u69y5Ie519M",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0338348",
+      "type": "movie",
+      "name": "The Polar Express",
+      "poster": "https://images.metahub.space/poster/medium/tt0338348/img",
+      "background": "https://images.metahub.space/background/medium/tt0338348/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Tom Hanks",
+        "Chris Coppola",
+        "Michael Jeter"
+      ],
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+      "trailers": [
+        {
+          "source": "f0oyHtZiJJs",
           "type": "Trailer"
         }
       ]

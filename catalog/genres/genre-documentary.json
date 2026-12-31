@@ -1,6 +1,92 @@
 {
   "metas": [
     {
+      "id": "tt45368240",
+      "type": "movie",
+      "name": "You Can See Everything",
+      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+      "background": "https://images.metahub.space/background/medium/tt45368240/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Billy Evans",
+        "Nathan Fielder",
+        "Elizabeth Holmes"
+      ],
+      "director": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "trailers": [
+        {
+          "source": "IEx8D1Wb__U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt44766123",
+      "type": "movie",
+      "name": "Naza",
+      "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
+      "background": "https://images.metahub.space/background/medium/tt44766123/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Yuval Abraham"
+      ],
+      "director": [
+        "Yuval Abraham",
+        "Rachel Szor"
+      ],
+      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "trailers": [
+        {
+          "source": "40KW6knYMo4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16116174",
+      "type": "movie",
+      "name": "Harry Potter 20th Anniversary: Return to Hogwarts",
+      "poster": "https://images.metahub.space/poster/medium/tt16116174/img",
+      "background": "https://images.metahub.space/background/medium/tt16116174/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Gary Oldman",
+        "Ian Hart",
+        "Ralph Fiennes"
+      ],
+      "director": [
+        "Eran Creevy",
+        "Casey Patterson",
+        "Joe Pearlman"
+      ],
+      "description": "An enchanting making-of story told through all-new in-depth interviews and cast conversations, inviting fans on a magical first-person journey through one of the most beloved film franchises of all time.",
+      "trailers": [
+        {
+          "source": "fFGS4zZWGoA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt7775622",
       "type": "movie",
       "name": "Free Solo",
@@ -33,182 +119,87 @@
       ]
     },
     {
-      "id": "tt1155592",
+      "id": "tt0322802",
       "type": "movie",
-      "name": "Man on Wire",
-      "poster": "https://images.metahub.space/poster/medium/tt1155592/img",
-      "background": "https://images.metahub.space/background/medium/tt1155592/img",
-      "releaseInfo": "2008",
+      "name": "Jackass: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0322802/img",
+      "background": "https://images.metahub.space/background/medium/tt0322802/img",
+      "releaseInfo": "2002",
       "genres": [
         "Documentary",
-        "Biography",
-        "Crime"
+        "Action",
+        "Comedy"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "6.3",
       "cast": [
-        "Philippe Petit",
-        "Jean François Heckel",
-        "Jean-Louis Blondeau",
-        "Annie Allix",
-        "David Forman"
+        "Johnny Knoxville",
+        "Bam Margera",
+        "Chris Pontius"
       ],
       "director": [
-        "James Marsh"
+        "Jeff Tremaine"
       ],
-      "description": "The true story of Philippe Petit's illegal high-wire walk between the Twin Towers in 1974.",
+      "description": "Johnny Knoxville and his band of maniacs perform a variety of stunts and gross-out gags on the big screen for the first time. They wander around Japan in panda outfits, wreak havoc on a once civilized golf course, they even do stunts involving LIVE alligators, and so on.",
       "trailers": [
         {
-          "source": "EIawNRm9NWM",
+          "source": "dCp40n0T11Y",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0428803",
+      "id": "tt11464826",
       "type": "movie",
-      "name": "March of the Penguins",
-      "poster": "https://images.metahub.space/poster/medium/tt0428803/img",
-      "background": "https://images.metahub.space/background/medium/tt0428803/img",
-      "releaseInfo": "2005",
-      "genres": [
-        "Documentary",
-        "Family"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Morgan Freeman",
-        "Romane Bohringer",
-        "Charles Berling",
-        "Jules Sitruk",
-        "Jose Coronado"
-      ],
-      "director": [
-        "Luc Jacquet"
-      ],
-      "description": "Emperor penguins make their yearly trek across the Antarctic ice to breed.",
-      "trailers": [
-        {
-          "source": "JZWt5YkhVp8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt12888462",
-      "type": "movie",
-      "name": "My Octopus Teacher",
-      "poster": "https://images.metahub.space/poster/medium/tt12888462/img",
-      "background": "https://images.metahub.space/background/medium/tt12888462/img",
+      "name": "The Social Dilemma",
+      "poster": "https://images.metahub.space/poster/medium/tt11464826/img",
+      "background": "https://images.metahub.space/background/medium/tt11464826/img",
       "releaseInfo": "2020",
       "genres": [
         "Documentary",
         "Drama"
       ],
-      "imdbRating": "7.9",
+      "imdbRating": "7.5",
       "cast": [
-        "Craig Foster",
-        "Tom Braden Foster"
+        "Tristan Harris",
+        "Jeff Seibert",
+        "Bailey Richardson"
       ],
       "director": [
-        "Pippa Ehrlich",
-        "James Reed"
+        "Jeff Orlowski-Yang"
       ],
-      "description": "A filmmaker diving in a South African kelp forest forms a bond with a wild octopus.",
+      "description": "This documentary-drama hybrid explores the dangerous human impact of social networking, with tech experts sounding the alarm on their own creations.",
       "trailers": [
         {
-          "source": "3s0LTDhqe5A",
+          "source": "uaaC57tcci0",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt2125608",
+      "id": "tt0361596",
       "type": "movie",
-      "name": "Searching for Sugar Man",
-      "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
-      "background": "https://images.metahub.space/background/medium/tt2125608/img",
-      "releaseInfo": "2012",
+      "name": "Fahrenheit 9/11",
+      "poster": "https://images.metahub.space/poster/medium/tt0361596/img",
+      "background": "https://images.metahub.space/background/medium/tt0361596/img",
+      "releaseInfo": "2004",
       "genres": [
         "Documentary",
-        "Biography",
-        "Music"
+        "Drama",
+        "War"
       ],
-      "imdbRating": "7.9",
+      "imdbRating": "7.1",
       "cast": [
-        "Rodriguez",
-        "Stephen 'Sugar' Segerman",
-        "Dennis Coffey",
-        "Mike Theodore",
-        "Dan DiMaggio"
+        "Michael Moore",
+        "George W. Bush",
+        "Ben Affleck"
       ],
       "director": [
-        "Malik Bendjelloul"
+        "Michael Moore"
       ],
-      "description": "Two South African fans try to find out what happened to a forgotten American singer.",
+      "description": "Michael Moore's view on how the Bush administration allegedly used the tragic events on 9/11 to push forward its agenda for unjust wars in Afghanistan and Iraq.",
       "trailers": [
         {
-          "source": "tDw7OqVBT-w",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2870648",
-      "type": "movie",
-      "name": "Amy",
-      "poster": "https://images.metahub.space/poster/medium/tt2870648/img",
-      "background": "https://images.metahub.space/background/medium/tt2870648/img",
-      "releaseInfo": "2015",
-      "genres": [
-        "Documentary",
-        "Biography",
-        "Music"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Amy Winehouse",
-        "Lauren Gilbert",
-        "Juliette Ashby",
-        "Nick Shymansky"
-      ],
-      "director": [
-        "Asif Kapadia"
-      ],
-      "description": "The life of singer Amy Winehouse, told through her own words and private footage.",
-      "trailers": [
-        {
-          "source": "wAoJVQ5qQQA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1424432",
-      "type": "movie",
-      "name": "Senna",
-      "poster": "https://images.metahub.space/poster/medium/tt1424432/img",
-      "background": "https://images.metahub.space/background/medium/tt1424432/img",
-      "releaseInfo": "2010",
-      "genres": [
-        "Documentary",
-        "Biography",
-        "Sport"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Ayrton Senna",
-        "Reginaldo Leme",
-        "John Bisignano",
-        "Neide Senna",
-        "Richard Williams"
-      ],
-      "director": [
-        "Asif Kapadia"
-      ],
-      "description": "The life and death of Formula One champion Ayrton Senna, told through archive footage.",
-      "trailers": [
-        {
-          "source": "sfosF-ZAbR4",
+          "source": "lQm4efsmVGA",
           "type": "Trailer"
         }
       ]
@@ -245,31 +236,346 @@
       ]
     },
     {
-      "id": "tt0427312",
+      "id": "tt11337862",
       "type": "movie",
-      "name": "Grizzly Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0427312/img",
-      "background": "https://images.metahub.space/background/medium/tt0427312/img",
-      "releaseInfo": "2005",
+      "name": "Friends: The Reunion",
+      "poster": "https://images.metahub.space/poster/medium/tt11337862/img",
+      "background": "https://images.metahub.space/background/medium/tt11337862/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Comedy"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Lisa Kudrow"
+      ],
+      "director": [
+        "Russell Norman",
+        "Ben Winston"
+      ],
+      "description": "The cast of Friends reunites for a once-in-a-lifetime celebration of the hit series, an unforgettable evening filled with iconic memories, uncontrollable laughter, happy tears, and special guests.",
+      "trailers": [
+        {
+          "source": "RasWhgd4vao",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1424432",
+      "type": "movie",
+      "name": "Senna",
+      "poster": "https://images.metahub.space/poster/medium/tt1424432/img",
+      "background": "https://images.metahub.space/background/medium/tt1424432/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Sport"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Ayrton Senna",
+        "Reginaldo Leme",
+        "John Bisignano",
+        "Neide Senna",
+        "Richard Williams"
+      ],
+      "director": [
+        "Asif Kapadia"
+      ],
+      "description": "The life and death of Formula One champion Ayrton Senna, told through archive footage.",
+      "trailers": [
+        {
+          "source": "sfosF-ZAbR4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0103767",
+      "type": "movie",
+      "name": "Baraka",
+      "poster": "https://images.metahub.space/poster/medium/tt0103767/img",
+      "background": "https://images.metahub.space/background/medium/tt0103767/img",
+      "releaseInfo": "1993",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Patrick Disanto"
+      ],
+      "director": [
+        "Ron Fricke"
+      ],
+      "description": "A wordless journey through nature, ritual and city life in more than twenty countries.",
+      "trailers": [
+        {
+          "source": "LKGpHu9IONc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0390521",
+      "type": "movie",
+      "name": "Super Size Me",
+      "poster": "https://images.metahub.space/poster/medium/tt0390521/img",
+      "background": "https://images.metahub.space/background/medium/tt0390521/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Morgan Spurlock",
+        "Daryl Isaacs",
+        "Chemeeka Walker"
+      ],
+      "director": [
+        "Morgan Spurlock"
+      ],
+      "description": "Morgan Spurlock subjects himself to a diet based only on McDonald's fast food three times a day for thirty days without exercising to try to prove why so many Americans are fat or obese. He submits himself to a complete check-up by three doctors, comparing his weight along the way, resulting in a scary conclusion.",
+      "trailers": [
+        {
+          "source": "as2zMlxeOkw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1116184",
+      "type": "movie",
+      "name": "Jackass 3D",
+      "poster": "https://images.metahub.space/poster/medium/tt1116184/img",
+      "background": "https://images.metahub.space/background/medium/tt1116184/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Documentary",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Johnny Knoxville",
+        "Steve-O",
+        "Bam Margera"
+      ],
+      "director": [
+        "Jeff Tremaine"
+      ],
+      "description": "Johnny Knoxville, Bam Margera, Steve-O, Wee Man and the rest of their fearless and foolhardy friends take part in another round of outrageous pranks and stunts. In addition to standing in the path of a charging bull, launching themselves into the air and crashing through various objects, the guys perform in segments such as \"Sweatsuit Cocktail,\" \"Beehive Tetherball\" and \"Lamborghini Tooth Pull.\"",
+      "trailers": [
+        {
+          "source": "fKwjU_pSSW4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4044364",
+      "type": "movie",
+      "name": "Citizenfour",
+      "poster": "https://images.metahub.space/poster/medium/tt4044364/img",
+      "background": "https://images.metahub.space/background/medium/tt4044364/img",
+      "releaseInfo": "2014",
       "genres": [
         "Documentary",
         "Biography"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.7",
       "cast": [
-        "Timothy Treadwell",
-        "Amie Huguenard",
-        "Werner Herzog",
-        "Carol Dexter",
-        "Val Dexter"
+        "Edward Snowden",
+        "Glenn Greenwald",
+        "William Binney",
+        "Jacob Appelbaum",
+        "Ewen MacAskill"
       ],
       "director": [
-        "Werner Herzog"
+        "Laura Poitras"
       ],
-      "description": "Werner Herzog tells the story of Timothy Treadwell, who lived among Alaska's bears until they killed him.",
+      "description": "In a Hong Kong hotel room, Edward Snowden reveals how governments spy on their citizens.",
       "trailers": [
         {
-          "source": "uWA7GtDmNFU",
+          "source": "PX2uyP9QGjs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12888462",
+      "type": "movie",
+      "name": "My Octopus Teacher",
+      "poster": "https://images.metahub.space/poster/medium/tt12888462/img",
+      "background": "https://images.metahub.space/background/medium/tt12888462/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Craig Foster",
+        "Tom Braden Foster"
+      ],
+      "director": [
+        "Pippa Ehrlich",
+        "James Reed"
+      ],
+      "description": "A filmmaker diving in a South African kelp forest forms a bond with a wild octopus.",
+      "trailers": [
+        {
+          "source": "3s0LTDhqe5A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1477715",
+      "type": "movie",
+      "name": "This Is It",
+      "poster": "https://images.metahub.space/poster/medium/tt1477715/img",
+      "background": "https://images.metahub.space/background/medium/tt1477715/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Michael Jackson",
+        "Alex Al",
+        "Alexandra Apjarova"
+      ],
+      "director": [
+        "Kenny Ortega"
+      ],
+      "description": "A compilation of interviews, rehearsals and backstage footage of Michael Jackson as he prepared for his series of sold-out shows in London.",
+      "trailers": [
+        {
+          "source": "FsVYuGwAuR0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1185616",
+      "type": "movie",
+      "name": "Waltz with Bashir",
+      "poster": "https://images.metahub.space/poster/medium/tt1185616/img",
+      "background": "https://images.metahub.space/background/medium/tt1185616/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Documentary",
+        "Animation",
+        "Biography"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Ari Folman",
+        "Ron Ben-Yishai",
+        "Ronny Dayag"
+      ],
+      "director": [
+        "Ari Folman"
+      ],
+      "description": "A film director from Israel interviews fellow veterans of the 1982 invasion of Lebanon to reconstruct his own memories of his term of service in that conflict.",
+      "trailers": [
+        {
+          "source": "XbXdwBNkCmk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0493430",
+      "type": "movie",
+      "name": "Jackass Number Two",
+      "poster": "https://images.metahub.space/poster/medium/tt0493430/img",
+      "background": "https://images.metahub.space/background/medium/tt0493430/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Documentary",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Johnny Knoxville",
+        "Steve-O",
+        "Chris Pontius"
+      ],
+      "director": [
+        "Jeff Tremaine"
+      ],
+      "description": "Jackass Number Two is a compilation of various stunts, pranks and skits, and essentially has no plot. Chris Pontius, Johnny Knoxville, Steve-O, Bam Margera, and the whole crew return to the screen to raise the stakes higher than ever before.",
+      "trailers": [
+        {
+          "source": "qBZPCE0jr6M",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2870648",
+      "type": "movie",
+      "name": "Amy",
+      "poster": "https://images.metahub.space/poster/medium/tt2870648/img",
+      "background": "https://images.metahub.space/background/medium/tt2870648/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Music"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Amy Winehouse",
+        "Lauren Gilbert",
+        "Juliette Ashby",
+        "Nick Shymansky"
+      ],
+      "director": [
+        "Asif Kapadia"
+      ],
+      "description": "The life of singer Amy Winehouse, told through her own words and private footage.",
+      "trailers": [
+        {
+          "source": "wAoJVQ5qQQA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6212478",
+      "type": "movie",
+      "name": "American Animals",
+      "poster": "https://images.metahub.space/poster/medium/tt6212478/img",
+      "background": "https://images.metahub.space/background/medium/tt6212478/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Spencer Reinhard",
+        "Warren Lipka",
+        "Eric Borsuk"
+      ],
+      "director": [
+        "Bart Layton"
+      ],
+      "description": "Lexington, Kentucky, 2004. Four young men attempt to execute one of the most audacious art heists in the history of the United States.",
+      "trailers": [
+        {
+          "source": "H7tfGX84ulo",
           "type": "Trailer"
         }
       ]
@@ -306,62 +612,398 @@
       ]
     },
     {
-      "id": "tt1587707",
+      "id": "tt1645089",
       "type": "movie",
-      "name": "Exit Through the Gift Shop",
-      "poster": "https://images.metahub.space/poster/medium/tt1587707/img",
-      "background": "https://images.metahub.space/background/medium/tt1587707/img",
+      "name": "Inside Job",
+      "poster": "https://images.metahub.space/poster/medium/tt1645089/img",
+      "background": "https://images.metahub.space/background/medium/tt1645089/img",
       "releaseInfo": "2010",
       "genres": [
         "Documentary",
-        "Comedy",
         "Crime"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.7",
       "cast": [
-        "Banksy",
-        "Mr. Brainwash",
-        "Space Invader",
-        "Debora Guetta",
-        "Monsieur André"
+        "Matt Damon",
+        "Gylfi Zoega",
+        "Andri Snær Magnason"
       ],
       "director": [
-        "Banksy"
+        "Charles Ferguson"
       ],
-      "description": "A shopkeeper filming street artists meets Banksy, who turns the camera on him.",
+      "description": "A film that exposes the shocking truth behind the economic crisis of 2008. The global financial meltdown, at a cost of over $20 trillion, resulted in millions of people losing their homes and jobs. Through extensive research and interviews with major financial insiders, politicians and journalists, Inside Job traces the rise of a rogue industry and unveils the corrosive relationships which have corrupted politics, regulation and academia.",
       "trailers": [
         {
-          "source": "oHJBdDSTbLw",
+          "source": "FzrBurlJUNk",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt4044364",
+      "id": "tt9412098",
       "type": "movie",
-      "name": "Citizenfour",
-      "poster": "https://images.metahub.space/poster/medium/tt4044364/img",
-      "background": "https://images.metahub.space/background/medium/tt4044364/img",
-      "releaseInfo": "2014",
+      "name": "Fyre",
+      "poster": "https://images.metahub.space/poster/medium/tt9412098/img",
+      "background": "https://images.metahub.space/background/medium/tt9412098/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Music"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Billy McFarland",
+        "Jason Bell",
+        "Gabrielle Bluestone"
+      ],
+      "director": [
+        "Chris Smith"
+      ],
+      "description": "He promised supermodels and yachts, but delivered tents and cheese sandwiches. How one man engineered a music festival disaster.",
+      "trailers": [
+        {
+          "source": "uZ0KNVU2fV0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11466222",
+      "type": "movie",
+      "name": "Jackass Forever",
+      "poster": "https://images.metahub.space/poster/medium/tt11466222/img",
+      "background": "https://images.metahub.space/background/medium/tt11466222/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Johnny Knoxville",
+        "Steve-O",
+        "Chris Pontius"
+      ],
+      "director": [
+        "Jeff Tremaine"
+      ],
+      "description": "The Jackass crew, along with some newcomers, returns for one more round of hilarious, absurd, and dangerous stunts.",
+      "trailers": [
+        {
+          "source": "p74bzf-beGc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0427312",
+      "type": "movie",
+      "name": "Grizzly Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0427312/img",
+      "background": "https://images.metahub.space/background/medium/tt0427312/img",
+      "releaseInfo": "2005",
       "genres": [
         "Documentary",
         "Biography"
       ],
-      "imdbRating": "7.7",
+      "imdbRating": "7.5",
       "cast": [
-        "Edward Snowden",
-        "Glenn Greenwald",
-        "William Binney",
-        "Jacob Appelbaum",
-        "Ewen MacAskill"
+        "Timothy Treadwell",
+        "Amie Huguenard",
+        "Werner Herzog",
+        "Carol Dexter",
+        "Val Dexter"
       ],
       "director": [
-        "Laura Poitras"
+        "Werner Herzog"
       ],
-      "description": "In a Hong Kong hotel room, Edward Snowden reveals how governments spy on their citizens.",
+      "description": "Werner Herzog tells the story of Timothy Treadwell, who lived among Alaska's bears until they killed him.",
       "trailers": [
         {
-          "source": "PX2uyP9QGjs",
+          "source": "uWA7GtDmNFU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0019760",
+      "type": "movie",
+      "name": "Man with a Movie Camera",
+      "poster": "https://images.metahub.space/poster/medium/tt0019760/img",
+      "background": "https://images.metahub.space/background/medium/tt0019760/img",
+      "releaseInfo": "1929",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Mikhail Kaufman",
+        "Elizaveta Svilova"
+      ],
+      "director": [
+        "Dziga Vertov"
+      ],
+      "description": "A cameraman wanders around with a camera slung over his shoulder, documenting urban life with dazzling inventiveness.",
+      "trailers": [
+        {
+          "source": "BtTlgxtoqhg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0386032",
+      "type": "movie",
+      "name": "Sicko",
+      "poster": "https://images.metahub.space/poster/medium/tt0386032/img",
+      "background": "https://images.metahub.space/background/medium/tt0386032/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Michael Moore",
+        "Tucker Albrizzi",
+        "Tony Benn"
+      ],
+      "director": [
+        "Michael Moore"
+      ],
+      "description": "A documentary about the corrupt health care system in The United States whose main goal is to make profit even if it means losing people’s lives. \"The more people you deny health insurance, the more money we make\" is the business model for health care providers in America.",
+      "trailers": [
+        {
+          "source": "8BJyyyRYbSk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4229236",
+      "type": "movie",
+      "name": "Cobain: Montage of Heck",
+      "poster": "https://images.metahub.space/poster/medium/tt4229236/img",
+      "background": "https://images.metahub.space/background/medium/tt4229236/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Music"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Kurt Cobain",
+        "Wendy O'Connor",
+        "Don Cobain"
+      ],
+      "director": [
+        "Brett Morgen"
+      ],
+      "description": "Hailed as one of the most innovative and intimate documentaries of all time, experience Kurt Cobain like never before in the only ever fully authorized portrait of the famed music icon. Academy Award nominated filmmaker Brett Morgen expertly blends Cobain's personal archive of art, music, never seen before movies, animation and revelatory interviews from his family and closest friends.",
+      "trailers": [
+        {
+          "source": "DsB6SzPV9B0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0770802",
+      "type": "movie",
+      "name": "Samsara",
+      "poster": "https://images.metahub.space/poster/medium/tt0770802/img",
+      "background": "https://images.metahub.space/background/medium/tt0770802/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Balinese Tari Legong Dancers",
+        "Ni Made Megahadi Pratiwi",
+        "Puti Sri Candra Dewi"
+      ],
+      "director": [
+        "Ron Fricke"
+      ],
+      "description": "A wordless film shot in twenty-five countries about birth, death and everything between.",
+      "trailers": [
+        {
+          "source": "YdOd0CbKDvM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0428803",
+      "type": "movie",
+      "name": "March of the Penguins",
+      "poster": "https://images.metahub.space/poster/medium/tt0428803/img",
+      "background": "https://images.metahub.space/background/medium/tt0428803/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Morgan Freeman",
+        "Romane Bohringer",
+        "Charles Berling",
+        "Jules Sitruk",
+        "Jose Coronado"
+      ],
+      "director": [
+        "Luc Jacquet"
+      ],
+      "description": "Emperor penguins make their yearly trek across the Antarctic ice to breed.",
+      "trailers": [
+        {
+          "source": "JZWt5YkhVp8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14992922",
+      "type": "movie",
+      "name": "The Tinder Swindler",
+      "poster": "https://images.metahub.space/poster/medium/tt14992922/img",
+      "background": "https://images.metahub.space/background/medium/tt14992922/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Cecilie Fjellhøy",
+        "Simon Leviev",
+        "Kristoffer Kumar"
+      ],
+      "director": [
+        "Felicity Morris"
+      ],
+      "description": "Posing as a wealthy, jet-setting diamond mogul, an Israeli conman wooed women online then conned them out of millions of dollars. Now, some victims plan for payback.",
+      "trailers": [
+        {
+          "source": "2-Sp692UNqo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2125608",
+      "type": "movie",
+      "name": "Searching for Sugar Man",
+      "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
+      "background": "https://images.metahub.space/background/medium/tt2125608/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Music"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Rodriguez",
+        "Stephen 'Sugar' Segerman",
+        "Dennis Coffey",
+        "Mike Theodore",
+        "Dan DiMaggio"
+      ],
+      "director": [
+        "Malik Bendjelloul"
+      ],
+      "description": "Two South African fans try to find out what happened to a forgotten American singer.",
+      "trailers": [
+        {
+          "source": "tDw7OqVBT-w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0497116",
+      "type": "movie",
+      "name": "An Inconvenient Truth",
+      "poster": "https://images.metahub.space/poster/medium/tt0497116/img",
+      "background": "https://images.metahub.space/background/medium/tt0497116/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Al Gore",
+        "Billy West",
+        "George H.W. Bush"
+      ],
+      "director": [
+        "Davis Guggenheim"
+      ],
+      "description": "A documentary on Al Gore's campaign to make the issue of global warming a recognized problem worldwide.",
+      "trailers": [
+        {
+          "source": "wnjx6KETmi4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt21860836",
+      "type": "movie",
+      "name": "Obi-Wan Kenobi: A Jedi's Return",
+      "poster": "https://images.metahub.space/poster/medium/tt21860836/img",
+      "background": "https://images.metahub.space/background/medium/tt21860836/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Ewan McGregor",
+        "Deborah Chow",
+        "Joby Harold"
+      ],
+      "director": [
+        "David Gelb"
+      ],
+      "description": "This special explores the return of Obi-Wan Kenobi and Anakin Skywalker to the screen, as well as Ewan McGregor and Hayden Christensen to their classic roles. Director Deborah Chow leads the cast and crew as they create new heroes and villains that live alongside new incarnations of beloved Star Wars characters, and an epic story that dramatically bridges the saga films.",
+      "trailers": [
+        {
+          "source": "4WaC8k3WVl8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0085809",
+      "type": "movie",
+      "name": "Koyaanisqatsi",
+      "poster": "https://images.metahub.space/poster/medium/tt0085809/img",
+      "background": "https://images.metahub.space/background/medium/tt0085809/img",
+      "releaseInfo": "1983",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Edward Asner",
+        "Pat Benatar",
+        "Jerry Brown"
+      ],
+      "director": [
+        "Godfrey Reggio"
+      ],
+      "description": "Takes us to locations all around the US and shows us the heavy toll that modern technology is having on humans and the earth. The visual tone poem contains neither dialogue nor a vocalized narration: its tone is set by the juxtaposition of images and the exceptional music by Philip Glass.",
+      "trailers": [
+        {
+          "source": "BRItSHelLr4",
           "type": "Trailer"
         }
       ]
@@ -400,32 +1042,624 @@
       ]
     },
     {
-      "id": "tt0110057",
+      "id": "tt21819250",
       "type": "movie",
-      "name": "Hoop Dreams",
-      "poster": "https://images.metahub.space/poster/medium/tt0110057/img",
-      "background": "https://images.metahub.space/background/medium/tt0110057/img",
-      "releaseInfo": "1994",
+      "name": "Selena Gomez: My Mind & Me",
+      "poster": "https://images.metahub.space/poster/medium/tt21819250/img",
+      "background": "https://images.metahub.space/background/medium/tt21819250/img",
+      "releaseInfo": "2022",
       "genres": [
         "Documentary",
-        "Drama",
+        "Biography",
+        "Music"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Raquelle Stevens",
+        "Liana Blackburn",
+        "Brent L. Boxberger"
+      ],
+      "director": [
+        "Alek Keshishian"
+      ],
+      "description": "After years in the limelight, Selena Gomez achieves unimaginable stardom. But just as she reaches a new peak, an unexpected turn pulls her into darkness. This uniquely raw and intimate documentary spans her six-year journey into a new light.",
+      "trailers": [
+        {
+          "source": "of32sI9jw5Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0048434",
+      "type": "movie",
+      "name": "Night and Fog",
+      "poster": "https://images.metahub.space/poster/medium/tt0048434/img",
+      "background": "https://images.metahub.space/background/medium/tt0048434/img",
+      "releaseInfo": "1955",
+      "genres": [
+        "Documentary",
+        "Short",
+        "History"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Michel Bouquet",
+        "Reinhard Heydrich",
+        "Heinrich Himmler",
+        "Adolf Hitler"
+      ],
+      "director": [
+        "Alain Resnais"
+      ],
+      "description": "Filmmaker Alain Resnais documents the atrocities behind the walls of Hitler's concentration camps."
+    },
+    {
+      "id": "tt1155592",
+      "type": "movie",
+      "name": "Man on Wire",
+      "poster": "https://images.metahub.space/poster/medium/tt1155592/img",
+      "background": "https://images.metahub.space/background/medium/tt1155592/img",
+      "releaseInfo": "2008",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Crime"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Philippe Petit",
+        "Jean François Heckel",
+        "Jean-Louis Blondeau",
+        "Annie Allix",
+        "David Forman"
+      ],
+      "director": [
+        "James Marsh"
+      ],
+      "description": "The true story of Philippe Petit's illegal high-wire walk between the Twin Towers in 1974.",
+      "trailers": [
+        {
+          "source": "EIawNRm9NWM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1587707",
+      "type": "movie",
+      "name": "Exit Through the Gift Shop",
+      "poster": "https://images.metahub.space/poster/medium/tt1587707/img",
+      "background": "https://images.metahub.space/background/medium/tt1587707/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Documentary",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Banksy",
+        "Mr. Brainwash",
+        "Space Invader",
+        "Debora Guetta",
+        "Monsieur André"
+      ],
+      "director": [
+        "Banksy"
+      ],
+      "description": "A shopkeeper filming street artists meets Banksy, who turns the camera on him.",
+      "trailers": [
+        {
+          "source": "oHJBdDSTbLw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1966604",
+      "type": "movie",
+      "name": "The Imposter",
+      "poster": "https://images.metahub.space/poster/medium/tt1966604/img",
+      "background": "https://images.metahub.space/background/medium/tt1966604/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Crime"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Adam O'Brian",
+        "Nicholas Barclay",
+        "Carey Gibson"
+      ],
+      "director": [
+        "Bart Layton"
+      ],
+      "description": "In 1994, a 13-year-old boy disappeared without a trace from his home in San Antonio, Texas. Three-and-a-half years later, he is found alive in a village in southern Spain with a horrifying story of kidnap and torture. His family is overjoyed to bring him home. But all is not quite as it seems.",
+      "trailers": [
+        {
+          "source": "dmmYc46nSHY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5895028",
+      "type": "movie",
+      "name": "13th",
+      "poster": "https://images.metahub.space/poster/medium/tt5895028/img",
+      "background": "https://images.metahub.space/background/medium/tt5895028/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "History"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Melina Abdullah",
+        "Michelle Alexander",
+        "Cory Booker"
+      ],
+      "director": [
+        "Ava DuVernay"
+      ],
+      "description": "An in-depth look at the prison system in the United States and how it reveals the nation's history of racial inequality.",
+      "trailers": [
+        {
+          "source": "K6IXQbXPO3I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1935156",
+      "type": "movie",
+      "name": "Jodorowsky's Dune",
+      "poster": "https://images.metahub.space/poster/medium/tt1935156/img",
+      "background": "https://images.metahub.space/background/medium/tt1935156/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Alejandro Jodorowsky",
+        "Michel Seydoux",
+        "H.R. Giger"
+      ],
+      "director": [
+        "Frank Pavich"
+      ],
+      "description": "In 1974, Chilean-French director Alejandro Jodorowsky embarked on the quixotic project of adapting Frank Herbert's influential novel Dune (1969) for the big screen. After investing two years, and millions of dollars, the gigantic project ended in failure; but the artists Jodorowsky brought together to carry it out continued to work together, and ended up laying the foundations for modern science fiction cinema.",
+      "trailers": [
+        {
+          "source": "Q-oBEGF7uwE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1753968",
+      "type": "movie",
+      "name": "Jackass 3.5",
+      "poster": "https://images.metahub.space/poster/medium/tt1753968/img",
+      "background": "https://images.metahub.space/background/medium/tt1753968/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Documentary",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "6.4",
+      "cast": [
+        "Johnny Knoxville",
+        "Ryan Dunn",
+        "Bam Margera",
+        "Preston Lacy"
+      ],
+      "director": [
+        "Jeff Tremaine"
+      ],
+      "description": "Johnny Knoxville of 'Jackass' releases unused material of stunts, tricks, antics and shenanigans shot during the production of 'Jackass 3D' that didn't make it into the film, as well as the hilarious outtakes.",
+      "trailers": [
+        {
+          "source": "bR26swEzZ84",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1014762",
+      "type": "movie",
+      "name": "Home",
+      "poster": "https://images.metahub.space/poster/medium/tt1014762/img",
+      "background": "https://images.metahub.space/background/medium/tt1014762/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Yann Arthus-Bertrand",
+        "Jacques Gamblin"
+      ],
+      "director": [
+        "Yann Arthus-Bertrand"
+      ],
+      "description": "In 200,000 years of existence, man has upset the balance on which the Earth had lived for 4 billion years. Global warming, resource depletion, species extinction: man has endangered his own home. But it is too late to be pessimistic: humanity has barely ten years left to reverse the trend, become aware of its excessive exploitation of the Earth's riches, and change its consumption pattern.",
+      "trailers": [
+        {
+          "source": "RoLYZf-1E8o",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2085910",
+      "type": "movie",
+      "name": "Room 237",
+      "poster": "https://images.metahub.space/poster/medium/tt2085910/img",
+      "background": "https://images.metahub.space/background/medium/tt2085910/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "6.1",
+      "cast": [
+        "Bill Blakemore",
+        "Geoffrey Cocks",
+        "Juli Kearns"
+      ],
+      "director": [
+        "Rodney Ascher"
+      ],
+      "description": "A subjective documentary that explores various theories about hidden meanings in Stanley Kubrick's classic film The Shining. Five very different points of view are illuminated through voice over, film clips, animation and dramatic reenactments.",
+      "trailers": [
+        {
+          "source": "hXgVb1E_zxQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14152756",
+      "type": "movie",
+      "name": "Seaspiracy",
+      "poster": "https://images.metahub.space/poster/medium/tt14152756/img",
+      "background": "https://images.metahub.space/background/medium/tt14152756/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Documentary",
+        "Adventure"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Ali Tabrizi",
+        "Richard O'Barry",
+        "Lucy Tabrizi"
+      ],
+      "director": [
+        "Ali Tabrizi"
+      ],
+      "description": "Passionate about ocean life, a filmmaker sets out to document the harm that humans do to marine species — and uncovers an alarming global conspiracy.",
+      "trailers": [
+        {
+          "source": "1Q5CXN7soQg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0379557",
+      "type": "movie",
+      "name": "Touching the Void",
+      "poster": "https://images.metahub.space/poster/medium/tt0379557/img",
+      "background": "https://images.metahub.space/background/medium/tt0379557/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Documentary",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Simon Yates",
+        "Joe Simpson",
+        "Brendan Mackey"
+      ],
+      "director": [
+        "Kevin Macdonald"
+      ],
+      "description": "The true story of Joe Simpson and Simon Yates' disastrous and nearly-fatal mountain climb of 6,344m Siula Grande in the Cordillera Huayhuash in the Peruvian Andes in 1985.",
+      "trailers": [
+        {
+          "source": "jtnqVZEktyg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11989890",
+      "type": "movie",
+      "name": "David Attenborough: A Life on Our Planet",
+      "poster": "https://images.metahub.space/poster/medium/tt11989890/img",
+      "background": "https://images.metahub.space/background/medium/tt11989890/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "David Attenborough",
+        "Max Hughes"
+      ],
+      "director": [
+        "Alastair Fothergill",
+        "Jonathan Hughes",
+        "Keith Scholey"
+      ],
+      "description": "The story of life on our planet by the man who has seen more of the natural world than any other. In more than 90 years, Attenborough has visited every continent on the globe, exploring the wild places of our planet and documenting the living world in all its variety and wonder. Addressing the biggest challenges facing life on our planet, the film offers a powerful message of hope for future generations.",
+      "trailers": [
+        {
+          "source": "64R2MYUt394",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0088178",
+      "type": "movie",
+      "name": "Stop Making Sense",
+      "poster": "https://images.metahub.space/poster/medium/tt0088178/img",
+      "background": "https://images.metahub.space/background/medium/tt0088178/img",
+      "releaseInfo": "1985",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "David Byrne",
+        "Bernie Worrell",
+        "Alex Weir"
+      ],
+      "director": [
+        "Jonathan Demme"
+      ],
+      "description": "A concert film documenting Talking Heads at the height of their popularity, on tour for their 1983 album \"Speaking in Tongues\". The band takes the stage one by one and is joined by a cadre of guest musicians for a career-spanning and cinematic performance that features creative choreography and visuals.",
+      "trailers": [
+        {
+          "source": "-rjMwSTeVeo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3031654",
+      "type": "movie",
+      "name": "Ennio",
+      "poster": "https://images.metahub.space/poster/medium/tt3031654/img",
+      "background": "https://images.metahub.space/background/medium/tt3031654/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "History"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Ennio Morricone",
+        "Silvano Agosti",
+        "Alessandro Alessandroni"
+      ],
+      "director": [
+        "Giuseppe Tornatore"
+      ],
+      "description": "A portrait of Ennio Morricone, the most popular and prolific film composer of the 20th century, the one most loved by the international public, a two-time Oscar winner and the author of over five hundred unforgettable scores.",
+      "trailers": [
+        {
+          "source": "q5WBbULw_0U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39316472",
+      "type": "movie",
+      "name": "Jackass: Best and Last",
+      "poster": "https://images.metahub.space/poster/medium/tt39316472/img",
+      "background": "https://images.metahub.space/background/medium/tt39316472/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Johnny Knoxville",
+        "Steve-O",
+        "Chris Pontius"
+      ],
+      "director": [
+        "Jeff Tremaine"
+      ],
+      "description": "The fifth and final installment to Jackass franchise where the crew go on one last insane crusade.",
+      "trailers": [
+        {
+          "source": "sNwzFhGwA94",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12078990",
+      "type": "movie",
+      "name": "Money Heist: The Phenomenon",
+      "poster": "https://images.metahub.space/poster/medium/tt12078990/img",
+      "background": "https://images.metahub.space/background/medium/tt12078990/img",
+      "releaseInfo": "2020",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Úrsula Corberó",
+        "Rodrigo de la Serna",
+        "Miguel Herrán"
+      ],
+      "director": [
+        "Luis Alfaro",
+        "Pablo Lejarreta"
+      ],
+      "description": "A documentary on why 'Money Heist' sparked a wave of enthusiasm around the world for a lovable group of thieves and their professor.",
+      "trailers": [
+        {
+          "source": "aGcYHaFaj8s",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2515086",
+      "type": "movie",
+      "name": "One Direction: This Is Us",
+      "poster": "https://images.metahub.space/poster/medium/tt2515086/img",
+      "background": "https://images.metahub.space/background/medium/tt2515086/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Liam Payne",
+        "Harry Styles",
+        "Zayn Malik"
+      ],
+      "director": [
+        "Morgan Spurlock"
+      ],
+      "description": "\"One Direction: This Is Us\" is a captivating and intimate all-access look at life on the road for the global music phenomenon. Weaved with stunning live concert footage, this inspiring feature film tells the remarkable story of Niall, Zayn, Liam, Harry and Louis' meteoric rise to fame, from their humble hometown beginnings and competing on the X-Factor, to conquering the world and performing at London’s famed O2 Arena. Hear it from the boys themselves and see through their own eyes what it's really like to be One Direction.",
+      "trailers": [
+        {
+          "source": "mvl-YyGRXmA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4257858",
+      "type": "movie",
+      "name": "Going Clear: Scientology & the Prison of Belief",
+      "poster": "https://images.metahub.space/poster/medium/tt4257858/img",
+      "background": "https://images.metahub.space/background/medium/tt4257858/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Documentary"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Paul Haggis",
+        "Jason Beghe",
+        "Spanky Taylor"
+      ],
+      "director": [
+        "Alex Gibney"
+      ],
+      "description": "The film profiles eight former members of the Church of Scientology, shining a light on how they attract true believers and the things they do in the name of religion.",
+      "trailers": [
+        {
+          "source": "ixgd38EZIR0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6333060",
+      "type": "movie",
+      "name": "Icarus",
+      "poster": "https://images.metahub.space/poster/medium/tt6333060/img",
+      "background": "https://images.metahub.space/background/medium/tt6333060/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Documentary",
         "Sport"
       ],
       "imdbRating": "7.6",
       "cast": [
-        "William Gates",
-        "Arthur Agee",
-        "Emma Gates",
-        "Curtis Gates",
-        "Sheila Agee"
+        "Bryan Fogel",
+        "Dave Zabriskie",
+        "Don Catlin"
       ],
       "director": [
-        "Steve James"
+        "Bryan Fogel"
       ],
-      "description": "Filmed over five years, two Chicago teenagers chase their dream of playing professional basketball.",
+      "description": "A cyclist's film about doping turns into the exposure of Russia's state-run cheating programme.",
       "trailers": [
         {
-          "source": "-TRIx7oD3lo",
+          "source": "qXoRdSTrR-4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7664504",
+      "type": "movie",
+      "name": "Three Identical Strangers",
+      "poster": "https://images.metahub.space/poster/medium/tt7664504/img",
+      "background": "https://images.metahub.space/background/medium/tt7664504/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Robert Shafran",
+        "Michael Domnitz",
+        "Howard Schneider"
+      ],
+      "director": [
+        "Tim Wardle"
+      ],
+      "description": "New York, 1980. Three complete strangers accidentally discover that they're identical triplets, separated at birth. The 19-year-olds' joyous reunion catapults them to international fame, but also unlocks an extraordinary and disturbing secret that goes beyond their own lives – and could transform our understanding of human nature forever.",
+      "trailers": [
+        {
+          "source": "uM5TQ4f7ycw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5929776",
+      "type": "movie",
+      "name": "The First Born",
+      "poster": "https://images.metahub.space/poster/medium/tt5929776/img",
+      "background": "https://images.metahub.space/background/medium/tt5929776/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Documentary",
+        "News"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Ban Ki-moon",
+        "Alejandro G. Iñárritu"
+      ],
+      "director": [
+        "Fisher Stevens"
+      ],
+      "description": "A look at how climate change affects our environment and what society can do to prevent the demise of endangered species, ecosystems, and native communities across the planet.",
+      "trailers": [
+        {
+          "source": "yyjr_3YnL_8",
           "type": "Trailer"
         }
       ]
@@ -461,148 +1695,31 @@
       ]
     },
     {
-      "id": "tt7905466",
+      "id": "tt1117523",
       "type": "movie",
-      "name": "They Shall Not Grow Old",
-      "poster": "https://images.metahub.space/poster/medium/tt7905466/img",
-      "background": "https://images.metahub.space/background/medium/tt7905466/img",
-      "releaseInfo": "2018",
+      "name": "Jackass 2.5",
+      "poster": "https://images.metahub.space/poster/medium/tt1117523/img",
+      "background": "https://images.metahub.space/background/medium/tt1117523/img",
+      "releaseInfo": "2007",
       "genres": [
         "Documentary",
-        "History",
-        "War"
+        "Action",
+        "Comedy"
       ],
-      "imdbRating": "7.8",
+      "imdbRating": "6.1",
       "cast": [
-        "Thomas Adlam",
-        "William Argent",
-        "John Ashby",
-        "Attwood",
-        "Walter Aust"
+        "Johnny Knoxville",
+        "Bam Margera",
+        "Preston Lacy",
+        "Dave England"
       ],
       "director": [
-        "Peter Jackson"
+        "Jeff Tremaine"
       ],
-      "description": "Restored and colourised footage brings the daily life of First World War soldiers close.",
+      "description": "The crew have now set off to finish what as left over from Jackass 2.0, and in this version they have Wee Man use a 'pee' gun on themselves, having a mini motor bike fracas in the grocery mall, a sperm test, a portly crew member disguised as King Kong, as well as include three episodes of their hilarious adventures in India.",
       "trailers": [
         {
-          "source": "IrabKK9Bhds",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0096257",
-      "type": "movie",
-      "name": "The Thin Blue Line",
-      "poster": "https://images.metahub.space/poster/medium/tt0096257/img",
-      "background": "https://images.metahub.space/background/medium/tt0096257/img",
-      "releaseInfo": "1988",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Randall Adams",
-        "David Harris",
-        "Gus Rose",
-        "Jackie Johnson",
-        "Marshall Touchton"
-      ],
-      "director": [
-        "Errol Morris"
-      ],
-      "description": "A documentary re-examines the murder of a Dallas police officer and the man convicted of it.",
-      "trailers": [
-        {
-          "source": "MzZROKde8Nc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1772925",
-      "type": "movie",
-      "name": "Jiro Dreams of Sushi",
-      "poster": "https://images.metahub.space/poster/medium/tt1772925/img",
-      "background": "https://images.metahub.space/background/medium/tt1772925/img",
-      "releaseInfo": "2011",
-      "genres": [
-        "Documentary"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Jirô Ono",
-        "Yoshikazu Ono",
-        "Masuhiro Yamamoto"
-      ],
-      "director": [
-        "David Gelb"
-      ],
-      "description": "A Tokyo sushi master in his eighties still seeks perfection as his son waits to take over.",
-      "trailers": [
-        {
-          "source": "0VB_DrsHDQ0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt6333060",
-      "type": "movie",
-      "name": "Icarus",
-      "poster": "https://images.metahub.space/poster/medium/tt6333060/img",
-      "background": "https://images.metahub.space/background/medium/tt6333060/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Documentary",
-        "Sport"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Bryan Fogel",
-        "Dave Zabriskie",
-        "Don Catlin"
-      ],
-      "director": [
-        "Bryan Fogel"
-      ],
-      "description": "A cyclist's film about doping turns into the exposure of Russia's state-run cheating programme.",
-      "trailers": [
-        {
-          "source": "qXoRdSTrR-4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1313104",
-      "type": "movie",
-      "name": "The Cove",
-      "poster": "https://images.metahub.space/poster/medium/tt1313104/img",
-      "background": "https://images.metahub.space/background/medium/tt1313104/img",
-      "releaseInfo": "2009",
-      "genres": [
-        "Documentary",
-        "Biography",
-        "Crime"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Richard O'Barry",
-        "Louie Psihoyos",
-        "Hardy Jones",
-        "Michael Illiff",
-        "Joji Morishita"
-      ],
-      "director": [
-        "Louie Psihoyos"
-      ],
-      "description": "Activists go undercover to film the secret dolphin hunt in Taiji, Japan.",
-      "trailers": [
-        {
-          "source": "FBWd-1vUNHI",
+          "source": "-aUnmIs3elU",
           "type": "Trailer"
         }
       ]

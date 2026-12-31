@@ -16,7 +16,7 @@
     "ratings": "TMDB",
     "notice": "This product uses the TMDB API but is not endorsed or certified by TMDB."
   },
-  "updated": "2026-12-31T03:09:12Z",
+  "updated": "2026-12-31T03:39:26Z",
   "categories": [
     {
       "id": "trending",
@@ -66,7 +66,7 @@
       "type": "movie",
       "category": "trending",
       "path": "catalog/trending/trending-movies.json",
-      "count": 24,
+      "count": 60,
       "description": "Movies people are watching now, refreshed daily.",
       "default": true,
       "source": {
@@ -82,7 +82,7 @@
       "type": "series",
       "category": "trending",
       "path": "catalog/trending/trending-series.json",
-      "count": 24,
+      "count": 60,
       "description": "Series people are watching now, refreshed daily.",
       "default": true,
       "source": {
@@ -122,7 +122,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-netflix.json",
-      "count": 22,
+      "count": 60,
       "description": "Netflix originals: series made for Netflix.",
       "default": true,
       "source": {
@@ -138,7 +138,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-hbo-max.json",
-      "count": 22,
+      "count": 60,
       "description": "HBO and HBO Max originals: series made for the channel or its streaming service.",
       "default": true,
       "source": {
@@ -154,7 +154,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-disney-plus.json",
-      "count": 20,
+      "count": 60,
       "description": "Disney+ originals: series made for Disney+, mostly Star Wars and Marvel.",
       "default": true,
       "source": {
@@ -170,7 +170,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-prime-video.json",
-      "count": 21,
+      "count": 60,
       "description": "Prime Video originals: series made for Amazon.",
       "default": false,
       "source": {
@@ -186,7 +186,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-apple-tv.json",
-      "count": 20,
+      "count": 60,
       "description": "Apple TV originals: series made for Apple TV.",
       "default": false,
       "source": {
@@ -202,7 +202,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-hulu.json",
-      "count": 21,
+      "count": 60,
       "description": "Hulu originals: series made for or with Hulu.",
       "default": false,
       "source": {
@@ -218,7 +218,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-paramount-plus.json",
-      "count": 18,
+      "count": 60,
       "description": "Paramount+ originals, including shows from when it was CBS All Access.",
       "default": false,
       "source": {
@@ -234,7 +234,7 @@
       "type": "series",
       "category": "streaming",
       "path": "catalog/streaming/streaming-peacock.json",
-      "count": 19,
+      "count": 60,
       "description": "Peacock originals: series made for or with Peacock.",
       "default": false,
       "source": {
@@ -250,7 +250,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-action.json",
-      "count": 21,
+      "count": 60,
       "description": "Action movies with set pieces worth rewatching.",
       "default": true,
       "source": {
@@ -266,7 +266,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-adventure.json",
-      "count": 21,
+      "count": 60,
       "description": "Adventure movies: quests, treasure and long journeys.",
       "default": false,
       "source": {
@@ -282,7 +282,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-animation.json",
-      "count": 22,
+      "count": 60,
       "description": "Animated movies from around the world.",
       "default": false,
       "source": {
@@ -298,7 +298,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-comedy.json",
-      "count": 22,
+      "count": 60,
       "description": "Comedy movies from Some Like It Hot to The Holdovers.",
       "default": true,
       "source": {
@@ -314,7 +314,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-crime.json",
-      "count": 22,
+      "count": 60,
       "description": "Crime movies: gangsters, heists and the people chasing them.",
       "default": false,
       "source": {
@@ -330,7 +330,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-drama.json",
-      "count": 22,
+      "count": 60,
       "description": "Drama movies with big performances and lasting stories.",
       "default": false,
       "source": {
@@ -346,7 +346,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-fantasy.json",
-      "count": 21,
+      "count": 60,
       "description": "Fantasy movies: magic, myth and other lands.",
       "default": false,
       "source": {
@@ -362,7 +362,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-horror.json",
-      "count": 22,
+      "count": 60,
       "description": "Horror movies, from classics to recent hits.",
       "default": true,
       "source": {
@@ -378,7 +378,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-mystery.json",
-      "count": 22,
+      "count": 60,
       "description": "Mystery movies that keep you guessing.",
       "default": false,
       "source": {
@@ -394,7 +394,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-romance.json",
-      "count": 22,
+      "count": 60,
       "description": "Romance movies, happy endings not guaranteed.",
       "default": false,
       "source": {
@@ -410,7 +410,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-thriller.json",
-      "count": 22,
+      "count": 60,
       "description": "Thriller movies that tighten the screws.",
       "default": true,
       "source": {
@@ -426,7 +426,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-documentary.json",
-      "count": 20,
+      "count": 60,
       "description": "Documentary movies on music, nature, crime and history.",
       "default": false,
       "source": {
@@ -442,7 +442,7 @@
       "type": "movie",
       "category": "genres",
       "path": "catalog/genres/genre-western.json",
-      "count": 20,
+      "count": 60,
       "description": "Western movies, from classics to modern takes.",
       "default": false,
       "source": {
@@ -458,7 +458,7 @@
       "type": "series",
       "category": "anime",
       "path": "catalog/anime/anime-series.json",
-      "count": 24,
+      "count": 60,
       "description": "Well-loved anime series, old and new.",
       "default": true,
       "source": {
@@ -474,7 +474,7 @@
       "type": "movie",
       "category": "anime",
       "path": "catalog/anime/anime-movies.json",
-      "count": 24,
+      "count": 60,
       "description": "Japanese animated movies from Akira to The Boy and the Heron.",
       "default": true,
       "source": {
@@ -490,7 +490,7 @@
       "type": "movie",
       "category": "sci-fi",
       "path": "catalog/sci-fi/mind-bending-movies.json",
-      "count": 24,
+      "count": 60,
       "description": "Movies that play with time, memory and what is real.",
       "default": true,
       "source": {
@@ -506,7 +506,7 @@
       "type": "series",
       "category": "sci-fi",
       "path": "catalog/sci-fi/sci-fi-series.json",
-      "count": 24,
+      "count": 60,
       "description": "Space, strange science and other worlds.",
       "default": true,
       "source": {
@@ -522,7 +522,7 @@
       "type": "movie",
       "category": "studios",
       "path": "catalog/studios/a24.json",
-      "count": 24,
+      "count": 60,
       "description": "Movies released by A24.",
       "default": false,
       "source": {
@@ -538,7 +538,7 @@
       "type": "movie",
       "category": "studios",
       "path": "catalog/studios/pixar.json",
-      "count": 23,
+      "count": 60,
       "description": "Feature films from Pixar.",
       "default": false,
       "source": {
@@ -554,7 +554,7 @@
       "type": "movie",
       "category": "studios",
       "path": "catalog/studios/studio-ghibli.json",
-      "count": 21,
+      "count": 25,
       "description": "Feature films from Studio Ghibli.",
       "default": true,
       "source": {
@@ -570,7 +570,7 @@
       "type": "movie",
       "category": "decades",
       "path": "catalog/decades/best-of-the-80s.json",
-      "count": 24,
+      "count": 60,
       "description": "Standout movies released from 1980 to 1989.",
       "default": false,
       "source": {
@@ -586,7 +586,7 @@
       "type": "movie",
       "category": "decades",
       "path": "catalog/decades/best-of-the-90s.json",
-      "count": 24,
+      "count": 60,
       "description": "Standout movies released from 1990 to 1999.",
       "default": true,
       "source": {
@@ -626,7 +626,7 @@
       "type": "movie",
       "category": "kids-family",
       "path": "catalog/kids-family/family-movies.json",
-      "count": 24,
+      "count": 60,
       "description": "Movies for children and adults to watch together.",
       "default": true,
       "source": {
@@ -642,7 +642,7 @@
       "type": "series",
       "category": "kids-family",
       "path": "catalog/kids-family/kids-series.json",
-      "count": 22,
+      "count": 60,
       "description": "Series for younger viewers, most of them animated.",
       "default": false,
       "source": {

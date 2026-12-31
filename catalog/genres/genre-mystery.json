@@ -1,179 +1,260 @@
 {
   "metas": [
     {
-      "id": "tt8946378",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Knives Out",
-      "poster": "https://images.metahub.space/poster/medium/tt8946378/img",
-      "background": "https://images.metahub.space/background/medium/tt8946378/img",
-      "releaseInfo": "2019",
+      "name": "Ray Gunn",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+      "background": "https://images.metahub.space/background/medium/tt18270542/img",
+      "releaseInfo": "2026",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
+        "Animation",
+        "Action",
+        "Adventure"
       ],
       "imdbRating": "7.8",
       "cast": [
-        "Daniel Craig",
-        "Chris Evans",
-        "Ana de Armas"
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits"
       ],
       "director": [
-        "Rian Johnson"
+        "Brad Bird"
       ],
-      "description": "A detective investigates the death of a crime novelist and his quarrelsome family.",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "trailers": [
         {
-          "source": "qOg3AoRc4nI",
+          "source": "oAmCTknTA6I",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt11564570",
+      "id": "tt26657236",
       "type": "movie",
-      "name": "Glass Onion",
-      "poster": "https://images.metahub.space/poster/medium/tt11564570/img",
-      "background": "https://images.metahub.space/background/medium/tt11564570/img",
-      "releaseInfo": "2022",
+      "name": "Backrooms",
+      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
+      "background": "https://images.metahub.space/background/medium/tt26657236/img",
+      "releaseInfo": "2026",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
       ],
       "imdbRating": "7.0",
       "cast": [
-        "Daniel Craig",
-        "Edward Norton",
-        "Kate Hudson",
-        "Dave Bautista",
-        "Janelle Monáe"
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Mark Duplass"
       ],
       "director": [
-        "Rian Johnson"
+        "Kane Parsons"
       ],
-      "description": "Detective Benoit Blanc joins a tech billionaire's friends for a murder game on a Greek island.",
+      "description": "A strange doorway appears in the basement of a furniture showroom.",
       "trailers": [
         {
-          "source": "gj5ibYSz8C0",
+          "source": "0HjdiohVOik",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0047396",
+      "id": "tt38973703",
       "type": "movie",
-      "name": "Rear Window",
-      "poster": "https://images.metahub.space/poster/medium/tt0047396/img",
-      "background": "https://images.metahub.space/background/medium/tt0047396/img",
-      "releaseInfo": "1954",
+      "name": "En nombre de otro",
+      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+      "background": "https://images.metahub.space/background/medium/tt38973703/img",
+      "releaseInfo": "2026",
       "genres": [
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Josep Maria Alejandre",
+        "Mario Casas",
+        "Eduard Fernández"
+      ],
+      "director": [
+        "Oriol Paulo"
+      ],
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "trailers": [
+        {
+          "source": "drVqSxPSa6w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27369017",
+      "type": "movie",
+      "name": "Hope",
+      "poster": "https://images.metahub.space/poster/medium/tt27369017/img",
+      "background": "https://images.metahub.space/background/medium/tt27369017/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
         "Drama",
-        "Mystery",
-        "Thriller"
+        "Horror"
       ],
-      "imdbRating": "8.3",
+      "imdbRating": "7.1",
       "cast": [
-        "James Stewart",
-        "Grace Kelly",
-        "Wendell Corey",
-        "Thelma Ritter"
+        "Hwang Jung-min",
+        "Zo In-sung",
+        "Hoyeon"
       ],
       "director": [
-        "Alfred Hitchcock"
+        "Na Hong-jin"
       ],
-      "description": "Stuck at home with a broken leg, a photographer becomes sure that a neighbour has committed murder.",
+      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "trailers": [
         {
-          "source": "iZOTTxwzyMU",
+          "source": "OFaJzL83y0Q",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0052357",
+      "id": "tt32261958",
       "type": "movie",
-      "name": "Vertigo",
-      "poster": "https://images.metahub.space/poster/medium/tt0052357/img",
-      "background": "https://images.metahub.space/background/medium/tt0052357/img",
-      "releaseInfo": "1958",
-      "genres": [
-        "Mystery",
-        "Romance",
-        "Thriller"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "James Stewart",
-        "Kim Novak",
-        "Barbara Bel Geddes",
-        "Tom Helmore"
-      ],
-      "director": [
-        "Alfred Hitchcock"
-      ],
-      "description": "A retired detective with a fear of heights becomes obsessed with the woman he is hired to follow.",
-      "trailers": [
-        {
-          "source": "UHhsEYDg8GI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1392214",
-      "type": "movie",
-      "name": "Prisoners",
-      "poster": "https://images.metahub.space/poster/medium/tt1392214/img",
-      "background": "https://images.metahub.space/background/medium/tt1392214/img",
-      "releaseInfo": "2013",
+      "name": "Verity",
+      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
+      "background": "https://images.metahub.space/background/medium/tt32261958/img",
+      "releaseInfo": "2026",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "6.9",
       "cast": [
-        "Hugh Jackman",
-        "Jake Gyllenhaal",
-        "Viola Davis"
+        "Anne Hathaway",
+        "Dakota Johnson",
+        "Josh Hartnett"
       ],
       "director": [
-        "Denis Villeneuve"
+        "Michael Showalter"
       ],
-      "description": "When his daughter disappears, a desperate father takes the investigation into his own hands.",
+      "description": "A struggling writer hired to finish a famous author's novels finds a disturbing manuscript in her home.",
       "trailers": [
         {
-          "source": "yszyHq-S9W8",
+          "source": "xdPMKhjMSFs",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0443706",
+      "id": "tt27165187",
       "type": "movie",
-      "name": "Zodiac",
-      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
-      "background": "https://images.metahub.space/background/medium/tt0443706/img",
-      "releaseInfo": "2007",
+      "name": "The End of Oak Street",
+      "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
+      "background": "https://images.metahub.space/background/medium/tt27165187/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Anne Hathaway",
+        "Ewan McGregor",
+        "Maisy Stella"
+      ],
+      "director": [
+        "David Robert Mitchell"
+      ],
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "trailers": [
+        {
+          "source": "u4tgctWuHc0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "poster": "https://images.metahub.space/poster/medium/tt37281055/img",
+      "background": "https://images.metahub.space/background/medium/tt37281055/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Cristin Milioti",
+        "Delaney Quinn",
+        "Topher Grace"
+      ],
+      "director": [
+        "Casper Kelly"
+      ],
+      "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+      "trailers": [
+        {
+          "source": "pHPx4LzCna0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114369",
+      "type": "movie",
+      "name": "Seven",
+      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
+      "background": "https://images.metahub.space/background/medium/tt0114369/img",
+      "releaseInfo": "1995",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "8.4",
       "cast": [
-        "Jake Gyllenhaal",
-        "Robert Downey Jr.",
-        "Mark Ruffalo"
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Kevin Spacey"
       ],
       "director": [
         "David Fincher"
       ],
-      "description": "A cartoonist becomes obsessed with identifying the killer who taunts San Francisco with coded letters.",
+      "description": "Two detectives track a killer who bases his murders on the seven deadly sins.",
       "trailers": [
         {
-          "source": "yNncHPl1UXg",
+          "source": "Z86bQ-Arguc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "name": "Shutter Island",
+      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "background": "https://images.metahub.space/background/medium/tt1130884/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Emily Mortimer",
+        "Mark Ruffalo",
+        "Ben Kingsley"
+      ],
+      "director": [
+        "Martin Scorsese"
+      ],
+      "description": "A US marshal looks for a missing patient at a hospital for the criminally insane.",
+      "trailers": [
+        {
+          "source": "qdPw9x9h5CY",
           "type": "Trailer"
         }
       ]
@@ -208,30 +289,117 @@
       ]
     },
     {
-      "id": "tt1130884",
+      "id": "tt2543164",
       "type": "movie",
-      "name": "Shutter Island",
-      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
-      "background": "https://images.metahub.space/background/medium/tt1130884/img",
-      "releaseInfo": "2010",
+      "name": "Arrival",
+      "poster": "https://images.metahub.space/poster/medium/tt2543164/img",
+      "background": "https://images.metahub.space/background/medium/tt2543164/img",
+      "releaseInfo": "2016",
       "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Amy Adams",
+        "Jeremy Renner",
+        "Forest Whitaker"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.",
+      "trailers": [
+        {
+          "source": "7W1m5ER3I1Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1877830",
+      "type": "movie",
+      "name": "The Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt1877830/img",
+      "background": "https://images.metahub.space/background/medium/tt1877830/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Robert Pattinson",
+        "Zoë Kravitz",
+        "Jeffrey Wright"
+      ],
+      "director": [
+        "Matt Reeves"
+      ],
+      "description": "In his second year as Batman, Bruce Wayne tracks a killer who targets the powerful of Gotham.",
+      "trailers": [
+        {
+          "source": "vc7_mH2PWHs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5052448",
+      "type": "movie",
+      "name": "Get Out",
+      "poster": "https://images.metahub.space/poster/medium/tt5052448/img",
+      "background": "https://images.metahub.space/background/medium/tt5052448/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Horror",
         "Mystery",
         "Thriller"
       ],
-      "imdbRating": "8.2",
+      "imdbRating": "7.6",
       "cast": [
-        "Leonardo DiCaprio",
-        "Emily Mortimer",
-        "Mark Ruffalo",
-        "Ben Kingsley"
+        "Daniel Kaluuya",
+        "Allison Williams",
+        "Bradley Whitford"
       ],
       "director": [
-        "Martin Scorsese"
+        "Jordan Peele"
       ],
-      "description": "A US marshal looks for a missing patient at a hospital for the criminally insane.",
+      "description": "A young Black man meets his white girlfriend's parents, and their welcome feels wrong.",
       "trailers": [
         {
-          "source": "qdPw9x9h5CY",
+          "source": "gsB70ZRY-hI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1790864",
+      "type": "movie",
+      "name": "The Maze Runner",
+      "poster": "https://images.metahub.space/poster/medium/tt1790864/img",
+      "background": "https://images.metahub.space/background/medium/tt1790864/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Dylan O'Brien",
+        "Kaya Scodelario",
+        "Will Poulter"
+      ],
+      "director": [
+        "Wes Ball"
+      ],
+      "description": "A teenager with no memory of his past finds himself among a group of boys living in a walled enclosure surrounded by a massive, ever-changing maze. As he struggles to adapt to their rules and society, he begins to uncover clues that may lead to escape and the truth behind their confinement.",
+      "trailers": [
+        {
+          "source": "3b946aGm0zs",
           "type": "Trailer"
         }
       ]
@@ -267,31 +435,750 @@
       ]
     },
     {
-      "id": "tt0353969",
+      "id": "tt0209144",
       "type": "movie",
-      "name": "Memories of Murder",
-      "poster": "https://images.metahub.space/poster/medium/tt0353969/img",
-      "background": "https://images.metahub.space/background/medium/tt0353969/img",
-      "releaseInfo": "2003",
+      "name": "Memento",
+      "poster": "https://images.metahub.space/poster/medium/tt0209144/img",
+      "background": "https://images.metahub.space/background/medium/tt0209144/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Guy Pearce",
+        "Carrie-Anne Moss",
+        "Joe Pantoliano"
+      ],
+      "director": [
+        "Christopher Nolan"
+      ],
+      "description": "A man who cannot form new memories uses notes and tattoos to hunt his wife's killer.",
+      "trailers": [
+        {
+          "source": "Wyc9TpJxf4A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Knives Out",
+      "poster": "https://images.metahub.space/poster/medium/tt8946378/img",
+      "background": "https://images.metahub.space/background/medium/tt8946378/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Daniel Craig",
+        "Chris Evans",
+        "Ana de Armas"
+      ],
+      "director": [
+        "Rian Johnson"
+      ],
+      "description": "A detective investigates the death of a crime novelist and his quarrelsome family.",
+      "trailers": [
+        {
+          "source": "qOg3AoRc4nI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: A Space Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+      "background": "https://images.metahub.space/background/medium/tt0062622/img",
+      "releaseInfo": "1968",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Keir Dullea",
+        "Gary Lockwood",
+        "William Sylvester"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "After a strange monolith is found on the Moon, astronauts travel toward Jupiter with a computer called HAL.",
+      "trailers": [
+        {
+          "source": "kR2r-A9H3Kg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3460252",
+      "type": "movie",
+      "name": "The Hateful Eight",
+      "poster": "https://images.metahub.space/poster/medium/tt3460252/img",
+      "background": "https://images.metahub.space/background/medium/tt3460252/img",
+      "releaseInfo": "2015",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "7.8",
       "cast": [
-        "Song Kang-ho",
-        "Kim Sang-kyung",
-        "Kim Roe-ha",
-        "Song Jae-ho"
+        "Samuel L. Jackson",
+        "Kurt Russell",
+        "Jennifer Jason Leigh"
       ],
       "director": [
-        "Bong Joon Ho"
+        "Quentin Tarantino"
       ],
-      "description": "Detectives in a small South Korean town struggle to catch a serial murderer in the 1980s.",
+      "description": "Eight strangers wait out a blizzard in a Wyoming cabin, and not all of them are who they claim to be.",
       "trailers": [
         {
-          "source": "0n_HQwQU8ls",
+          "source": "GRG7fAPksbg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0246578",
+      "type": "movie",
+      "name": "Donnie Darko",
+      "poster": "https://images.metahub.space/poster/medium/tt0246578/img",
+      "background": "https://images.metahub.space/background/medium/tt0246578/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Jena Malone",
+        "Mary McDonnell"
+      ],
+      "director": [
+        "Richard Kelly"
+      ],
+      "description": "A troubled teenager is warned by a figure in a rabbit suit that the world will end in 28 days.",
+      "trailers": [
+        {
+          "source": "iVdehGAy4zA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0167404",
+      "type": "movie",
+      "name": "The Sixth Sense",
+      "poster": "https://images.metahub.space/poster/medium/tt0167404/img",
+      "background": "https://images.metahub.space/background/medium/tt0167404/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Bruce Willis",
+        "Haley Joel Osment",
+        "Toni Collette"
+      ],
+      "director": [
+        "M. Night Shyamalan"
+      ],
+      "description": "A child psychologist tries to help a boy who says he can see the dead.",
+      "trailers": [
+        {
+          "source": "HXG4HTIlc1U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0443706",
+      "type": "movie",
+      "name": "Zodiac",
+      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
+      "background": "https://images.metahub.space/background/medium/tt0443706/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "A cartoonist becomes obsessed with identifying the killer who taunts San Francisco with coded letters.",
+      "trailers": [
+        {
+          "source": "yNncHPl1UXg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0054215",
+      "type": "movie",
+      "name": "Psycho",
+      "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
+      "background": "https://images.metahub.space/background/medium/tt0054215/img",
+      "releaseInfo": "1960",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Anthony Perkins",
+        "Janet Leigh",
+        "Vera Miles"
+      ],
+      "director": [
+        "Alfred Hitchcock"
+      ],
+      "description": "A secretary on the run with stolen money stops at a lonely motel run by a nervous young man.",
+      "trailers": [
+        {
+          "source": "D90QhegiVvo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0364569",
+      "type": "movie",
+      "name": "Oldboy",
+      "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
+      "background": "https://images.metahub.space/background/medium/tt0364569/img",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Choi Min-sik",
+        "Yoo Ji-tae",
+        "Kang Hye-jeong"
+      ],
+      "director": [
+        "Park Chan-wook"
+      ],
+      "description": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
+      "trailers": [
+        {
+          "source": "tAaBkFChaRg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0988045",
+      "type": "movie",
+      "name": "Sherlock Holmes",
+      "poster": "https://images.metahub.space/poster/medium/tt0988045/img",
+      "background": "https://images.metahub.space/background/medium/tt0988045/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Robert Downey Jr.",
+        "Jude Law",
+        "Rachel McAdams"
+      ],
+      "director": [
+        "Guy Ritchie"
+      ],
+      "description": "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
+      "trailers": [
+        {
+          "source": "zBQfbc1t_I8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1446714",
+      "type": "movie",
+      "name": "Prometheus",
+      "poster": "https://images.metahub.space/poster/medium/tt1446714/img",
+      "background": "https://images.metahub.space/background/medium/tt1446714/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Noomi Rapace",
+        "Logan Marshall-Green",
+        "Michael Fassbender"
+      ],
+      "director": [
+        "Ridley Scott"
+      ],
+      "description": "A team of explorers discover a clue to the origins of mankind on Earth, leading them on a journey to the darkest corners of the universe. There, they must fight a terrifying battle to save the future of the human race.",
+      "trailers": [
+        {
+          "source": "cJMIzdf1eo8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0258463",
+      "type": "movie",
+      "name": "The Bourne Identity",
+      "poster": "https://images.metahub.space/poster/medium/tt0258463/img",
+      "background": "https://images.metahub.space/background/medium/tt0258463/img",
+      "releaseInfo": "2002",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Franka Potente",
+        "Matt Damon",
+        "Chris Cooper"
+      ],
+      "director": [
+        "Doug Liman"
+      ],
+      "description": "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?",
+      "trailers": [
+        {
+          "source": "PGKK5wACwrU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8772262",
+      "type": "movie",
+      "name": "Midsommar",
+      "poster": "https://images.metahub.space/poster/medium/tt8772262/img",
+      "background": "https://images.metahub.space/background/medium/tt8772262/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Florence Pugh",
+        "Jack Reynor",
+        "Vilhelm Blomgren"
+      ],
+      "director": [
+        "Ari Aster"
+      ],
+      "description": "A grieving woman joins her boyfriend at a Swedish festival that grows more and more disturbing.",
+      "trailers": [
+        {
+          "source": "1Vnghdsjmd0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0084787",
+      "type": "movie",
+      "name": "The Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
+      "background": "https://images.metahub.space/background/medium/tt0084787/img",
+      "releaseInfo": "1982",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Kurt Russell",
+        "Wilford Brimley",
+        "Keith David"
+      ],
+      "director": [
+        "John Carpenter"
+      ],
+      "description": "Researchers in Antarctica face a creature that can take the shape of any living thing.",
+      "trailers": [
+        {
+          "source": "GigeANz21rk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0120663",
+      "type": "movie",
+      "name": "Eyes Wide Shut",
+      "poster": "https://images.metahub.space/poster/medium/tt0120663/img",
+      "background": "https://images.metahub.space/background/medium/tt0120663/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Tom Cruise",
+        "Nicole Kidman",
+        "Todd Field"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "description": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
+      "trailers": [
+        {
+          "source": "qku0sbMkFZo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1483013",
+      "type": "movie",
+      "name": "Oblivion",
+      "poster": "https://images.metahub.space/poster/medium/tt1483013/img",
+      "background": "https://images.metahub.space/background/medium/tt1483013/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Tom Cruise",
+        "Morgan Freeman",
+        "Andrea Riseborough"
+      ],
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "description": "Jack Harper is one of the last few drone repairmen stationed on Earth. Part of a massive operation to extract vital resources after decades of war with a terrifying threat known as the Scavs, Jack’s mission is nearly complete. His existence is brought crashing down when he rescues a beautiful stranger from a downed spacecraft. Her arrival triggers a chain of events that forces him to question everything he knows and puts the fate of humanity in his hands.",
+      "trailers": [
+        {
+          "source": "tx6_JMDFfWI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0387564",
+      "type": "movie",
+      "name": "Saw",
+      "poster": "https://images.metahub.space/poster/medium/tt0387564/img",
+      "background": "https://images.metahub.space/background/medium/tt0387564/img",
+      "releaseInfo": "2004",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Cary Elwes",
+        "Leigh Whannell",
+        "Danny Glover"
+      ],
+      "director": [
+        "James Wan"
+      ],
+      "description": "Two men wake up to find themselves shackled in a grimy, abandoned bathroom. As they struggle to comprehend their predicament, they discover a disturbing tape left behind by the sadistic mastermind known as Jigsaw. With a chilling voice and cryptic instructions, Jigsaw informs them that they must partake in a gruesome game in order to secure their freedom.",
+      "trailers": [
+        {
+          "source": "0bHDblokwv0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0409459",
+      "type": "movie",
+      "name": "Watchmen",
+      "poster": "https://images.metahub.space/poster/medium/tt0409459/img",
+      "background": "https://images.metahub.space/background/medium/tt0409459/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Jackie Earle Haley",
+        "Patrick Wilson",
+        "Carla Gugino"
+      ],
+      "director": [
+        "Zack Snyder"
+      ],
+      "description": "In a gritty and alternate 1985, the glory days of costumed vigilantes have been brought to a close by a government crackdown. But after one of the masked veterans is brutally murdered, an investigation into the killer is initiated. The reunited heroes set out to prevent their own destruction, but in doing so they uncover a sinister plot that puts all of humanity in grave danger.",
+      "trailers": [
+        {
+          "source": "89xoXmHgG00",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Hereditary",
+      "poster": "https://images.metahub.space/poster/medium/tt7784604/img",
+      "background": "https://images.metahub.space/background/medium/tt7784604/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Toni Collette",
+        "Milly Shapiro",
+        "Gabriel Byrne"
+      ],
+      "director": [
+        "Ari Aster"
+      ],
+      "description": "After the death of a secretive grandmother, a family is stalked by something she left behind.",
+      "trailers": [
+        {
+          "source": "MJNR58zaStE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0440963",
+      "type": "movie",
+      "name": "The Bourne Ultimatum",
+      "poster": "https://images.metahub.space/poster/medium/tt0440963/img",
+      "background": "https://images.metahub.space/background/medium/tt0440963/img",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Matt Damon",
+        "Edgar Ramírez",
+        "Joan Allen"
+      ],
+      "director": [
+        "Paul Greengrass"
+      ],
+      "description": "Bourne is brought out of hiding once again by reporter Simon Ross who is trying to unveil Operation Blackbriar, an upgrade to Project Treadstone, in a series of newspaper columns. Information from the reporter stirs a new set of memories, and Bourne must finally uncover his dark past while dodging The Company's best efforts to eradicate him.",
+      "trailers": [
+        {
+          "source": "ohkW_xbPl9A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0117571",
+      "type": "movie",
+      "name": "Scream",
+      "poster": "https://images.metahub.space/poster/medium/tt0117571/img",
+      "background": "https://images.metahub.space/background/medium/tt0117571/img",
+      "releaseInfo": "1996",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Neve Campbell",
+        "Courteney Cox",
+        "David Arquette"
+      ],
+      "director": [
+        "Wes Craven"
+      ],
+      "description": "A masked killer who loves horror movies targets a teenager a year after her mother's murder.",
+      "trailers": [
+        {
+          "source": "U0LETmDvuXc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4263482",
+      "type": "movie",
+      "name": "The Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt4263482/img",
+      "background": "https://images.metahub.space/background/medium/tt4263482/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Anya Taylor-Joy",
+        "Ralph Ineson",
+        "Kate Dickie"
+      ],
+      "director": [
+        "Robert Eggers"
+      ],
+      "description": "In 1630s New England, a banished Puritan family is torn apart by fear of witchcraft.",
+      "trailers": [
+        {
+          "source": "97OQ7MQC5Ck",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26443597",
+      "type": "movie",
+      "name": "Zootopia 2",
+      "poster": "https://images.metahub.space/poster/medium/tt26443597/img",
+      "background": "https://images.metahub.space/background/medium/tt26443597/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Ginnifer Goodwin",
+        "Jason Bateman",
+        "Ke Huy Quan"
+      ],
+      "director": [
+        "Jared Bush",
+        "Byron Howard"
+      ],
+      "description": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
+      "trailers": [
+        {
+          "source": "sEgPQ7HKoBA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1219289",
+      "type": "movie",
+      "name": "Limitless",
+      "poster": "https://images.metahub.space/poster/medium/tt1219289/img",
+      "background": "https://images.metahub.space/background/medium/tt1219289/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Bradley Cooper",
+        "Anna Friel",
+        "Abbie Cornish"
+      ],
+      "director": [
+        "Neil Burger"
+      ],
+      "description": "The life of an unsuccessful writer is transformed by a top-secret 'smart drug' that allows him to use 100% of his brain and become a perfect version of himself. His enhanced abilities soon attract shadowy forces that threaten his new life.",
+      "trailers": [
+        {
+          "source": "4TLppsfzQH8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0382625",
+      "type": "movie",
+      "name": "The Da Vinci Code",
+      "poster": "https://images.metahub.space/poster/medium/tt0382625/img",
+      "background": "https://images.metahub.space/background/medium/tt0382625/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Tom Hanks",
+        "Audrey Tautou",
+        "Jean Reno"
+      ],
+      "director": [
+        "Ron Howard"
+      ],
+      "description": "A murder in Paris’ Louvre Museum and cryptic clues in some of Leonardo da Vinci’s most famous paintings lead to the discovery of a religious mystery. For 2,000 years a secret society closely guards information that — should it come to light — could rock the very foundations of Christianity.",
+      "trailers": [
+        {
+          "source": "Xy6aVei3Mnk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114746",
+      "type": "movie",
+      "name": "12 Monkeys",
+      "poster": "https://images.metahub.space/poster/medium/tt0114746/img",
+      "background": "https://images.metahub.space/background/medium/tt0114746/img",
+      "releaseInfo": "1996",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Bruce Willis",
+        "Madeleine Stowe",
+        "Brad Pitt"
+      ],
+      "director": [
+        "Terry Gilliam"
+      ],
+      "description": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease.",
+      "trailers": [
+        {
+          "source": "Xwh1xBzsc1Q",
           "type": "Trailer"
         }
       ]
@@ -321,283 +1208,6 @@
       "trailers": [
         {
           "source": "W7NktJhrRYQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5362988",
-      "type": "movie",
-      "name": "Wind River",
-      "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
-      "background": "https://images.metahub.space/background/medium/tt5362988/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Elizabeth Olsen",
-        "Jeremy Renner",
-        "Graham Greene",
-        "Kelsey Asbille",
-        "Julia Jones"
-      ],
-      "director": [
-        "Taylor Sheridan"
-      ],
-      "description": "A wildlife tracker and an FBI agent investigate a death on a Wyoming reservation.",
-      "trailers": [
-        {
-          "source": "E0qRHABxvfc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1568346",
-      "type": "movie",
-      "name": "The Girl with the Dragon Tattoo",
-      "poster": "https://images.metahub.space/poster/medium/tt1568346/img",
-      "background": "https://images.metahub.space/background/medium/tt1568346/img",
-      "releaseInfo": "2011",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Daniel Craig",
-        "Rooney Mara",
-        "Christopher Plummer"
-      ],
-      "director": [
-        "David Fincher"
-      ],
-      "description": "A journalist and a troubled hacker investigate a disappearance from forty years earlier.",
-      "trailers": [
-        {
-          "source": "svucpVzRBD4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0071877",
-      "type": "movie",
-      "name": "Murder on the Orient Express",
-      "poster": "https://images.metahub.space/poster/medium/tt0071877/img",
-      "background": "https://images.metahub.space/background/medium/tt0071877/img",
-      "releaseInfo": "1974",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Albert Finney",
-        "Lauren Bacall",
-        "Ingrid Bergman",
-        "Sean Connery",
-        "Martin Balsam"
-      ],
-      "director": [
-        "Sidney Lumet"
-      ],
-      "description": "Hercule Poirot questions a carriage full of suspects after a passenger is killed on a snowbound train.",
-      "trailers": [
-        {
-          "source": "E-YJjWoanCo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0088930",
-      "type": "movie",
-      "name": "Clue",
-      "poster": "https://images.metahub.space/poster/medium/tt0088930/img",
-      "background": "https://images.metahub.space/background/medium/tt0088930/img",
-      "releaseInfo": "1985",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Eileen Brennan",
-        "Tim Curry",
-        "Madeline Kahn",
-        "Christopher Lloyd",
-        "Michael McKean"
-      ],
-      "director": [
-        "Jonathan Lynn"
-      ],
-      "description": "Six guests with something to hide gather at a mansion where the host turns up dead.",
-      "trailers": [
-        {
-          "source": "KEXdWfsKZ1k",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0033870",
-      "type": "movie",
-      "name": "The Maltese Falcon",
-      "poster": "https://images.metahub.space/poster/medium/tt0033870/img",
-      "background": "https://images.metahub.space/background/medium/tt0033870/img",
-      "releaseInfo": "1941",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Film-Noir"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Humphrey Bogart",
-        "Mary Astor",
-        "Gladys George",
-        "Peter Lorre",
-        "Barton MacLane"
-      ],
-      "director": [
-        "John Huston"
-      ],
-      "description": "Private eye Sam Spade is drawn into a ruthless hunt for a jewelled statuette.",
-      "trailers": [
-        {
-          "source": "Yv-BPuqhW9U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0037008",
-      "type": "movie",
-      "name": "Laura",
-      "poster": "https://images.metahub.space/poster/medium/tt0037008/img",
-      "background": "https://images.metahub.space/background/medium/tt0037008/img",
-      "releaseInfo": "1944",
-      "genres": [
-        "Drama",
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Gene Tierney",
-        "Dana Andrews",
-        "Clifton Webb",
-        "Vincent Price",
-        "Judith Anderson"
-      ],
-      "director": [
-        "Otto Preminger",
-        "Rouben Mamoulian"
-      ],
-      "description": "A detective investigating the murder of an advertising executive falls for her portrait.",
-      "trailers": [
-        {
-          "source": "KgGtRJY516E",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0041959",
-      "type": "movie",
-      "name": "The Third Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
-      "background": "https://images.metahub.space/background/medium/tt0041959/img",
-      "releaseInfo": "1949",
-      "genres": [
-        "Drama",
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Orson Welles",
-        "Joseph Cotten",
-        "Alida Valli",
-        "Trevor Howard"
-      ],
-      "director": [
-        "Carol Reed"
-      ],
-      "description": "In postwar Vienna, a writer looks into the death of an old friend and finds the story does not add up.",
-      "trailers": [
-        {
-          "source": "Y7nwySBGqCo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0166924",
-      "type": "movie",
-      "name": "Mulholland Drive",
-      "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
-      "background": "https://images.metahub.space/background/medium/tt0166924/img",
-      "releaseInfo": "2001",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Naomi Watts",
-        "Laura Harring",
-        "Justin Theroux",
-        "Jeanne Bates",
-        "Dan Birnbaum"
-      ],
-      "director": [
-        "David Lynch"
-      ],
-      "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood.",
-      "trailers": [
-        {
-          "source": "3oa64ktrwKY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0091605",
-      "type": "movie",
-      "name": "The Name of the Rose",
-      "poster": "https://images.metahub.space/poster/medium/tt0091605/img",
-      "background": "https://images.metahub.space/background/medium/tt0091605/img",
-      "releaseInfo": "1986",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Sean Connery",
-        "Christian Slater",
-        "Helmut Qualtinger",
-        "Elya Baskin",
-        "Michael Lonsdale"
-      ],
-      "director": [
-        "Jean-Jacques Annaud"
-      ],
-      "description": "A Franciscan friar investigates a string of deaths at a medieval abbey.",
-      "trailers": [
-        {
-          "source": "BX2u0cxj-KU",
           "type": "Trailer"
         }
       ]
@@ -634,32 +1244,498 @@
       ]
     },
     {
-      "id": "tt0280707",
+      "id": "tt0047396",
       "type": "movie",
-      "name": "Gosford Park",
-      "poster": "https://images.metahub.space/poster/medium/tt0280707/img",
-      "background": "https://images.metahub.space/background/medium/tt0280707/img",
+      "name": "Rear Window",
+      "poster": "https://images.metahub.space/poster/medium/tt0047396/img",
+      "background": "https://images.metahub.space/background/medium/tt0047396/img",
+      "releaseInfo": "1954",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "James Stewart",
+        "Grace Kelly",
+        "Wendell Corey",
+        "Thelma Ritter"
+      ],
+      "director": [
+        "Alfred Hitchcock"
+      ],
+      "description": "Stuck at home with a broken leg, a photographer becomes sure that a neighbour has committed murder.",
+      "trailers": [
+        {
+          "source": "iZOTTxwzyMU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0166924",
+      "type": "movie",
+      "name": "Mulholland Drive",
+      "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
+      "background": "https://images.metahub.space/background/medium/tt0166924/img",
       "releaseInfo": "2001",
       "genres": [
-        "Comedy",
         "Drama",
-        "Mystery"
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Naomi Watts",
+        "Laura Harring",
+        "Justin Theroux",
+        "Jeanne Bates",
+        "Dan Birnbaum"
+      ],
+      "director": [
+        "David Lynch"
+      ],
+      "description": "A hopeful actress and a woman with no memory follow a mystery through a dreamlike Hollywood.",
+      "trailers": [
+        {
+          "source": "3oa64ktrwKY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11564570",
+      "type": "movie",
+      "name": "Glass Onion",
+      "poster": "https://images.metahub.space/poster/medium/tt11564570/img",
+      "background": "https://images.metahub.space/background/medium/tt11564570/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Daniel Craig",
+        "Edward Norton",
+        "Kate Hudson",
+        "Dave Bautista",
+        "Janelle Monáe"
+      ],
+      "director": [
+        "Rian Johnson"
+      ],
+      "description": "Detective Benoit Blanc joins a tech billionaire's friends for a murder game on a Greek island.",
+      "trailers": [
+        {
+          "source": "gj5ibYSz8C0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1464335",
+      "type": "movie",
+      "name": "Uncharted",
+      "poster": "https://images.metahub.space/poster/medium/tt1464335/img",
+      "background": "https://images.metahub.space/background/medium/tt1464335/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure"
       ],
       "imdbRating": "6.8",
       "cast": [
-        "Maggie Smith",
-        "Ryan Phillippe",
-        "Michael Gambon",
-        "Kristin Scott Thomas",
-        "Camilla Rutherford"
+        "Tom Holland",
+        "Mark Wahlberg",
+        "Antonio Banderas"
       ],
       "director": [
-        "Robert Altman"
+        "Ruben Fleischer"
       ],
-      "description": "A murder interrupts a weekend shooting party at an English country house in 1932.",
+      "description": "A young street-smart, Nathan Drake and his wisecracking partner Victor “Sully” Sullivan embark on a dangerous pursuit of “the greatest treasure never found” while also tracking clues that may lead to Nathan’s long-lost brother.",
       "trailers": [
         {
-          "source": "o0m00hg1PKY",
+          "source": "l-LD16Yzi2c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3235888",
+      "type": "movie",
+      "name": "It Follows",
+      "poster": "https://images.metahub.space/poster/medium/tt3235888/img",
+      "background": "https://images.metahub.space/background/medium/tt3235888/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Maika Monroe",
+        "Keir Gilchrist",
+        "Olivia Luccardi"
+      ],
+      "director": [
+        "David Robert Mitchell"
+      ],
+      "description": "After a sexual encounter, a teenager is followed by something that never stops walking toward her.",
+      "trailers": [
+        {
+          "source": "zoNa1WH3GR8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27543632",
+      "type": "movie",
+      "name": "The Housemaid",
+      "poster": "https://images.metahub.space/poster/medium/tt27543632/img",
+      "background": "https://images.metahub.space/background/medium/tt27543632/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Sydney Sweeney",
+        "Amanda Seyfried",
+        "Brandon Sklenar"
+      ],
+      "director": [
+        "Paul Feig"
+      ],
+      "description": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
+      "trailers": [
+        {
+          "source": "BqWH0KDqm3U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1515091",
+      "type": "movie",
+      "name": "Sherlock Holmes: A Game of Shadows",
+      "poster": "https://images.metahub.space/poster/medium/tt1515091/img",
+      "background": "https://images.metahub.space/background/medium/tt1515091/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Robert Downey Jr.",
+        "Jude Law",
+        "Jared Harris"
+      ],
+      "director": [
+        "Guy Ritchie"
+      ],
+      "description": "There is a new criminal mastermind at large (Professor Moriarty) and not only is he Holmes’ intellectual equal, but his capacity for evil and lack of conscience may give him an advantage over the detective.",
+      "trailers": [
+        {
+          "source": "amE1MxxRUFI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3402236",
+      "type": "movie",
+      "name": "Murder on the Orient Express",
+      "poster": "https://images.metahub.space/poster/medium/tt3402236/img",
+      "background": "https://images.metahub.space/background/medium/tt3402236/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Kenneth Branagh",
+        "Penélope Cruz",
+        "Willem Dafoe"
+      ],
+      "director": [
+        "Kenneth Branagh"
+      ],
+      "description": "Genius Belgian detective Hercule Poirot investigates the murder of an American tycoon aboard the Orient Express train.",
+      "trailers": [
+        {
+          "source": "z68frP9Q7XA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0945513",
+      "type": "movie",
+      "name": "Source Code",
+      "poster": "https://images.metahub.space/poster/medium/tt0945513/img",
+      "background": "https://images.metahub.space/background/medium/tt0945513/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Michelle Monaghan",
+        "Vera Farmiga"
+      ],
+      "director": [
+        "Duncan Jones"
+      ],
+      "description": "A soldier relives the last eight minutes before a train bombing until he can find the bomber.",
+      "trailers": [
+        {
+          "source": "0dafmG_c8kc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0118971",
+      "type": "movie",
+      "name": "The Devil's Advocate",
+      "poster": "https://images.metahub.space/poster/medium/tt0118971/img",
+      "background": "https://images.metahub.space/background/medium/tt0118971/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Keanu Reeves",
+        "Al Pacino",
+        "Charlize Theron"
+      ],
+      "director": [
+        "Taylor Hackford"
+      ],
+      "description": "Aspiring Florida defense lawyer Kevin Lomax accepts a job at a New York law firm. With the stakes getting higher every case, Kevin quickly learns that his boss has something far more evil planned.",
+      "trailers": [
+        {
+          "source": "etrZJJC4ox8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0052357",
+      "type": "movie",
+      "name": "Vertigo",
+      "poster": "https://images.metahub.space/poster/medium/tt0052357/img",
+      "background": "https://images.metahub.space/background/medium/tt0052357/img",
+      "releaseInfo": "1958",
+      "genres": [
+        "Mystery",
+        "Romance",
+        "Thriller"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "James Stewart",
+        "Kim Novak",
+        "Barbara Bel Geddes",
+        "Tom Helmore"
+      ],
+      "director": [
+        "Alfred Hitchcock"
+      ],
+      "description": "A retired detective with a fear of heights becomes obsessed with the woman he is hired to follow.",
+      "trailers": [
+        {
+          "source": "UHhsEYDg8GI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4857264",
+      "type": "movie",
+      "name": "The Invisible Guest",
+      "poster": "https://images.metahub.space/poster/medium/tt4857264/img",
+      "background": "https://images.metahub.space/background/medium/tt4857264/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Mario Casas",
+        "Ana Wagener",
+        "Jose Coronado"
+      ],
+      "director": [
+        "Oriol Paulo"
+      ],
+      "description": "Barcelona, Spain. Adrián Doria, a young and successful businessman accused of murder, meets one night with Virginia Goodman, an expert interrogation lawyer, in order to devise a defense strategy.",
+      "trailers": [
+        {
+          "source": "epCg2RbyF80",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26581740",
+      "type": "movie",
+      "name": "Weapons",
+      "poster": "https://images.metahub.space/poster/medium/tt26581740/img",
+      "background": "https://images.metahub.space/background/medium/tt26581740/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Julia Garner",
+        "Josh Brolin",
+        "Alden Ehrenreich"
+      ],
+      "director": [
+        "Zach Cregger"
+      ],
+      "description": "Seventeen children from the same class vanish from their homes at the same minute of the night.",
+      "trailers": [
+        {
+          "source": "QKHySfXqN0I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0217869",
+      "type": "movie",
+      "name": "Unbreakable",
+      "poster": "https://images.metahub.space/poster/medium/tt0217869/img",
+      "background": "https://images.metahub.space/background/medium/tt0217869/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Bruce Willis",
+        "Samuel L. Jackson",
+        "Robin Wright"
+      ],
+      "director": [
+        "M. Night Shyamalan"
+      ],
+      "description": "An ordinary man makes an extraordinary discovery when a train accident leaves his fellow passengers dead — and him unscathed. The answer to this mystery could lie with the mysterious Elijah Price, a man who suffers from a disease that renders his bones as fragile as glass.",
+      "trailers": [
+        {
+          "source": "faVXsGSC1AY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5442430",
+      "type": "movie",
+      "name": "Life",
+      "poster": "https://images.metahub.space/poster/medium/tt5442430/img",
+      "background": "https://images.metahub.space/background/medium/tt5442430/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Rebecca Ferguson",
+        "Ryan Reynolds"
+      ],
+      "director": [
+        "Daniel Espinosa"
+      ],
+      "description": "The six-member crew of the International Space Station is tasked with studying a sample from Mars that may be the first proof of extra-terrestrial life, which proves more intelligent than ever expected.",
+      "trailers": [
+        {
+          "source": "cuA-xqBw4jE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1568346",
+      "type": "movie",
+      "name": "The Girl with the Dragon Tattoo",
+      "poster": "https://images.metahub.space/poster/medium/tt1568346/img",
+      "background": "https://images.metahub.space/background/medium/tt1568346/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "A journalist and a troubled hacker investigate a disappearance from forty years earlier.",
+      "trailers": [
+        {
+          "source": "svucpVzRBD4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0119174",
+      "type": "movie",
+      "name": "The Game",
+      "poster": "https://images.metahub.space/poster/medium/tt0119174/img",
+      "background": "https://images.metahub.space/background/medium/tt0119174/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Michael Douglas",
+        "Deborah Kara Unger",
+        "Sean Penn"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "In honor of his birthday, San Francisco banker Nicholas Van Orton, a financial genius and a cold-hearted loner, receives an unusual present from his younger brother, Conrad: a gift certificate to play a unique kind of game. In nary a nanosecond, Nicholas finds himself consumed by a dangerous set of ever-changing rules, unable to distinguish where the charade ends and reality begins.",
+      "trailers": [
+        {
+          "source": "9KXxG-KjfUc",
           "type": "Trailer"
         }
       ]

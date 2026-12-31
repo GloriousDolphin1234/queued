@@ -8,61 +8,134 @@
     "collection": {
       "items": [
         {
-          "id": "tt8111088",
+          "id": "tt0096697",
           "type": "series",
-          "name": "The Mandalorian",
-          "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
-          "background": "https://images.metahub.space/background/medium/tt8111088/img",
-          "releaseInfo": "2019–2023",
+          "name": "The Simpsons",
+          "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+          "background": "https://images.metahub.space/background/medium/tt0096697/img",
+          "releaseInfo": "1989–",
           "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
+            "Animation",
+            "Comedy"
           ],
-          "imdbRating": "8.4",
+          "imdbRating": "8.0",
           "cast": [
-            "Pedro Pascal",
-            "Chris Bartlett",
-            "Katee Sackhoff",
-            "Carl Weathers"
+            "Dan Castellaneta",
+            "Nancy Cartwright",
+            "Julie Kavner"
           ],
-          "director": [
-            "Jon Favreau"
-          ],
-          "description": "A lone bounty hunter protects a small child who is strong with the Force.",
+          "director": [],
+          "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
           "trailers": [
             {
-              "source": "XmI7WKrAtqs",
+              "source": "_jgYEYERYFQ",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt9253284",
+          "id": "tt23112594",
           "type": "series",
-          "name": "Andor",
-          "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
-          "background": "https://images.metahub.space/background/medium/tt9253284/img",
-          "releaseInfo": "2022–2025",
+          "name": "VisionQuest",
+          "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
+          "background": "https://images.metahub.space/background/medium/tt23112594/img",
+          "releaseInfo": "2026",
           "genres": [
-            "Adventure",
-            "Drama",
-            "Fantasy"
+            "Action"
           ],
-          "imdbRating": "8.3",
+          "imdbRating": "8.1",
           "cast": [
-            "Diego Luna",
-            "Denise Gough",
-            "Stellan Skarsgård",
-            "Kyle Soller"
+            "Paul Bettany",
+            "James Spader",
+            "Ruaridh Mollica"
           ],
-          "director": [
-            "Tony Gilroy"
-          ],
-          "description": "A thief becomes a rebel in the years before the fight against the Empire began in earnest.",
+          "director": [],
+          "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
           "trailers": [
             {
-              "source": "PboKpnin_Wg",
+              "source": "sXKnmgmbkoE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13622776",
+          "type": "series",
+          "name": "Ahsoka",
+          "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+          "background": "https://images.metahub.space/background/medium/tt13622776/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Rosario Dawson",
+            "Natasha Liu Bordizzo",
+            "Mary Elizabeth Winstead"
+          ],
+          "director": [],
+          "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
+          "trailers": [
+            {
+              "source": "J_1EXWNETiI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt12324366",
+          "type": "series",
+          "name": "Percy Jackson and the Olympians",
+          "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
+          "background": "https://images.metahub.space/background/medium/tt12324366/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Family"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Walker Scobell",
+            "Leah Sava' Jeffries",
+            "Aryan Simhadri",
+            "Charlie Bushnell"
+          ],
+          "director": [],
+          "description": "A twelve-year-old finds out he is the son of a Greek god and is accused of stealing Zeus's lightning bolt.",
+          "trailers": [
+            {
+              "source": "yT1ng2tiwLA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt18923754",
+          "type": "series",
+          "name": "Daredevil: Born Again",
+          "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
+          "background": "https://images.metahub.space/background/medium/tt18923754/img",
+          "releaseInfo": "2025–2027",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Charlie Cox",
+            "Vincent D'Onofrio",
+            "Arty Froushan"
+          ],
+          "director": [],
+          "description": "Matt Murdock's work as a lawyer collides with Wilson Fisk's run for mayor of New York.",
+          "trailers": [
+            {
+              "source": "7xALolZzhSM",
               "type": "Trailer"
             }
           ]
@@ -98,6 +171,90 @@
           ]
         },
         {
+          "id": "tt0168366",
+          "type": "series",
+          "name": "Pokémon",
+          "poster": "https://images.metahub.space/poster/medium/tt0168366/img",
+          "background": "https://images.metahub.space/background/medium/tt0168366/img",
+          "releaseInfo": "1997–2023",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Ikue Otani",
+            "Rica Matsumoto",
+            "Megumi Hayashibara"
+          ],
+          "director": [],
+          "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
+          "trailers": [
+            {
+              "source": "kfgfQPA6oPI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2580046",
+          "type": "series",
+          "name": "Miraculous: Tales of Ladybug & Cat Noir",
+          "poster": "https://images.metahub.space/poster/medium/tt2580046/img",
+          "background": "https://images.metahub.space/background/medium/tt2580046/img",
+          "releaseInfo": "2015–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Anouck Hautbois",
+            "Benjamin Bollen",
+            "Bryce Papenbrook"
+          ],
+          "director": [],
+          "description": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes Ladybug and Cat Noir. But neither hero knows the other's true identity — or that they're classmates!",
+          "trailers": [
+            {
+              "source": "Eo73DkyXywE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8111088",
+          "type": "series",
+          "name": "The Mandalorian",
+          "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
+          "background": "https://images.metahub.space/background/medium/tt8111088/img",
+          "releaseInfo": "2019–2023",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "8.4",
+          "cast": [
+            "Pedro Pascal",
+            "Chris Bartlett",
+            "Katee Sackhoff",
+            "Carl Weathers"
+          ],
+          "director": [
+            "Jon Favreau"
+          ],
+          "description": "A lone bounty hunter protects a small child who is strong with the Force.",
+          "trailers": [
+            {
+              "source": "XmI7WKrAtqs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt9140560",
           "type": "series",
           "name": "WandaVision",
@@ -125,114 +282,246 @@
           ]
         },
         {
-          "id": "tt16026746",
+          "id": "tt0212671",
           "type": "series",
-          "name": "X-Men '97",
-          "poster": "https://images.metahub.space/poster/medium/tt16026746/img",
-          "background": "https://images.metahub.space/background/medium/tt16026746/img",
-          "releaseInfo": "2024–",
+          "name": "Malcolm in the Middle",
+          "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
+          "background": "https://images.metahub.space/background/medium/tt0212671/img",
+          "releaseInfo": "2000–2006",
           "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
+            "Comedy",
+            "Drama",
+            "Family"
           ],
-          "imdbRating": "8.7",
+          "imdbRating": "8.5",
           "cast": [
-            "Terri Douglas",
-            "Ray Chase",
-            "George Buza",
-            "Ross Marquand"
+            "Frankie Muniz",
+            "Bryan Cranston",
+            "Justin Berfield"
           ],
-          "director": [
-            "Stan Lee",
-            "Beau DeMayo"
-          ],
-          "description": "The X-Men face a new future after losing Professor Xavier.",
+          "director": [],
+          "description": "A gifted young teen tries to survive life with his dimwitted, dysfunctional family.",
           "trailers": [
             {
-              "source": "pv3Ss8o9gGQ",
+              "source": "o6gPg-P5FPg",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt18923754",
+          "id": "tt2364582",
           "type": "series",
-          "name": "Daredevil: Born Again",
-          "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
-          "background": "https://images.metahub.space/background/medium/tt18923754/img",
-          "releaseInfo": "2025–2027",
+          "name": "Agents of S.H.I.E.L.D.",
+          "poster": "https://images.metahub.space/poster/medium/tt2364582/img",
+          "background": "https://images.metahub.space/background/medium/tt2364582/img",
+          "releaseInfo": "2013–2020",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Clark Gregg",
+            "Ming-Na Wen",
+            "Brett Dalton"
+          ],
+          "director": [],
+          "description": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary.",
+          "trailers": [
+            {
+              "source": "T3T-evQZiQo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3322312",
+          "type": "series",
+          "name": "Daredevil",
+          "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+          "background": "https://images.metahub.space/background/medium/tt3322312/img",
+          "releaseInfo": "2015–2018",
           "genres": [
             "Action",
             "Crime",
             "Drama"
           ],
-          "imdbRating": "8.1",
+          "imdbRating": "8.2",
           "cast": [
             "Charlie Cox",
             "Vincent D'Onofrio",
-            "Arty Froushan"
+            "Deborah Ann Woll"
           ],
           "director": [],
-          "description": "Matt Murdock's work as a lawyer collides with Wilson Fisk's run for mayor of New York.",
+          "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
           "trailers": [
             {
-              "source": "7xALolZzhSM",
+              "source": "jAy6NJ_D5vU",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt12324366",
+          "id": "tt10168312",
           "type": "series",
-          "name": "Percy Jackson and the Olympians",
-          "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
-          "background": "https://images.metahub.space/background/medium/tt12324366/img",
-          "releaseInfo": "2023–",
+          "name": "What If...?",
+          "poster": "https://images.metahub.space/poster/medium/tt10168312/img",
+          "background": "https://images.metahub.space/background/medium/tt10168312/img",
+          "releaseInfo": "2021–2024",
           "genres": [
+            "Animation",
             "Action",
-            "Adventure",
-            "Family"
+            "Adventure"
           ],
-          "imdbRating": "7.3",
+          "imdbRating": "8.0",
           "cast": [
-            "Walker Scobell",
-            "Leah Sava' Jeffries",
-            "Aryan Simhadri",
-            "Charlie Bushnell"
+            "Jeffrey Wright",
+            "Terri Douglas",
+            "Matthew Wood"
           ],
           "director": [],
-          "description": "A twelve-year-old finds out he is the son of a Greek god and is accused of stealing Zeus's lightning bolt.",
+          "description": "Animated tales imagine how events in the Marvel universe could have turned out differently.",
           "trailers": [
             {
-              "source": "yT1ng2tiwLA",
+              "source": "4iLVoEg9aLk",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt13622776",
+          "id": "tt1865718",
           "type": "series",
-          "name": "Ahsoka",
-          "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
-          "background": "https://images.metahub.space/background/medium/tt13622776/img",
-          "releaseInfo": "2023–",
+          "name": "Gravity Falls",
+          "poster": "https://images.metahub.space/poster/medium/tt1865718/img",
+          "background": "https://images.metahub.space/background/medium/tt1865718/img",
+          "releaseInfo": "2012–2016",
           "genres": [
-            "Action",
+            "Animation",
             "Adventure",
-            "Fantasy"
+            "Comedy"
+          ],
+          "imdbRating": "8.6",
+          "cast": [
+            "Jason Ritter",
+            "Alex Hirsch",
+            "Kristen Schaal"
+          ],
+          "director": [],
+          "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon.",
+          "trailers": [
+            {
+              "source": "VviwUvs3hd0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1843230",
+          "type": "series",
+          "name": "Once Upon a Time",
+          "poster": "https://images.metahub.space/poster/medium/tt1843230/img",
+          "background": "https://images.metahub.space/background/medium/tt1843230/img",
+          "releaseInfo": "2011–2018",
+          "genres": [
+            "Adventure",
+            "Fantasy",
+            "Romance"
           ],
           "imdbRating": "7.4",
           "cast": [
-            "Rosario Dawson",
-            "Natasha Liu Bordizzo",
-            "Mary Elizabeth Winstead"
+            "Ginnifer Goodwin",
+            "Jennifer Morrison",
+            "Lana Parrilla"
           ],
           "director": [],
-          "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
+          "description": "There is a town in Maine where every story book character you've ever known is trapped between two worlds, victims of a powerful curse. Only one knows the truth and only one can break the spell.",
           "trailers": [
             {
-              "source": "J_1EXWNETiI",
+              "source": "Rga4rp4j5TY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt9208876",
+          "type": "series",
+          "name": "The Falcon and the Winter Soldier",
+          "poster": "https://images.metahub.space/poster/medium/tt9208876/img",
+          "background": "https://images.metahub.space/background/medium/tt9208876/img",
+          "releaseInfo": "2021",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Anthony Mackie",
+            "Sebastian Stan",
+            "Wyatt Russell"
+          ],
+          "director": [
+            "Malcolm Spellman"
+          ],
+          "description": "Sam Wilson and Bucky Barnes team up in a world that has lost Captain America.",
+          "trailers": [
+            {
+              "source": "IWBsDaFWyTE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt5675620",
+          "type": "series",
+          "name": "The Punisher",
+          "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
+          "background": "https://images.metahub.space/background/medium/tt5675620/img",
+          "releaseInfo": "2017–2019",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Jon Bernthal",
+            "Amber Rose Revah",
+            "Ben Barnes"
+          ],
+          "director": [],
+          "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+          "trailers": [
+            {
+              "source": "s4QV6OZdmWY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0458290",
+          "type": "series",
+          "name": "Star Wars: The Clone Wars",
+          "poster": "https://images.metahub.space/poster/medium/tt0458290/img",
+          "background": "https://images.metahub.space/background/medium/tt0458290/img",
+          "releaseInfo": "2008–2020",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Tom Kane",
+            "Dee Bradley Baker",
+            "Matt Lanter"
+          ],
+          "director": [],
+          "description": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists.",
+          "trailers": [
+            {
+              "source": "ZLW2jkd6E7g",
               "type": "Trailer"
             }
           ]
@@ -294,28 +583,316 @@
           ]
         },
         {
-          "id": "tt15571732",
+          "id": "tt9253284",
           "type": "series",
-          "name": "Agatha All Along",
-          "poster": "https://images.metahub.space/poster/medium/tt15571732/img",
-          "background": "https://images.metahub.space/background/medium/tt15571732/img",
-          "releaseInfo": "2024",
+          "name": "Andor",
+          "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+          "background": "https://images.metahub.space/background/medium/tt9253284/img",
+          "releaseInfo": "2022–2025",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Diego Luna",
+            "Denise Gough",
+            "Stellan Skarsgård",
+            "Kyle Soller"
+          ],
+          "director": [
+            "Tony Gilroy"
+          ],
+          "description": "A thief becomes a rebel in the years before the fight against the Empire began in earnest.",
+          "trailers": [
+            {
+              "source": "PboKpnin_Wg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0852863",
+          "type": "series",
+          "name": "Phineas and Ferb",
+          "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
+          "background": "https://images.metahub.space/background/medium/tt0852863/img",
+          "releaseInfo": "2007–",
+          "genres": [
+            "Animation",
+            "Short",
+            "Action"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Vincent Martella",
+            "Dan Povenmire",
+            "Ashley French"
+          ],
+          "director": [],
+          "description": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
+          "trailers": [
+            {
+              "source": "th9hxCGH_ms",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1327801",
+          "type": "series",
+          "name": "Glee",
+          "poster": "https://images.metahub.space/poster/medium/tt1327801/img",
+          "background": "https://images.metahub.space/background/medium/tt1327801/img",
+          "releaseInfo": "2009–2015",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Music"
+          ],
+          "imdbRating": "6.8",
+          "cast": [
+            "Lea Michele",
+            "Jane Lynch",
+            "Matthew Morrison"
+          ],
+          "director": [],
+          "description": "In this musical comedy, optimistic high school teacher Will Schuester tries to refuel his own passion while reinventing the high school's glee club and challenging a group of outcasts to realize their star potential as they strive to outshine their singing competition while navigating the cruel halls of McKinley High.",
+          "trailers": [
+            {
+              "source": "KGSRXwnp0aE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2357547",
+          "type": "series",
+          "name": "Jessica Jones",
+          "poster": "https://images.metahub.space/poster/medium/tt2357547/img",
+          "background": "https://images.metahub.space/background/medium/tt2357547/img",
+          "releaseInfo": "2015–2019",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Krysten Ritter",
+            "Rachael Taylor",
+            "Eka Darville"
+          ],
+          "director": [],
+          "description": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City.",
+          "trailers": [
+            {
+              "source": "nWHUjuJ8zxE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8050756",
+          "type": "series",
+          "name": "The Owl House",
+          "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+          "background": "https://images.metahub.space/background/medium/tt8050756/img",
+          "releaseInfo": "2020–2023",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.7",
+          "cast": [
+            "Sarah-Nicole Robles",
+            "Alex Hirsch",
+            "Wendie Malick"
+          ],
+          "director": [],
+          "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King.",
+          "trailers": [
+            {
+              "source": "1W1FFiT51lg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2758770",
+          "type": "series",
+          "name": "Star vs. the Forces of Evil",
+          "poster": "https://images.metahub.space/poster/medium/tt2758770/img",
+          "background": "https://images.metahub.space/background/medium/tt2758770/img",
+          "releaseInfo": "2012–2019",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.4",
+          "cast": [
+            "Eden Sher",
+            "Adam McArthur",
+            "Grey DeLisle"
+          ],
+          "director": [],
+          "description": "Intergalactic warrior Star Butterfly arrives on Earth to live with the Diaz family. She continues to battle villains throughout the universe and high school, mainly to protect her extremely powerful wand, an object that still confuses her.",
+          "trailers": [
+            {
+              "source": "fnEDKISvZZ0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0103584",
+          "type": "series",
+          "name": "X-Men",
+          "poster": "https://images.metahub.space/poster/medium/tt0103584/img",
+          "background": "https://images.metahub.space/background/medium/tt0103584/img",
+          "releaseInfo": "1992–1997",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Cedric Smith",
+            "Cal Dodd",
+            "Lenore Zann"
+          ],
+          "director": [],
+          "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind.",
+          "trailers": [
+            {
+              "source": "gh0KJImjkqc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0112175",
+          "type": "series",
+          "name": "Spider-Man: The Animated Series",
+          "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
+          "background": "https://images.metahub.space/background/medium/tt0112175/img",
+          "releaseInfo": "1994–1998",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Christopher Daniel Barnes",
+            "Sara Ballantine",
+            "Edward Asner"
+          ],
+          "director": [],
+          "description": "Bitten by a neogenetic spider, Peter Parker develops spider-like superpowers. He uses these to fight crime while trying to balance it with the struggles of his personal life."
+        },
+        {
+          "id": "tt0101081",
+          "type": "series",
+          "name": "Dinosaurs",
+          "poster": "https://images.metahub.space/poster/medium/tt0101081/img",
+          "background": "https://images.metahub.space/background/medium/tt0101081/img",
+          "releaseInfo": "1991–1994",
+          "genres": [
+            "Comedy",
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Stuart Pankin",
+            "Allan Trautman",
+            "Jessica Walter"
+          ],
+          "director": [],
+          "description": "Dinosaurs follows the life of a family of dinosaurs, living in a modern world. They have TV's, fridges, microwaves, and every modern convenience."
+        },
+        {
+          "id": "tt7678620",
+          "type": "series",
+          "name": "Bluey",
+          "poster": "https://images.metahub.space/poster/medium/tt7678620/img",
+          "background": "https://images.metahub.space/background/medium/tt7678620/img",
+          "releaseInfo": "2018–",
+          "genres": [
+            "Animation",
+            "Short",
+            "Comedy"
+          ],
+          "imdbRating": "8.6",
+          "cast": [
+            "David McCormack",
+            "Melanie Zanetti",
+            "Brad Elliott"
+          ],
+          "director": [],
+          "description": "A playful puppy, her sister and their parents turn everyday life into games.",
+          "trailers": [
+            {
+              "source": "2ZtG5Ba6iT0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13668894",
+          "type": "series",
+          "name": "The Book of Boba Fett",
+          "poster": "https://images.metahub.space/poster/medium/tt13668894/img",
+          "background": "https://images.metahub.space/background/medium/tt13668894/img",
+          "releaseInfo": "2021–2022",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Temuera Morrison",
+            "Ming-Na Wen",
+            "Frank Trigg"
+          ],
+          "director": [],
+          "description": "A bounty hunter and an assassin try to take over the territory of Jabba the Hutt.",
+          "trailers": [
+            {
+              "source": "rOJ1cw6mohw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt10857160",
+          "type": "series",
+          "name": "She Hulk: Attorney at Law",
+          "poster": "https://images.metahub.space/poster/medium/tt10857160/img",
+          "background": "https://images.metahub.space/background/medium/tt10857160/img",
+          "releaseInfo": "2022",
           "genres": [
             "Action",
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "7.4",
+          "imdbRating": "6.0",
           "cast": [
-            "Kathryn Hahn",
-            "Joe Locke",
-            "Sasheer Zamata"
+            "Tatiana Maslany",
+            "Ginger Gonzaga",
+            "Malia Arrayah"
           ],
           "director": [],
-          "description": "A witch who has lost her powers gathers a coven and sets out on a dangerous road to regain them.",
+          "description": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered hulk.",
           "trailers": [
             {
-              "source": "ARulRbzM7Jw",
+              "source": "u7JsKhI2An0",
               "type": "Trailer"
             }
           ]
@@ -348,30 +925,230 @@
           ]
         },
         {
-          "id": "tt9208876",
+          "id": "tt3322314",
           "type": "series",
-          "name": "The Falcon and the Winter Soldier",
-          "poster": "https://images.metahub.space/poster/medium/tt9208876/img",
-          "background": "https://images.metahub.space/background/medium/tt9208876/img",
-          "releaseInfo": "2021",
+          "name": "Luke Cage",
+          "poster": "https://images.metahub.space/poster/medium/tt3322314/img",
+          "background": "https://images.metahub.space/background/medium/tt3322314/img",
+          "releaseInfo": "2016–2018",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "6.9",
+          "cast": [
+            "Mike Colter",
+            "Simone Missick",
+            "Theo Rossi"
+          ],
+          "director": [],
+          "description": "Given superstrength and durability by a sabotaged experiment, a wrongly accused man escapes prison to become a superhero for hire."
+        },
+        {
+          "id": "tt2930604",
+          "type": "series",
+          "name": "Star Wars Rebels",
+          "poster": "https://images.metahub.space/poster/medium/tt2930604/img",
+          "background": "https://images.metahub.space/background/medium/tt2930604/img",
+          "releaseInfo": "2014–2018",
+          "genres": [
+            "Action & Adventure",
+            "Animation",
+            "Sci-Fi & Fantasy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Freddie Prinze Jr.",
+            "Taylor Gray",
+            "Vanessa Marshall"
+          ],
+          "director": [],
+          "description": "Set between the events of Star Wars: Episodes III and IV, the story unfolds during a dark time when the evil Galactic Empire is tightening its grip of power on the galaxy. Imperial forces have occupied a remote planet and are ruining the lives of its people. The motley but clever crew of the starship Ghost — cowboy Jedi Kanan, ace pilot Hera, street-smart teenager Ezra, the “muscle” Zeb, warrior firebrand Sabine, and cantankerous old astromech droid Chopper — is among a select few who are brave enough to stand against the Empire. Together, they will face threatening new villains, encounter colorful adversaries, embark on thrilling adventures, and become heroes with the power to ignite a rebellion.",
+          "trailers": [
+            {
+              "source": "xg5YN3LAGw4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0383126",
+          "type": "series",
+          "name": "MythBusters",
+          "poster": "https://images.metahub.space/poster/medium/tt0383126/img",
+          "background": "https://images.metahub.space/background/medium/tt0383126/img",
+          "releaseInfo": "2003–2018",
+          "genres": [
+            "Documentary",
+            "Mystery",
+            "Reality-TV"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Robert Lee",
+            "Jamie Hyneman",
+            "Adam Savage"
+          ],
+          "director": [],
+          "description": "MythBusters is a science entertainment television program created and produced by Australia's Beyond Television Productions for the Discovery Channel. The show's hosts, special effects experts Adam Savage and Jamie Hyneman, use elements of the scientific method to test the validity of rumors, myths, movie scenes, adages, Internet videos, and news stories.",
+          "trailers": [
+            {
+              "source": "Hy265SKypYk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0278866",
+          "type": "series",
+          "name": "Kim Possible",
+          "poster": "https://images.metahub.space/poster/medium/tt0278866/img",
+          "background": "https://images.metahub.space/background/medium/tt0278866/img",
+          "releaseInfo": "2002–2007",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Christy Carlson Romano",
+            "Will Friedle",
+            "Nancy Cartwright"
+          ],
+          "director": [],
+          "description": "If there's danger or trouble, Kim Possible is there on the double to save the world from villains... and still make it home in time for cheerleading practice! Luckily, Kim has her sidekick Ron Stoppable and his pet naked mole-rat Rufus by her side."
+        },
+        {
+          "id": "tt3475734",
+          "type": "series",
+          "name": "Agent Carter",
+          "poster": "https://images.metahub.space/poster/medium/tt3475734/img",
+          "background": "https://images.metahub.space/background/medium/tt3475734/img",
+          "releaseInfo": "2015–2016",
           "genres": [
             "Action",
             "Adventure",
-            "Drama"
+            "Crime"
           ],
-          "imdbRating": "7.6",
+          "imdbRating": "7.5",
           "cast": [
-            "Anthony Mackie",
-            "Sebastian Stan",
-            "Wyatt Russell"
+            "Hayley Atwell",
+            "James D'Arcy",
+            "Enver Gjokaj"
           ],
-          "director": [
-            "Malcolm Spellman"
-          ],
-          "description": "Sam Wilson and Bucky Barnes team up in a world that has lost Captain America.",
+          "director": [],
+          "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers.",
           "trailers": [
             {
-              "source": "IWBsDaFWyTE",
+              "source": "V13W9gQ_1GA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0799922",
+          "type": "series",
+          "name": "Wizards of Waverly Place",
+          "poster": "https://images.metahub.space/poster/medium/tt0799922/img",
+          "background": "https://images.metahub.space/background/medium/tt0799922/img",
+          "releaseInfo": "2007–2012",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Family"
+          ],
+          "imdbRating": "8.6",
+          "cast": [
+            "Selena Gomez",
+            "David Henrie",
+            "Jake T. Austin"
+          ],
+          "director": [],
+          "description": "Alex, Justin and Max Russo are not your ordinary kids - they're wizards in training! While their parents run the Waverly Sub Station, the siblings struggle to balance their ordinary lives while learning to master their extraordinary powers."
+        },
+        {
+          "id": "tt16026746",
+          "type": "series",
+          "name": "X-Men '97",
+          "poster": "https://images.metahub.space/poster/medium/tt16026746/img",
+          "background": "https://images.metahub.space/background/medium/tt16026746/img",
+          "releaseInfo": "2024–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.7",
+          "cast": [
+            "Terri Douglas",
+            "Ray Chase",
+            "George Buza",
+            "Ross Marquand"
+          ],
+          "director": [
+            "Stan Lee",
+            "Beau DeMayo"
+          ],
+          "description": "The X-Men face a new future after losing Professor Xavier.",
+          "trailers": [
+            {
+              "source": "pv3Ss8o9gGQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0101120",
+          "type": "series",
+          "name": "Home Improvement",
+          "poster": "https://images.metahub.space/poster/medium/tt0101120/img",
+          "background": "https://images.metahub.space/background/medium/tt0101120/img",
+          "releaseInfo": "1991–1999",
+          "genres": [
+            "Comedy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Tim Allen",
+            "Patricia Richardson",
+            "Earl Hindman"
+          ],
+          "director": [],
+          "description": "The daily trials and tribulations of handyman Tim Taylor, a TV show host raising three boys with help from his loyal co-host, domineering wife, and unseen neighbor.",
+          "trailers": [
+            {
+              "source": "lgjgJnJCeYE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt10857164",
+          "type": "series",
+          "name": "Ms. Marvel",
+          "poster": "https://images.metahub.space/poster/medium/tt10857164/img",
+          "background": "https://images.metahub.space/background/medium/tt10857164/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "6.2",
+          "cast": [
+            "Iman Vellani",
+            "Matt Lintz",
+            "Zenobia Shroff"
+          ],
+          "director": [
+            "Bisha K. Ali"
+          ],
+          "description": "A New Jersey teenager who adores the Avengers gains powers of her own.",
+          "trailers": [
+            {
+              "source": "m9EX0f6V11Y",
               "type": "Trailer"
             }
           ]
@@ -407,167 +1184,406 @@
           ]
         },
         {
-          "id": "tt13622982",
+          "id": "tt15571732",
           "type": "series",
-          "name": "Star Wars: Visions",
-          "poster": "https://images.metahub.space/poster/medium/tt13622982/img",
-          "background": "https://images.metahub.space/background/medium/tt13622982/img",
-          "releaseInfo": "2021–",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Michael Sinterniklaas",
-            "Adam Sietz",
-            "Patrick Seitz"
-          ],
-          "director": [],
-          "description": "Animation studios from around the world tell their own Star Wars stories.",
-          "trailers": [
-            {
-              "source": "jtAsl-0o3O0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt20600980",
-          "type": "series",
-          "name": "Star Wars: Skeleton Crew",
-          "poster": "https://images.metahub.space/poster/medium/tt20600980/img",
-          "background": "https://images.metahub.space/background/medium/tt20600980/img",
-          "releaseInfo": "2024–2025",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Sci-Fi"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Jude Law",
-            "Kyriana Kratter",
-            "Ravi Cabot-Conyers"
-          ],
-          "director": [],
-          "description": "Four children get lost in the galaxy and try to find their way home with a stranger's help.",
-          "trailers": [
-            {
-              "source": "a6voXgBlmpk",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt10168312",
-          "type": "series",
-          "name": "What If...?",
-          "poster": "https://images.metahub.space/poster/medium/tt10168312/img",
-          "background": "https://images.metahub.space/background/medium/tt10168312/img",
-          "releaseInfo": "2021–2024",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.0",
-          "cast": [
-            "Jeffrey Wright",
-            "Terri Douglas",
-            "Matthew Wood"
-          ],
-          "director": [],
-          "description": "Animated tales imagine how events in the Marvel universe could have turned out differently.",
-          "trailers": [
-            {
-              "source": "4iLVoEg9aLk",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt10857164",
-          "type": "series",
-          "name": "Ms. Marvel",
-          "poster": "https://images.metahub.space/poster/medium/tt10857164/img",
-          "background": "https://images.metahub.space/background/medium/tt10857164/img",
-          "releaseInfo": "2022",
+          "name": "Agatha All Along",
+          "poster": "https://images.metahub.space/poster/medium/tt15571732/img",
+          "background": "https://images.metahub.space/background/medium/tt15571732/img",
+          "releaseInfo": "2024",
           "genres": [
             "Action",
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "6.2",
-          "cast": [
-            "Iman Vellani",
-            "Matt Lintz",
-            "Zenobia Shroff"
-          ],
-          "director": [
-            "Bisha K. Ali"
-          ],
-          "description": "A New Jersey teenager who adores the Avengers gains powers of her own.",
-          "trailers": [
-            {
-              "source": "m9EX0f6V11Y",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt13668894",
-          "type": "series",
-          "name": "The Book of Boba Fett",
-          "poster": "https://images.metahub.space/poster/medium/tt13668894/img",
-          "background": "https://images.metahub.space/background/medium/tt13668894/img",
-          "releaseInfo": "2021–2022",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Sci-Fi"
-          ],
           "imdbRating": "7.4",
           "cast": [
-            "Temuera Morrison",
-            "Ming-Na Wen",
-            "Frank Trigg"
+            "Kathryn Hahn",
+            "Joe Locke",
+            "Sasheer Zamata"
           ],
           "director": [],
-          "description": "A bounty hunter and an assassin try to take over the territory of Jabba the Hutt.",
+          "description": "A witch who has lost her powers gathers a coven and sets out on a dangerous road to regain them.",
           "trailers": [
             {
-              "source": "rOJ1cw6mohw",
+              "source": "ARulRbzM7Jw",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt8510382",
+          "id": "tt0092345",
           "type": "series",
-          "name": "High School Musical: The Musical: The Series",
-          "poster": "https://images.metahub.space/poster/medium/tt8510382/img",
-          "background": "https://images.metahub.space/background/medium/tt8510382/img",
-          "releaseInfo": "2019–2023",
+          "name": "DuckTales",
+          "poster": "https://images.metahub.space/poster/medium/tt0092345/img",
+          "background": "https://images.metahub.space/background/medium/tt0092345/img",
+          "releaseInfo": "1987–1990",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Alan Young",
+            "Russi Taylor",
+            "Terence McGovern"
+          ],
+          "director": [],
+          "description": "Scrooge McDuck finds his hands full at home when nephews Huey, Dewey and Louie move to Duckburg. Joined by their loyal pals Launchpad McQuack, Gyro Gearloose and Mrs. Beakley, the DuckTales gang never fails to deliver a wealth of adventure. Get ready for a fortune of fun with DuckTales!"
+        },
+        {
+          "id": "tt0493093",
+          "type": "series",
+          "name": "Hannah Montana",
+          "poster": "https://images.metahub.space/poster/medium/tt0493093/img",
+          "background": "https://images.metahub.space/background/medium/tt0493093/img",
+          "releaseInfo": "2006–2011",
+          "genres": [
+            "Comedy",
+            "Family",
+            "Music"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Miley Cyrus",
+            "Emily Osment",
+            "Jason Earles"
+          ],
+          "director": [],
+          "description": "At home and school, she's Miley Stewart, a typical teenager, but when the lights go down and the curtain goes up, she emerges as the glamorous and talented Hannah Montana. Having the \"Best of Both Worlds\" is a complicated proposition, and keeping her identity under wraps leads Miley and her friends into some hilarious capers as she tries to balance her normal life with her rock star persona."
+        },
+        {
+          "id": "tt1865769",
+          "type": "series",
+          "name": "Jessie",
+          "poster": "https://images.metahub.space/poster/medium/tt1865769/img",
+          "background": "https://images.metahub.space/background/medium/tt1865769/img",
+          "releaseInfo": "2011–2015",
           "genres": [
             "Comedy",
             "Drama",
-            "Musical"
+            "Family"
           ],
           "imdbRating": "8.0",
           "cast": [
-            "Joshua Bassett",
-            "Julia Lester",
-            "Frankie A. Rodriguez"
+            "Debby Ryan",
+            "Peyton List",
+            "Cameron Boyce"
           ],
-          "director": [
-            "Tim Federle"
-          ],
-          "description": "Students at the real East High put on a stage version of High School Musical.",
+          "director": [],
+          "description": "An idealistic teen from rural Texas embarks on the adventure of a lifetime when she decides to leave behind starry nights for big city lights. Thrilled to be on her own and determined not to be intimidated by New York City, she accepts a job as nanny for a high-profile couple with four kids. Helping to keep her moral compass in check are Bertram, the family's butler, and Tony, the building's 20-year-old doorman.",
           "trailers": [
             {
-              "source": "ZUiuOk7zSBQ",
+              "source": "L6vTO_Ui_TU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt13157618",
+          "type": "series",
+          "name": "Secret Invasion",
+          "poster": "https://images.metahub.space/poster/medium/tt13157618/img",
+          "background": "https://images.metahub.space/background/medium/tt13157618/img",
+          "releaseInfo": "2023",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Mystery"
+          ],
+          "imdbRating": "6.4",
+          "cast": [
+            "Samuel L. Jackson",
+            "Emilia Clarke",
+            "Don Cheadle"
+          ],
+          "director": [],
+          "description": "Nick Fury and Talos discover a faction of shapeshifting Skrulls who have been infiltrating Earth for years.",
+          "trailers": [
+            {
+              "source": "Tp_YZNqNBhw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8610082",
+          "type": "series",
+          "name": "Monsters at Work",
+          "poster": "https://images.metahub.space/poster/medium/tt8610082/img",
+          "background": "https://images.metahub.space/background/medium/tt8610082/img",
+          "releaseInfo": "2021–",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.2",
+          "cast": [
+            "Billy Crystal",
+            "Ben Feldman",
+            "Mindy Kaling"
+          ],
+          "director": [],
+          "description": "Ever since he was a kid, Tylor Tuskmon has dreamed of becoming a Scarer just like his idol James P. Sullivan, and now that dream is about to come true... or not. The day he arrives at Monsters Incorporated to begin his dream job as a Scarer, he learns that scaring is out and laughter is in! After being reassigned to the Monsters, Inc. Facilities Team, Tylor sets his sights on a new goal: figuring out how to be funny and becoming a Jokester.",
+          "trailers": [
+            {
+              "source": "SIKUQQffCNs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1722512",
+          "type": "series",
+          "name": "Ultimate Spider-Man",
+          "poster": "https://images.metahub.space/poster/medium/tt1722512/img",
+          "background": "https://images.metahub.space/background/medium/tt1722512/img",
+          "releaseInfo": "2012–2017",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Drake Bell",
+            "Ogie Banks",
+            "Chi McBride"
+          ],
+          "director": [],
+          "description": "While being trained by S.H.I.E.L.D., Spider-Man battles evil with a new team of teen colleagues.",
+          "trailers": [
+            {
+              "source": "nyMKJcnWh4k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1626038",
+          "type": "series",
+          "name": "The Avengers: Earth's Mightiest Heroes",
+          "poster": "https://images.metahub.space/poster/medium/tt1626038/img",
+          "background": "https://images.metahub.space/background/medium/tt1626038/img",
+          "releaseInfo": "2010–2012",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Eric Loomis",
+            "Brian Bloom",
+            "Colleen O'Shaughnessey"
+          ],
+          "director": [],
+          "description": "The most powerful villains on the planet escape from prison. However, none of the superheroes can stop them without help, not even S.H.I.E.L.D. The Avengers then join forces to fight evil, and discover that as a group they are stronger.",
+          "trailers": [
+            {
+              "source": "0oRwpy66NXc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2543796",
+          "type": "series",
+          "name": "Girl Meets World",
+          "poster": "https://images.metahub.space/poster/medium/tt2543796/img",
+          "background": "https://images.metahub.space/background/medium/tt2543796/img",
+          "releaseInfo": "2014–2017",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Family"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Rowan Blanchard",
+            "Sabrina Carpenter",
+            "Ben Savage"
+          ],
+          "director": [],
+          "description": "The adventures of relatable and adventurous Riley Matthews, the tween daughter of Cory and Topanga Matthews, and her bold best friend Maya as they traverse the twists and turns of teenage years at Manhattan's John Quincy Adams Middle School where Riley's dad is their History teacher.",
+          "trailers": [
+            {
+              "source": "EYZhGgc63II",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0426371",
+          "type": "series",
+          "name": "The Suite Life of Zack & Cody",
+          "poster": "https://images.metahub.space/poster/medium/tt0426371/img",
+          "background": "https://images.metahub.space/background/medium/tt0426371/img",
+          "releaseInfo": "2005–2008",
+          "genres": [
+            "Comedy",
+            "Family"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Cole Sprouse",
+            "Dylan Sprouse",
+            "Brenda Song"
+          ],
+          "director": [],
+          "description": "Meet Zack and Cody, 11 year-old identical twins and the newest residents of Boston's swanky Tipton Hotel. Living in a suite with their mom Carey, the boys treat the Tipton like their own personal playground."
+        },
+        {
+          "id": "tt0364774",
+          "type": "series",
+          "name": "Lilo & Stitch: The Series",
+          "poster": "https://images.metahub.space/poster/medium/tt0364774/img",
+          "background": "https://images.metahub.space/background/medium/tt0364774/img",
+          "releaseInfo": "2003–2006",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Daveigh Chase",
+            "David Ogden Stiers",
+            "Chris Sanders"
+          ],
+          "director": [],
+          "description": "This animated series chronicles the further adventures of renegade scientist Dr. Jumba Jookiba's beloved Experiment 626, who is now living happily as Lilo's alien buddy Stitch. Jumba’s remaining experiments have landed all over Hawaii in the form of dehydrated pods. Lilo and Stitch’s mission is to catch Stitch’s \"cousins\" before they fall into the clutches of the evil Dr. Jacques von Hamsterviel!"
+        },
+        {
+          "id": "tt0108783",
+          "type": "series",
+          "name": "Gargoyles",
+          "poster": "https://images.metahub.space/poster/medium/tt0108783/img",
+          "background": "https://images.metahub.space/background/medium/tt0108783/img",
+          "releaseInfo": "1994–1997",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Keith David",
+            "Salli Richardson-Whitfield",
+            "Jeff Bennett"
+          ],
+          "director": [],
+          "description": "In Scotland, 994 A.D. Goliath and his clan of gargoyles defend a medieval castle. In present day, David Xanatos buys the castle and moves it to New York City. When the castle is attacked the gargoyles are awakened from a 1000 year curse.",
+          "trailers": [
+            {
+              "source": "iNGdN4YRnsM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3487356",
+          "type": "series",
+          "name": "Black-ish",
+          "poster": "https://images.metahub.space/poster/medium/tt3487356/img",
+          "background": "https://images.metahub.space/background/medium/tt3487356/img",
+          "releaseInfo": "2014–2022",
+          "genres": [
+            "Comedy"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Anthony Anderson",
+            "Tracee Ellis Ross",
+            "Marcus Scribner"
+          ],
+          "director": [],
+          "description": "A family man struggles to gain a sense of cultural identity while raising his kids in a predominantly white, upper-middle-class neighborhood.",
+          "trailers": [
+            {
+              "source": "f2oHMze7RwY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt4230076",
+          "type": "series",
+          "name": "The Defenders",
+          "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
+          "background": "https://images.metahub.space/background/medium/tt4230076/img",
+          "releaseInfo": "2017",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Crime"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Charlie Cox",
+            "Krysten Ritter",
+            "Mike Colter"
+          ],
+          "director": [],
+          "description": "Daredevil, Jessica Jones, Luke Cage and Iron Fist join forces to take on common enemies as a sinister conspiracy threatens New York City.",
+          "trailers": [
+            {
+              "source": "MAbjq7ydKDI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2455546",
+          "type": "series",
+          "name": "Avengers Assemble",
+          "poster": "https://images.metahub.space/poster/medium/tt2455546/img",
+          "background": "https://images.metahub.space/background/medium/tt2455546/img",
+          "releaseInfo": "2012–2019",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Roger Craig Smith",
+            "Troy Baker",
+            "Fred Tatasciore"
+          ],
+          "director": [],
+          "description": "The further adventures of the Marvel Universe's mightiest general membership superhero team. With an all-star roster consisting of Iron Man, Captain America, Thor, Hulk, Hawkeye, Falcon and, occasionally--when she feels like it and only when she feels like it--Black Widow, the Avengers are a team in the truest sense. The Avengers save the world from the biggest threats imaginable--threats no single super hero could withstand.",
+          "trailers": [
+            {
+              "source": "30Gy8Q8wQMo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2136138",
+          "type": "series",
+          "name": "Sofia the First",
+          "poster": "https://images.metahub.space/poster/medium/tt2136138/img",
+          "background": "https://images.metahub.space/background/medium/tt2136138/img",
+          "releaseInfo": "2012–2018",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.2",
+          "cast": [
+            "Ariel Winter",
+            "LC Powell",
+            "Darcy Rose Byrnes"
+          ],
+          "director": [],
+          "description": "Set in the storybook world of Enchancia, this is the story of Princess Sofia, an adventurous little girl who is learning how to adjust to royal life after her mom marries the king and she becomes a princess overnight.",
+          "trailers": [
+            {
+              "source": "5XDG75LPXqE",
               "type": "Trailer"
             }
           ]
