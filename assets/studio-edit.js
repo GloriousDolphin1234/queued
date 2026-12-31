@@ -72,7 +72,7 @@
     const other = !p.last && S.store.profiles.find((q) => q.id !== p.id && q.state.rows.length), sig = [document.body.dataset.ready, p.id, !!p.last, other && other.id].join(); if (clean && sig === cleanSig) return clean; cleanSig = sig;
     return clean = h('div', { class: 'blank' }, h('div', { class: 'blank-top' }, h('h2', null, 'Start with one row, or a whole screen'),
       p.last ? h('button', { type: 'button', class: 'btn', data: { k: 'back' }, onclick: S.bringBack }, icon('undo'), 'Bring back what I had') : other ? h('button', { type: 'button', class: 'btn', data: { k: 'back' }, onclick: () => { S.store.active = other.id; S.changed(); S.load(S.neededIds()).then(S.refresh); } }, icon('undo'), `Go back to ${other.name}`) : null),
-    h('button', { type: 'button', class: 'drop-here', data: { k: 'blankAdd' }, onclick: () => S.openAdd({}) }, icon('plus'), h('strong', null, 'Add your first row'), h('span', { class: 'hint' }, S.wide() ? 'Drag something here from the right, or click' : 'Tap to choose')),
+    h('button', { type: 'button', class: 'drop-here', data: { k: 'blankAdd' }, onclick: () => S.openAdd({}) }, icon('plus'), h('strong', null, 'Add your first row'), h('span', { class: 'hint' }, S.wide() ? S.design ? 'Pick from covers or titles' : 'Drag something here from the right, or click' : 'Tap to choose')),
     h('div', { class: 'starters' }, S.starterCards()));
   }
 
