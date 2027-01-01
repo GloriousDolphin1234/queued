@@ -1,6 +1,546 @@
 {
   "entries": [
     {
+      "date": "2027-01-01T13:44:39Z",
+      "added": 139,
+      "removed": 139,
+      "healed": 17,
+      "duplicatesRemoved": 0,
+      "rows": [
+        {
+          "id": "trending-movies",
+          "added": [
+            "Obsession",
+            "Wildwood",
+            "Resident Evil",
+            "The Angry Birds Movie 3",
+            "All of a Sudden",
+            "Whalefall",
+            "Coyote vs. Acme",
+            "Evil Dead Burn",
+            "Hexed",
+            "Minions & Monsters",
+            "Frankenstein",
+            "Heart of the Beast"
+          ],
+          "removed": [
+            "You Can See Everything",
+            "One Last Shot",
+            "The End of Oak Street",
+            "The Furious",
+            "Forgotten Island",
+            "Moana",
+            "Hoppers",
+            "Marty Supreme",
+            "Hamnet",
+            "Thunderbolts*",
+            "The Super Mario Galaxy Movie",
+            "Fall 2: Deadpoint"
+          ],
+          "healed": 8
+        },
+        {
+          "id": "trending-series",
+          "added": [
+            "Frisco King",
+            "Black Snow",
+            "Bakemonogatari",
+            "Fool Night",
+            "The Simpsons",
+            "Lanterns",
+            "Koori no Jyouheki",
+            "Ludwig",
+            "NCIS",
+            "Euphoria",
+            "Off Campus",
+            "The Iceblade Sorcerer Shall Rule the World",
+            "Re: Zero - Starting Life in Another World",
+            "Widow's Bay",
+            "The Detective Is Already Dead",
+            "Lupin",
+            "9-1-1",
+            "Slow Horses",
+            "Yunchu's Vengeance",
+            "Ghosts",
+            "Game of Thrones"
+          ],
+          "removed": [
+            "South Park",
+            "Bleach",
+            "Liao Zhai",
+            "Blue Box",
+            "MobLand",
+            "A Knight of the Seven Kingdoms",
+            "Yellowjackets",
+            "The Institute",
+            "Detective Conan",
+            "Xi Ren Qi Miao Ye",
+            "Tracker",
+            "Marshals",
+            "Futurama",
+            "The Chosen",
+            "100 Days of Lies",
+            "Ranma ½",
+            "Spider-Noir",
+            "All Creatures Great & Small",
+            "Stranger Things",
+            "The Boys",
+            "Law & Order: Special Victims Unit"
+          ],
+          "healed": 4
+        },
+        {
+          "id": "streaming-netflix",
+          "added": [
+            "Koori no Jyouheki",
+            "Death Note",
+            "Stargate SG-1",
+            "Hawaii Five-0",
+            "S.W.A.T.",
+            "Fear the Walking Dead"
+          ],
+          "removed": [
+            "Blue Box",
+            "Yellowjackets",
+            "100 Days of Lies",
+            "Ranma ½",
+            "Inuyasha",
+            "My Hero Academia"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "streaming-hbo-max",
+          "added": [
+            "Orphan Black",
+            "The Outsider"
+          ],
+          "removed": [
+            "The Gilded Age",
+            "Watchmen"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-disney-plus",
+          "added": [
+            "Mickey Mouse Clubhouse"
+          ],
+          "removed": [
+            "Black-ish"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-prime-video",
+          "added": [
+            "Black Snow",
+            "Off Campus",
+            "Hazbin Hotel"
+          ],
+          "removed": [
+            "Yellowjackets",
+            "Spider-Noir",
+            "Psych"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "streaming-apple-tv",
+          "added": [
+            "Dr. Brain"
+          ],
+          "removed": [
+            "Calls"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-hulu",
+          "added": [
+            "Re: Zero - Starting Life in Another World",
+            "Hunter X Hunter",
+            "Elementary"
+          ],
+          "removed": [
+            "Tracker",
+            "Ahsoka",
+            "My Hero Academia"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-paramount-plus",
+          "added": [
+            "Frisco King",
+            "Ghosts",
+            "Mayor of Kingstown",
+            "Landman"
+          ],
+          "removed": [
+            "Tracker",
+            "Marshals",
+            "Star Trek: Strange New Worlds",
+            "The Tudors"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-peacock",
+          "added": [
+            "Great Teacher Onizuka",
+            "Hell's Kitchen"
+          ],
+          "removed": [
+            "The Six Million Dollar Man",
+            "Highlander"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-action",
+          "added": [
+            "Star Wars: The Mandalorian and Grogu",
+            "The Hunger Games",
+            "Ant-Man",
+            "The Incredibles",
+            "The Hunger Games: Catching Fire"
+          ],
+          "removed": [
+            "One Last Shot",
+            "Violent Night 2",
+            "Onslaught",
+            "Die Hard",
+            "Shang-Chi and the Legend of the Ten Rings"
+          ],
+          "healed": 3
+        },
+        {
+          "id": "genre-adventure",
+          "added": [
+            "Wildwood",
+            "Resident Evil",
+            "The Angry Birds Movie 3",
+            "Coyote vs. Acme",
+            "Minions & Monsters",
+            "Heart of the Beast",
+            "Star Wars: The Mandalorian and Grogu",
+            "Harry Potter and the Half-Blood Prince"
+          ],
+          "removed": [
+            "Forgotten Island",
+            "Moana",
+            "Steps",
+            "Pirates of the Caribbean: The Curse of the Black Pearl",
+            "Thor",
+            "Thor: Ragnarok",
+            "Up",
+            "Gladiator"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-animation",
+          "added": [
+            "Wildwood",
+            "The Angry Birds Movie 3",
+            "Coyote vs. Acme",
+            "Minions & Monsters"
+          ],
+          "removed": [
+            "Forgotten Island",
+            "Steps",
+            "The Grinch",
+            "Corpse Bride"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-comedy",
+          "added": [
+            "The Angry Birds Movie 3",
+            "Coyote vs. Acme",
+            "Minions & Monsters",
+            "Teenage Sex and Death at Camp Miasma",
+            "Wicker",
+            "Barbie"
+          ],
+          "removed": [
+            "Forgotten Island",
+            "Moana",
+            "Violent Night 2",
+            "The Devil Wears Prada 2",
+            "Steps",
+            "Scary Movie"
+          ],
+          "healed": 4
+        },
+        {
+          "id": "genre-crime",
+          "added": [
+            "Batman"
+          ],
+          "removed": [
+            "Fast X"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-drama",
+          "added": [
+            "Frankenstein",
+            "Irandu Vaanam",
+            "The Social Reckoning",
+            "Catch Me If You Can"
+          ],
+          "removed": [
+            "Marty Supreme",
+            "Hamnet",
+            "The Devil Wears Prada 2",
+            "Léon: The Professional"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-fantasy",
+          "added": [
+            "Wildwood",
+            "Minions & Monsters",
+            "Frankenstein",
+            "Irandu Vaanam",
+            "Wicker",
+            "Pirates of the Caribbean: At World's End",
+            "Alice in Wonderland"
+          ],
+          "removed": [
+            "Forgotten Island",
+            "Moana",
+            "Steps",
+            "The Hobbit: The Desolation of Smaug",
+            "X-Men: Apocalypse",
+            "Shrek 2",
+            "Coraline"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-horror",
+          "added": [
+            "Evil Dead Burn",
+            "28 Years Later: The Bone Temple",
+            "Teenage Sex and Death at Camp Miasma",
+            "Leviticus",
+            "Sinister"
+          ],
+          "removed": [
+            "Onslaught",
+            "Insidious",
+            "The Nun",
+            "The Devil's Advocate",
+            "The Mummy"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-mystery",
+          "added": [
+            "Sinister",
+            "Tomorrowland"
+          ],
+          "removed": [
+            "The Devil's Advocate",
+            "The Girl with the Dragon Tattoo"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-romance",
+          "added": [
+            "Irandu Vaanam",
+            "Teenage Sex and Death at Camp Miasma",
+            "Leviticus",
+            "Wicker"
+          ],
+          "removed": [
+            "Hamnet",
+            "Brokeback Mountain",
+            "50 First Dates",
+            "Grease"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-thriller",
+          "added": [
+            "Heart of the Beast",
+            "28 Years Later: The Bone Temple",
+            "Casino Royale",
+            "Jaws"
+          ],
+          "removed": [
+            "One Last Shot",
+            "Marty Supreme",
+            "Fall 2: Deadpoint",
+            "Onslaught"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-documentary",
+          "added": [
+            "Burn the Stage: The Movie",
+            "Crumb",
+            "American Murder: The Family Next Door",
+            "The Salt of the Earth"
+          ],
+          "removed": [
+            "Home",
+            "Touching the Void",
+            "Stop Making Sense",
+            "Ennio"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-western",
+          "added": [
+            "¡Three Amigos!",
+            "Young Guns",
+            "Eddington"
+          ],
+          "removed": [
+            "The Wild Bunch",
+            "Far and Away",
+            "Stagecoach"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "anime-series",
+          "added": [
+            "Koori no Jyouheki",
+            "The Iceblade Sorcerer Shall Rule the World",
+            "The Detective Is Already Dead",
+            "Record of Ragnarok",
+            "Mob Psycho 100"
+          ],
+          "removed": [
+            "Blue Box",
+            "Ranma ½",
+            "Rurouni Kenshin",
+            "Fullmetal Alchemist",
+            "Classroom of the Elite"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "anime-movies",
+          "added": [
+            "Summer Wars",
+            "Evangelion: 2.0 You Can (Not) Advance",
+            "Ghost in the Shell 2: Innocence"
+          ],
+          "removed": [
+            "My Hero Academia: Heroes Rising",
+            "Resident Evil: Death Island",
+            "Dragon Ball Z: The Return of Cooler"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "mind-bending-movies",
+          "added": [
+            "The Girl Who Leapt Through Time",
+            "Mandy"
+          ],
+          "removed": [
+            "25th Hour",
+            "Æon Flux"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "sci-fi-series",
+          "added": [
+            "Lanterns",
+            "The Iceblade Sorcerer Shall Rule the World",
+            "Re: Zero - Starting Life in Another World",
+            "Ghosts",
+            "Charmed",
+            "Regular Show",
+            "The Umbrella Academy"
+          ],
+          "removed": [
+            "Bleach",
+            "Liao Zhai",
+            "A Knight of the Seven Kingdoms",
+            "The Institute",
+            "Ranma ½",
+            "Ahsoka",
+            "Dragon Ball Super"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "a24",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "pixar",
+          "added": [
+            "Toy Story of Terror"
+          ],
+          "removed": [
+            "22 vs. Earth"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "best-of-the-90s",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "family-movies",
+          "added": [
+            "The Angry Birds Movie 3",
+            "Coyote vs. Acme",
+            "Minions & Monsters",
+            "Maleficent",
+            "Night at the Museum"
+          ],
+          "removed": [
+            "Forgotten Island",
+            "Moana",
+            "Steps",
+            "Encanto",
+            "The Grinch"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "kids-series",
+          "added": [
+            "Mickey Mouse Clubhouse",
+            "Sofia the First",
+            "Ben 10: Omniverse",
+            "Good Luck Charlie"
+          ],
+          "removed": [
+            "Pokémon Horizons",
+            "Magical DoReMi",
+            "Ed, Edd n Eddy",
+            "Goosebumps"
+          ],
+          "healed": 1
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-31T13:10:47Z",
       "added": 103,
       "removed": 103,

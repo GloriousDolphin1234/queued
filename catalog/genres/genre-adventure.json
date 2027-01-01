@@ -128,7 +128,7 @@
         "Adventure",
         "Comedy"
       ],
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "cast": [
         "Dwayne Johnson",
         "Kevin Hart",
@@ -141,6 +141,64 @@
       "trailers": [
         {
           "source": "SLiWA0DIMQw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+      "background": "https://images.metahub.space/background/medium/tt2056785/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "director": [
+        "Travis Knight"
+      ],
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "trailers": [
+        {
+          "source": "bJQGtSeLPII",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
+      "background": "https://images.metahub.space/background/medium/tt35538033/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Austin Abrams",
+        "Paul Walter Hauser",
+        "Zach Cherry"
+      ],
+      "director": [
+        "Zach Cregger"
+      ],
+      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "trailers": [
+        {
+          "source": "mNd1gb19A-c",
           "type": "Trailer"
         }
       ]
@@ -176,31 +234,58 @@
       ]
     },
     {
-      "id": "tt2321555",
+      "id": "tt32557122",
       "type": "movie",
-      "name": "The Cat in the Hat",
-      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-      "background": "https://images.metahub.space/background/medium/tt2321555/img",
+      "name": "The Angry Birds Movie 3",
+      "poster": "https://images.metahub.space/poster/medium/tt32557122/img",
+      "background": "https://images.metahub.space/background/medium/tt32557122/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Anna Cathcart",
+        "Keke Palmer",
+        "Lily James"
+      ],
+      "director": [
+        "John Rice"
+      ],
+      "description": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "trailers": [
+        {
+          "source": "FjYzudbOzlY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38807532",
+      "type": "movie",
+      "name": "Batman Knightfall Part 2: Knightquest",
+      "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
+      "background": "https://images.metahub.space/background/medium/tt38807532/img",
       "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Adventure",
-        "Comedy"
+        "Crime"
       ],
-      "imdbRating": "7.1",
+      "imdbRating": "8.1",
       "cast": [
-        "Bill Hader",
-        "Mayabella Sage Mccrillis",
-        "Johnny Haemmerle"
+        "Jack Griffo",
+        "Michael Mando",
+        "Anson Mount"
       ],
       "director": [
-        "Alessandro Carloni",
-        "Erica Rivinoja"
+        "Jeff Wamester"
       ],
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
       "trailers": [
         {
-          "source": "tkZpcypT8Z4",
+          "source": "zG8TU7GTaoo",
           "type": "Trailer"
         }
       ]
@@ -236,60 +321,31 @@
       ]
     },
     {
-      "id": "tt38807532",
+      "id": "tt2321555",
       "type": "movie",
-      "name": "Batman Knightfall Part 2: Knightquest",
-      "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
-      "background": "https://images.metahub.space/background/medium/tt38807532/img",
+      "name": "The Cat in the Hat",
+      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+      "background": "https://images.metahub.space/background/medium/tt2321555/img",
       "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Adventure",
-        "Crime"
+        "Comedy"
       ],
-      "imdbRating": "8.0",
+      "imdbRating": "7.1",
       "cast": [
-        "Jack Griffo",
-        "Michael Mando",
-        "Anson Mount"
+        "Bill Hader",
+        "Mayabella Sage Mccrillis",
+        "Johnny Haemmerle"
       ],
       "director": [
-        "Jeff Wamester"
+        "Alessandro Carloni",
+        "Erica Rivinoja"
       ],
-      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "trailers": [
         {
-          "source": "zG8TU7GTaoo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt36583977",
-      "type": "movie",
-      "name": "Forgotten Island",
-      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
-      "background": "https://images.metahub.space/background/medium/tt36583977/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "H.E.R.",
-        "Liza Soberano",
-        "Dave Franco"
-      ],
-      "director": [
-        "Joel Crawford",
-        "Januel P. Mercado"
-      ],
-      "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
-      "trailers": [
-        {
-          "source": "PhgY8cOJiQA",
+          "source": "tkZpcypT8Z4",
           "type": "Trailer"
         }
       ]
@@ -324,59 +380,119 @@
       ]
     },
     {
-      "id": "tt27419466",
+      "id": "tt1756855",
       "type": "movie",
-      "name": "Moana",
-      "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
-      "background": "https://images.metahub.space/background/medium/tt27419466/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Dwayne Johnson",
-        "Catherine Laga'aia",
-        "Rena Owen"
-      ],
-      "director": [
-        "Thomas Kail"
-      ],
-      "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
-      "trailers": [
-        {
-          "source": "EEz5xbzYPKI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26443616",
-      "type": "movie",
-      "name": "Hoppers",
-      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-      "background": "https://images.metahub.space/background/medium/tt26443616/img",
+      "name": "Coyote vs. Acme",
+      "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
+      "background": "https://images.metahub.space/background/medium/tt1756855/img",
       "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Adventure",
         "Comedy"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "8.0",
       "cast": [
-        "Piper Curda",
-        "Bobby Moynihan",
-        "Jon Hamm"
+        "Will Forte",
+        "Lana Condor",
+        "John Cena"
       ],
       "director": [
-        "Daniel Chong"
+        "Dave Green"
       ],
-      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "trailers": [
         {
-          "source": "PypDSyIRRSs",
+          "source": "kMsiD1Nky5I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38077943",
+      "type": "movie",
+      "name": "Hexed",
+      "poster": "https://images.metahub.space/poster/medium/tt38077943/img",
+      "background": "https://images.metahub.space/background/medium/tt38077943/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "Hailee Steinfeld",
+        "Rashida Jones",
+        "Jim Hanks"
+      ],
+      "director": [
+        "Jason Hand",
+        "Josie Trinidad"
+      ],
+      "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "trailers": [
+        {
+          "source": "9ke5KSOUl-U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32890033",
+      "type": "movie",
+      "name": "Minions & Monsters",
+      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
+      "background": "https://images.metahub.space/background/medium/tt32890033/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Pierre Coffin",
+        "Trey Parker",
+        "Allison Janney"
+      ],
+      "director": [
+        "Pierre Coffin",
+        "Patrick Delage"
+      ],
+      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+      "trailers": [
+        {
+          "source": "V-O-uBaHk3c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+      "background": "https://images.metahub.space/background/medium/tt7526136/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Brad Pitt",
+        "J.K. Simmons",
+        "Anna Lambe"
+      ],
+      "director": [
+        "David Ayer"
+      ],
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "trailers": [
+        {
+          "source": "UkMuGKqAux4",
           "type": "Trailer"
         }
       ]
@@ -442,62 +558,59 @@
       ]
     },
     {
-      "id": "tt38077943",
+      "id": "tt30825738",
       "type": "movie",
-      "name": "Hexed",
-      "poster": "https://images.metahub.space/poster/medium/tt38077943/img",
-      "background": "https://images.metahub.space/background/medium/tt38077943/img",
+      "name": "Star Wars: The Mandalorian and Grogu",
+      "poster": "https://images.metahub.space/poster/medium/tt30825738/img",
+      "background": "https://images.metahub.space/background/medium/tt30825738/img",
       "releaseInfo": "2026",
       "genres": [
-        "Animation",
+        "Action",
         "Adventure",
-        "Comedy"
+        "Family"
       ],
-      "imdbRating": "6.5",
+      "imdbRating": "7.4",
       "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jim Hanks"
+        "Pedro Pascal",
+        "Brendan Wayne",
+        "Lateef Crowder"
       ],
       "director": [
-        "Jason Hand",
-        "Josie Trinidad"
+        "Jon Favreau"
       ],
-      "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "description": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
       "trailers": [
         {
-          "source": "9ke5KSOUl-U",
+          "source": "uwild1rw7Aw",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt14413964",
+      "id": "tt26443616",
       "type": "movie",
-      "name": "Steps",
-      "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
-      "background": "https://images.metahub.space/background/medium/tt14413964/img",
+      "name": "Hoppers",
+      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+      "background": "https://images.metahub.space/background/medium/tt26443616/img",
       "releaseInfo": "2026",
       "genres": [
         "Animation",
         "Adventure",
         "Comedy"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "8.1",
       "cast": [
-        "Amanda Seyfried",
-        "Daniel Radcliffe",
-        "Peter Dinklage"
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm"
       ],
       "director": [
-        "John Ripa",
-        "Alyce Tzue",
-        "Priscilla Wong"
+        "Daniel Chong"
       ],
-      "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
       "trailers": [
         {
-          "source": "tNV4i3BqUGY",
+          "source": "PypDSyIRRSs",
           "type": "Trailer"
         }
       ]
@@ -560,34 +673,6 @@
       ]
     },
     {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "The Avengers",
-      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
-      "background": "https://images.metahub.space/background/medium/tt0848228/img",
-      "releaseInfo": "2012",
-      "genres": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Scarlett Johansson"
-      ],
-      "director": [
-        "Joss Whedon"
-      ],
-      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
-      "trailers": [
-        {
-          "source": "hIR8Ar-Z4hw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt4154756",
       "type": "movie",
       "name": "Avengers: Infinity War",
@@ -613,6 +698,34 @@
       "trailers": [
         {
           "source": "QwievZ1Tx-8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0848228",
+      "type": "movie",
+      "name": "The Avengers",
+      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
+      "background": "https://images.metahub.space/background/medium/tt0848228/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Scarlett Johansson"
+      ],
+      "director": [
+        "Joss Whedon"
+      ],
+      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+      "trailers": [
+        {
+          "source": "hIR8Ar-Z4hw",
           "type": "Trailer"
         }
       ]
@@ -764,6 +877,35 @@
       ]
     },
     {
+      "id": "tt0295297",
+      "type": "movie",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "poster": "https://images.metahub.space/poster/medium/tt0295297/img",
+      "background": "https://images.metahub.space/background/medium/tt0295297/img",
+      "releaseInfo": "2002",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson"
+      ],
+      "director": [
+        "Chris Columbus"
+      ],
+      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
+      "trailers": [
+        {
+          "source": "nE11U5iBnH0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt10872600",
       "type": "movie",
       "name": "Spider-Man: No Way Home",
@@ -875,35 +1017,6 @@
       "trailers": [
         {
           "source": "JAUoeqvedMo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0295297",
-      "type": "movie",
-      "name": "Harry Potter and the Chamber of Secrets",
-      "poster": "https://images.metahub.space/poster/medium/tt0295297/img",
-      "background": "https://images.metahub.space/background/medium/tt0295297/img",
-      "releaseInfo": "2002",
-      "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson"
-      ],
-      "director": [
-        "Chris Columbus"
-      ],
-      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
-      "trailers": [
-        {
-          "source": "nE11U5iBnH0",
           "type": "Trailer"
         }
       ]
@@ -1375,6 +1488,35 @@
       ]
     },
     {
+      "id": "tt0417741",
+      "type": "movie",
+      "name": "Harry Potter and the Half-Blood Prince",
+      "poster": "https://images.metahub.space/poster/medium/tt0417741/img",
+      "background": "https://images.metahub.space/background/medium/tt0417741/img",
+      "releaseInfo": "2009",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "director": [
+        "David Yates"
+      ],
+      "description": "As Lord Voldemort tightens his grip on both the Muggle and wizarding worlds, Hogwarts is no longer a safe haven. Harry suspects perils may even lie within the castle, but Dumbledore is more intent upon preparing him for the final battle fast approaching. Even as the decisive showdown looms, romance blossoms for Harry, Ron, Hermione and their classmates. Love is in the air, but danger lies ahead and Hogwarts may never be the same again.",
+      "trailers": [
+        {
+          "source": "DgeDDXcw--I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0926084",
       "type": "movie",
       "name": "Harry Potter and the Deathly Hallows: Part 1",
@@ -1605,151 +1747,6 @@
       "trailers": [
         {
           "source": "wUn05hdkhjM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0325980",
-      "type": "movie",
-      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
-      "poster": "https://images.metahub.space/poster/medium/tt0325980/img",
-      "background": "https://images.metahub.space/background/medium/tt0325980/img",
-      "releaseInfo": "2003",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Johnny Depp",
-        "Geoffrey Rush",
-        "Orlando Bloom"
-      ],
-      "director": [
-        "Gore Verbinski"
-      ],
-      "description": "Captain Jack Sparrow's idyllic pirate life capsizes after the cursed Captain Barbossa steals his ship, the Black Pearl, and attacks the town of Port Royal. Blacksmith Will Turner reluctantly teams with pirate Jack to rescue the governor's daughter Elizabeth Swann, only to uncover a terrifying curse that turns Barbossa’s crew into the undead.",
-      "trailers": [
-        {
-          "source": "-9HT0l9HV4c",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0800369",
-      "type": "movie",
-      "name": "Thor",
-      "poster": "https://images.metahub.space/poster/medium/tt0800369/img",
-      "background": "https://images.metahub.space/background/medium/tt0800369/img",
-      "releaseInfo": "2011",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "imdbRating": "6.8",
-      "cast": [
-        "Chris Hemsworth",
-        "Anthony Hopkins",
-        "Natalie Portman"
-      ],
-      "director": [
-        "Kenneth Branagh"
-      ],
-      "description": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth.",
-      "trailers": [
-        {
-          "source": "uHBnrJowBZE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3501632",
-      "type": "movie",
-      "name": "Thor: Ragnarok",
-      "poster": "https://images.metahub.space/poster/medium/tt3501632/img",
-      "background": "https://images.metahub.space/background/medium/tt3501632/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Chris Hemsworth",
-        "Tom Hiddleston",
-        "Cate Blanchett"
-      ],
-      "director": [
-        "Taika Waititi"
-      ],
-      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
-      "trailers": [
-        {
-          "source": "ue80QwXMRHg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1049413",
-      "type": "movie",
-      "name": "Up",
-      "poster": "https://images.metahub.space/poster/medium/tt1049413/img",
-      "background": "https://images.metahub.space/background/medium/tt1049413/img",
-      "releaseInfo": "2009",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Edward Asner",
-        "Jordan Nagai",
-        "John Ratzenberger"
-      ],
-      "director": [
-        "Pete Docter",
-        "Bob Peterson"
-      ],
-      "description": "A widower ties balloons to his house to fly to South America, with a young stowaway on board.",
-      "trailers": [
-        {
-          "source": "Ajcdb4FAL7A",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0172495",
-      "type": "movie",
-      "name": "Gladiator",
-      "poster": "https://images.metahub.space/poster/medium/tt0172495/img",
-      "background": "https://images.metahub.space/background/medium/tt0172495/img",
-      "releaseInfo": "2000",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Russell Crowe",
-        "Joaquin Phoenix",
-        "Connie Nielsen"
-      ],
-      "director": [
-        "Ridley Scott"
-      ],
-      "description": "A betrayed Roman general becomes a gladiator and seeks revenge on the emperor.",
-      "trailers": [
-        {
-          "source": "P5ieIbInFpg",
           "type": "Trailer"
         }
       ]

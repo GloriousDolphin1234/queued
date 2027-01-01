@@ -878,6 +878,35 @@
           ]
         },
         {
+          "id": "tt0120731",
+          "type": "movie",
+          "name": "The Legend of 1900",
+          "poster": "https://images.metahub.space/poster/medium/tt0120731/img",
+          "background": "https://images.metahub.space/background/medium/tt0120731/img",
+          "releaseInfo": "1998",
+          "genres": [
+            "Drama",
+            "Music",
+            "Romance"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Tim Roth",
+            "Pruitt Taylor Vince",
+            "Mélanie Thierry"
+          ],
+          "director": [
+            "Giuseppe Tornatore"
+          ],
+          "description": "Musician Max Tooney goes to sell his prized Conn trumpet to a music shop, where he plays the instrument one last time. The shopkeeper recognises the song as one on a record matrix he found and asks who the piece is by. Tooney tells the story of an infant found abandoned in the first class dining room of the four-stacker ocean-liner SS Virginian on 1 January 1900. Danny Boodman, a coal-man from the boiler room, names the boy Danny Boodman T. D. Lemon 1900, after himself, the fruit crate the boy was found in, and the year, and raises him as his own.",
+          "trailers": [
+            {
+              "source": "jqhbOiF9-8g",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0113277",
           "type": "movie",
           "name": "Heat",
@@ -903,35 +932,6 @@
           "trailers": [
             {
               "source": "14oNcFxiVaQ",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0120731",
-          "type": "movie",
-          "name": "The Legend of 1900",
-          "poster": "https://images.metahub.space/poster/medium/tt0120731/img",
-          "background": "https://images.metahub.space/background/medium/tt0120731/img",
-          "releaseInfo": "1998",
-          "genres": [
-            "Drama",
-            "Music",
-            "Romance"
-          ],
-          "imdbRating": "8.2",
-          "cast": [
-            "Tim Roth",
-            "Pruitt Taylor Vince",
-            "Mélanie Thierry"
-          ],
-          "director": [
-            "Giuseppe Tornatore"
-          ],
-          "description": "Musician Max Tooney goes to sell his prized Conn trumpet to a music shop, where he plays the instrument one last time. The shopkeeper recognises the song as one on a record matrix he found and asks who the piece is by. Tooney tells the story of an infant found abandoned in the first class dining room of the four-stacker ocean-liner SS Virginian on 1 January 1900. Danny Boodman, a coal-man from the boiler room, names the boy Danny Boodman T. D. Lemon 1900, after himself, the fruit crate the boy was found in, and the year, and raises him as his own.",
-          "trailers": [
-            {
-              "source": "jqhbOiF9-8g",
               "type": "Trailer"
             }
           ]
@@ -1033,7 +1033,7 @@
             "Action",
             "Drama"
           ],
-          "imdbRating": "8.3",
+          "imdbRating": "8.2",
           "cast": [
             "Megumi Ogata",
             "Megumi Hayashibara",

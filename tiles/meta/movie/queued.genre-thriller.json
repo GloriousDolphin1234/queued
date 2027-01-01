@@ -36,6 +36,62 @@
           ]
         },
         {
+          "id": "tt37287335",
+          "type": "movie",
+          "name": "Obsession",
+          "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
+          "background": "https://images.metahub.space/background/medium/tt37287335/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Michael Johnston",
+            "Inde Navarrette",
+            "Cooper Tomlinson"
+          ],
+          "director": [
+            "Curry Barker"
+          ],
+          "description": "A young man uses a wish-granting toy to win his crush and gets far more devotion than he wanted.",
+          "trailers": [
+            {
+              "source": "gMC8kkwbIQQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt28228084",
+          "type": "movie",
+          "name": "King",
+          "poster": "https://images.metahub.space/poster/medium/tt28228084/img",
+          "background": "https://images.metahub.space/background/medium/tt28228084/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Romance",
+            "Thriller"
+          ],
+          "cast": [
+            "Shah Rukh Khan",
+            "Deepika Padukone",
+            "Abhishek Bachchan"
+          ],
+          "director": [
+            "Siddharth Anand"
+          ],
+          "description": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+          "trailers": [
+            {
+              "source": "6AEju7_sZxg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt34206385",
           "type": "movie",
           "name": "Primetime",
@@ -94,29 +150,28 @@
           ]
         },
         {
-          "id": "tt28228084",
+          "id": "tt38973703",
           "type": "movie",
-          "name": "King",
-          "poster": "https://images.metahub.space/poster/medium/tt28228084/img",
-          "background": "https://images.metahub.space/background/medium/tt28228084/img",
+          "name": "En nombre de otro",
+          "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+          "background": "https://images.metahub.space/background/medium/tt38973703/img",
           "releaseInfo": "2026",
           "genres": [
-            "Action",
-            "Romance",
             "Thriller"
           ],
+          "imdbRating": "7.8",
           "cast": [
-            "Shah Rukh Khan",
-            "Deepika Padukone",
-            "Abhishek Bachchan"
+            "Josep Maria Alejandre",
+            "Mario Casas",
+            "Eduard Fernández"
           ],
           "director": [
-            "Siddharth Anand"
+            "Oriol Paulo"
           ],
-          "description": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+          "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
           "trailers": [
             {
-              "source": "6AEju7_sZxg",
+              "source": "drVqSxPSa6w",
               "type": "Trailer"
             }
           ]
@@ -151,199 +206,6 @@
           ]
         },
         {
-          "id": "tt37971717",
-          "type": "movie",
-          "name": "One Last Shot",
-          "poster": "https://images.metahub.space/poster/medium/tt37971717/img",
-          "background": "https://images.metahub.space/background/medium/tt37971717/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Drama",
-            "Thriller"
-          ],
-          "imdbRating": "7.2",
-          "cast": [
-            "Scott Adkins",
-            "Steven Cree",
-            "Hannah Ware"
-          ],
-          "director": [
-            "James Nunn"
-          ],
-          "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
-          "trailers": [
-            {
-              "source": "8PAy3i9uU0A",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt38973703",
-          "type": "movie",
-          "name": "En nombre de otro",
-          "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
-          "background": "https://images.metahub.space/background/medium/tt38973703/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Thriller"
-          ],
-          "imdbRating": "7.8",
-          "cast": [
-            "Josep Maria Alejandre",
-            "Mario Casas",
-            "Eduard Fernández"
-          ],
-          "director": [
-            "Oriol Paulo"
-          ],
-          "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-          "trailers": [
-            {
-              "source": "drVqSxPSa6w",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt27165187",
-          "type": "movie",
-          "name": "The End of Oak Street",
-          "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
-          "background": "https://images.metahub.space/background/medium/tt27165187/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Mystery"
-          ],
-          "imdbRating": "6.9",
-          "cast": [
-            "Anne Hathaway",
-            "Ewan McGregor",
-            "Maisy Stella"
-          ],
-          "director": [
-            "David Robert Mitchell"
-          ],
-          "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-          "trailers": [
-            {
-              "source": "u4tgctWuHc0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt34385689",
-          "type": "movie",
-          "name": "Paper Tiger",
-          "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
-          "background": "https://images.metahub.space/background/medium/tt34385689/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdbRating": "7.0",
-          "cast": [
-            "Adam Driver",
-            "Scarlett Johansson",
-            "Miles Teller"
-          ],
-          "director": [
-            "James Gray"
-          ],
-          "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-          "trailers": [
-            {
-              "source": "dUxQ3ltEEwU",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt33311069",
-          "type": "movie",
-          "name": "The Furious",
-          "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
-          "background": "https://images.metahub.space/background/medium/tt33311069/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Miao Xie",
-            "Joe Taslim",
-            "Enyou Yang"
-          ],
-          "director": [
-            "Kenji Tanigaki"
-          ],
-          "description": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
-          "trailers": [
-            {
-              "source": "Avky8dVaqAI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt31349844",
-          "type": "movie",
-          "name": "Runner",
-          "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
-          "background": "https://images.metahub.space/background/medium/tt31349844/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Thriller"
-          ],
-          "imdbRating": "8.0",
-          "cast": [
-            "Alan Ritchson",
-            "Owen Wilson",
-            "Rodrigo Santoro"
-          ],
-          "director": [
-            "Scott Waugh"
-          ],
-          "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
-          "trailers": [
-            {
-              "source": "B6Z9MM1LhEA",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt39384188",
-          "type": "movie",
-          "name": "Revenge",
-          "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
-          "background": "https://images.metahub.space/background/medium/tt39384188/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Comedy",
-            "Thriller"
-          ],
-          "cast": [
-            "Vanessa Aleksander",
-            "Izabela Kuna",
-            "Michał Żebrowski"
-          ],
-          "director": [
-            "Kalina Alabrudzińska"
-          ],
-          "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
-        },
-        {
           "id": "tt15047880",
           "type": "movie",
           "name": "Disclosure Day",
@@ -373,87 +235,51 @@
           ]
         },
         {
-          "id": "tt36482679",
+          "id": "tt39384188",
           "type": "movie",
-          "name": "The Only Living Pickpocket in New York",
-          "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
-          "background": "https://images.metahub.space/background/medium/tt36482679/img",
+          "name": "Revenge",
+          "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+          "background": "https://images.metahub.space/background/medium/tt39384188/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Comedy",
+            "Thriller"
+          ],
+          "cast": [
+            "Vanessa Aleksander",
+            "Izabela Kuna",
+            "Michał Żebrowski"
+          ],
+          "director": [
+            "Kalina Alabrudzińska"
+          ],
+          "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
+        },
+        {
+          "id": "tt34385689",
+          "type": "movie",
+          "name": "Paper Tiger",
+          "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+          "background": "https://images.metahub.space/background/medium/tt34385689/img",
           "releaseInfo": "2026",
           "genres": [
             "Crime",
-            "Sci-Fi",
+            "Drama",
             "Thriller"
           ],
           "imdbRating": "7.0",
           "cast": [
-            "Karina Arroyave",
-            "Tommy Bayiokos",
-            "Steve Buscemi"
+            "Adam Driver",
+            "Scarlett Johansson",
+            "Miles Teller"
           ],
           "director": [
-            "Noah Segan"
+            "James Gray"
           ],
-          "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+          "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
           "trailers": [
             {
-              "source": "iXA7BmrBBxs",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt32916440",
-          "type": "movie",
-          "name": "Marty Supreme",
-          "poster": "https://images.metahub.space/poster/medium/tt32916440/img",
-          "background": "https://images.metahub.space/background/medium/tt32916440/img",
-          "releaseInfo": "2025",
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Sport"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Timothée Chalamet",
-            "Gwyneth Paltrow",
-            "Odessa A'zion"
-          ],
-          "director": [
-            "Josh Safdie"
-          ],
-          "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
-          "trailers": [
-            {
-              "source": "s9gSuKaKcqM",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt9601292",
-          "type": "movie",
-          "name": "Hotel Tehran",
-          "poster": "https://images.metahub.space/poster/medium/tt9601292/img",
-          "background": "https://images.metahub.space/background/medium/tt9601292/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Thriller"
-          ],
-          "imdbRating": "5.8",
-          "cast": [
-            "Liam Neeson",
-            "Wes Chatham",
-            "Titus Welliver"
-          ],
-          "director": [
-            "Guy Moshe"
-          ],
-          "description": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war-torn ex-CIA operatives set out to Tehran to take down a life-changing score.",
-          "trailers": [
-            {
-              "source": "l5Luvr9TRRc",
+              "source": "dUxQ3ltEEwU",
               "type": "Trailer"
             }
           ]
@@ -488,60 +314,30 @@
           ]
         },
         {
-          "id": "tt31192372",
+          "id": "tt31349844",
           "type": "movie",
-          "name": "Fall 2: Deadpoint",
-          "poster": "https://images.metahub.space/poster/medium/tt31192372/img",
-          "background": "https://images.metahub.space/background/medium/tt31192372/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Adventure",
-            "Drama",
-            "Thriller"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Harriet Slater",
-            "Arsema Thomas",
-            "Tom Brittney"
-          ],
-          "director": [
-            "Michael Spierig",
-            "Peter Spierig"
-          ],
-          "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
-          "trailers": [
-            {
-              "source": "Krs0VDIjhmE",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt32268691",
-          "type": "movie",
-          "name": "Onslaught",
-          "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
-          "background": "https://images.metahub.space/background/medium/tt32268691/img",
+          "name": "Runner",
+          "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
+          "background": "https://images.metahub.space/background/medium/tt31349844/img",
           "releaseInfo": "2026",
           "genres": [
             "Action",
-            "Horror",
-            "Sci-Fi"
+            "Comedy",
+            "Thriller"
           ],
-          "imdbRating": "5.8",
+          "imdbRating": "8.0",
           "cast": [
-            "Adria Arjona",
-            "Dan Stevens",
-            "Eric Wareheim"
+            "Alan Ritchson",
+            "Owen Wilson",
+            "Rodrigo Santoro"
           ],
           "director": [
-            "Adam Wingard"
+            "Scott Waugh"
           ],
-          "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+          "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
           "trailers": [
             {
-              "source": "AMLCbpM1fRQ",
+              "source": "B6Z9MM1LhEA",
               "type": "Trailer"
             }
           ]
@@ -576,6 +372,150 @@
           ]
         },
         {
+          "id": "tt9601292",
+          "type": "movie",
+          "name": "Hotel Tehran",
+          "poster": "https://images.metahub.space/poster/medium/tt9601292/img",
+          "background": "https://images.metahub.space/background/medium/tt9601292/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "imdbRating": "5.9",
+          "cast": [
+            "Liam Neeson",
+            "Wes Chatham",
+            "Titus Welliver"
+          ],
+          "director": [
+            "Guy Moshe"
+          ],
+          "description": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war-torn ex-CIA operatives set out to Tehran to take down a life-changing score.",
+          "trailers": [
+            {
+              "source": "l5Luvr9TRRc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7526136",
+          "type": "movie",
+          "name": "Heart of the Beast",
+          "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+          "background": "https://images.metahub.space/background/medium/tt7526136/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Brad Pitt",
+            "J.K. Simmons",
+            "Anna Lambe"
+          ],
+          "director": [
+            "David Ayer"
+          ],
+          "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+          "trailers": [
+            {
+              "source": "UkMuGKqAux4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt36482679",
+          "type": "movie",
+          "name": "The Only Living Pickpocket in New York",
+          "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
+          "background": "https://images.metahub.space/background/medium/tt36482679/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Crime",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Karina Arroyave",
+            "Tommy Bayiokos",
+            "Steve Buscemi"
+          ],
+          "director": [
+            "Noah Segan"
+          ],
+          "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+          "trailers": [
+            {
+              "source": "iXA7BmrBBxs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt33311069",
+          "type": "movie",
+          "name": "The Furious",
+          "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
+          "background": "https://images.metahub.space/background/medium/tt33311069/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Miao Xie",
+            "Joe Taslim",
+            "Enyou Yang"
+          ],
+          "director": [
+            "Kenji Tanigaki"
+          ],
+          "description": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
+          "trailers": [
+            {
+              "source": "Avky8dVaqAI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt32141377",
+          "type": "movie",
+          "name": "28 Years Later: The Bone Temple",
+          "poster": "https://images.metahub.space/poster/medium/tt32141377/img",
+          "background": "https://images.metahub.space/background/medium/tt32141377/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Horror",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Jack O'Connell",
+            "Alfie Williams",
+            "Connor Newall"
+          ],
+          "director": [
+            "Nia DaCosta"
+          ],
+          "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape.",
+          "trailers": [
+            {
+              "source": "rl_DJZCyEH4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt21285562",
           "type": "movie",
           "name": "The Dog Stars",
@@ -600,6 +540,35 @@
           "trailers": [
             {
               "source": "-xSxaE1ClEE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27165187",
+          "type": "movie",
+          "name": "The End of Oak Street",
+          "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
+          "background": "https://images.metahub.space/background/medium/tt27165187/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Mystery"
+          ],
+          "imdbRating": "6.9",
+          "cast": [
+            "Anne Hathaway",
+            "Ewan McGregor",
+            "Maisy Stella"
+          ],
+          "director": [
+            "David Robert Mitchell"
+          ],
+          "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+          "trailers": [
+            {
+              "source": "u4tgctWuHc0",
               "type": "Trailer"
             }
           ]
@@ -803,34 +772,6 @@
           ]
         },
         {
-          "id": "tt37287335",
-          "type": "movie",
-          "name": "Obsession",
-          "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
-          "background": "https://images.metahub.space/background/medium/tt37287335/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Michael Johnston",
-            "Inde Navarrette",
-            "Cooper Tomlinson"
-          ],
-          "director": [
-            "Curry Barker"
-          ],
-          "description": "A young man uses a wish-granting toy to win his crush and gets far more devotion than he wanted.",
-          "trailers": [
-            {
-              "source": "gMC8kkwbIQQ",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt2582802",
           "type": "movie",
           "name": "Whiplash",
@@ -915,35 +856,6 @@
           ]
         },
         {
-          "id": "tt2267998",
-          "type": "movie",
-          "name": "Gone Girl",
-          "poster": "https://images.metahub.space/poster/medium/tt2267998/img",
-          "background": "https://images.metahub.space/background/medium/tt2267998/img",
-          "releaseInfo": "2014",
-          "genres": [
-            "Drama",
-            "Mystery",
-            "Thriller"
-          ],
-          "imdbRating": "7.9",
-          "cast": [
-            "Ben Affleck",
-            "Rosamund Pike",
-            "Neil Patrick Harris"
-          ],
-          "director": [
-            "David Fincher"
-          ],
-          "description": "A man becomes the chief suspect when his wife disappears on their fifth anniversary.",
-          "trailers": [
-            {
-              "source": "2-_-1nJf8Vg",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt7131622",
           "type": "movie",
           "name": "Once Upon a Time in... Hollywood",
@@ -1001,34 +913,6 @@
           ]
         },
         {
-          "id": "tt0095016",
-          "type": "movie",
-          "name": "Die Hard",
-          "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
-          "background": "https://images.metahub.space/background/medium/tt0095016/img",
-          "releaseInfo": "1988",
-          "genres": [
-            "Action",
-            "Thriller"
-          ],
-          "imdbRating": "7.8",
-          "cast": [
-            "Bruce Willis",
-            "Alan Rickman",
-            "Bonnie Bedelia"
-          ],
-          "director": [
-            "John McTiernan"
-          ],
-          "description": "An off-duty New York cop takes on the armed gang that has seized a Los Angeles skyscraper.",
-          "trailers": [
-            {
-              "source": "TotSHi0ViUc",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt1392170",
           "type": "movie",
           "name": "The Hunger Games",
@@ -1053,6 +937,35 @@
           "trailers": [
             {
               "source": "wLGOaKY5STw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2267998",
+          "type": "movie",
+          "name": "Gone Girl",
+          "poster": "https://images.metahub.space/poster/medium/tt2267998/img",
+          "background": "https://images.metahub.space/background/medium/tt2267998/img",
+          "releaseInfo": "2014",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Ben Affleck",
+            "Rosamund Pike",
+            "Neil Patrick Harris"
+          ],
+          "director": [
+            "David Fincher"
+          ],
+          "description": "A man becomes the chief suspect when his wife disappears on their fifth anniversary.",
+          "trailers": [
+            {
+              "source": "2-_-1nJf8Vg",
               "type": "Trailer"
             }
           ]
@@ -1110,35 +1023,6 @@
           "trailers": [
             {
               "source": "gsB70ZRY-hI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt2084970",
-          "type": "movie",
-          "name": "The Imitation Game",
-          "poster": "https://images.metahub.space/poster/medium/tt2084970/img",
-          "background": "https://images.metahub.space/background/medium/tt2084970/img",
-          "releaseInfo": "2014",
-          "genres": [
-            "Biography",
-            "Drama",
-            "Thriller"
-          ],
-          "imdbRating": "8.0",
-          "cast": [
-            "Benedict Cumberbatch",
-            "Keira Knightley",
-            "Matthew Goode"
-          ],
-          "director": [
-            "Morten Tyldum"
-          ],
-          "description": "Based on the real life story of legendary cryptanalyst Alan Turing, the film portrays the nail-biting race against time by Turing and his brilliant team of code-breakers at Britain's top-secret Government Code and Cypher School at Bletchley Park, during the darkest days of World War II.",
-          "trailers": [
-            {
-              "source": "j2jRs4EAvWM",
               "type": "Trailer"
             }
           ]
@@ -1202,6 +1086,63 @@
           ]
         },
         {
+          "id": "tt0095016",
+          "type": "movie",
+          "name": "Die Hard",
+          "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+          "background": "https://images.metahub.space/background/medium/tt0095016/img",
+          "releaseInfo": "1988",
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Bruce Willis",
+            "Alan Rickman",
+            "Bonnie Bedelia"
+          ],
+          "director": [
+            "John McTiernan"
+          ],
+          "description": "An off-duty New York cop takes on the armed gang that has seized a Los Angeles skyscraper.",
+          "trailers": [
+            {
+              "source": "TotSHi0ViUc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2084970",
+          "type": "movie",
+          "name": "The Imitation Game",
+          "poster": "https://images.metahub.space/poster/medium/tt2084970/img",
+          "background": "https://images.metahub.space/background/medium/tt2084970/img",
+          "releaseInfo": "2014",
+          "genres": [
+            "Biography",
+            "Drama",
+            "Thriller"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Benedict Cumberbatch",
+            "Keira Knightley",
+            "Matthew Goode"
+          ],
+          "director": [
+            "Morten Tyldum"
+          ],
+          "description": "Based on the real life story of legendary cryptanalyst Alan Turing, the film portrays the nail-biting race against time by Turing and his brilliant team of code-breakers at Britain's top-secret Government Code and Cypher School at Bletchley Park, during the darkest days of World War II.",
+          "trailers": [
+            {
+              "source": "j2jRs4EAvWM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0083658",
           "type": "movie",
           "name": "Blade Runner",
@@ -1226,35 +1167,6 @@
           "trailers": [
             {
               "source": "qoEyZoOTtss",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0103064",
-          "type": "movie",
-          "name": "Terminator 2: Judgment Day",
-          "poster": "https://images.metahub.space/poster/medium/tt0103064/img",
-          "background": "https://images.metahub.space/background/medium/tt0103064/img",
-          "releaseInfo": "1991",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Sci-Fi"
-          ],
-          "imdbRating": "8.2",
-          "cast": [
-            "Arnold Schwarzenegger",
-            "Linda Hamilton",
-            "Edward Furlong"
-          ],
-          "director": [
-            "James Cameron"
-          ],
-          "description": "A reprogrammed Terminator protects young John Connor from a more advanced machine.",
-          "trailers": [
-            {
-              "source": "BuBD2s2NmEM",
               "type": "Trailer"
             }
           ]
@@ -1399,6 +1311,35 @@
           "trailers": [
             {
               "source": "nGrW-OR2uDk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0103064",
+          "type": "movie",
+          "name": "Terminator 2: Judgment Day",
+          "poster": "https://images.metahub.space/poster/medium/tt0103064/img",
+          "background": "https://images.metahub.space/background/medium/tt0103064/img",
+          "releaseInfo": "1991",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Linda Hamilton",
+            "Edward Furlong"
+          ],
+          "director": [
+            "James Cameron"
+          ],
+          "description": "A reprogrammed Terminator protects young John Connor from a more advanced machine.",
+          "trailers": [
+            {
+              "source": "BuBD2s2NmEM",
               "type": "Trailer"
             }
           ]
@@ -1715,6 +1656,64 @@
           "trailers": [
             {
               "source": "6FDTMRK7-24",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0381061",
+          "type": "movie",
+          "name": "Casino Royale",
+          "poster": "https://images.metahub.space/poster/medium/tt0381061/img",
+          "background": "https://images.metahub.space/background/medium/tt0381061/img",
+          "releaseInfo": "2006",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Thriller"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Daniel Craig",
+            "Eva Green",
+            "Judi Dench"
+          ],
+          "director": [
+            "Martin Campbell"
+          ],
+          "description": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career.",
+          "trailers": [
+            {
+              "source": "p7D4U5YsZlM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0073195",
+          "type": "movie",
+          "name": "Jaws",
+          "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
+          "background": "https://images.metahub.space/background/medium/tt0073195/img",
+          "releaseInfo": "1975",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Horror"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Roy Scheider",
+            "Robert Shaw",
+            "Richard Dreyfuss"
+          ],
+          "director": [
+            "Steven Spielberg"
+          ],
+          "description": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
+          "trailers": [
+            {
+              "source": "N9hzLQUGr34",
               "type": "Trailer"
             }
           ]

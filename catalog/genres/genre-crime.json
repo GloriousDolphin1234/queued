@@ -12,7 +12,7 @@
         "Comedy",
         "Crime"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "cast": [
         "Brad Pitt",
         "Elizabeth Debicki",
@@ -88,6 +88,33 @@
       ]
     },
     {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "En nombre de otro",
+      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+      "background": "https://images.metahub.space/background/medium/tt38973703/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Josep Maria Alejandre",
+        "Mario Casas",
+        "Eduard Fernández"
+      ],
+      "director": [
+        "Oriol Paulo"
+      ],
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "trailers": [
+        {
+          "source": "drVqSxPSa6w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt15799564",
       "type": "movie",
       "name": "Wild Horse Nine",
@@ -117,31 +144,25 @@
       ]
     },
     {
-      "id": "tt38973703",
+      "id": "tt39384188",
       "type": "movie",
-      "name": "En nombre de otro",
-      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
-      "background": "https://images.metahub.space/background/medium/tt38973703/img",
+      "name": "Revenge",
+      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+      "background": "https://images.metahub.space/background/medium/tt39384188/img",
       "releaseInfo": "2026",
       "genres": [
+        "Comedy",
         "Thriller"
       ],
-      "imdbRating": "7.8",
       "cast": [
-        "Josep Maria Alejandre",
-        "Mario Casas",
-        "Eduard Fernández"
+        "Vanessa Aleksander",
+        "Izabela Kuna",
+        "Michał Żebrowski"
       ],
       "director": [
-        "Oriol Paulo"
+        "Kalina Alabrudzińska"
       ],
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "trailers": [
-        {
-          "source": "drVqSxPSa6w",
-          "type": "Trailer"
-        }
-      ]
+      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
     },
     {
       "id": "tt34385689",
@@ -173,54 +194,33 @@
       ]
     },
     {
-      "id": "tt33311069",
+      "id": "tt35866986",
       "type": "movie",
-      "name": "The Furious",
-      "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
-      "background": "https://images.metahub.space/background/medium/tt33311069/img",
+      "name": "How to Rob a Bank",
+      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+      "background": "https://images.metahub.space/background/medium/tt35866986/img",
       "releaseInfo": "2026",
       "genres": [
         "Action",
         "Crime",
         "Thriller"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "6.7",
       "cast": [
-        "Miao Xie",
-        "Joe Taslim",
-        "Enyou Yang"
+        "Nicholas Hoult",
+        "Tati Gabrielle",
+        "John C. Reilly"
       ],
       "director": [
-        "Kenji Tanigaki"
+        "David Leitch"
       ],
-      "description": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "trailers": [
         {
-          "source": "Avky8dVaqAI",
+          "source": "MVvWKh336m4",
           "type": "Trailer"
         }
       ]
-    },
-    {
-      "id": "tt39384188",
-      "type": "movie",
-      "name": "Revenge",
-      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
-      "background": "https://images.metahub.space/background/medium/tt39384188/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Thriller"
-      ],
-      "cast": [
-        "Vanessa Aleksander",
-        "Izabela Kuna",
-        "Michał Żebrowski"
-      ],
-      "director": [
-        "Kalina Alabrudzińska"
-      ],
-      "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
     },
     {
       "id": "tt36482679",
@@ -252,30 +252,30 @@
       ]
     },
     {
-      "id": "tt35866986",
+      "id": "tt33311069",
       "type": "movie",
-      "name": "How to Rob a Bank",
-      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-      "background": "https://images.metahub.space/background/medium/tt35866986/img",
+      "name": "The Furious",
+      "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
+      "background": "https://images.metahub.space/background/medium/tt33311069/img",
       "releaseInfo": "2026",
       "genres": [
         "Action",
         "Crime",
         "Thriller"
       ],
-      "imdbRating": "6.7",
+      "imdbRating": "8.1",
       "cast": [
-        "Nicholas Hoult",
-        "Tati Gabrielle",
-        "John C. Reilly"
+        "Miao Xie",
+        "Joe Taslim",
+        "Enyou Yang"
       ],
       "director": [
-        "David Leitch"
+        "Kenji Tanigaki"
       ],
-      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "description": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
       "trailers": [
         {
-          "source": "MVvWKh336m4",
+          "source": "Avky8dVaqAI",
           "type": "Trailer"
         }
       ]
@@ -505,35 +505,6 @@
       ]
     },
     {
-      "id": "tt0114369",
-      "type": "movie",
-      "name": "Seven",
-      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
-      "background": "https://images.metahub.space/background/medium/tt0114369/img",
-      "releaseInfo": "1995",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Morgan Freeman",
-        "Brad Pitt",
-        "Kevin Spacey"
-      ],
-      "director": [
-        "David Fincher"
-      ],
-      "description": "Two detectives track a killer who bases his murders on the seven deadly sins.",
-      "trailers": [
-        {
-          "source": "Z86bQ-Arguc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0993846",
       "type": "movie",
       "name": "The Wolf of Wall Street",
@@ -558,6 +529,35 @@
       "trailers": [
         {
           "source": "Slj4-Sv-YNA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114369",
+      "type": "movie",
+      "name": "Seven",
+      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
+      "background": "https://images.metahub.space/background/medium/tt0114369/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Kevin Spacey"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "description": "Two detectives track a killer who bases his murders on the seven deadly sins.",
+      "trailers": [
+        {
+          "source": "Z86bQ-Arguc",
           "type": "Trailer"
         }
       ]
@@ -591,35 +591,6 @@
       ]
     },
     {
-      "id": "tt0120689",
-      "type": "movie",
-      "name": "The Green Mile",
-      "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
-      "background": "https://images.metahub.space/background/medium/tt0120689/img",
-      "releaseInfo": "1999",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "Tom Hanks",
-        "Michael Clarke Duncan",
-        "David Morse"
-      ],
-      "director": [
-        "Frank Darabont"
-      ],
-      "description": "Prison guards on death row discover that a gentle giant awaiting execution has a miraculous gift.",
-      "trailers": [
-        {
-          "source": "Bg7epsq0OIQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1877830",
       "type": "movie",
       "name": "The Batman",
@@ -644,6 +615,35 @@
       "trailers": [
         {
           "source": "vc7_mH2PWHs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0120689",
+      "type": "movie",
+      "name": "The Green Mile",
+      "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
+      "background": "https://images.metahub.space/background/medium/tt0120689/img",
+      "releaseInfo": "1999",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Tom Hanks",
+        "Michael Clarke Duncan",
+        "David Morse"
+      ],
+      "director": [
+        "Frank Darabont"
+      ],
+      "description": "Prison guards on death row discover that a gentle giant awaiting execution has a miraculous gift.",
+      "trailers": [
+        {
+          "source": "Bg7epsq0OIQ",
           "type": "Trailer"
         }
       ]
@@ -702,35 +702,6 @@
       "trailers": [
         {
           "source": "sXwXk3jcrfU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0110413",
-      "type": "movie",
-      "name": "Léon: The Professional",
-      "poster": "https://images.metahub.space/poster/medium/tt0110413/img",
-      "background": "https://images.metahub.space/background/medium/tt0110413/img",
-      "releaseInfo": "1994",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Jean Reno",
-        "Gary Oldman",
-        "Natalie Portman"
-      ],
-      "director": [
-        "Luc Besson"
-      ],
-      "description": "Léon, the top hit man in New York, has earned a rep as an effective \"cleaner\". But when his next-door neighbors are wiped out by a loose-cannon DEA agent, he becomes the unwilling custodian of 12-year-old Mathilda. Before long, Mathilda's thoughts turn to revenge, and she considers following in Léon's footsteps.",
-      "trailers": [
-        {
-          "source": "DD-6bmOY__g",
           "type": "Trailer"
         }
       ]
@@ -851,6 +822,35 @@
       "trailers": [
         {
           "source": "r-MiSNsCdQ4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0110413",
+      "type": "movie",
+      "name": "Léon: The Professional",
+      "poster": "https://images.metahub.space/poster/medium/tt0110413/img",
+      "background": "https://images.metahub.space/background/medium/tt0110413/img",
+      "releaseInfo": "1994",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Jean Reno",
+        "Gary Oldman",
+        "Natalie Portman"
+      ],
+      "director": [
+        "Luc Besson"
+      ],
+      "description": "Léon, the top hit man in New York, has earned a rep as an effective \"cleaner\". But when his next-door neighbors are wiped out by a loose-cannon DEA agent, he becomes the unwilling custodian of 12-year-old Mathilda. Before long, Mathilda's thoughts turn to revenge, and she considers following in Léon's footsteps.",
+      "trailers": [
+        {
+          "source": "DD-6bmOY__g",
           "type": "Trailer"
         }
       ]
@@ -1025,35 +1025,6 @@
       "trailers": [
         {
           "source": "n3epi9hPbqQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2872718",
-      "type": "movie",
-      "name": "Nightcrawler",
-      "poster": "https://images.metahub.space/poster/medium/tt2872718/img",
-      "background": "https://images.metahub.space/background/medium/tt2872718/img",
-      "releaseInfo": "2014",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Jake Gyllenhaal",
-        "Rene Russo",
-        "Bill Paxton"
-      ],
-      "director": [
-        "Dan Gilroy"
-      ],
-      "description": "A drifter in Los Angeles finds work filming crime scenes and stops caring about the line.",
-      "trailers": [
-        {
-          "source": "7uaYhPpV7G4",
           "type": "Trailer"
         }
       ]
@@ -1260,88 +1231,30 @@
       ]
     },
     {
-      "id": "tt0144084",
+      "id": "tt2872718",
       "type": "movie",
-      "name": "American Psycho",
-      "poster": "https://images.metahub.space/poster/medium/tt0144084/img",
-      "background": "https://images.metahub.space/background/medium/tt0144084/img",
-      "releaseInfo": "2000",
+      "name": "Nightcrawler",
+      "poster": "https://images.metahub.space/poster/medium/tt2872718/img",
+      "background": "https://images.metahub.space/background/medium/tt2872718/img",
+      "releaseInfo": "2014",
       "genres": [
         "Crime",
         "Drama",
-        "Horror"
+        "Thriller"
       ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Christian Bale",
-        "Justin Theroux",
-        "Josh Lucas"
-      ],
-      "director": [
-        "Mary Harron"
-      ],
-      "description": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
-      "trailers": [
-        {
-          "source": "81mibtQWWBg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0443706",
-      "type": "movie",
-      "name": "Zodiac",
-      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
-      "background": "https://images.metahub.space/background/medium/tt0443706/img",
-      "releaseInfo": "2007",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.7",
       "cast": [
         "Jake Gyllenhaal",
-        "Robert Downey Jr.",
-        "Mark Ruffalo"
+        "Rene Russo",
+        "Bill Paxton"
       ],
       "director": [
-        "David Fincher"
+        "Dan Gilroy"
       ],
-      "description": "A cartoonist becomes obsessed with identifying the killer who taunts San Francisco with coded letters.",
+      "description": "A drifter in Los Angeles finds work filming crime scenes and stops caring about the line.",
       "trailers": [
         {
-          "source": "yNncHPl1UXg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0114814",
-      "type": "movie",
-      "name": "The Usual Suspects",
-      "poster": "https://images.metahub.space/poster/medium/tt0114814/img",
-      "background": "https://images.metahub.space/background/medium/tt0114814/img",
-      "releaseInfo": "1995",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Kevin Spacey",
-        "Gabriel Byrne",
-        "Chazz Palminteri"
-      ],
-      "director": [
-        "Bryan Singer"
-      ],
-      "description": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all.",
-      "trailers": [
-        {
-          "source": "jM3jrHGAsIE",
+          "source": "7uaYhPpV7G4",
           "type": "Trailer"
         }
       ]
@@ -1376,35 +1289,6 @@
       ]
     },
     {
-      "id": "tt3397884",
-      "type": "movie",
-      "name": "Sicario",
-      "poster": "https://images.metahub.space/poster/medium/tt3397884/img",
-      "background": "https://images.metahub.space/background/medium/tt3397884/img",
-      "releaseInfo": "2015",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Emily Blunt",
-        "Josh Brolin",
-        "Benicio Del Toro"
-      ],
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "description": "An idealistic FBI agent is enlisted by a government task force to aid in the escalating war against drugs at the border area between the U.S. and Mexico.",
-      "trailers": [
-        {
-          "source": "Yfhu5JIxnZc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0113277",
       "type": "movie",
       "name": "Heat",
@@ -1430,35 +1314,6 @@
       "trailers": [
         {
           "source": "14oNcFxiVaQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt10366206",
-      "type": "movie",
-      "name": "John Wick: Chapter 4",
-      "poster": "https://images.metahub.space/poster/medium/tt10366206/img",
-      "background": "https://images.metahub.space/background/medium/tt10366206/img",
-      "releaseInfo": "2023",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Keanu Reeves",
-        "Laurence Fishburne",
-        "George Georgiou"
-      ],
-      "director": [
-        "Chad Stahelski"
-      ],
-      "description": "John Wick fights for his freedom from the High Table in cities around the world.",
-      "trailers": [
-        {
-          "source": "yjRHZEUamCc",
           "type": "Trailer"
         }
       ]
@@ -1522,6 +1377,35 @@
       ]
     },
     {
+      "id": "tt0144084",
+      "type": "movie",
+      "name": "American Psycho",
+      "poster": "https://images.metahub.space/poster/medium/tt0144084/img",
+      "background": "https://images.metahub.space/background/medium/tt0144084/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Christian Bale",
+        "Justin Theroux",
+        "Josh Lucas"
+      ],
+      "director": [
+        "Mary Harron"
+      ],
+      "description": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
+      "trailers": [
+        {
+          "source": "81mibtQWWBg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0118715",
       "type": "movie",
       "name": "The Big Lebowski",
@@ -1551,30 +1435,59 @@
       ]
     },
     {
-      "id": "tt0208092",
+      "id": "tt0443706",
       "type": "movie",
-      "name": "Snatch",
-      "poster": "https://images.metahub.space/poster/medium/tt0208092/img",
-      "background": "https://images.metahub.space/background/medium/tt0208092/img",
-      "releaseInfo": "2000",
+      "name": "Zodiac",
+      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
+      "background": "https://images.metahub.space/background/medium/tt0443706/img",
+      "releaseInfo": "2007",
       "genres": [
-        "Comedy",
-        "Crime"
+        "Crime",
+        "Drama",
+        "Mystery"
       ],
-      "imdbRating": "7.8",
+      "imdbRating": "7.5",
       "cast": [
-        "Jason Statham",
-        "Brad Pitt",
-        "Stephen Graham",
-        "Ade"
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
       ],
       "director": [
-        "Guy Ritchie"
+        "David Fincher"
       ],
-      "description": "A stolen diamond ties together boxing promoters, small-time crooks and a bare-knuckle fighter.",
+      "description": "A cartoonist becomes obsessed with identifying the killer who taunts San Francisco with coded letters.",
       "trailers": [
         {
-          "source": "ni4tEtuTccc",
+          "source": "yNncHPl1UXg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114814",
+      "type": "movie",
+      "name": "The Usual Suspects",
+      "poster": "https://images.metahub.space/poster/medium/tt0114814/img",
+      "background": "https://images.metahub.space/background/medium/tt0114814/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Kevin Spacey",
+        "Gabriel Byrne",
+        "Chazz Palminteri"
+      ],
+      "director": [
+        "Bryan Singer"
+      ],
+      "description": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all.",
+      "trailers": [
+        {
+          "source": "jM3jrHGAsIE",
           "type": "Trailer"
         }
       ]
@@ -1609,30 +1522,86 @@
       ]
     },
     {
-      "id": "tt5433140",
+      "id": "tt3397884",
       "type": "movie",
-      "name": "Fast X",
-      "poster": "https://images.metahub.space/poster/medium/tt5433140/img",
-      "background": "https://images.metahub.space/background/medium/tt5433140/img",
+      "name": "Sicario",
+      "poster": "https://images.metahub.space/poster/medium/tt3397884/img",
+      "background": "https://images.metahub.space/background/medium/tt3397884/img",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Emily Blunt",
+        "Josh Brolin",
+        "Benicio Del Toro"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "An idealistic FBI agent is enlisted by a government task force to aid in the escalating war against drugs at the border area between the U.S. and Mexico.",
+      "trailers": [
+        {
+          "source": "Yfhu5JIxnZc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0096895",
+      "type": "movie",
+      "name": "Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt0096895/img",
+      "background": "https://images.metahub.space/background/medium/tt0096895/img",
+      "releaseInfo": "1989",
+      "genres": [
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Michael Keaton",
+        "Jack Nicholson",
+        "Kim Basinger"
+      ],
+      "director": [
+        "Tim Burton"
+      ],
+      "description": "Having witnessed his parents' brutal murder as a child, millionaire philanthropist Bruce Wayne fights crime in Gotham City disguised as Batman, a costumed hero who strikes fear into the hearts of villains. But when a deformed madman known as 'The Joker' seizes control of Gotham's criminal underworld, Batman must face his most ruthless nemesis ever while protecting both his identity and his love interest, reporter Vicki Vale.",
+      "trailers": [
+        {
+          "source": "ygK7sAavO0c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10366206",
+      "type": "movie",
+      "name": "John Wick: Chapter 4",
+      "poster": "https://images.metahub.space/poster/medium/tt10366206/img",
+      "background": "https://images.metahub.space/background/medium/tt10366206/img",
       "releaseInfo": "2023",
       "genres": [
         "Action",
-        "Adventure",
-        "Crime"
+        "Crime",
+        "Thriller"
       ],
-      "imdbRating": "6.9",
+      "imdbRating": "7.7",
       "cast": [
-        "Vin Diesel",
-        "Michelle Rodriguez",
-        "Jason Statham"
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "George Georgiou"
       ],
       "director": [
-        "Louis Leterrier"
+        "Chad Stahelski"
       ],
-      "description": "Over many missions and against impossible odds, Dom Toretto and his family have outsmarted, out-nerved and outdriven every foe in their path. Now, they confront the most lethal opponent they've ever faced: A terrifying threat emerging from the shadows of the past who's fueled by blood revenge, and who is determined to shatter this family and destroy everything—and everyone—that Dom loves, forever.",
+      "description": "John Wick fights for his freedom from the High Table in cities around the world.",
       "trailers": [
         {
-          "source": "eoOaKN4qCKw",
+          "source": "yjRHZEUamCc",
           "type": "Trailer"
         }
       ]
@@ -1719,6 +1688,35 @@
       "trailers": [
         {
           "source": "bKrbNruyFVE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0208092",
+      "type": "movie",
+      "name": "Snatch",
+      "poster": "https://images.metahub.space/poster/medium/tt0208092/img",
+      "background": "https://images.metahub.space/background/medium/tt0208092/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Jason Statham",
+        "Brad Pitt",
+        "Stephen Graham",
+        "Ade"
+      ],
+      "director": [
+        "Guy Ritchie"
+      ],
+      "description": "A stolen diamond ties together boxing promoters, small-time crooks and a bare-knuckle fighter.",
+      "trailers": [
+        {
+          "source": "ni4tEtuTccc",
           "type": "Trailer"
         }
       ]

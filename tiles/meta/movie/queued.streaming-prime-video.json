@@ -35,27 +35,6 @@
           ]
         },
         {
-          "id": "tt0206512",
-          "type": "series",
-          "name": "SpongeBob SquarePants",
-          "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
-          "background": "https://images.metahub.space/background/medium/tt0206512/img",
-          "releaseInfo": "1999–",
-          "genres": [
-            "Animation",
-            "Comedy",
-            "Family"
-          ],
-          "imdbRating": "7.7",
-          "cast": [
-            "Tom Kenny",
-            "Rodger Bumpass",
-            "Bill Fagerbakke"
-          ],
-          "director": [],
-          "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
-        },
-        {
           "id": "tt7631058",
           "type": "series",
           "name": "The Lord of the Rings: The Rings of Power",
@@ -79,6 +58,60 @@
           "trailers": [
             {
               "source": "x8UAUAuKNcU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt21263178",
+          "type": "series",
+          "name": "Black Snow",
+          "poster": "https://images.metahub.space/poster/medium/tt21263178/img",
+          "background": "https://images.metahub.space/background/medium/tt21263178/img",
+          "releaseInfo": "2022–",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Travis Fimmel",
+            "Renee Lim",
+            "George Mason"
+          ],
+          "director": [],
+          "description": "Unsolved murders, missing people, cold cases. How do you cope with not knowing what happened? Detective James Cormack (Travis Fimmel) is focused on solving cold-case mysteries. At the same time, he’s haunted by his personal quest to find his younger brother, who vanished when they were children.",
+          "trailers": [
+            {
+              "source": "6gCM4Yhk-yc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt18224594",
+          "type": "series",
+          "name": "Blade Runner 2099",
+          "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
+          "background": "https://images.metahub.space/background/medium/tt18224594/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Dimitri Abold",
+            "Tom Burke",
+            "Lewis Gribben"
+          ],
+          "director": [],
+          "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+          "trailers": [
+            {
+              "source": "1d4x_eSdqNc",
               "type": "Trailer"
             }
           ]
@@ -110,28 +143,76 @@
           ]
         },
         {
-          "id": "tt11041332",
+          "id": "tt0206512",
           "type": "series",
-          "name": "Yellowjackets",
-          "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
-          "background": "https://images.metahub.space/background/medium/tt11041332/img",
-          "releaseInfo": "2021–",
+          "name": "SpongeBob SquarePants",
+          "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+          "background": "https://images.metahub.space/background/medium/tt0206512/img",
+          "releaseInfo": "1999–",
           "genres": [
-            "Drama",
-            "Horror",
-            "Mystery"
+            "Animation",
+            "Comedy",
+            "Family"
           ],
-          "imdbRating": "7.4",
+          "imdbRating": "7.7",
           "cast": [
-            "Melanie Lynskey",
-            "Sophie Nélisse",
-            "Jasmin Savoy Brown"
+            "Tom Kenny",
+            "Rodger Bumpass",
+            "Bill Fagerbakke"
           ],
           "director": [],
-          "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+          "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
+        },
+        {
+          "id": "tt33546863",
+          "type": "series",
+          "name": "Off Campus",
+          "poster": "https://images.metahub.space/poster/medium/tt33546863/img",
+          "background": "https://images.metahub.space/background/medium/tt33546863/img",
+          "releaseInfo": "2026–",
+          "genres": [
+            "Drama",
+            "Romance",
+            "Sport"
+          ],
+          "imdbRating": "8.8",
+          "cast": [
+            "Ella Bright",
+            "Belmont Cameli",
+            "Mika Abdalla"
+          ],
+          "director": [],
+          "description": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
           "trailers": [
             {
-              "source": "Axx9Qhct49w",
+              "source": "wAozjf2frxw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2359704",
+          "type": "series",
+          "name": "JoJo's Bizarre Adventure",
+          "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+          "background": "https://images.metahub.space/background/medium/tt2359704/img",
+          "releaseInfo": "2012–",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "David Vincent",
+            "Daisuke Ono",
+            "Matthew Mercer"
+          ],
+          "director": [],
+          "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
+          "trailers": [
+            {
+              "source": "fOvrr5izejw",
               "type": "Trailer"
             }
           ]
@@ -169,113 +250,6 @@
           ]
         },
         {
-          "id": "tt27792190",
-          "type": "series",
-          "name": "Maxton Hall: The World Between Us",
-          "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
-          "background": "https://images.metahub.space/background/medium/tt27792190/img",
-          "releaseInfo": "2024–2026",
-          "genres": [
-            "Drama",
-            "Romance"
-          ],
-          "imdbRating": "8.3",
-          "cast": [
-            "Harriet Herbig-Matten",
-            "Damian Hardung",
-            "Sonja Weißer"
-          ],
-          "director": [],
-          "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-          "trailers": [
-            {
-              "source": "Y3Bu20arE4A",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt2359704",
-          "type": "series",
-          "name": "JoJo's Bizarre Adventure",
-          "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
-          "background": "https://images.metahub.space/background/medium/tt2359704/img",
-          "releaseInfo": "2012–",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.5",
-          "cast": [
-            "David Vincent",
-            "Daisuke Ono",
-            "Matthew Mercer"
-          ],
-          "director": [],
-          "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-          "trailers": [
-            {
-              "source": "fOvrr5izejw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt5622316",
-          "type": "series",
-          "name": "The Chosen",
-          "poster": "https://images.metahub.space/poster/medium/tt5622316/img",
-          "background": "https://images.metahub.space/background/medium/tt5622316/img",
-          "releaseInfo": "2017–",
-          "genres": [
-            "Biography",
-            "Drama",
-            "History"
-          ],
-          "imdbRating": "8.9",
-          "cast": [
-            "Shahar Isaac",
-            "Jonathan Roumie",
-            "Elizabeth Tabish"
-          ],
-          "director": [],
-          "description": "The life of Christ through the eyes of those who encountered him.",
-          "trailers": [
-            {
-              "source": "5CVj41dtkIA",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt18224594",
-          "type": "series",
-          "name": "Blade Runner 2099",
-          "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
-          "background": "https://images.metahub.space/background/medium/tt18224594/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Drama",
-            "Mystery"
-          ],
-          "imdbRating": "6.6",
-          "cast": [
-            "Dimitri Abold",
-            "Tom Burke",
-            "Lewis Gribben"
-          ],
-          "director": [],
-          "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-          "trailers": [
-            {
-              "source": "1d4x_eSdqNc",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt3121722",
           "type": "series",
           "name": "PAW Patrol",
@@ -303,58 +277,54 @@
           ]
         },
         {
-          "id": "tt30460310",
+          "id": "tt27792190",
           "type": "series",
-          "name": "Spider-Noir",
-          "poster": "https://images.metahub.space/poster/medium/tt30460310/img",
-          "background": "https://images.metahub.space/background/medium/tt30460310/img",
-          "releaseInfo": "2026",
+          "name": "Maxton Hall: The World Between Us",
+          "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
+          "background": "https://images.metahub.space/background/medium/tt27792190/img",
+          "releaseInfo": "2024–2026",
           "genres": [
-            "Action",
-            "Adventure",
-            "Crime"
+            "Drama",
+            "Romance"
           ],
-          "imdbRating": "8.2",
+          "imdbRating": "8.3",
           "cast": [
-            "Nicolas Cage",
-            "Lamorne Morris",
-            "Li Jun Li"
+            "Harriet Herbig-Matten",
+            "Damian Hardung",
+            "Sonja Weißer"
           ],
           "director": [],
-          "description": "Ben Reilly, an aging and down on his luck private investigator in 1930s New York, is forced to grapple with his past life as the city's one and only superhero.",
+          "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
           "trailers": [
             {
-              "source": "e5QW457407U",
+              "source": "Y3Bu20arE4A",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt1190634",
+          "id": "tt0460681",
           "type": "series",
-          "name": "The Boys",
-          "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
-          "background": "https://images.metahub.space/background/medium/tt1190634/img",
-          "releaseInfo": "2019–2026",
+          "name": "Supernatural",
+          "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+          "background": "https://images.metahub.space/background/medium/tt0460681/img",
+          "releaseInfo": "2005–2020",
           "genres": [
-            "Action",
-            "Comedy",
-            "Crime"
+            "Drama",
+            "Fantasy",
+            "Horror"
           ],
-          "imdbRating": "8.4",
+          "imdbRating": "8.3",
           "cast": [
-            "Karl Urban",
-            "Jack Quaid",
-            "Antony Starr",
-            "Erin Moriarty"
+            "Jared Padalecki",
+            "Jensen Ackles",
+            "Jim Beaver"
           ],
-          "director": [
-            "Eric Kripke"
-          ],
-          "description": "A group of vigilantes takes on corrupt superheroes run by a powerful company.",
+          "director": [],
+          "description": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way.",
           "trailers": [
             {
-              "source": "tcrNsIaQkb4",
+              "source": "yy96yJjkvjo",
               "type": "Trailer"
             }
           ]
@@ -386,55 +356,31 @@
           ]
         },
         {
-          "id": "tt12343534",
+          "id": "tt1190634",
           "type": "series",
-          "name": "Jujutsu Kaisen",
-          "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
-          "background": "https://images.metahub.space/background/medium/tt12343534/img",
-          "releaseInfo": "2020–",
+          "name": "The Boys",
+          "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
+          "background": "https://images.metahub.space/background/medium/tt1190634/img",
+          "releaseInfo": "2019–2026",
           "genres": [
-            "Animation",
             "Action",
-            "Adventure"
+            "Comedy",
+            "Crime"
           ],
-          "imdbRating": "8.6",
+          "imdbRating": "8.4",
           "cast": [
-            "Jun'ya Enoki",
-            "Adam McArthur",
-            "Yuma Uchida"
+            "Karl Urban",
+            "Jack Quaid",
+            "Antony Starr",
+            "Erin Moriarty"
           ],
-          "director": [],
-          "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
+          "director": [
+            "Eric Kripke"
+          ],
+          "description": "A group of vigilantes takes on corrupt superheroes run by a powerful company.",
           "trailers": [
             {
-              "source": "VpO6APNqY1c",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0460681",
-          "type": "series",
-          "name": "Supernatural",
-          "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
-          "background": "https://images.metahub.space/background/medium/tt0460681/img",
-          "releaseInfo": "2005–2020",
-          "genres": [
-            "Drama",
-            "Fantasy",
-            "Horror"
-          ],
-          "imdbRating": "8.3",
-          "cast": [
-            "Jared Padalecki",
-            "Jensen Ackles",
-            "Jim Beaver"
-          ],
-          "director": [],
-          "description": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way.",
-          "trailers": [
-            {
-              "source": "yy96yJjkvjo",
+              "source": "tcrNsIaQkb4",
               "type": "Trailer"
             }
           ]
@@ -546,28 +492,28 @@
           ]
         },
         {
-          "id": "tt0460627",
+          "id": "tt12343534",
           "type": "series",
-          "name": "Bones",
-          "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
-          "background": "https://images.metahub.space/background/medium/tt0460627/img",
-          "releaseInfo": "2005–2017",
+          "name": "Jujutsu Kaisen",
+          "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+          "background": "https://images.metahub.space/background/medium/tt12343534/img",
+          "releaseInfo": "2020–",
           "genres": [
-            "Crime",
-            "Drama",
-            "Mystery"
+            "Animation",
+            "Action",
+            "Adventure"
           ],
-          "imdbRating": "8.2",
+          "imdbRating": "8.6",
           "cast": [
-            "Emily Deschanel",
-            "David Boreanaz",
-            "Michaela Conlin"
+            "Jun'ya Enoki",
+            "Adam McArthur",
+            "Yuma Uchida"
           ],
           "director": [],
-          "description": "Dr. Temperance Brennan and her colleagues at the Jeffersonian's Medico-Legal Lab assist Special Agent Seeley Booth with murder investigations when the remains are so badly decomposed, burned or destroyed that the standard identification methods are useless.",
+          "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
           "trailers": [
             {
-              "source": "de0cvvoeFKM",
+              "source": "VpO6APNqY1c",
               "type": "Trailer"
             }
           ]
@@ -630,6 +576,33 @@
           ]
         },
         {
+          "id": "tt0460627",
+          "type": "series",
+          "name": "Bones",
+          "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+          "background": "https://images.metahub.space/background/medium/tt0460627/img",
+          "releaseInfo": "2005–2017",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Emily Deschanel",
+            "David Boreanaz",
+            "Michaela Conlin"
+          ],
+          "director": [],
+          "description": "Dr. Temperance Brennan and her colleagues at the Jeffersonian's Medico-Legal Lab assist Special Agent Seeley Booth with murder investigations when the remains are so badly decomposed, burned or destroyed that the standard identification methods are useless.",
+          "trailers": [
+            {
+              "source": "de0cvvoeFKM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0436992",
           "type": "series",
           "name": "Doctor Who",
@@ -684,33 +657,6 @@
           ]
         },
         {
-          "id": "tt1119644",
-          "type": "series",
-          "name": "Fringe",
-          "poster": "https://images.metahub.space/poster/medium/tt1119644/img",
-          "background": "https://images.metahub.space/background/medium/tt1119644/img",
-          "releaseInfo": "2008–2013",
-          "genres": [
-            "Drama",
-            "Mystery",
-            "Sci-Fi"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Anna Torv",
-            "Joshua Jackson",
-            "John Noble"
-          ],
-          "director": [],
-          "description": "An FBI agent and a father and son team investigate cases at the edge of science.",
-          "trailers": [
-            {
-              "source": "bkxJ0DojPJ4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0410975",
           "type": "series",
           "name": "Desperate Housewives",
@@ -738,6 +684,25 @@
           ]
         },
         {
+          "id": "tt4687880",
+          "type": "series",
+          "name": "Goliath",
+          "poster": "https://images.metahub.space/poster/medium/tt4687880/img",
+          "background": "https://images.metahub.space/background/medium/tt4687880/img",
+          "releaseInfo": "2016–2021",
+          "genres": [
+            "Drama"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Billy Bob Thornton",
+            "Nina Arianda",
+            "Tania Raymonde"
+          ],
+          "director": [],
+          "description": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman & McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath."
+        },
+        {
           "id": "tt1567432",
           "type": "series",
           "name": "Teen Wolf",
@@ -760,6 +725,33 @@
           "trailers": [
             {
               "source": "BmHM5eUp9w4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1119644",
+          "type": "series",
+          "name": "Fringe",
+          "poster": "https://images.metahub.space/poster/medium/tt1119644/img",
+          "background": "https://images.metahub.space/background/medium/tt1119644/img",
+          "releaseInfo": "2008–2013",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-Fi"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Anna Torv",
+            "Joshua Jackson",
+            "John Noble"
+          ],
+          "director": [],
+          "description": "An FBI agent and a father and son team investigate cases at the edge of science.",
+          "trailers": [
+            {
+              "source": "bkxJ0DojPJ4",
               "type": "Trailer"
             }
           ]
@@ -813,52 +805,6 @@
           "description": "Three sisters (Prue, Piper and Phoebe) reunite and unlock their powers to become the Charmed Ones, the most powerful good witches of all time, whose prophesied destiny is to protect innocent lives from evil beings such as demons and warlocks. Each sister possesses unique magical powers that grow and evolve, while they attempt to maintain normal lives in modern day San Francisco."
         },
         {
-          "id": "tt0290223",
-          "type": "series",
-          "name": "Inuyasha",
-          "poster": "https://images.metahub.space/poster/medium/tt0290223/img",
-          "background": "https://images.metahub.space/background/medium/tt0290223/img",
-          "releaseInfo": "2000–2004",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.6",
-          "cast": [
-            "Kappei Yamaguchi",
-            "Richard Ian Cox",
-            "Sarah Hauser"
-          ],
-          "director": [],
-          "description": "Kagome Higurashi is a modern day young girl who lives with her family by the old Higure shrine. Unbeknownst to Kagome, she is the reincarnation of priestess Kikyo and posseses the \"Jewel of Four Souls\" (the Shikon jewel). One ill-fated day, Kagome locates an ancient well near her home and is abruptly transported through the well and into a feudal Japan, inhabited by demons. There, she encounters Inuyasha, son of a powerful demon father and a human mother, who is pinned to a tree by an enchanted arrow.",
-          "trailers": [
-            {
-              "source": "UCFBsLagBPk",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt4687880",
-          "type": "series",
-          "name": "Goliath",
-          "poster": "https://images.metahub.space/poster/medium/tt4687880/img",
-          "background": "https://images.metahub.space/background/medium/tt4687880/img",
-          "releaseInfo": "2016–2021",
-          "genres": [
-            "Drama"
-          ],
-          "imdbRating": "7.6",
-          "cast": [
-            "Billy Bob Thornton",
-            "Nina Arianda",
-            "Tania Raymonde"
-          ],
-          "director": [],
-          "description": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman & McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath."
-        },
-        {
           "id": "tt9335498",
           "type": "series",
           "name": "Demon Slayer: Kimetsu no Yaiba",
@@ -908,33 +854,6 @@
           "trailers": [
             {
               "source": "NlJZ-YgAt-c",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt3743822",
-          "type": "series",
-          "name": "Fear the Walking Dead",
-          "poster": "https://images.metahub.space/poster/medium/tt3743822/img",
-          "background": "https://images.metahub.space/background/medium/tt3743822/img",
-          "releaseInfo": "2015–2023",
-          "genres": [
-            "Drama",
-            "Horror",
-            "Sci-Fi"
-          ],
-          "imdbRating": "7.6",
-          "cast": [
-            "Kim Dickens",
-            "Frank Dillane",
-            "Cliff Curtis"
-          ],
-          "director": [],
-          "description": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
-          "trailers": [
-            {
-              "source": "WDxew5SguVw",
               "type": "Trailer"
             }
           ]
@@ -1075,55 +994,28 @@
           ]
         },
         {
-          "id": "tt12637874",
+          "id": "tt3743822",
           "type": "series",
-          "name": "Fallout",
-          "poster": "https://images.metahub.space/poster/medium/tt12637874/img",
-          "background": "https://images.metahub.space/background/medium/tt12637874/img",
-          "releaseInfo": "2024–",
+          "name": "Fear the Walking Dead",
+          "poster": "https://images.metahub.space/poster/medium/tt3743822/img",
+          "background": "https://images.metahub.space/background/medium/tt3743822/img",
+          "releaseInfo": "2015–2023",
           "genres": [
-            "Action",
-            "Adventure",
-            "Drama"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Ella Purnell",
-            "Aaron Moten",
-            "Walton Goggins"
-          ],
-          "director": [],
-          "description": "Two centuries after a nuclear war, a woman leaves her vault to search the wasteland for her father.",
-          "trailers": [
-            {
-              "source": "7h8zJHywjAw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt2243973",
-          "type": "series",
-          "name": "Hannibal",
-          "poster": "https://images.metahub.space/poster/medium/tt2243973/img",
-          "background": "https://images.metahub.space/background/medium/tt2243973/img",
-          "releaseInfo": "2013–2015",
-          "genres": [
-            "Crime",
             "Drama",
-            "Horror"
+            "Horror",
+            "Sci-Fi"
           ],
-          "imdbRating": "8.3",
+          "imdbRating": "7.6",
           "cast": [
-            "Hugh Dancy",
-            "Mads Mikkelsen",
-            "Caroline Dhavernas"
+            "Kim Dickens",
+            "Frank Dillane",
+            "Cliff Curtis"
           ],
           "director": [],
-          "description": "Both a gift and a curse, Graham has the extraordinary ability to think like his prey—he sees what they see, feels what they feel. But while Graham is pursuing an especially troubling, cannibalistic murderer, Special Agent Jack Crawford teams him with a highly respected psychiatrist – a man with a taste for the criminal minded – Dr. Hannibal Lecter.",
+          "description": "What did the world look like as it was transforming into the horrifying apocalypse depicted in \"The Walking Dead\"? This spin-off set in Los Angeles, following new characters as they face the beginning of the end of the world, will answer that question.",
           "trailers": [
             {
-              "source": "RuiklpUQ-p4",
+              "source": "WDxew5SguVw",
               "type": "Trailer"
             }
           ]
@@ -1151,6 +1043,33 @@
           "trailers": [
             {
               "source": "D-51-3Dpio0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0290223",
+          "type": "series",
+          "name": "Inuyasha",
+          "poster": "https://images.metahub.space/poster/medium/tt0290223/img",
+          "background": "https://images.metahub.space/background/medium/tt0290223/img",
+          "releaseInfo": "2000–2004",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "8.6",
+          "cast": [
+            "Kappei Yamaguchi",
+            "Richard Ian Cox",
+            "Sarah Hauser"
+          ],
+          "director": [],
+          "description": "Kagome Higurashi is a modern day young girl who lives with her family by the old Higure shrine. Unbeknownst to Kagome, she is the reincarnation of priestess Kikyo and posseses the \"Jewel of Four Souls\" (the Shikon jewel). One ill-fated day, Kagome locates an ancient well near her home and is abruptly transported through the well and into a feudal Japan, inhabited by demons. There, she encounters Inuyasha, son of a powerful demon father and a human mother, who is pinned to a tree by an enchanted arrow.",
+          "trailers": [
+            {
+              "source": "UCFBsLagBPk",
               "type": "Trailer"
             }
           ]
@@ -1209,60 +1128,6 @@
           ]
         },
         {
-          "id": "tt0247902",
-          "type": "series",
-          "name": "Yu-Gi-Oh! Duel Monsters",
-          "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
-          "background": "https://images.metahub.space/background/medium/tt0247902/img",
-          "releaseInfo": "2000–2004",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "8.3",
-          "cast": [
-            "Dan Green",
-            "Wayne Grayson",
-            "Amy Birnbaum"
-          ],
-          "director": [],
-          "description": "Bullies often target someone frail and weak—someone exactly like Yûgi Muto. He treasures his Millennium Puzzle, an ancient Egyptian artifact that was brought into his grandfather's game shop. Believing that solving the puzzle will grant him his wish, he completes the puzzle, unleashing a new personality within him, the soul of the \"King of Games.\" The new personality named Yami Yûgi is the exact opposite of Yûgi. Upon any injustice toward him, Yami Yûgi takes over Yûgi's body and forces the opponent into a \"Shadow Game\".",
-          "trailers": [
-            {
-              "source": "44ofw6GIbgU",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt2632424",
-          "type": "series",
-          "name": "The Originals",
-          "poster": "https://images.metahub.space/poster/medium/tt2632424/img",
-          "background": "https://images.metahub.space/background/medium/tt2632424/img",
-          "releaseInfo": "2013–2018",
-          "genres": [
-            "Drama",
-            "Fantasy",
-            "Horror"
-          ],
-          "imdbRating": "8.6",
-          "cast": [
-            "Joseph Morgan",
-            "Daniel Gillies",
-            "Claire Holt"
-          ],
-          "director": [],
-          "description": "The Vampire Diaries spin-off that follows the Mikaelsons, a family of millennia-old, power-hungry vampires who want to reclaim the city they built, New Orleans, and dominate all those who have wronged them.",
-          "trailers": [
-            {
-              "source": "GXrDYboUnnw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt13146488",
           "type": "series",
           "name": "Peacemaker",
@@ -1290,27 +1155,55 @@
           ]
         },
         {
-          "id": "tt0460644",
+          "id": "tt12637874",
           "type": "series",
-          "name": "Ghost Whisperer",
-          "poster": "https://images.metahub.space/poster/medium/tt0460644/img",
-          "background": "https://images.metahub.space/background/medium/tt0460644/img",
-          "releaseInfo": "2005–2010",
+          "name": "Fallout",
+          "poster": "https://images.metahub.space/poster/medium/tt12637874/img",
+          "background": "https://images.metahub.space/background/medium/tt12637874/img",
+          "releaseInfo": "2024–",
           "genres": [
-            "Drama",
-            "Fantasy"
+            "Action",
+            "Adventure",
+            "Drama"
           ],
           "imdbRating": "8.1",
           "cast": [
-            "Jennifer Love Hewitt",
-            "David Conrad",
-            "Camryn Manheim"
+            "Ella Purnell",
+            "Aaron Moten",
+            "Walton Goggins"
           ],
           "director": [],
-          "description": "Newlywed Melinda Gordon tries to help the dead communicate with loved ones, but sometimes the messages she receives are intense and confusing. Most of Melinda's efforts involve resolving conflicts that are preventing the spirits from passing over.",
+          "description": "Two centuries after a nuclear war, a woman leaves her vault to search the wasteland for her father.",
           "trailers": [
             {
-              "source": "OlWZ3epMaCk",
+              "source": "7h8zJHywjAw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2243973",
+          "type": "series",
+          "name": "Hannibal",
+          "poster": "https://images.metahub.space/poster/medium/tt2243973/img",
+          "background": "https://images.metahub.space/background/medium/tt2243973/img",
+          "releaseInfo": "2013–2015",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Horror"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Hugh Dancy",
+            "Mads Mikkelsen",
+            "Caroline Dhavernas"
+          ],
+          "director": [],
+          "description": "Both a gift and a curse, Graham has the extraordinary ability to think like his prey—he sees what they see, feels what they feel. But while Graham is pursuing an especially troubling, cannibalistic murderer, Special Agent Jack Crawford teams him with a highly respected psychiatrist – a man with a taste for the criminal minded – Dr. Hannibal Lecter.",
+          "trailers": [
+            {
+              "source": "RuiklpUQ-p4",
               "type": "Trailer"
             }
           ]
@@ -1343,23 +1236,31 @@
           ]
         },
         {
-          "id": "tt0092400",
+          "id": "tt0247902",
           "type": "series",
-          "name": "Married... with Children",
-          "poster": "https://images.metahub.space/poster/medium/tt0092400/img",
-          "background": "https://images.metahub.space/background/medium/tt0092400/img",
-          "releaseInfo": "1987–1997",
+          "name": "Yu-Gi-Oh! Duel Monsters",
+          "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
+          "background": "https://images.metahub.space/background/medium/tt0247902/img",
+          "releaseInfo": "2000–2004",
           "genres": [
-            "Comedy"
+            "Animation",
+            "Action",
+            "Adventure"
           ],
-          "imdbRating": "7.7",
+          "imdbRating": "8.3",
           "cast": [
-            "Ed O'Neill",
-            "Christina Applegate",
-            "Katey Sagal"
+            "Dan Green",
+            "Wayne Grayson",
+            "Amy Birnbaum"
           ],
           "director": [],
-          "description": "Al Bundy is an unsuccessful middle aged shoe salesman with a miserable life and an equally dysfunctional family. He hates his job, his wife is lazy, his son is dysfunctional (especially with women), and his daughter is dim-witted and promiscuous."
+          "description": "Bullies often target someone frail and weak—someone exactly like Yûgi Muto. He treasures his Millennium Puzzle, an ancient Egyptian artifact that was brought into his grandfather's game shop. Believing that solving the puzzle will grant him his wish, he completes the puzzle, unleashing a new personality within him, the soul of the \"King of Games.\" The new personality named Yami Yûgi is the exact opposite of Yûgi. Upon any injustice toward him, Yami Yûgi takes over Yûgi's body and forces the opponent into a \"Shadow Game\".",
+          "trailers": [
+            {
+              "source": "44ofw6GIbgU",
+              "type": "Trailer"
+            }
+          ]
         },
         {
           "id": "tt1595859",
@@ -1387,6 +1288,78 @@
               "type": "Trailer"
             }
           ]
+        },
+        {
+          "id": "tt2632424",
+          "type": "series",
+          "name": "The Originals",
+          "poster": "https://images.metahub.space/poster/medium/tt2632424/img",
+          "background": "https://images.metahub.space/background/medium/tt2632424/img",
+          "releaseInfo": "2013–2018",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Horror"
+          ],
+          "imdbRating": "8.6",
+          "cast": [
+            "Joseph Morgan",
+            "Daniel Gillies",
+            "Claire Holt"
+          ],
+          "director": [],
+          "description": "The Vampire Diaries spin-off that follows the Mikaelsons, a family of millennia-old, power-hungry vampires who want to reclaim the city they built, New Orleans, and dominate all those who have wronged them.",
+          "trailers": [
+            {
+              "source": "GXrDYboUnnw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0460644",
+          "type": "series",
+          "name": "Ghost Whisperer",
+          "poster": "https://images.metahub.space/poster/medium/tt0460644/img",
+          "background": "https://images.metahub.space/background/medium/tt0460644/img",
+          "releaseInfo": "2005–2010",
+          "genres": [
+            "Drama",
+            "Fantasy"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Jennifer Love Hewitt",
+            "David Conrad",
+            "Camryn Manheim"
+          ],
+          "director": [],
+          "description": "Newlywed Melinda Gordon tries to help the dead communicate with loved ones, but sometimes the messages she receives are intense and confusing. Most of Melinda's efforts involve resolving conflicts that are preventing the spirits from passing over.",
+          "trailers": [
+            {
+              "source": "OlWZ3epMaCk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0092400",
+          "type": "series",
+          "name": "Married... with Children",
+          "poster": "https://images.metahub.space/poster/medium/tt0092400/img",
+          "background": "https://images.metahub.space/background/medium/tt0092400/img",
+          "releaseInfo": "1987–1997",
+          "genres": [
+            "Comedy"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Ed O'Neill",
+            "Christina Applegate",
+            "Katey Sagal"
+          ],
+          "director": [],
+          "description": "Al Bundy is an unsuccessful middle aged shoe salesman with a miserable life and an equally dysfunctional family. He hates his job, his wife is lazy, his son is dysfunctional (especially with women), and his daughter is dim-witted and promiscuous."
         },
         {
           "id": "tt0106004",
@@ -1468,33 +1441,6 @@
           ]
         },
         {
-          "id": "tt3501584",
-          "type": "series",
-          "name": "iZombie",
-          "poster": "https://images.metahub.space/poster/medium/tt3501584/img",
-          "background": "https://images.metahub.space/background/medium/tt3501584/img",
-          "releaseInfo": "2015–2019",
-          "genres": [
-            "Comedy",
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "7.8",
-          "cast": [
-            "Rose McIver",
-            "Malcolm Goodwin",
-            "Rahul Kohli"
-          ],
-          "director": [],
-          "description": "A medical student who becomes a zombie joins a Coroner's Office in order to gain access to the brains she must reluctantly eat so that she can maintain her humanity. But every brain she eats, she also inherits their memories and must now solve their deaths with help from the Medical examiner and a police detective.",
-          "trailers": [
-            {
-              "source": "UQhzQDW4L84",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0103359",
           "type": "series",
           "name": "Batman: The Animated Series",
@@ -1541,28 +1487,55 @@
           ]
         },
         {
-          "id": "tt0491738",
+          "id": "tt5622316",
           "type": "series",
-          "name": "Psych",
-          "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
-          "background": "https://images.metahub.space/background/medium/tt0491738/img",
-          "releaseInfo": "2006–2014",
+          "name": "The Chosen",
+          "poster": "https://images.metahub.space/poster/medium/tt5622316/img",
+          "background": "https://images.metahub.space/background/medium/tt5622316/img",
+          "releaseInfo": "2017–",
+          "genres": [
+            "Biography",
+            "Drama",
+            "History"
+          ],
+          "imdbRating": "8.9",
+          "cast": [
+            "Shahar Isaac",
+            "Jonathan Roumie",
+            "Elizabeth Tabish"
+          ],
+          "director": [],
+          "description": "The life of Christ through the eyes of those who encountered him.",
+          "trailers": [
+            {
+              "source": "5CVj41dtkIA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3501584",
+          "type": "series",
+          "name": "iZombie",
+          "poster": "https://images.metahub.space/poster/medium/tt3501584/img",
+          "background": "https://images.metahub.space/background/medium/tt3501584/img",
+          "releaseInfo": "2015–2019",
           "genres": [
             "Comedy",
             "Crime",
-            "Mystery"
+            "Drama"
           ],
-          "imdbRating": "7.9",
+          "imdbRating": "7.8",
           "cast": [
-            "James Roday Rodriguez",
-            "Dulé Hill",
-            "Timothy Omundson"
+            "Rose McIver",
+            "Malcolm Goodwin",
+            "Rahul Kohli"
           ],
           "director": [],
-          "description": "Thanks to his police officer father's efforts, Shawn Spencer spent his childhood developing a keen eye for detail (and a lasting dislike of his dad). Years later, Shawn's frequent tips to the police lead to him being falsely accused of a crime he solved. Now, Shawn has no choice but to use his abilities to perpetuate his cover story: psychic crime-solving powers, all the while dragging his best friend, his dad, and the police along for the ride.",
+          "description": "A medical student who becomes a zombie joins a Coroner's Office in order to gain access to the brains she must reluctantly eat so that she can maintain her humanity. But every brain she eats, she also inherits their memories and must now solve their deaths with help from the Medical examiner and a police detective.",
           "trailers": [
             {
-              "source": "pYvy-N8lNGQ",
+              "source": "UQhzQDW4L84",
               "type": "Trailer"
             }
           ]
@@ -1590,6 +1563,33 @@
           "trailers": [
             {
               "source": "wjpcQ-6F12Q",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt7216636",
+          "type": "series",
+          "name": "Hazbin Hotel",
+          "poster": "https://images.metahub.space/poster/medium/tt7216636/img",
+          "background": "https://images.metahub.space/background/medium/tt7216636/img",
+          "releaseInfo": "2019–",
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Drama"
+          ],
+          "imdbRating": "8.5",
+          "cast": [
+            "Erika Henningsen",
+            "Stephanie Beatriz",
+            "Blake Roman"
+          ],
+          "director": [],
+          "description": "In attempt to find a non-violent alternative for reducing Hell's overpopulation, the daughter of Lucifer opens a rehabilitation hotel that offers a group of misfit demons a chance at redemption.",
+          "trailers": [
+            {
+              "source": "OLSWVCwy88g",
               "type": "Trailer"
             }
           ]

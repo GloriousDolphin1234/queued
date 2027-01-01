@@ -35,32 +35,6 @@
           ]
         },
         {
-          "id": "tt0121955",
-          "type": "series",
-          "name": "South Park",
-          "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
-          "background": "https://images.metahub.space/background/medium/tt0121955/img",
-          "releaseInfo": "1997–",
-          "genres": [
-            "Animation",
-            "Comedy"
-          ],
-          "imdbRating": "8.3",
-          "cast": [
-            "Trey Parker",
-            "Matt Stone",
-            "Isaac Hayes"
-          ],
-          "director": [],
-          "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-          "trailers": [
-            {
-              "source": "uLrlLDLJpMo",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt31938062",
           "type": "series",
           "name": "The Pitt",
@@ -117,28 +91,53 @@
           ]
         },
         {
-          "id": "tt27497448",
+          "id": "tt26545992",
           "type": "series",
-          "name": "A Knight of the Seven Kingdoms",
-          "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
-          "background": "https://images.metahub.space/background/medium/tt27497448/img",
+          "name": "Lanterns",
+          "poster": "https://images.metahub.space/poster/medium/tt26545992/img",
+          "background": "https://images.metahub.space/background/medium/tt26545992/img",
           "releaseInfo": "2026–",
           "genres": [
-            "Adventure",
-            "Drama",
-            "Fantasy"
+            "Action",
+            "Crime",
+            "Drama"
           ],
-          "imdbRating": "8.4",
+          "imdbRating": "8.1",
           "cast": [
-            "Peter Claffey",
-            "Dexter Sol Ansell",
-            "Daniel Ings"
+            "Kyle Chandler",
+            "Aaron Pierre",
+            "Kelly Macdonald"
           ],
           "director": [],
-          "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends.",
+          "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
           "trailers": [
             {
-              "source": "sItUCKJQLTU",
+              "source": "7UIBOsuUwc4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt8772296",
+          "type": "series",
+          "name": "Euphoria",
+          "poster": "https://images.metahub.space/poster/medium/tt8772296/img",
+          "background": "https://images.metahub.space/background/medium/tt8772296/img",
+          "releaseInfo": "2019–2026",
+          "genres": [
+            "Drama"
+          ],
+          "imdbRating": "8.3",
+          "cast": [
+            "Zendaya",
+            "Hunter Schafer",
+            "Maude Apatow"
+          ],
+          "director": [],
+          "description": "A teenager returns from rehab with no plan to stay clean as her classmates face troubles of their own.",
+          "trailers": [
+            {
+              "source": "UR4Pxgnm-GA",
               "type": "Trailer"
             }
           ]
@@ -171,31 +170,6 @@
           ]
         },
         {
-          "id": "tt4406178",
-          "type": "series",
-          "name": "The Gilded Age",
-          "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
-          "background": "https://images.metahub.space/background/medium/tt4406178/img",
-          "releaseInfo": "2022–",
-          "genres": [
-            "Drama"
-          ],
-          "imdbRating": "7.7",
-          "cast": [
-            "Carrie Coon",
-            "Morgan Spector",
-            "Louisa Jacobson"
-          ],
-          "director": [],
-          "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-          "trailers": [
-            {
-              "source": "wKj1cMz3yfI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0944947",
           "type": "series",
           "name": "Game of Thrones",
@@ -221,6 +195,32 @@
           "trailers": [
             {
               "source": "KPLWWIOCOOQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0898266",
+          "type": "series",
+          "name": "The Big Bang Theory",
+          "poster": "https://images.metahub.space/poster/medium/tt0898266/img",
+          "background": "https://images.metahub.space/background/medium/tt0898266/img",
+          "releaseInfo": "2007–2019",
+          "genres": [
+            "Comedy",
+            "Romance"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Johnny Galecki",
+            "Jim Parsons",
+            "Kaley Cuoco"
+          ],
+          "director": [],
+          "description": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
+          "trailers": [
+            {
+              "source": "rCj-Fb1OmXg",
               "type": "Trailer"
             }
           ]
@@ -306,52 +306,27 @@
           ]
         },
         {
-          "id": "tt0898266",
+          "id": "tt0121955",
           "type": "series",
-          "name": "The Big Bang Theory",
-          "poster": "https://images.metahub.space/poster/medium/tt0898266/img",
-          "background": "https://images.metahub.space/background/medium/tt0898266/img",
-          "releaseInfo": "2007–2019",
+          "name": "South Park",
+          "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+          "background": "https://images.metahub.space/background/medium/tt0121955/img",
+          "releaseInfo": "1997–",
           "genres": [
-            "Comedy",
-            "Romance"
-          ],
-          "imdbRating": "7.9",
-          "cast": [
-            "Johnny Galecki",
-            "Jim Parsons",
-            "Kaley Cuoco"
-          ],
-          "director": [],
-          "description": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
-          "trailers": [
-            {
-              "source": "rCj-Fb1OmXg",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt8772296",
-          "type": "series",
-          "name": "Euphoria",
-          "poster": "https://images.metahub.space/poster/medium/tt8772296/img",
-          "background": "https://images.metahub.space/background/medium/tt8772296/img",
-          "releaseInfo": "2019–2026",
-          "genres": [
-            "Drama"
+            "Animation",
+            "Comedy"
           ],
           "imdbRating": "8.3",
           "cast": [
-            "Zendaya",
-            "Hunter Schafer",
-            "Maude Apatow"
+            "Trey Parker",
+            "Matt Stone",
+            "Isaac Hayes"
           ],
           "director": [],
-          "description": "A teenager returns from rehab with no plan to stay clean as her classmates face troubles of their own.",
+          "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
           "trailers": [
             {
-              "source": "UR4Pxgnm-GA",
+              "source": "uLrlLDLJpMo",
               "type": "Trailer"
             }
           ]
@@ -670,27 +645,6 @@
           ]
         },
         {
-          "id": "tt1578873",
-          "type": "series",
-          "name": "Pretty Little Liars",
-          "poster": "https://images.metahub.space/poster/medium/tt1578873/img",
-          "background": "https://images.metahub.space/background/medium/tt1578873/img",
-          "releaseInfo": "2010–2017",
-          "genres": [
-            "Drama",
-            "Mystery",
-            "Romance"
-          ],
-          "imdbRating": "7.9",
-          "cast": [
-            "Troian Bellisario",
-            "Ashley Benson",
-            "Lucy Hale"
-          ],
-          "director": [],
-          "description": "Based on the Pretty Little Liars series of young adult novels by Sara Shepard, the series follows the lives of four girls — Spencer, Hanna, Aria, and Emily — whose clique falls apart after the disappearance of their queen bee, Alison. One year later, they begin receiving messages from someone using the name \"A\" who threatens to expose their secrets — including long-hidden ones they thought only Alison knew."
-        },
-        {
           "id": "tt11192306",
           "type": "series",
           "name": "Superman & Lois",
@@ -713,33 +667,6 @@
           "trailers": [
             {
               "source": "SJPJPUpNvDw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0159206",
-          "type": "series",
-          "name": "Sex and the City",
-          "poster": "https://images.metahub.space/poster/medium/tt0159206/img",
-          "background": "https://images.metahub.space/background/medium/tt0159206/img",
-          "releaseInfo": "1998–2004",
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Romance"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Sarah Jessica Parker",
-            "Kim Cattrall",
-            "Kristin Davis"
-          ],
-          "director": [],
-          "description": "Based on the bestselling book by Candace Bushnell, Sex and the City tells the story of four best friends, all single and in their late thirties, as they pursue their careers and talk about their sex lives, all while trying to survive the New York social scene.",
-          "trailers": [
-            {
-              "source": "b58gZlXm2yI",
               "type": "Trailer"
             }
           ]
@@ -770,28 +697,49 @@
           ]
         },
         {
-          "id": "tt0844441",
+          "id": "tt1578873",
           "type": "series",
-          "name": "True Blood",
-          "poster": "https://images.metahub.space/poster/medium/tt0844441/img",
-          "background": "https://images.metahub.space/background/medium/tt0844441/img",
-          "releaseInfo": "2008–2014",
+          "name": "Pretty Little Liars",
+          "poster": "https://images.metahub.space/poster/medium/tt1578873/img",
+          "background": "https://images.metahub.space/background/medium/tt1578873/img",
+          "releaseInfo": "2010–2017",
           "genres": [
             "Drama",
-            "Fantasy",
-            "Mystery"
+            "Mystery",
+            "Romance"
           ],
-          "imdbRating": "7.6",
+          "imdbRating": "7.9",
           "cast": [
-            "Anna Paquin",
-            "Stephen Moyer",
-            "Sam Trammell"
+            "Troian Bellisario",
+            "Ashley Benson",
+            "Lucy Hale"
           ],
           "director": [],
-          "description": "Thanks to a Japanese scientist's invention of synthetic blood, vampires have progressed overnight from legendary monsters to fellow citizens. And while humans have been safely removed from the menu, many remain apprehensive about these creatures \"coming out of the coffin.\" Religious leaders, government officials, and vampire fundamentalists around the world have chosen their sides. But in the small Louisiana town of Bon Temps, the jury is still out.",
+          "description": "Based on the Pretty Little Liars series of young adult novels by Sara Shepard, the series follows the lives of four girls — Spencer, Hanna, Aria, and Emily — whose clique falls apart after the disappearance of their queen bee, Alison. One year later, they begin receiving messages from someone using the name \"A\" who threatens to expose their secrets — including long-hidden ones they thought only Alison knew."
+        },
+        {
+          "id": "tt0159206",
+          "type": "series",
+          "name": "Sex and the City",
+          "poster": "https://images.metahub.space/poster/medium/tt0159206/img",
+          "background": "https://images.metahub.space/background/medium/tt0159206/img",
+          "releaseInfo": "1998–2004",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Sarah Jessica Parker",
+            "Kim Cattrall",
+            "Kristin Davis"
+          ],
+          "director": [],
+          "description": "Based on the bestselling book by Candace Bushnell, Sex and the City tells the story of four best friends, all single and in their late thirties, as they pursue their careers and talk about their sex lives, all while trying to survive the New York social scene.",
           "trailers": [
             {
-              "source": "3Wk3HSiX-vQ",
+              "source": "b58gZlXm2yI",
               "type": "Trailer"
             }
           ]
@@ -901,6 +849,33 @@
           "trailers": [
             {
               "source": "9xIZoih_DaE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0844441",
+          "type": "series",
+          "name": "True Blood",
+          "poster": "https://images.metahub.space/poster/medium/tt0844441/img",
+          "background": "https://images.metahub.space/background/medium/tt0844441/img",
+          "releaseInfo": "2008–2014",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Mystery"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Anna Paquin",
+            "Stephen Moyer",
+            "Sam Trammell"
+          ],
+          "director": [],
+          "description": "Thanks to a Japanese scientist's invention of synthetic blood, vampires have progressed overnight from legendary monsters to fellow citizens. And while humans have been safely removed from the menu, many remain apprehensive about these creatures \"coming out of the coffin.\" Religious leaders, government officials, and vampire fundamentalists around the world have chosen their sides. But in the small Louisiana town of Bon Temps, the jury is still out.",
+          "trailers": [
+            {
+              "source": "3Wk3HSiX-vQ",
               "type": "Trailer"
             }
           ]
@@ -1127,79 +1102,55 @@
           ]
         },
         {
-          "id": "tt2575988",
+          "id": "tt0374463",
           "type": "series",
-          "name": "Silicon Valley",
-          "poster": "https://images.metahub.space/poster/medium/tt2575988/img",
-          "background": "https://images.metahub.space/background/medium/tt2575988/img",
-          "releaseInfo": "2014–2019",
-          "genres": [
-            "Comedy"
-          ],
-          "imdbRating": "8.2",
-          "cast": [
-            "Thomas Middleditch",
-            "T.J. Miller",
-            "Josh Brener"
-          ],
-          "director": [],
-          "description": "In the high-tech gold rush of modern Silicon Valley, the people most qualified to succeed are the least capable of handling success. Partially inspired by Mike Judge’s own experiences as a Silicon Valley engineer in the late ‘80s, Silicon Valley is an American sitcom that centers around six programmers who are living together and trying to make it big in the Silicon Valley.",
-          "trailers": [
-            {
-              "source": "Vm4tx1O9GAc",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0384766",
-          "type": "series",
-          "name": "Rome",
-          "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
-          "background": "https://images.metahub.space/background/medium/tt0384766/img",
-          "releaseInfo": "2005–2007",
+          "name": "The Pacific",
+          "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
+          "background": "https://images.metahub.space/background/medium/tt0374463/img",
+          "releaseInfo": "2010",
           "genres": [
             "Action",
-            "Drama",
-            "Romance"
+            "Adventure",
+            "Drama"
           ],
-          "imdbRating": "8.2",
+          "imdbRating": "7.8",
           "cast": [
-            "Kevin McKidd",
-            "Ray Stevenson",
-            "Polly Walker"
+            "James Badge Dale",
+            "Joseph Mazzello",
+            "Jon Seda"
           ],
           "director": [],
-          "description": "A down-to-earth account of the lives of both illustrious and ordinary Romans set in the last days of the Roman Republic.",
+          "description": "Track the intertwined real-life stories of three U.S. Marines – Robert Leckie, John Basilone, and Eugene Sledge – across the vast canvas of the Pacific Theater during World War II. A companion piece to the 2001 miniseries Band of Brothers.",
           "trailers": [
             {
-              "source": "rtUQqiIa0oI",
+              "source": "e99B80crU3E",
               "type": "Trailer"
             }
           ]
         },
         {
-          "id": "tt7772588",
+          "id": "tt27497448",
           "type": "series",
-          "name": "For All Mankind",
-          "poster": "https://images.metahub.space/poster/medium/tt7772588/img",
-          "background": "https://images.metahub.space/background/medium/tt7772588/img",
-          "releaseInfo": "2019–2027",
+          "name": "A Knight of the Seven Kingdoms",
+          "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
+          "background": "https://images.metahub.space/background/medium/tt27497448/img",
+          "releaseInfo": "2026–",
           "genres": [
+            "Adventure",
             "Drama",
-            "Sci-Fi"
+            "Fantasy"
           ],
-          "imdbRating": "7.7",
+          "imdbRating": "8.4",
           "cast": [
-            "Joel Kinnaman",
-            "Michael Dorman",
-            "Wrenn Schmidt"
+            "Peter Claffey",
+            "Dexter Sol Ansell",
+            "Daniel Ings"
           ],
           "director": [],
-          "description": "The space race never ends in a history where the Soviets reach the Moon first.",
+          "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends.",
           "trailers": [
             {
-              "source": "HZS9M52Bd_w",
+              "source": "sItUCKJQLTU",
               "type": "Trailer"
             }
           ]
@@ -1233,32 +1184,6 @@
           ]
         },
         {
-          "id": "tt0387199",
-          "type": "series",
-          "name": "Entourage",
-          "poster": "https://images.metahub.space/poster/medium/tt0387199/img",
-          "background": "https://images.metahub.space/background/medium/tt0387199/img",
-          "releaseInfo": "2004–2011",
-          "genres": [
-            "Comedy",
-            "Drama"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Kevin Connolly",
-            "Adrian Grenier",
-            "Kevin Dillon"
-          ],
-          "director": [],
-          "description": "Film star Vince Chase navigates the vapid terrain of Los Angeles with a close circle of friends and his trusty agent.",
-          "trailers": [
-            {
-              "source": "XZ5wtKr3LWE",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0200276",
           "type": "series",
           "name": "The West Wing",
@@ -1284,28 +1209,26 @@
           ]
         },
         {
-          "id": "tt0374463",
+          "id": "tt2575988",
           "type": "series",
-          "name": "The Pacific",
-          "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
-          "background": "https://images.metahub.space/background/medium/tt0374463/img",
-          "releaseInfo": "2010",
+          "name": "Silicon Valley",
+          "poster": "https://images.metahub.space/poster/medium/tt2575988/img",
+          "background": "https://images.metahub.space/background/medium/tt2575988/img",
+          "releaseInfo": "2014–2019",
           "genres": [
-            "Action",
-            "Adventure",
-            "Drama"
+            "Comedy"
           ],
-          "imdbRating": "7.8",
+          "imdbRating": "8.2",
           "cast": [
-            "James Badge Dale",
-            "Joseph Mazzello",
-            "Jon Seda"
+            "Thomas Middleditch",
+            "T.J. Miller",
+            "Josh Brener"
           ],
           "director": [],
-          "description": "Track the intertwined real-life stories of three U.S. Marines – Robert Leckie, John Basilone, and Eugene Sledge – across the vast canvas of the Pacific Theater during World War II. A companion piece to the 2001 miniseries Band of Brothers.",
+          "description": "In the high-tech gold rush of modern Silicon Valley, the people most qualified to succeed are the least capable of handling success. Partially inspired by Mike Judge’s own experiences as a Silicon Valley engineer in the late ‘80s, Silicon Valley is an American sitcom that centers around six programmers who are living together and trying to make it big in the Silicon Valley.",
           "trailers": [
             {
-              "source": "e99B80crU3E",
+              "source": "Vm4tx1O9GAc",
               "type": "Trailer"
             }
           ]
@@ -1332,6 +1255,33 @@
           "trailers": [
             {
               "source": "u4JE2AyqDII",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0384766",
+          "type": "series",
+          "name": "Rome",
+          "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+          "background": "https://images.metahub.space/background/medium/tt0384766/img",
+          "releaseInfo": "2005–2007",
+          "genres": [
+            "Action",
+            "Drama",
+            "Romance"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Kevin McKidd",
+            "Ray Stevenson",
+            "Polly Walker"
+          ],
+          "director": [],
+          "description": "A down-to-earth account of the lives of both illustrious and ordinary Romans set in the last days of the Roman Republic.",
+          "trailers": [
+            {
+              "source": "rtUQqiIa0oI",
               "type": "Trailer"
             }
           ]
@@ -1394,55 +1344,27 @@
           ]
         },
         {
-          "id": "tt0362359",
+          "id": "tt7772588",
           "type": "series",
-          "name": "The O.C.",
-          "poster": "https://images.metahub.space/poster/medium/tt0362359/img",
-          "background": "https://images.metahub.space/background/medium/tt0362359/img",
-          "releaseInfo": "2003–2007",
+          "name": "For All Mankind",
+          "poster": "https://images.metahub.space/poster/medium/tt7772588/img",
+          "background": "https://images.metahub.space/background/medium/tt7772588/img",
+          "releaseInfo": "2019–2027",
           "genres": [
-            "Comedy",
             "Drama",
-            "Romance"
+            "Sci-Fi"
           ],
           "imdbRating": "7.7",
           "cast": [
-            "Mischa Barton",
-            "Adam Brody",
-            "Peter Gallagher"
+            "Joel Kinnaman",
+            "Michael Dorman",
+            "Wrenn Schmidt"
           ],
           "director": [],
-          "description": "Ryan Atwood, a teen from the wrong side of the tracks, moves in with a wealthy family willing to give him a chance. But Ryan's arrival disturbs the status quo of the affluent, privileged community of Newport Beach, California.",
+          "description": "The space race never ends in a history where the Soviets reach the Moon first.",
           "trailers": [
             {
-              "source": "83luogMA61c",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt26545992",
-          "type": "series",
-          "name": "Lanterns",
-          "poster": "https://images.metahub.space/poster/medium/tt26545992/img",
-          "background": "https://images.metahub.space/background/medium/tt26545992/img",
-          "releaseInfo": "2026–",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Kyle Chandler",
-            "Aaron Pierre",
-            "Kelly Macdonald"
-          ],
-          "director": [],
-          "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
-          "trailers": [
-            {
-              "source": "7UIBOsuUwc4",
+              "source": "HZS9M52Bd_w",
               "type": "Trailer"
             }
           ]
@@ -1475,26 +1397,27 @@
           ]
         },
         {
-          "id": "tt3526078",
+          "id": "tt0387199",
           "type": "series",
-          "name": "Schitt's Creek",
-          "poster": "https://images.metahub.space/poster/medium/tt3526078/img",
-          "background": "https://images.metahub.space/background/medium/tt3526078/img",
-          "releaseInfo": "2015–2020",
+          "name": "Entourage",
+          "poster": "https://images.metahub.space/poster/medium/tt0387199/img",
+          "background": "https://images.metahub.space/background/medium/tt0387199/img",
+          "releaseInfo": "2004–2011",
           "genres": [
-            "Comedy"
+            "Comedy",
+            "Drama"
           ],
-          "imdbRating": "7.8",
+          "imdbRating": "7.4",
           "cast": [
-            "Eugene Levy",
-            "Catherine O'Hara",
-            "Dan Levy"
+            "Kevin Connolly",
+            "Adrian Grenier",
+            "Kevin Dillon"
           ],
           "director": [],
-          "description": "Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
+          "description": "Film star Vince Chase navigates the vapid terrain of Los Angeles with a close circle of friends and his trusty agent.",
           "trailers": [
             {
-              "source": "W0uWS6CnC2o",
+              "source": "XZ5wtKr3LWE",
               "type": "Trailer"
             }
           ]
@@ -1527,6 +1450,111 @@
           ]
         },
         {
+          "id": "tt15435876",
+          "type": "series",
+          "name": "The Penguin",
+          "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+          "background": "https://images.metahub.space/background/medium/tt15435876/img",
+          "releaseInfo": "2024",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "8.4",
+          "cast": [
+            "Colin Farrell",
+            "Cristin Milioti",
+            "Rhenzy Feliz"
+          ],
+          "director": [],
+          "description": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
+          "trailers": [
+            {
+              "source": "sfJG6IiA_s8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2234222",
+          "type": "series",
+          "name": "Orphan Black",
+          "poster": "https://images.metahub.space/poster/medium/tt2234222/img",
+          "background": "https://images.metahub.space/background/medium/tt2234222/img",
+          "releaseInfo": "2013–2017",
+          "genres": [
+            "Drama",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Tatiana Maslany",
+            "Dylan Bruce",
+            "Jordan Gavaris"
+          ],
+          "director": [],
+          "description": "A streetwise hustler is pulled into a compelling conspiracy after witnessing the suicide of a girl who looks just like her.",
+          "trailers": [
+            {
+              "source": "OcnIQeWY6MA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0362359",
+          "type": "series",
+          "name": "The O.C.",
+          "poster": "https://images.metahub.space/poster/medium/tt0362359/img",
+          "background": "https://images.metahub.space/background/medium/tt0362359/img",
+          "releaseInfo": "2003–2007",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "imdbRating": "7.7",
+          "cast": [
+            "Mischa Barton",
+            "Adam Brody",
+            "Peter Gallagher"
+          ],
+          "director": [],
+          "description": "Ryan Atwood, a teen from the wrong side of the tracks, moves in with a wealthy family willing to give him a chance. But Ryan's arrival disturbs the status quo of the affluent, privileged community of Newport Beach, California.",
+          "trailers": [
+            {
+              "source": "83luogMA61c",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3526078",
+          "type": "series",
+          "name": "Schitt's Creek",
+          "poster": "https://images.metahub.space/poster/medium/tt3526078/img",
+          "background": "https://images.metahub.space/background/medium/tt3526078/img",
+          "releaseInfo": "2015–2020",
+          "genres": [
+            "Comedy"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Eugene Levy",
+            "Catherine O'Hara",
+            "Dan Levy"
+          ],
+          "director": [],
+          "description": "Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
+          "trailers": [
+            {
+              "source": "W0uWS6CnC2o",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt5607976",
           "type": "series",
           "name": "His Dark Materials",
@@ -1554,56 +1582,28 @@
           ]
         },
         {
-          "id": "tt7049682",
+          "id": "tt8550800",
           "type": "series",
-          "name": "Watchmen",
-          "poster": "https://images.metahub.space/poster/medium/tt7049682/img",
-          "background": "https://images.metahub.space/background/medium/tt7049682/img",
-          "releaseInfo": "2019",
+          "name": "The Outsider",
+          "poster": "https://images.metahub.space/poster/medium/tt8550800/img",
+          "background": "https://images.metahub.space/background/medium/tt8550800/img",
+          "releaseInfo": "2020",
           "genres": [
             "Crime",
             "Drama",
-            "Mystery"
+            "Horror"
           ],
-          "imdbRating": "7.6",
+          "imdbRating": "7.4",
           "cast": [
-            "Regina King",
-            "Yahya Abdul-Mateen II",
-            "Tom Mison"
-          ],
-          "director": [
-            "Damon Lindelof"
-          ],
-          "description": "In an alternate America, a masked detective investigates a white supremacist group in Tulsa.",
-          "trailers": [
-            {
-              "source": "7RhBjI9dPe4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt15435876",
-          "type": "series",
-          "name": "The Penguin",
-          "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
-          "background": "https://images.metahub.space/background/medium/tt15435876/img",
-          "releaseInfo": "2024",
-          "genres": [
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "8.4",
-          "cast": [
-            "Colin Farrell",
-            "Cristin Milioti",
-            "Rhenzy Feliz"
+            "Ben Mendelsohn",
+            "Bill Camp",
+            "Jeremy Bobb"
           ],
           "director": [],
-          "description": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
+          "description": "When an insidious supernatural force edges its way into a seemingly straightforward investigation into the gruesome murder of a young boy, it leads a seasoned cop and an unorthodox investigator to question everything they believe in.",
           "trailers": [
             {
-              "source": "sfJG6IiA_s8",
+              "source": "eNDKWr3Xmjk",
               "type": "Trailer"
             }
           ]

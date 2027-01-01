@@ -28,28 +28,81 @@
       ]
     },
     {
-      "id": "tt0434665",
+      "id": "tt1480925",
       "type": "series",
-      "name": "Bleach",
-      "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
-      "background": "https://images.metahub.space/background/medium/tt0434665/img",
-      "releaseInfo": "2004–2012",
+      "name": "Bakemonogatari",
+      "poster": "https://images.metahub.space/poster/medium/tt1480925/img",
+      "background": "https://images.metahub.space/background/medium/tt1480925/img",
+      "releaseInfo": "2009–2013",
       "genres": [
         "Animation",
         "Action",
-        "Adventure"
+        "Comedy"
       ],
-      "imdbRating": "8.3",
+      "imdbRating": "8.1",
       "cast": [
-        "Johnny Yong Bosch",
-        "Michelle Ruff",
-        "Stephanie Sheh"
+        "Hiroshi Kamiya",
+        "Eri Kitamura",
+        "Yuka Iguchi"
       ],
       "director": [],
-      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
+      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
       "trailers": [
         {
-          "source": "0c4IoCA5fY0",
+          "source": "PugZi9QKL64",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
+      "background": "https://images.metahub.space/background/medium/tt43613803/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Koki Uchiyama",
+        "Jun'ya Enoki",
+        "Aya Endô"
+      ],
+      "director": [],
+      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "trailers": [
+        {
+          "source": "2Qg_AfPF2sM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "Koori no Jyouheki",
+      "poster": "https://images.metahub.space/poster/medium/tt39123061/img",
+      "background": "https://images.metahub.space/background/medium/tt39123061/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Animation",
+        "Romance"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Chiaki Kobayashi",
+        "Shoya Chiba",
+        "Anna Nagase"
+      ],
+      "director": [],
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+      "trailers": [
+        {
+          "source": "NXhYsJFZ8bE",
           "type": "Trailer"
         }
       ]
@@ -77,58 +130,6 @@
       "trailers": [
         {
           "source": "3lfb_KeqdEM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32639706",
-      "type": "series",
-      "name": "Blue Box",
-      "poster": "https://images.metahub.space/poster/medium/tt32639706/img",
-      "background": "https://images.metahub.space/background/medium/tt32639706/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Zach Aguilar",
-        "Xanthe Huynh",
-        "Reina Ueda"
-      ],
-      "director": [],
-      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
-      "trailers": [
-        {
-          "source": "tcK9Eghsfq8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt43650242",
-      "type": "series",
-      "name": "Even the Student Council Has Its Holes!",
-      "poster": "https://images.metahub.space/poster/medium/tt43650242/img",
-      "background": "https://images.metahub.space/background/medium/tt43650242/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "cast": [
-        "Yu Kobayashi",
-        "Makoto Koichi",
-        "Hitomi Ueda"
-      ],
-      "director": [],
-      "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
-      "trailers": [
-        {
-          "source": "VTRVLnzhl90",
           "type": "Trailer"
         }
       ]
@@ -164,28 +165,80 @@
       ]
     },
     {
-      "id": "tt0131179",
+      "id": "tt13196080",
       "type": "series",
-      "name": "Detective Conan",
-      "poster": "https://images.metahub.space/poster/medium/tt0131179/img",
-      "background": "https://images.metahub.space/background/medium/tt0131179/img",
-      "releaseInfo": "1996–",
+      "name": "Tokyo Revengers",
+      "poster": "https://images.metahub.space/poster/medium/tt13196080/img",
+      "background": "https://images.metahub.space/background/medium/tt13196080/img",
+      "releaseInfo": "2021–",
       "genres": [
         "Animation",
         "Action",
-        "Comedy"
+        "Drama"
       ],
-      "imdbRating": "8.0",
+      "imdbRating": "8.4",
       "cast": [
-        "Minami Takayama",
-        "Wakana Yamazaki",
-        "Hoang Khuyet"
+        "Yuuki Shin",
+        "Darren O'Hare",
+        "Yu Hayashi"
       ],
       "director": [],
-      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+      "description": "Takemichi Hanagaki is a freelancer that’s reached the absolute pits of despair in his life. He finds out that the only girlfriend he ever had, in middle school, Hinata Tachibana, had been killed by the ruthless Tokyo Manji Gang. The day after hearing about her death, he’s standing on the station platform and ends up being pushed over onto the tracks by a herd of people. He closes his eyes thinking he’s about to die, but when he opens his eyes back up, he somehow had gone back in time 12 years. Now that he’s back living the best days of his life, Takemichi decides to get revenge on his life.",
       "trailers": [
         {
-          "source": "1xl1fQJbl1Y",
+          "source": "idlLFNNpZiI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt43650242",
+      "type": "series",
+      "name": "Even the Student Council Has Its Holes!",
+      "poster": "https://images.metahub.space/poster/medium/tt43650242/img",
+      "background": "https://images.metahub.space/background/medium/tt43650242/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "cast": [
+        "Yu Kobayashi",
+        "Makoto Koichi",
+        "Hitomi Ueda"
+      ],
+      "director": [],
+      "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
+      "trailers": [
+        {
+          "source": "VTRVLnzhl90",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12590266",
+      "type": "series",
+      "name": "Cyberpunk: Edgerunners",
+      "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
+      "background": "https://images.metahub.space/background/medium/tt12590266/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "KENN",
+        "Koki Uchiyama",
+        "Momoka Terasawa"
+      ],
+      "director": [],
+      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
+      "trailers": [
+        {
+          "source": "JtqIas3bYhg",
           "type": "Trailer"
         }
       ]
@@ -208,6 +261,33 @@
       ],
       "director": [],
       "description": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both."
+    },
+    {
+      "id": "tt25531288",
+      "type": "series",
+      "name": "The Iceblade Sorcerer Shall Rule the World",
+      "poster": "https://images.metahub.space/poster/medium/tt25531288/img",
+      "background": "https://images.metahub.space/background/medium/tt25531288/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Clifford Chapin",
+        "Emi Lo",
+        "Alexis Tipton"
+      ],
+      "director": [],
+      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
+      "trailers": [
+        {
+          "source": "E40Fw6vIl_U",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt2359704",
@@ -237,164 +317,55 @@
       ]
     },
     {
-      "id": "tt12590266",
+      "id": "tt5607616",
       "type": "series",
-      "name": "Cyberpunk: Edgerunners",
-      "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
-      "background": "https://images.metahub.space/background/medium/tt12590266/img",
-      "releaseInfo": "2022–",
+      "name": "Re: Zero - Starting Life in Another World",
+      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+      "background": "https://images.metahub.space/background/medium/tt5607616/img",
+      "releaseInfo": "2016–",
       "genres": [
         "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "Kentarô Tone",
-        "Koki Uchiyama",
-        "Momoka Terasawa"
-      ],
-      "director": [],
-      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
-      "trailers": [
-        {
-          "source": "JtqIas3bYhg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt13196080",
-      "type": "series",
-      "name": "Tokyo Revengers",
-      "poster": "https://images.metahub.space/poster/medium/tt13196080/img",
-      "background": "https://images.metahub.space/background/medium/tt13196080/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Animation",
-        "Action",
+        "Adventure",
         "Drama"
       ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Yuuki Shin",
-        "Darren O'Hare",
-        "Yu Hayashi"
-      ],
-      "director": [],
-      "description": "Takemichi Hanagaki is a freelancer that’s reached the absolute pits of despair in his life. He finds out that the only girlfriend he ever had, in middle school, Hinata Tachibana, had been killed by the ruthless Tokyo Manji Gang. The day after hearing about her death, he’s standing on the station platform and ends up being pushed over onto the tracks by a herd of people. He closes his eyes thinking he’s about to die, but when he opens his eyes back up, he somehow had gone back in time 12 years. Now that he’s back living the best days of his life, Takemichi decides to get revenge on his life.",
-      "trailers": [
-        {
-          "source": "idlLFNNpZiI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32766897",
-      "type": "series",
-      "name": "Ranma ½",
-      "poster": "https://images.metahub.space/poster/medium/tt32766897/img",
-      "background": "https://images.metahub.space/background/medium/tt32766897/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
       "imdbRating": "8.1",
       "cast": [
-        "Suzie Yeung",
-        "David Errigo Jr.",
-        "Yuki Tamai"
+        "Yusuke Kobayashi",
+        "Rie Takahashi",
+        "Rie Murakawa"
       ],
       "director": [],
-      "description": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
+      "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
       "trailers": [
         {
-          "source": "GICvY-T6nKs",
+          "source": "P4l9d-rlD4o",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt12343534",
+      "id": "tt13884052",
       "type": "series",
-      "name": "Jujutsu Kaisen",
-      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
-      "background": "https://images.metahub.space/background/medium/tt12343534/img",
-      "releaseInfo": "2020–",
+      "name": "The Detective Is Already Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt13884052/img",
+      "background": "https://images.metahub.space/background/medium/tt13884052/img",
+      "releaseInfo": "2021–2026",
       "genres": [
         "Animation",
-        "Action",
-        "Adventure"
+        "Comedy",
+        "Drama"
       ],
-      "imdbRating": "8.6",
+      "imdbRating": "5.7",
       "cast": [
-        "Jun'ya Enoki",
-        "Adam McArthur",
-        "Yuma Uchida",
-        "Yuichi Nakamura"
+        "Arata Nagai",
+        "Austin Tindle",
+        "Akiko Tanimae"
       ],
       "director": [],
-      "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
+      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
       "trailers": [
         {
-          "source": "pkKu9hLT-t8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
-      "background": "https://images.metahub.space/background/medium/tt43613803/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Koki Uchiyama",
-        "Jun'ya Enoki",
-        "Aya Endô"
-      ],
-      "director": [],
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "trailers": [
-        {
-          "source": "2Qg_AfPF2sM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0121220",
-      "type": "series",
-      "name": "Dragon Ball Z",
-      "poster": "https://images.metahub.space/poster/medium/tt0121220/img",
-      "background": "https://images.metahub.space/background/medium/tt0121220/img",
-      "releaseInfo": "1989–1996",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Masako Nozawa",
-        "Joji Yanami",
-        "Mayumi Tanaka"
-      ],
-      "director": [],
-      "description": "Now happily married and with a son, martial arts champion Goku must defend Earth from a series of extraterrestrial invaders bent on destruction.",
-      "trailers": [
-        {
-          "source": "G6ANe8NYLrE",
+          "source": "MghFONe--0Q",
           "type": "Trailer"
         }
       ]
@@ -425,6 +396,33 @@
       "trailers": [
         {
           "source": "22R0j8UKRzY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0121220",
+      "type": "series",
+      "name": "Dragon Ball Z",
+      "poster": "https://images.metahub.space/poster/medium/tt0121220/img",
+      "background": "https://images.metahub.space/background/medium/tt0121220/img",
+      "releaseInfo": "1989–1996",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Masako Nozawa",
+        "Joji Yanami",
+        "Mayumi Tanaka"
+      ],
+      "director": [],
+      "description": "Now happily married and with a son, martial arts champion Goku must defend Earth from a series of extraterrestrial invaders bent on destruction.",
+      "trailers": [
+        {
+          "source": "G6ANe8NYLrE",
           "type": "Trailer"
         }
       ]
@@ -484,6 +482,34 @@
       ]
     },
     {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+      "background": "https://images.metahub.space/background/medium/tt12343534/img",
+      "releaseInfo": "2020–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.6",
+      "cast": [
+        "Jun'ya Enoki",
+        "Adam McArthur",
+        "Yuma Uchida",
+        "Yuichi Nakamura"
+      ],
+      "director": [],
+      "description": "A student swallows a cursed finger and joins a school for sorcerers who fight curses.",
+      "trailers": [
+        {
+          "source": "pkKu9hLT-t8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt2560140",
       "type": "series",
       "name": "Attack on Titan",
@@ -536,81 +562,6 @@
       "description": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them."
     },
     {
-      "id": "tt4644488",
-      "type": "series",
-      "name": "Dragon Ball Super",
-      "poster": "https://images.metahub.space/poster/medium/tt4644488/img",
-      "background": "https://images.metahub.space/background/medium/tt4644488/img",
-      "releaseInfo": "2015–2018",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Masako Nozawa",
-        "Naoki Tatsuta",
-        "Sean Schemmel"
-      ],
-      "director": [],
-      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?",
-      "trailers": [
-        {
-          "source": "_DDm-2h8sbw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0290223",
-      "type": "series",
-      "name": "Inuyasha",
-      "poster": "https://images.metahub.space/poster/medium/tt0290223/img",
-      "background": "https://images.metahub.space/background/medium/tt0290223/img",
-      "releaseInfo": "2000–2004",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.6",
-      "cast": [
-        "Kappei Yamaguchi",
-        "Richard Ian Cox",
-        "Sarah Hauser"
-      ],
-      "director": [],
-      "description": "Kagome Higurashi is a modern day young girl who lives with her family by the old Higure shrine. Unbeknownst to Kagome, she is the reincarnation of priestess Kikyo and posseses the \"Jewel of Four Souls\" (the Shikon jewel). One ill-fated day, Kagome locates an ancient well near her home and is abruptly transported through the well and into a feudal Japan, inhabited by demons. There, she encounters Inuyasha, son of a powerful demon father and a human mother, who is pinned to a tree by an enchanted arrow.",
-      "trailers": [
-        {
-          "source": "UCFBsLagBPk",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0069576",
-      "type": "series",
-      "name": "Doraemon",
-      "poster": "https://images.metahub.space/poster/medium/tt0069576/img",
-      "background": "https://images.metahub.space/background/medium/tt0069576/img",
-      "releaseInfo": "1979–2005",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Nobuyo Ôyama",
-        "Noriko Ohara",
-        "Kazuya Tatekabe"
-      ],
-      "director": [],
-      "description": "Doraemon is an anime TV series created by Fujiko F. Fujio and based on the manga series of the same name. This anime is the much more successful successor of the 1973 anime."
-    },
-    {
       "id": "tt9335498",
       "type": "series",
       "name": "Demon Slayer: Kimetsu no Yaiba",
@@ -636,33 +587,6 @@
       "trailers": [
         {
           "source": "SWAMTXfqer0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5626028",
-      "type": "series",
-      "name": "My Hero Academia",
-      "poster": "https://images.metahub.space/poster/medium/tt5626028/img",
-      "background": "https://images.metahub.space/background/medium/tt5626028/img",
-      "releaseInfo": "2016–2026",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.6",
-      "cast": [
-        "Daiki Yamashita",
-        "Justin Briner",
-        "Nobuhiko Okamoto"
-      ],
-      "director": [],
-      "description": "A boy born without powers enters a famous school for heroes.",
-      "trailers": [
-        {
-          "source": "broyogKLs2Y",
           "type": "Trailer"
         }
       ]
@@ -696,6 +620,60 @@
       ]
     },
     {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detective Conan",
+      "poster": "https://images.metahub.space/poster/medium/tt0131179/img",
+      "background": "https://images.metahub.space/background/medium/tt0131179/img",
+      "releaseInfo": "1996–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Minami Takayama",
+        "Wakana Yamazaki",
+        "Hoang Khuyet"
+      ],
+      "director": [],
+      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+      "trailers": [
+        {
+          "source": "1xl1fQJbl1Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4644488",
+      "type": "series",
+      "name": "Dragon Ball Super",
+      "poster": "https://images.metahub.space/poster/medium/tt4644488/img",
+      "background": "https://images.metahub.space/background/medium/tt4644488/img",
+      "releaseInfo": "2015–2018",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Masako Nozawa",
+        "Naoki Tatsuta",
+        "Sean Schemmel"
+      ],
+      "director": [],
+      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?",
+      "trailers": [
+        {
+          "source": "_DDm-2h8sbw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt4508902",
       "type": "series",
       "name": "One Punch Man",
@@ -721,33 +699,6 @@
       "trailers": [
         {
           "source": "Poo5lqoWSGw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2250192",
-      "type": "series",
-      "name": "Sword Art Online",
-      "poster": "https://images.metahub.space/poster/medium/tt2250192/img",
-      "background": "https://images.metahub.space/background/medium/tt2250192/img",
-      "releaseInfo": "2012–2020",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Yoshitsugu Matsuoka",
-        "Haruka Tomatsu",
-        "Bryce Papenbrook"
-      ],
-      "director": [],
-      "description": "In the near future, a Virtual Reality Massive Multiplayer Online Role-Playing Game (VRMMORPG) called Sword Art Online has been released where players control their avatars with their bodies using a piece of technology called Nerve Gear. One day, players discover they cannot log out, as the game creator is holding them captive unless they reach the 100th floor of the game's tower and defeat the final boss. However, if they die in the game, they die in real life. Their struggle for survival starts now...",
-      "trailers": [
-        {
-          "source": "6ohYYtxfDCg",
           "type": "Trailer"
         }
       ]
@@ -807,6 +758,33 @@
       ]
     },
     {
+      "id": "tt0434665",
+      "type": "series",
+      "name": "Bleach",
+      "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
+      "background": "https://images.metahub.space/background/medium/tt0434665/img",
+      "releaseInfo": "2004–2012",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Johnny Yong Bosch",
+        "Michelle Ruff",
+        "Stephanie Sheh"
+      ],
+      "director": [],
+      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
+      "trailers": [
+        {
+          "source": "0c4IoCA5fY0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt2098220",
       "type": "series",
       "name": "Hunter x Hunter",
@@ -837,85 +815,55 @@
       ]
     },
     {
-      "id": "tt0213338",
+      "id": "tt2250192",
       "type": "series",
-      "name": "Cowboy Bebop",
-      "poster": "https://images.metahub.space/poster/medium/tt0213338/img",
-      "background": "https://images.metahub.space/background/medium/tt0213338/img",
-      "releaseInfo": "1998–1999",
+      "name": "Sword Art Online",
+      "poster": "https://images.metahub.space/poster/medium/tt2250192/img",
+      "background": "https://images.metahub.space/background/medium/tt2250192/img",
+      "releaseInfo": "2012–2020",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.5",
+      "imdbRating": "8.1",
       "cast": [
-        "Koichi Yamadera",
-        "Unsho Ishizuka",
-        "Megumi Hayashibara",
-        "Isshin Chiba"
-      ],
-      "director": [
-        "Shin'ichirô Watanabe"
-      ],
-      "description": "A crew of bounty hunters drifts through space, short of money and haunted by the past.",
-      "trailers": [
-        {
-          "source": "RI08P5SaJNU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0481256",
-      "type": "series",
-      "name": "Fighting Spirit",
-      "poster": "https://images.metahub.space/poster/medium/tt0481256/img",
-      "background": "https://images.metahub.space/background/medium/tt0481256/img",
-      "releaseInfo": "2000–2002",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Rikiya Koyama",
-        "Kôhei Kiyasu",
-        "Steve Staley"
+        "Yoshitsugu Matsuoka",
+        "Haruka Tomatsu",
+        "Bryce Papenbrook"
       ],
       "director": [],
-      "description": "Makunouchi Ippo is an ordinary high school student in Japan. Since he spends most of his time away from school helping his mother run the family business, he doesn't get to enjoy his younger years like most teenagers. Always a target for bullying at school (the family fishing business grants him a distinct odor), Ippo's life is one of hardship. One of these after-school bullying sessions turns Ippo's life around for the better, as he is saved by a boxer named Takamura. He decides to follow in Takamura's footsteps and train to become a boxer, giving his life direction and purpose. Ippo's path to perfecting his pugilistic prowess is just beginning...",
+      "description": "In the near future, a Virtual Reality Massive Multiplayer Online Role-Playing Game (VRMMORPG) called Sword Art Online has been released where players control their avatars with their bodies using a piece of technology called Nerve Gear. One day, players discover they cannot log out, as the game creator is holding them captive unless they reach the 100th floor of the game's tower and defeat the final boss. However, if they die in the game, they die in real life. Their struggle for survival starts now...",
       "trailers": [
         {
-          "source": "xR7yBVLj5jc",
+          "source": "6ohYYtxfDCg",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0247902",
+      "id": "tt0290223",
       "type": "series",
-      "name": "Yu-Gi-Oh! Duel Monsters",
-      "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
-      "background": "https://images.metahub.space/background/medium/tt0247902/img",
+      "name": "Inuyasha",
+      "poster": "https://images.metahub.space/poster/medium/tt0290223/img",
+      "background": "https://images.metahub.space/background/medium/tt0290223/img",
       "releaseInfo": "2000–2004",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.3",
+      "imdbRating": "8.6",
       "cast": [
-        "Dan Green",
-        "Wayne Grayson",
-        "Amy Birnbaum"
+        "Kappei Yamaguchi",
+        "Richard Ian Cox",
+        "Sarah Hauser"
       ],
       "director": [],
-      "description": "Bullies often target someone frail and weak—someone exactly like Yûgi Muto. He treasures his Millennium Puzzle, an ancient Egyptian artifact that was brought into his grandfather's game shop. Believing that solving the puzzle will grant him his wish, he completes the puzzle, unleashing a new personality within him, the soul of the \"King of Games.\" The new personality named Yami Yûgi is the exact opposite of Yûgi. Upon any injustice toward him, Yami Yûgi takes over Yûgi's body and forces the opponent into a \"Shadow Game\".",
+      "description": "Kagome Higurashi is a modern day young girl who lives with her family by the old Higure shrine. Unbeknownst to Kagome, she is the reincarnation of priestess Kikyo and posseses the \"Jewel of Four Souls\" (the Shikon jewel). One ill-fated day, Kagome locates an ancient well near her home and is abruptly transported through the well and into a feudal Japan, inhabited by demons. There, she encounters Inuyasha, son of a powerful demon father and a human mother, who is pinned to a tree by an enchanted arrow.",
       "trailers": [
         {
-          "source": "44ofw6GIbgU",
+          "source": "UCFBsLagBPk",
           "type": "Trailer"
         }
       ]
@@ -952,6 +900,54 @@
       ]
     },
     {
+      "id": "tt0069576",
+      "type": "series",
+      "name": "Doraemon",
+      "poster": "https://images.metahub.space/poster/medium/tt0069576/img",
+      "background": "https://images.metahub.space/background/medium/tt0069576/img",
+      "releaseInfo": "1979–2005",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Nobuyo Ôyama",
+        "Noriko Ohara",
+        "Kazuya Tatekabe"
+      ],
+      "director": [],
+      "description": "Doraemon is an anime TV series created by Fujiko F. Fujio and based on the manga series of the same name. This anime is the much more successful successor of the 1973 anime."
+    },
+    {
+      "id": "tt5626028",
+      "type": "series",
+      "name": "My Hero Academia",
+      "poster": "https://images.metahub.space/poster/medium/tt5626028/img",
+      "background": "https://images.metahub.space/background/medium/tt5626028/img",
+      "releaseInfo": "2016–2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.6",
+      "cast": [
+        "Daiki Yamashita",
+        "Justin Briner",
+        "Nobuhiko Okamoto"
+      ],
+      "director": [],
+      "description": "A boy born without powers enters a famous school for heroes.",
+      "trailers": [
+        {
+          "source": "broyogKLs2Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt8433216",
       "type": "series",
       "name": "Super Dragon Ball Heroes",
@@ -974,6 +970,94 @@
       "trailers": [
         {
           "source": "qrOlw3Y0Ous",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0213338",
+      "type": "series",
+      "name": "Cowboy Bebop",
+      "poster": "https://images.metahub.space/poster/medium/tt0213338/img",
+      "background": "https://images.metahub.space/background/medium/tt0213338/img",
+      "releaseInfo": "1998–1999",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Koichi Yamadera",
+        "Unsho Ishizuka",
+        "Megumi Hayashibara",
+        "Isshin Chiba"
+      ],
+      "director": [
+        "Shin'ichirô Watanabe"
+      ],
+      "description": "A crew of bounty hunters drifts through space, short of money and haunted by the past.",
+      "trailers": [
+        {
+          "source": "RI08P5SaJNU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0247902",
+      "type": "series",
+      "name": "Yu-Gi-Oh! Duel Monsters",
+      "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
+      "background": "https://images.metahub.space/background/medium/tt0247902/img",
+      "releaseInfo": "2000–2004",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Dan Green",
+        "Wayne Grayson",
+        "Amy Birnbaum"
+      ],
+      "director": [],
+      "description": "Bullies often target someone frail and weak—someone exactly like Yûgi Muto. He treasures his Millennium Puzzle, an ancient Egyptian artifact that was brought into his grandfather's game shop. Believing that solving the puzzle will grant him his wish, he completes the puzzle, unleashing a new personality within him, the soul of the \"King of Games.\" The new personality named Yami Yûgi is the exact opposite of Yûgi. Upon any injustice toward him, Yami Yûgi takes over Yûgi's body and forces the opponent into a \"Shadow Game\".",
+      "trailers": [
+        {
+          "source": "44ofw6GIbgU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt21209876",
+      "type": "series",
+      "name": "Solo Leveling",
+      "poster": "https://images.metahub.space/poster/medium/tt21209876/img",
+      "background": "https://images.metahub.space/background/medium/tt21209876/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Taito Ban",
+        "Aleks Le",
+        "Rebecca Wang",
+        "Makoto Furukawa",
+        "SungWon Cho"
+      ],
+      "director": [
+        "Chugong"
+      ],
+      "description": "The weakest of the monster hunters gains the power to grow stronger without limit.",
+      "trailers": [
+        {
+          "source": "LrNvF8gcJPM",
           "type": "Trailer"
         }
       ]
@@ -1036,6 +1120,33 @@
       ]
     },
     {
+      "id": "tt0481256",
+      "type": "series",
+      "name": "Fighting Spirit",
+      "poster": "https://images.metahub.space/poster/medium/tt0481256/img",
+      "background": "https://images.metahub.space/background/medium/tt0481256/img",
+      "releaseInfo": "2000–2002",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Rikiya Koyama",
+        "Kôhei Kiyasu",
+        "Steve Staley"
+      ],
+      "director": [],
+      "description": "Makunouchi Ippo is an ordinary high school student in Japan. Since he spends most of his time away from school helping his mother run the family business, he doesn't get to enjoy his younger years like most teenagers. Always a target for bullying at school (the family fishing business grants him a distinct odor), Ippo's life is one of hardship. One of these after-school bullying sessions turns Ippo's life around for the better, as he is saved by a boxer named Takamura. He decides to follow in Takamura's footsteps and train to become a boxer, giving his life direction and purpose. Ippo's path to perfecting his pugilistic prowess is just beginning...",
+      "trailers": [
+        {
+          "source": "xR7yBVLj5jc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0103369",
       "type": "series",
       "name": "Sailor Moon",
@@ -1058,256 +1169,6 @@
       "trailers": [
         {
           "source": "UL_F6L1tSAM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt11448214",
-      "type": "series",
-      "name": "Rent-a-Girlfriend",
-      "poster": "https://images.metahub.space/poster/medium/tt11448214/img",
-      "background": "https://images.metahub.space/background/medium/tt11448214/img",
-      "releaseInfo": "2020–2026",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Shun Horie",
-        "Sora Amamiya",
-        "Nao Toyama"
-      ],
-      "director": [],
-      "description": "Kinoshita Kazuya is a 20-year-old failure of a college student. He managed to kiss his girlfriend once, but was dumped after a month. Completely spiteful, Kazuya uses a certain method to date a girl. He goes to their meeting place and a beautiful girl brushing her long, black hair behind her ear was there, smiling at him. Her name was Mizuhara Chizuru. Something real is born after just a single rental! A reckless rom-com filled with love and excitement is about to begin!",
-      "trailers": [
-        {
-          "source": "jZFEtc3CKHs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5607616",
-      "type": "series",
-      "name": "Re: Zero - Starting Life in Another World",
-      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
-      "background": "https://images.metahub.space/background/medium/tt5607616/img",
-      "releaseInfo": "2016–",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Yusuke Kobayashi",
-        "Rie Takahashi",
-        "Rie Murakawa"
-      ],
-      "director": [],
-      "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
-      "trailers": [
-        {
-          "source": "P4l9d-rlD4o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt6348126",
-      "type": "series",
-      "name": "Beyblade Burst",
-      "poster": "https://images.metahub.space/poster/medium/tt6348126/img",
-      "background": "https://images.metahub.space/background/medium/tt6348126/img",
-      "releaseInfo": "2016–2023",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Matt Hill",
-        "Sabrina Pitre",
-        "Adrian Petriw"
-      ],
-      "director": [],
-      "description": "Middle schooler Valt Aoi, with his Beyblade Valkyrie (Valtryek), faces off against friends, classmates, and rivals to become the world's number one Blader.",
-      "trailers": [
-        {
-          "source": "uH5uQAcSSz8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt21209876",
-      "type": "series",
-      "name": "Solo Leveling",
-      "poster": "https://images.metahub.space/poster/medium/tt21209876/img",
-      "background": "https://images.metahub.space/background/medium/tt21209876/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Taito Ban",
-        "Aleks Le",
-        "Rebecca Wang",
-        "Makoto Furukawa",
-        "SungWon Cho"
-      ],
-      "director": [
-        "Chugong"
-      ],
-      "description": "The weakest of the monster hunters gains the power to grow stronger without limit.",
-      "trailers": [
-        {
-          "source": "LrNvF8gcJPM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt4869896",
-      "type": "series",
-      "name": "Overlord",
-      "poster": "https://images.metahub.space/poster/medium/tt4869896/img",
-      "background": "https://images.metahub.space/background/medium/tt4869896/img",
-      "releaseInfo": "2015–2022",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Satoshi Hino",
-        "Chris Guerrero",
-        "Elizabeth Maxwell"
-      ],
-      "director": [],
-      "description": "In the year 2138, virtual reality gaming is booming. Yggdrasil, a popular online game is quietly shut down one day. However, one player named Momonga decides to not log out. Momonga is then transformed into the image of a skeleton as \"the most powerful wizard.\" The world continues to change, with non-player characters (NPCs) beginning to feel emotion. Having no parents, friends, or place in society, this ordinary young man Momonga then strives to take over the new world the game has become.",
-      "trailers": [
-        {
-          "source": "uhlBqFj9kDw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0965547",
-      "type": "series",
-      "name": "Slam Dunk",
-      "poster": "https://images.metahub.space/poster/medium/tt0965547/img",
-      "background": "https://images.metahub.space/background/medium/tt0965547/img",
-      "releaseInfo": "1993–1996",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Eriko Hara",
-        "Akiko Hiramatsu",
-        "Takeshi Kusao"
-      ],
-      "director": [],
-      "description": "Sakuragi Hanamichi is a junior high punk used to getting into fights and being rejected by girls but upon entering high school he meets the girl of his dreams, Haruko Akagi. He will do anything in order to win her heart including joining the school basketball team that is aiming to conquer the nation lead by Haruko's brother. The problem is that Sakuragi has never played basketball before and a freshman sensation is stealing the spotlight and Haruko's affection from him.",
-      "trailers": [
-        {
-          "source": "e4iH5zTkQjY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0210418",
-      "type": "series",
-      "name": "Digimon Adventure",
-      "poster": "https://images.metahub.space/poster/medium/tt0210418/img",
-      "background": "https://images.metahub.space/background/medium/tt0210418/img",
-      "releaseInfo": "1999–2000",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Hiroaki Hirata",
-        "Joshua Seth",
-        "Toshiko Fujita"
-      ],
-      "director": [],
-      "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces.",
-      "trailers": [
-        {
-          "source": "cjcblaS1gwc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1480925",
-      "type": "series",
-      "name": "Bakemonogatari",
-      "poster": "https://images.metahub.space/poster/medium/tt1480925/img",
-      "background": "https://images.metahub.space/background/medium/tt1480925/img",
-      "releaseInfo": "2009–2013",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Hiroshi Kamiya",
-        "Eri Kitamura",
-        "Yuka Iguchi"
-      ],
-      "director": [],
-      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
-      "trailers": [
-        {
-          "source": "PugZi9QKL64",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1355642",
-      "type": "series",
-      "name": "Fullmetal Alchemist: Brotherhood",
-      "poster": "https://images.metahub.space/poster/medium/tt1355642/img",
-      "background": "https://images.metahub.space/background/medium/tt1355642/img",
-      "releaseInfo": "2009–2010",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Kent Williams",
-        "Iemasa Kayumi",
-        "Romi Park",
-        "Muriel Hofmann"
-      ],
-      "director": [
-        "Hiromu Arakawa"
-      ],
-      "description": "Two brothers search for the philosopher's stone to restore the bodies they lost to alchemy.",
-      "trailers": [
-        {
-          "source": "RNwNA1M8A94",
           "type": "Trailer"
         }
       ]
@@ -1370,113 +1231,193 @@
       ]
     },
     {
-      "id": "tt3742982",
+      "id": "tt13676344",
       "type": "series",
-      "name": "Akame ga Kill!",
-      "poster": "https://images.metahub.space/poster/medium/tt3742982/img",
-      "background": "https://images.metahub.space/background/medium/tt3742982/img",
-      "releaseInfo": "2014",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Soma Saito",
-        "Corey Hartzog",
-        "Sora Amamiya"
-      ],
-      "director": [],
-      "description": "Young Tatsumi travels to the capital of the Empire in order to earn money for his starving people and encounters a world of unimaginable depravity, dominated by the ruthless Prime Minister who controls the child Emperor. Tatsumi is recruited by Night Raid, a group of assassins dedicated to eliminating corruption by mercilessly killing officials and privileged nobles.",
-      "trailers": [
-        {
-          "source": "sCGWxQuSoDU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3837246",
-      "type": "series",
-      "name": "Assassination Classroom",
-      "poster": "https://images.metahub.space/poster/medium/tt3837246/img",
-      "background": "https://images.metahub.space/background/medium/tt3837246/img",
-      "releaseInfo": "2013–2016",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Jun Fukuyama",
-        "Mai Fuchigami",
-        "Mike McFarland"
-      ],
-      "director": [],
-      "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?",
-      "trailers": [
-        {
-          "source": "kgNkGohA20k",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0994314",
-      "type": "series",
-      "name": "Code Geass: Lelouch of the Rebellion",
-      "poster": "https://images.metahub.space/poster/medium/tt0994314/img",
-      "background": "https://images.metahub.space/background/medium/tt0994314/img",
-      "releaseInfo": "2006–2008",
-      "genres": [
-        "Animation",
-        "Action",
-        "Drama"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Jun Fukuyama",
-        "Takahiro Sakurai",
-        "Johnny Yong Bosch",
-        "Yukana"
-      ],
-      "director": [
-        "Ichirô Ôkouchi",
-        "Gorô Taniguchi"
-      ],
-      "description": "An exiled prince gains the power to command anyone and leads a rebellion against an empire.",
-      "trailers": [
-        {
-          "source": "Ab9ztHX-DVg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0182629",
-      "type": "series",
-      "name": "Rurouni Kenshin",
-      "poster": "https://images.metahub.space/poster/medium/tt0182629/img",
-      "background": "https://images.metahub.space/background/medium/tt0182629/img",
-      "releaseInfo": "1996–1998",
+      "name": "Record of Ragnarok",
+      "poster": "https://images.metahub.space/poster/medium/tt13676344/img",
+      "background": "https://images.metahub.space/background/medium/tt13676344/img",
+      "releaseInfo": "2021–",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.5",
+      "imdbRating": "8.4",
       "cast": [
-        "Mayo Suzukaze",
-        "Dorothy Elias-Fahn",
-        "Richard Cansino"
+        "Miyuki Sawashiro",
+        "Tomoyo Kurosawa",
+        "Wataru Takagi"
       ],
       "director": [],
-      "description": "The Meiji Era was one of great renewal for Japan, where swords and killing were outlawed. However, many survivors from the time of Revolution still live, lurking in the shadows and waiting for a chance to use their killing blades again. Only Kenshin Himura, formerly one of the most brutal of killers, hopes to keep his swordsman's honor and still live in the new era.",
+      "description": "Before eradicating humankind from the world, the gods give them one last chance to prove themselves worthy of survival. Let the Ragnarok battles begin.",
       "trailers": [
         {
-          "source": "4aVeFBVtpjs",
+          "source": "epbjLd6dqDY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4869896",
+      "type": "series",
+      "name": "Overlord",
+      "poster": "https://images.metahub.space/poster/medium/tt4869896/img",
+      "background": "https://images.metahub.space/background/medium/tt4869896/img",
+      "releaseInfo": "2015–2022",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Satoshi Hino",
+        "Chris Guerrero",
+        "Elizabeth Maxwell"
+      ],
+      "director": [],
+      "description": "In the year 2138, virtual reality gaming is booming. Yggdrasil, a popular online game is quietly shut down one day. However, one player named Momonga decides to not log out. Momonga is then transformed into the image of a skeleton as \"the most powerful wizard.\" The world continues to change, with non-player characters (NPCs) beginning to feel emotion. Having no parents, friends, or place in society, this ordinary young man Momonga then strives to take over the new world the game has become.",
+      "trailers": [
+        {
+          "source": "uhlBqFj9kDw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11448214",
+      "type": "series",
+      "name": "Rent-a-Girlfriend",
+      "poster": "https://images.metahub.space/poster/medium/tt11448214/img",
+      "background": "https://images.metahub.space/background/medium/tt11448214/img",
+      "releaseInfo": "2020–2026",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Shun Horie",
+        "Sora Amamiya",
+        "Nao Toyama"
+      ],
+      "director": [],
+      "description": "Kinoshita Kazuya is a 20-year-old failure of a college student. He managed to kiss his girlfriend once, but was dumped after a month. Completely spiteful, Kazuya uses a certain method to date a girl. He goes to their meeting place and a beautiful girl brushing her long, black hair behind her ear was there, smiling at him. Her name was Mizuhara Chizuru. Something real is born after just a single rental! A reckless rom-com filled with love and excitement is about to begin!",
+      "trailers": [
+        {
+          "source": "jZFEtc3CKHs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1355642",
+      "type": "series",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://images.metahub.space/poster/medium/tt1355642/img",
+      "background": "https://images.metahub.space/background/medium/tt1355642/img",
+      "releaseInfo": "2009–2010",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Kent Williams",
+        "Iemasa Kayumi",
+        "Romi Park",
+        "Muriel Hofmann"
+      ],
+      "director": [
+        "Hiromu Arakawa"
+      ],
+      "description": "Two brothers search for the philosopher's stone to restore the bodies they lost to alchemy.",
+      "trailers": [
+        {
+          "source": "RNwNA1M8A94",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0965547",
+      "type": "series",
+      "name": "Slam Dunk",
+      "poster": "https://images.metahub.space/poster/medium/tt0965547/img",
+      "background": "https://images.metahub.space/background/medium/tt0965547/img",
+      "releaseInfo": "1993–1996",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Eriko Hara",
+        "Akiko Hiramatsu",
+        "Takeshi Kusao"
+      ],
+      "director": [],
+      "description": "Sakuragi Hanamichi is a junior high punk used to getting into fights and being rejected by girls but upon entering high school he meets the girl of his dreams, Haruko Akagi. He will do anything in order to win her heart including joining the school basketball team that is aiming to conquer the nation lead by Haruko's brother. The problem is that Sakuragi has never played basketball before and a freshman sensation is stealing the spotlight and Haruko's affection from him.",
+      "trailers": [
+        {
+          "source": "e4iH5zTkQjY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0210418",
+      "type": "series",
+      "name": "Digimon Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt0210418/img",
+      "background": "https://images.metahub.space/background/medium/tt0210418/img",
+      "releaseInfo": "1999–2000",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Hiroaki Hirata",
+        "Joshua Seth",
+        "Toshiko Fujita"
+      ],
+      "director": [],
+      "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces.",
+      "trailers": [
+        {
+          "source": "cjcblaS1gwc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6348126",
+      "type": "series",
+      "name": "Beyblade Burst",
+      "poster": "https://images.metahub.space/poster/medium/tt6348126/img",
+      "background": "https://images.metahub.space/background/medium/tt6348126/img",
+      "releaseInfo": "2016–2023",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Matt Hill",
+        "Sabrina Pitre",
+        "Adrian Petriw"
+      ],
+      "director": [],
+      "description": "Middle schooler Valt Aoi, with his Beyblade Valkyrie (Valtryek), faces off against friends, classmates, and rivals to become the world's number one Blader.",
+      "trailers": [
+        {
+          "source": "uH5uQAcSSz8",
           "type": "Trailer"
         }
       ]
@@ -1536,6 +1477,33 @@
       ]
     },
     {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+      "background": "https://images.metahub.space/background/medium/tt5897304/img",
+      "releaseInfo": "2016–2022",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "Setsuo Ito",
+        "Takahiro Sakurai",
+        "Miyu Irino"
+      ],
+      "director": [],
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?",
+      "trailers": [
+        {
+          "source": "YIezct4JGNs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt6357658",
       "type": "series",
       "name": "Baki",
@@ -1563,28 +1531,55 @@
       ]
     },
     {
-      "id": "tt0421357",
+      "id": "tt3742982",
       "type": "series",
-      "name": "Fullmetal Alchemist",
-      "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
-      "background": "https://images.metahub.space/background/medium/tt0421357/img",
-      "releaseInfo": "2003–2004",
+      "name": "Akame ga Kill!",
+      "poster": "https://images.metahub.space/poster/medium/tt3742982/img",
+      "background": "https://images.metahub.space/background/medium/tt3742982/img",
+      "releaseInfo": "2014",
       "genres": [
         "Animation",
         "Action",
-        "Adventure"
+        "Comedy"
       ],
       "imdbRating": "8.2",
       "cast": [
-        "Aaron Dismuke",
-        "Romi Park",
-        "Rie Kugimiya"
+        "Soma Saito",
+        "Corey Hartzog",
+        "Sora Amamiya"
       ],
       "director": [],
-      "description": "Two young brothers are raised as alchemists, but when they are severely injured trying to perform a forbidden act, they begin searching for the one thing that can save them; the fabled philosopher's stone.",
+      "description": "Young Tatsumi travels to the capital of the Empire in order to earn money for his starving people and encounters a world of unimaginable depravity, dominated by the ruthless Prime Minister who controls the child Emperor. Tatsumi is recruited by Night Raid, a group of assassins dedicated to eliminating corruption by mercilessly killing officials and privileged nobles.",
       "trailers": [
         {
-          "source": "35cs5zFr2h8",
+          "source": "sCGWxQuSoDU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3837246",
+      "type": "series",
+      "name": "Assassination Classroom",
+      "poster": "https://images.metahub.space/poster/medium/tt3837246/img",
+      "background": "https://images.metahub.space/background/medium/tt3837246/img",
+      "releaseInfo": "2013–2016",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Jun Fukuyama",
+        "Mai Fuchigami",
+        "Mike McFarland"
+      ],
+      "director": [],
+      "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?",
+      "trailers": [
+        {
+          "source": "kgNkGohA20k",
           "type": "Trailer"
         }
       ]
@@ -1617,28 +1612,32 @@
       ]
     },
     {
-      "id": "tt7263328",
+      "id": "tt0994314",
       "type": "series",
-      "name": "Classroom of the Elite",
-      "poster": "https://images.metahub.space/poster/medium/tt7263328/img",
-      "background": "https://images.metahub.space/background/medium/tt7263328/img",
-      "releaseInfo": "2017–",
+      "name": "Code Geass: Lelouch of the Rebellion",
+      "poster": "https://images.metahub.space/poster/medium/tt0994314/img",
+      "background": "https://images.metahub.space/background/medium/tt0994314/img",
+      "releaseInfo": "2006–2008",
       "genres": [
         "Animation",
-        "Drama",
-        "Thriller"
+        "Action",
+        "Drama"
       ],
       "imdbRating": "8.4",
       "cast": [
-        "Shoya Chiba",
-        "Akari Kitô",
-        "Nao Toyama"
+        "Jun Fukuyama",
+        "Takahiro Sakurai",
+        "Johnny Yong Bosch",
+        "Yukana"
       ],
-      "director": [],
-      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system.",
+      "director": [
+        "Ichirô Ôkouchi",
+        "Gorô Taniguchi"
+      ],
+      "description": "An exiled prince gains the power to command anyone and leads a rebellion against an empire.",
       "trailers": [
         {
-          "source": "RTvdxGyWV6c",
+          "source": "Ab9ztHX-DVg",
           "type": "Trailer"
         }
       ]

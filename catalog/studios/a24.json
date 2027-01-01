@@ -30,64 +30,6 @@
       ]
     },
     {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
-      "background": "https://images.metahub.space/background/medium/tt26657236/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Chiwetel Ejiofor",
-        "Renate Reinsve",
-        "Mark Duplass"
-      ],
-      "director": [
-        "Kane Parsons"
-      ],
-      "description": "A strange doorway appears in the basement of a furniture showroom.",
-      "trailers": [
-        {
-          "source": "0HjdiohVOik",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "You Can See Everything",
-      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-      "background": "https://images.metahub.space/background/medium/tt45368240/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Biography"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Billy Evans",
-        "Nathan Fielder",
-        "Elizabeth Holmes"
-      ],
-      "director": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "trailers": [
-        {
-          "source": "IEx8D1Wb__U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt33071426",
       "type": "movie",
       "name": "The Drama",
@@ -117,59 +59,30 @@
       ]
     },
     {
-      "id": "tt32916440",
+      "id": "tt26657236",
       "type": "movie",
-      "name": "Marty Supreme",
-      "poster": "https://images.metahub.space/poster/medium/tt32916440/img",
-      "background": "https://images.metahub.space/background/medium/tt32916440/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Sport"
-      ],
-      "imdbRating": "7.3",
-      "cast": [
-        "Timothée Chalamet",
-        "Gwyneth Paltrow",
-        "Odessa A'zion"
-      ],
-      "director": [
-        "Josh Safdie"
-      ],
-      "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
-      "trailers": [
-        {
-          "source": "s9gSuKaKcqM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32268691",
-      "type": "movie",
-      "name": "Onslaught",
-      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
-      "background": "https://images.metahub.space/background/medium/tt32268691/img",
+      "name": "Backrooms",
+      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
+      "background": "https://images.metahub.space/background/medium/tt26657236/img",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
         "Horror",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Thriller"
       ],
-      "imdbRating": "5.8",
+      "imdbRating": "7.0",
       "cast": [
-        "Adria Arjona",
-        "Dan Stevens",
-        "Eric Wareheim"
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Mark Duplass"
       ],
       "director": [
-        "Adam Wingard"
+        "Kane Parsons"
       ],
-      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "description": "A strange doorway appears in the basement of a furniture showroom.",
       "trailers": [
         {
-          "source": "AMLCbpM1fRQ",
+          "source": "0HjdiohVOik",
           "type": "Trailer"
         }
       ]
@@ -234,6 +147,35 @@
       ]
     },
     {
+      "id": "tt45368240",
+      "type": "movie",
+      "name": "You Can See Everything",
+      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+      "background": "https://images.metahub.space/background/medium/tt45368240/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Billy Evans",
+        "Nathan Fielder",
+        "Elizabeth Holmes"
+      ],
+      "director": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "trailers": [
+        {
+          "source": "IEx8D1Wb__U",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt4975722",
       "type": "movie",
       "name": "Moonlight",
@@ -258,6 +200,64 @@
       "trailers": [
         {
           "source": "9NJj12tJzqc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt17279496",
+      "type": "movie",
+      "name": "Civil War",
+      "poster": "https://images.metahub.space/poster/medium/tt17279496/img",
+      "background": "https://images.metahub.space/background/medium/tt17279496/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Action",
+        "Thriller",
+        "War"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Kirsten Dunst",
+        "Wagner Moura",
+        "Cailee Spaeny"
+      ],
+      "director": [
+        "Alex Garland"
+      ],
+      "description": "War journalists drive toward Washington, DC, through an America at war with itself.",
+      "trailers": [
+        {
+          "source": "c2G18nIVpNE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Marty Supreme",
+      "poster": "https://images.metahub.space/poster/medium/tt32916440/img",
+      "background": "https://images.metahub.space/background/medium/tt32916440/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Timothée Chalamet",
+        "Gwyneth Paltrow",
+        "Odessa A'zion"
+      ],
+      "director": [
+        "Josh Safdie"
+      ],
+      "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
+      "trailers": [
+        {
+          "source": "s9gSuKaKcqM",
           "type": "Trailer"
         }
       ]
@@ -290,35 +290,6 @@
       "trailers": [
         {
           "source": "sXga1Oy0iRk",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt17279496",
-      "type": "movie",
-      "name": "Civil War",
-      "poster": "https://images.metahub.space/poster/medium/tt17279496/img",
-      "background": "https://images.metahub.space/background/medium/tt17279496/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Action",
-        "Thriller",
-        "War"
-      ],
-      "imdbRating": "6.8",
-      "cast": [
-        "Kirsten Dunst",
-        "Wagner Moura",
-        "Cailee Spaeny"
-      ],
-      "director": [
-        "Alex Garland"
-      ],
-      "description": "War journalists drive toward Washington, DC, through an America at war with itself.",
-      "trailers": [
-        {
-          "source": "c2G18nIVpNE",
           "type": "Trailer"
         }
       ]
@@ -587,6 +558,35 @@
       ]
     },
     {
+      "id": "tt24950660",
+      "type": "movie",
+      "name": "Eternity",
+      "poster": "https://images.metahub.space/poster/medium/tt24950660/img",
+      "background": "https://images.metahub.space/background/medium/tt24950660/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Miles Teller",
+        "Elizabeth Olsen",
+        "Callum Turner"
+      ],
+      "director": [
+        "David Freyne"
+      ],
+      "description": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arrive.",
+      "trailers": [
+        {
+          "source": "GzkoY6hUvQQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt21942866",
       "type": "movie",
       "name": "Dream Scenario",
@@ -616,30 +616,30 @@
       ]
     },
     {
-      "id": "tt24950660",
+      "id": "tt4695012",
       "type": "movie",
-      "name": "Eternity",
-      "poster": "https://images.metahub.space/poster/medium/tt24950660/img",
-      "background": "https://images.metahub.space/background/medium/tt24950660/img",
-      "releaseInfo": "2025",
+      "name": "It Comes at Night",
+      "poster": "https://images.metahub.space/poster/medium/tt4695012/img",
+      "background": "https://images.metahub.space/background/medium/tt4695012/img",
+      "releaseInfo": "2017",
       "genres": [
-        "Comedy",
         "Drama",
-        "Fantasy"
+        "Horror",
+        "Mystery"
       ],
-      "imdbRating": "7.1",
+      "imdbRating": "5.9",
       "cast": [
-        "Miles Teller",
-        "Elizabeth Olsen",
-        "Callum Turner"
+        "Joel Edgerton",
+        "Christopher Abbott",
+        "Carmen Ejogo"
       ],
       "director": [
-        "David Freyne"
+        "Trey Edward Shults"
       ],
-      "description": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arrive.",
+      "description": "Secure within a desolate home as an unnatural threat terrorizes the world, a man has established a tenuous domestic order with his wife and son, but this will soon be put to test when a desperate young family arrives seeking refuge.",
       "trailers": [
         {
-          "source": "GzkoY6hUvQQ",
+          "source": "99reuiNZ8ys",
           "type": "Trailer"
         }
       ]
@@ -760,65 +760,6 @@
       ]
     },
     {
-      "id": "tt4695012",
-      "type": "movie",
-      "name": "It Comes at Night",
-      "poster": "https://images.metahub.space/poster/medium/tt4695012/img",
-      "background": "https://images.metahub.space/background/medium/tt4695012/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "5.9",
-      "cast": [
-        "Joel Edgerton",
-        "Christopher Abbott",
-        "Carmen Ejogo"
-      ],
-      "director": [
-        "Trey Edward Shults"
-      ],
-      "description": "Secure within a desolate home as an unnatural threat terrorizes the world, a man has established a tenuous domestic order with his wife and son, but this will soon be put to test when a desperate young family arrives seeking refuge.",
-      "trailers": [
-        {
-          "source": "99reuiNZ8ys",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt7014006",
-      "type": "movie",
-      "name": "Eighth Grade",
-      "poster": "https://images.metahub.space/poster/medium/tt7014006/img",
-      "background": "https://images.metahub.space/background/medium/tt7014006/img",
-      "releaseInfo": "2018",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Elsie Fisher",
-        "Josh Hamilton",
-        "Emily Robinson",
-        "Jake Ryan",
-        "Daniel Zolghadri"
-      ],
-      "director": [
-        "Bo Burnham"
-      ],
-      "description": "A shy thirteen-year-old tries to get through her last week of middle school.",
-      "trailers": [
-        {
-          "source": "y8lFgF_IjPw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt8110652",
       "type": "movie",
       "name": "Bodies Bodies Bodies",
@@ -843,35 +784,6 @@
       "trailers": [
         {
           "source": "cTzGKsZjBOY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt19637052",
-      "type": "movie",
-      "name": "Love Lies Bleeding",
-      "poster": "https://images.metahub.space/poster/medium/tt19637052/img",
-      "background": "https://images.metahub.space/background/medium/tt19637052/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "6.6",
-      "cast": [
-        "Anna Baryshnikov",
-        "Kristen Stewart",
-        "Dave Franco"
-      ],
-      "director": [
-        "Rose Glass"
-      ],
-      "description": "Reclusive gym manager Lou falls hard for Jackie, an ambitious bodybuilder headed through town to Las Vegas in pursuit of her dream. But their love ignites violence, pulling them deep into the web of Lou’s criminal family.",
-      "trailers": [
-        {
-          "source": "AULR_GPteNQ",
           "type": "Trailer"
         }
       ]
@@ -930,6 +842,65 @@
       "trailers": [
         {
           "source": "aQOle3MHnGs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7014006",
+      "type": "movie",
+      "name": "Eighth Grade",
+      "poster": "https://images.metahub.space/poster/medium/tt7014006/img",
+      "background": "https://images.metahub.space/background/medium/tt7014006/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Elsie Fisher",
+        "Josh Hamilton",
+        "Emily Robinson",
+        "Jake Ryan",
+        "Daniel Zolghadri"
+      ],
+      "director": [
+        "Bo Burnham"
+      ],
+      "description": "A shy thirteen-year-old tries to get through her last week of middle school.",
+      "trailers": [
+        {
+          "source": "y8lFgF_IjPw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt19637052",
+      "type": "movie",
+      "name": "Love Lies Bleeding",
+      "poster": "https://images.metahub.space/poster/medium/tt19637052/img",
+      "background": "https://images.metahub.space/background/medium/tt19637052/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "cast": [
+        "Anna Baryshnikov",
+        "Kristen Stewart",
+        "Dave Franco"
+      ],
+      "director": [
+        "Rose Glass"
+      ],
+      "description": "Reclusive gym manager Lou falls hard for Jackie, an ambitious bodybuilder headed through town to Las Vegas in pursuit of her dream. But their love ignites violence, pulling them deep into the web of Lou’s criminal family.",
+      "trailers": [
+        {
+          "source": "AULR_GPteNQ",
           "type": "Trailer"
         }
       ]
@@ -1022,35 +993,6 @@
       ]
     },
     {
-      "id": "tt12573454",
-      "type": "movie",
-      "name": "Sharper",
-      "poster": "https://images.metahub.space/poster/medium/tt12573454/img",
-      "background": "https://images.metahub.space/background/medium/tt12573454/img",
-      "releaseInfo": "2023",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Julianne Moore",
-        "Sebastian Stan",
-        "Justice Smith"
-      ],
-      "director": [
-        "Benjamin Caron"
-      ],
-      "description": "A small, wealthy family in New York City gets progressively torn apart by secrets, lies, and the theft that orchestrates all of it.",
-      "trailers": [
-        {
-          "source": "r00ldaPQbjs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt10095582",
       "type": "movie",
       "name": "The Tragedy of Macbeth",
@@ -1109,30 +1051,59 @@
       ]
     },
     {
-      "id": "tt6160448",
+      "id": "tt12573454",
       "type": "movie",
-      "name": "White Noise",
-      "poster": "https://images.metahub.space/poster/medium/tt6160448/img",
-      "background": "https://images.metahub.space/background/medium/tt6160448/img",
-      "releaseInfo": "2022",
+      "name": "Sharper",
+      "poster": "https://images.metahub.space/poster/medium/tt12573454/img",
+      "background": "https://images.metahub.space/background/medium/tt12573454/img",
+      "releaseInfo": "2023",
       "genres": [
-        "Comedy",
+        "Crime",
         "Drama",
-        "Horror"
+        "Thriller"
       ],
-      "imdbRating": "5.6",
+      "imdbRating": "6.9",
       "cast": [
-        "Adam Driver",
-        "Greta Gerwig",
-        "Don Cheadle"
+        "Julianne Moore",
+        "Sebastian Stan",
+        "Justice Smith"
       ],
       "director": [
-        "Noah Baumbach"
+        "Benjamin Caron"
       ],
-      "description": "Jack Gladney, professor of Hitler studies at The-College-on-the-Hill, husband to Babette, and father to four children/stepchildren, is torn asunder by a chemical spill from a rail car that releases an \"Airborne Toxic Event\" forcing Jack to confront his biggest fear - his own mortality.",
+      "description": "A small, wealthy family in New York City gets progressively torn apart by secrets, lies, and the theft that orchestrates all of it.",
       "trailers": [
         {
-          "source": "SgwKZAMx_gM",
+          "source": "r00ldaPQbjs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32268691",
+      "type": "movie",
+      "name": "Onslaught",
+      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
+      "background": "https://images.metahub.space/background/medium/tt32268691/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.8",
+      "cast": [
+        "Adria Arjona",
+        "Dan Stevens",
+        "Eric Wareheim"
+      ],
+      "director": [
+        "Adam Wingard"
+      ],
+      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "trailers": [
+        {
+          "source": "AMLCbpM1fRQ",
           "type": "Trailer"
         }
       ]
@@ -1165,6 +1136,63 @@
       ]
     },
     {
+      "id": "tt8633464",
+      "type": "movie",
+      "name": "After Yang",
+      "poster": "https://images.metahub.space/poster/medium/tt8633464/img",
+      "background": "https://images.metahub.space/background/medium/tt8633464/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.4",
+      "cast": [
+        "Colin Farrell",
+        "Jodie Turner-Smith",
+        "Malea Emma Tjandrawidjaja"
+      ],
+      "director": [
+        "Kogonada"
+      ],
+      "description": "When his young daughter's beloved companion — an android named Yang — malfunctions, Jake searches for a way to repair him. In the process, Jake discovers the life that has been passing in front of him, reconnecting with his wife and daughter across a distance he didn't know was there.",
+      "trailers": [
+        {
+          "source": "OO9oWkxdmb8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6160448",
+      "type": "movie",
+      "name": "White Noise",
+      "poster": "https://images.metahub.space/poster/medium/tt6160448/img",
+      "background": "https://images.metahub.space/background/medium/tt6160448/img",
+      "releaseInfo": "2022",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "5.6",
+      "cast": [
+        "Adam Driver",
+        "Greta Gerwig",
+        "Don Cheadle"
+      ],
+      "director": [
+        "Noah Baumbach"
+      ],
+      "description": "Jack Gladney, professor of Hitler studies at The-College-on-the-Hill, husband to Babette, and father to four children/stepchildren, is torn asunder by a chemical spill from a rail car that releases an \"Airborne Toxic Event\" forcing Jack to confront his biggest fear - his own mortality.",
+      "trailers": [
+        {
+          "source": "SgwKZAMx_gM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt31194612",
       "type": "movie",
       "name": "Highest 2 Lowest",
@@ -1189,34 +1217,6 @@
       "trailers": [
         {
           "source": "Sh8yqcozfn8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt8633464",
-      "type": "movie",
-      "name": "After Yang",
-      "poster": "https://images.metahub.space/poster/medium/tt8633464/img",
-      "background": "https://images.metahub.space/background/medium/tt8633464/img",
-      "releaseInfo": "2022",
-      "genres": [
-        "Drama",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.4",
-      "cast": [
-        "Colin Farrell",
-        "Jodie Turner-Smith",
-        "Malea Emma Tjandrawidjaja"
-      ],
-      "director": [
-        "Kogonada"
-      ],
-      "description": "When his young daughter's beloved companion — an android named Yang — malfunctions, Jake searches for a way to repair him. In the process, Jake discovers the life that has been passing in front of him, reconnecting with his wife and daughter across a distance he didn't know was there.",
-      "trailers": [
-        {
-          "source": "OO9oWkxdmb8",
           "type": "Trailer"
         }
       ]

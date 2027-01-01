@@ -234,35 +234,6 @@
       ]
     },
     {
-      "id": "tt0170016",
-      "type": "movie",
-      "name": "How the Grinch Stole Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
-      "background": "https://images.metahub.space/background/medium/tt0170016/img",
-      "releaseInfo": "2000",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "6.8",
-      "cast": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Kelley"
-      ],
-      "director": [
-        "Ron Howard"
-      ],
-      "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-      "trailers": [
-        {
-          "source": "UnyPPS1Z-Vs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0209144",
       "type": "movie",
       "name": "Memento",
@@ -321,35 +292,6 @@
       ]
     },
     {
-      "id": "tt0363771",
-      "type": "movie",
-      "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-      "poster": "https://images.metahub.space/poster/medium/tt0363771/img",
-      "background": "https://images.metahub.space/background/medium/tt0363771/img",
-      "releaseInfo": "2005",
-      "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Tilda Swinton",
-        "Georgie Henley",
-        "William Moseley"
-      ],
-      "director": [
-        "Andrew Adamson"
-      ],
-      "description": "Four children walk through a wardrobe into a land frozen by a witch.",
-      "trailers": [
-        {
-          "source": "3mKPrxjwF7A",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt6710474",
       "type": "movie",
       "name": "Everything Everywhere All at Once",
@@ -380,6 +322,64 @@
       ]
     },
     {
+      "id": "tt0170016",
+      "type": "movie",
+      "name": "How the Grinch Stole Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
+      "background": "https://images.metahub.space/background/medium/tt0170016/img",
+      "releaseInfo": "2000",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Kelley"
+      ],
+      "director": [
+        "Ron Howard"
+      ],
+      "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+      "trailers": [
+        {
+          "source": "UnyPPS1Z-Vs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0363771",
+      "type": "movie",
+      "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "poster": "https://images.metahub.space/poster/medium/tt0363771/img",
+      "background": "https://images.metahub.space/background/medium/tt0363771/img",
+      "releaseInfo": "2005",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Tilda Swinton",
+        "Georgie Henley",
+        "William Moseley"
+      ],
+      "director": [
+        "Andrew Adamson"
+      ],
+      "description": "Four children walk through a wardrobe into a land frozen by a witch.",
+      "trailers": [
+        {
+          "source": "3mKPrxjwF7A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0105236",
       "type": "movie",
       "name": "Reservoir Dogs",
@@ -403,35 +403,6 @@
       "trailers": [
         {
           "source": "2KLZ4fSXtgI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0246578",
-      "type": "movie",
-      "name": "Donnie Darko",
-      "poster": "https://images.metahub.space/poster/medium/tt0246578/img",
-      "background": "https://images.metahub.space/background/medium/tt0246578/img",
-      "releaseInfo": "2001",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Jake Gyllenhaal",
-        "Jena Malone",
-        "Mary McDonnell"
-      ],
-      "director": [
-        "Richard Kelly"
-      ],
-      "description": "A troubled teenager is warned by a figure in a rabbit suit that the world will end in 28 days.",
-      "trailers": [
-        {
-          "source": "iVdehGAy4zA",
           "type": "Trailer"
         }
       ]
@@ -466,35 +437,6 @@
       ]
     },
     {
-      "id": "tt0114814",
-      "type": "movie",
-      "name": "The Usual Suspects",
-      "poster": "https://images.metahub.space/poster/medium/tt0114814/img",
-      "background": "https://images.metahub.space/background/medium/tt0114814/img",
-      "releaseInfo": "1995",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Kevin Spacey",
-        "Gabriel Byrne",
-        "Chazz Palminteri"
-      ],
-      "director": [
-        "Bryan Singer"
-      ],
-      "description": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all.",
-      "trailers": [
-        {
-          "source": "jM3jrHGAsIE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0110475",
       "type": "movie",
       "name": "The Mask",
@@ -519,6 +461,64 @@
       "trailers": [
         {
           "source": "uPrUiKgQVQk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0246578",
+      "type": "movie",
+      "name": "Donnie Darko",
+      "poster": "https://images.metahub.space/poster/medium/tt0246578/img",
+      "background": "https://images.metahub.space/background/medium/tt0246578/img",
+      "releaseInfo": "2001",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Jena Malone",
+        "Mary McDonnell"
+      ],
+      "director": [
+        "Richard Kelly"
+      ],
+      "description": "A troubled teenager is warned by a figure in a rabbit suit that the world will end in 28 days.",
+      "trailers": [
+        {
+          "source": "iVdehGAy4zA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0114814",
+      "type": "movie",
+      "name": "The Usual Suspects",
+      "poster": "https://images.metahub.space/poster/medium/tt0114814/img",
+      "background": "https://images.metahub.space/background/medium/tt0114814/img",
+      "releaseInfo": "1995",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Kevin Spacey",
+        "Gabriel Byrne",
+        "Chazz Palminteri"
+      ],
+      "director": [
+        "Bryan Singer"
+      ],
+      "description": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all.",
+      "trailers": [
+        {
+          "source": "jM3jrHGAsIE",
           "type": "Trailer"
         }
       ]
@@ -638,35 +638,6 @@
       ]
     },
     {
-      "id": "tt0114746",
-      "type": "movie",
-      "name": "12 Monkeys",
-      "poster": "https://images.metahub.space/poster/medium/tt0114746/img",
-      "background": "https://images.metahub.space/background/medium/tt0114746/img",
-      "releaseInfo": "1996",
-      "genres": [
-        "Mystery",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Bruce Willis",
-        "Madeleine Stowe",
-        "Brad Pitt"
-      ],
-      "director": [
-        "Terry Gilliam"
-      ],
-      "description": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease.",
-      "trailers": [
-        {
-          "source": "Xwh1xBzsc1Q",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0166924",
       "type": "movie",
       "name": "Mulholland Drive",
@@ -698,30 +669,30 @@
       ]
     },
     {
-      "id": "tt0945513",
+      "id": "tt0114746",
       "type": "movie",
-      "name": "Source Code",
-      "poster": "https://images.metahub.space/poster/medium/tt0945513/img",
-      "background": "https://images.metahub.space/background/medium/tt0945513/img",
-      "releaseInfo": "2011",
+      "name": "12 Monkeys",
+      "poster": "https://images.metahub.space/poster/medium/tt0114746/img",
+      "background": "https://images.metahub.space/background/medium/tt0114746/img",
+      "releaseInfo": "1996",
       "genres": [
-        "Action",
-        "Drama",
-        "Mystery"
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
       ],
-      "imdbRating": "7.3",
+      "imdbRating": "7.6",
       "cast": [
-        "Jake Gyllenhaal",
-        "Michelle Monaghan",
-        "Vera Farmiga"
+        "Bruce Willis",
+        "Madeleine Stowe",
+        "Brad Pitt"
       ],
       "director": [
-        "Duncan Jones"
+        "Terry Gilliam"
       ],
-      "description": "A soldier relives the last eight minutes before a train bombing until he can find the bomber.",
+      "description": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease.",
       "trailers": [
         {
-          "source": "0dafmG_c8kc",
+          "source": "Xwh1xBzsc1Q",
           "type": "Trailer"
         }
       ]
@@ -750,6 +721,35 @@
       "trailers": [
         {
           "source": "po1HJbmow0g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0945513",
+      "type": "movie",
+      "name": "Source Code",
+      "poster": "https://images.metahub.space/poster/medium/tt0945513/img",
+      "background": "https://images.metahub.space/background/medium/tt0945513/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Michelle Monaghan",
+        "Vera Farmiga"
+      ],
+      "director": [
+        "Duncan Jones"
+      ],
+      "description": "A soldier relives the last eight minutes before a train bombing until he can find the bomber.",
+      "trailers": [
+        {
+          "source": "0dafmG_c8kc",
           "type": "Trailer"
         }
       ]
@@ -813,35 +813,6 @@
       ]
     },
     {
-      "id": "tt5109784",
-      "type": "movie",
-      "name": "Mother!",
-      "poster": "https://images.metahub.space/poster/medium/tt5109784/img",
-      "background": "https://images.metahub.space/background/medium/tt5109784/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Jennifer Lawrence",
-        "Javier Bardem",
-        "Ed Harris"
-      ],
-      "director": [
-        "Darren Aronofsky"
-      ],
-      "description": "A couple's relationship is tested when uninvited guests arrive at their home, disrupting their tranquil existence.",
-      "trailers": [
-        {
-          "source": "I26TtPhtqqY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt4034228",
       "type": "movie",
       "name": "Manchester by the Sea",
@@ -890,6 +861,35 @@
         "Jared Hess"
       ],
       "description": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve."
+    },
+    {
+      "id": "tt5109784",
+      "type": "movie",
+      "name": "Mother!",
+      "poster": "https://images.metahub.space/poster/medium/tt5109784/img",
+      "background": "https://images.metahub.space/background/medium/tt5109784/img",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Jennifer Lawrence",
+        "Javier Bardem",
+        "Ed Harris"
+      ],
+      "director": [
+        "Darren Aronofsky"
+      ],
+      "description": "A couple's relationship is tested when uninvited guests arrive at their home, disrupting their tranquil existence.",
+      "trailers": [
+        {
+          "source": "I26TtPhtqqY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0485947",
@@ -949,35 +949,6 @@
       ]
     },
     {
-      "id": "tt0090756",
-      "type": "movie",
-      "name": "Blue Velvet",
-      "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
-      "background": "https://images.metahub.space/background/medium/tt0090756/img",
-      "releaseInfo": "1986",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Isabella Rossellini",
-        "Kyle MacLachlan",
-        "Dennis Hopper"
-      ],
-      "director": [
-        "David Lynch"
-      ],
-      "description": "The discovery of a severed human ear found in a field leads a young man on an investigation related to a beautiful, mysterious nightclub singer and a group of psychopathic criminals who have kidnapped her child.",
-      "trailers": [
-        {
-          "source": "R9ZB7OldM6Y",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1187043",
       "type": "movie",
       "name": "3 Idiots",
@@ -1030,64 +1001,6 @@
       "trailers": [
         {
           "source": "gVFDCLSSQVM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0978764",
-      "type": "movie",
-      "name": "Sucker Punch",
-      "poster": "https://images.metahub.space/poster/medium/tt0978764/img",
-      "background": "https://images.metahub.space/background/medium/tt0978764/img",
-      "releaseInfo": "2011",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "imdbRating": "6.2",
-      "cast": [
-        "Emily Browning",
-        "Vanessa Hudgens",
-        "Abbie Cornish"
-      ],
-      "director": [
-        "Zack Snyder"
-      ],
-      "description": "A young woman, institutionalized by her abusive stepfather, retreats into a vivid fantasy world where she envisions a plan to escape. Gathering a group of fellow inmates, she embarks on a quest to collect five mystical items, blurring the lines between reality and imagination.",
-      "trailers": [
-        {
-          "source": "vJ0xYZ5mVMc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0120669",
-      "type": "movie",
-      "name": "Fear and Loathing in Las Vegas",
-      "poster": "https://images.metahub.space/poster/medium/tt0120669/img",
-      "background": "https://images.metahub.space/background/medium/tt0120669/img",
-      "releaseInfo": "1998",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Johnny Depp",
-        "Benicio Del Toro",
-        "Tobey Maguire"
-      ],
-      "director": [
-        "Terry Gilliam"
-      ],
-      "description": "Raoul Duke and his attorney Dr. Gonzo drive a red convertible across the Mojave desert to Las Vegas with a suitcase full of drugs to cover a motorcycle race. As their consumption of drugs increases at an alarming rate, the stoned duo trash their hotel room and fear legal repercussions. Duke begins to drive back to L.A., but after an odd run-in with a cop, he returns to Sin City and continues his wild drug binge.",
-      "trailers": [
-        {
-          "source": "Rx-EsbhLZLQ",
           "type": "Trailer"
         }
       ]
@@ -1151,59 +1064,30 @@
       ]
     },
     {
-      "id": "tt26753003",
+      "id": "tt0090756",
       "type": "movie",
-      "name": "Trap",
-      "poster": "https://images.metahub.space/poster/medium/tt26753003/img",
-      "background": "https://images.metahub.space/background/medium/tt26753003/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Crime",
-        "Music",
-        "Mystery"
-      ],
-      "imdbRating": "6.2",
-      "cast": [
-        "Josh Hartnett",
-        "Ariel Donoghue",
-        "Saleka Shyamalan"
-      ],
-      "director": [
-        "M. Night Shyamalan"
-      ],
-      "description": "A father and teen daughter attend a pop concert, where they realize they're at the center of a dark and sinister event.",
-      "trailers": [
-        {
-          "source": "mps1HbpECIA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0091369",
-      "type": "movie",
-      "name": "Labyrinth",
-      "poster": "https://images.metahub.space/poster/medium/tt0091369/img",
-      "background": "https://images.metahub.space/background/medium/tt0091369/img",
+      "name": "Blue Velvet",
+      "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
+      "background": "https://images.metahub.space/background/medium/tt0090756/img",
       "releaseInfo": "1986",
       "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy"
+        "Crime",
+        "Drama",
+        "Mystery"
       ],
-      "imdbRating": "7.3",
+      "imdbRating": "7.6",
       "cast": [
-        "David Bowie",
-        "Jennifer Connelly",
-        "Toby Froud"
+        "Isabella Rossellini",
+        "Kyle MacLachlan",
+        "Dennis Hopper"
       ],
       "director": [
-        "Jim Henson"
+        "David Lynch"
       ],
-      "description": "Frustrated with babysitting on yet another weekend night, Sarah, a teenager with an active imagination, summons the Goblins to take her baby stepbrother away. When little Toby actually disappears, Sarah must follow him into a fantastical world to rescue him from the Goblin King. Guarding his castle is the labyrinth itself, a twisted maze of deception, populated with outrageous characters and unknown dangers.",
+      "description": "The discovery of a severed human ear found in a field leads a young man on an investigation related to a beautiful, mysterious nightclub singer and a group of psychopathic criminals who have kidnapped her child.",
       "trailers": [
         {
-          "source": "8bJy0GF2RZ0",
+          "source": "R9ZB7OldM6Y",
           "type": "Trailer"
         }
       ]
@@ -1232,6 +1116,64 @@
       "trailers": [
         {
           "source": "zVJICfUx8M0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0978764",
+      "type": "movie",
+      "name": "Sucker Punch",
+      "poster": "https://images.metahub.space/poster/medium/tt0978764/img",
+      "background": "https://images.metahub.space/background/medium/tt0978764/img",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "cast": [
+        "Emily Browning",
+        "Vanessa Hudgens",
+        "Abbie Cornish"
+      ],
+      "director": [
+        "Zack Snyder"
+      ],
+      "description": "A young woman, institutionalized by her abusive stepfather, retreats into a vivid fantasy world where she envisions a plan to escape. Gathering a group of fellow inmates, she embarks on a quest to collect five mystical items, blurring the lines between reality and imagination.",
+      "trailers": [
+        {
+          "source": "vJ0xYZ5mVMc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0120669",
+      "type": "movie",
+      "name": "Fear and Loathing in Las Vegas",
+      "poster": "https://images.metahub.space/poster/medium/tt0120669/img",
+      "background": "https://images.metahub.space/background/medium/tt0120669/img",
+      "releaseInfo": "1998",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Johnny Depp",
+        "Benicio Del Toro",
+        "Tobey Maguire"
+      ],
+      "director": [
+        "Terry Gilliam"
+      ],
+      "description": "Raoul Duke and his attorney Dr. Gonzo drive a red convertible across the Mojave desert to Las Vegas with a suitcase full of drugs to cover a motorcycle race. As their consumption of drugs increases at an alarming rate, the stoned duo trash their hotel room and fear legal repercussions. Duke begins to drive back to L.A., but after an odd run-in with a cop, he returns to Sin City and continues his wild drug binge.",
+      "trailers": [
+        {
+          "source": "Rx-EsbhLZLQ",
           "type": "Trailer"
         }
       ]
@@ -1322,6 +1264,35 @@
       ]
     },
     {
+      "id": "tt26753003",
+      "type": "movie",
+      "name": "Trap",
+      "poster": "https://images.metahub.space/poster/medium/tt26753003/img",
+      "background": "https://images.metahub.space/background/medium/tt26753003/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Crime",
+        "Music",
+        "Mystery"
+      ],
+      "imdbRating": "6.2",
+      "cast": [
+        "Josh Hartnett",
+        "Ariel Donoghue",
+        "Saleka Shyamalan"
+      ],
+      "director": [
+        "M. Night Shyamalan"
+      ],
+      "description": "A father and teen daughter attend a pop concert, where they realize they're at the center of a dark and sinister event.",
+      "trailers": [
+        {
+          "source": "mps1HbpECIA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0093177",
       "type": "movie",
       "name": "Hellraiser",
@@ -1345,6 +1316,35 @@
       "trailers": [
         {
           "source": "tOcth6-HjPg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0091369",
+      "type": "movie",
+      "name": "Labyrinth",
+      "poster": "https://images.metahub.space/poster/medium/tt0091369/img",
+      "background": "https://images.metahub.space/background/medium/tt0091369/img",
+      "releaseInfo": "1986",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "David Bowie",
+        "Jennifer Connelly",
+        "Toby Froud"
+      ],
+      "director": [
+        "Jim Henson"
+      ],
+      "description": "Frustrated with babysitting on yet another weekend night, Sarah, a teenager with an active imagination, summons the Goblins to take her baby stepbrother away. When little Toby actually disappears, Sarah must follow him into a fantastical world to rescue him from the Goblin King. Guarding his castle is the labyrinth itself, a twisted maze of deception, populated with outrageous characters and unknown dangers.",
+      "trailers": [
+        {
+          "source": "8bJy0GF2RZ0",
           "type": "Trailer"
         }
       ]
@@ -1463,6 +1463,35 @@
       ]
     },
     {
+      "id": "tt0808506",
+      "type": "movie",
+      "name": "The Girl Who Leapt Through Time",
+      "poster": "https://images.metahub.space/poster/medium/tt0808506/img",
+      "background": "https://images.metahub.space/background/medium/tt0808506/img",
+      "releaseInfo": "2006",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Riisa Naka",
+        "Takuya Ishida",
+        "Mitsutaka Itakura"
+      ],
+      "director": [
+        "Mamoru Hosoda"
+      ],
+      "description": "A schoolgirl finds she can jump back in time and wastes the gift on small problems.",
+      "trailers": [
+        {
+          "source": "boZINHGDxMw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0091251",
       "type": "movie",
       "name": "Come and See",
@@ -1487,35 +1516,6 @@
       "trailers": [
         {
           "source": "UHaSQU-4wss",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2548396",
-      "type": "movie",
-      "name": "The Cloverfield Paradox",
-      "poster": "https://images.metahub.space/poster/medium/tt2548396/img",
-      "background": "https://images.metahub.space/background/medium/tt2548396/img",
-      "releaseInfo": "2018",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "5.6",
-      "cast": [
-        "Gugu Mbatha-Raw",
-        "David Oyelowo",
-        "Daniel Brühl"
-      ],
-      "director": [
-        "Julius Onah"
-      ],
-      "description": "Orbiting above a planet on the brink of war, scientists test a device to solve an energy crisis and end up face-to-face with a dark alternate reality.",
-      "trailers": [
-        {
-          "source": "jrxBaaINseI",
           "type": "Trailer"
         }
       ]
@@ -1550,33 +1550,6 @@
       ]
     },
     {
-      "id": "tt0307901",
-      "type": "movie",
-      "name": "25th Hour",
-      "poster": "https://images.metahub.space/poster/medium/tt0307901/img",
-      "background": "https://images.metahub.space/background/medium/tt0307901/img",
-      "releaseInfo": "2003",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.3",
-      "cast": [
-        "Edward Norton",
-        "Barry Pepper",
-        "Philip Seymour Hoffman"
-      ],
-      "director": [
-        "Spike Lee"
-      ],
-      "description": "On the eve of a seven-year prison sentence, a New York drug dealer spends his final day of freedom confronting his past, his relationships, and the choices that led to his downfall in a city still reeling from 9/11.",
-      "trailers": [
-        {
-          "source": "5TBu6e1IC_0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0086541",
       "type": "movie",
       "name": "Videodrome",
@@ -1603,35 +1576,6 @@
       "trailers": [
         {
           "source": "v8BUXKcp8zE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0402022",
-      "type": "movie",
-      "name": "Æon Flux",
-      "poster": "https://images.metahub.space/poster/medium/tt0402022/img",
-      "background": "https://images.metahub.space/background/medium/tt0402022/img",
-      "releaseInfo": "2005",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "imdbRating": "5.6",
-      "cast": [
-        "Charlize Theron",
-        "Frances McDormand",
-        "Sophie Okonedo"
-      ],
-      "director": [
-        "Karyn Kusama"
-      ],
-      "description": "400 years into the future, disease has wiped out the majority of the world's population, except one walled city, Bregna, ruled by a congress of scientists. When Æon Flux, the top operative in the underground 'Monican' rebellion, is sent on a mission to kill a government leader, she uncovers a world of secrets.",
-      "trailers": [
-        {
-          "source": "f0XQB6j5gpg",
           "type": "Trailer"
         }
       ]
@@ -1718,6 +1662,64 @@
       "trailers": [
         {
           "source": "vCUxM9UZrd0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6998518",
+      "type": "movie",
+      "name": "Mandy",
+      "poster": "https://images.metahub.space/poster/medium/tt6998518/img",
+      "background": "https://images.metahub.space/background/medium/tt6998518/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.2",
+      "cast": [
+        "Nicolas Cage",
+        "Andrea Riseborough",
+        "Linus Roache"
+      ],
+      "director": [
+        "Panos Cosmatos"
+      ],
+      "description": "The Shadow Mountains, 1983. Red and Mandy lead a loving and peaceful existence; but when their pine-scented haven is savagely destroyed, Red is catapulted into a phantasmagoric journey filled with bloody vengeance and laced with fire.",
+      "trailers": [
+        {
+          "source": "rI054ow6KJk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2548396",
+      "type": "movie",
+      "name": "The Cloverfield Paradox",
+      "poster": "https://images.metahub.space/poster/medium/tt2548396/img",
+      "background": "https://images.metahub.space/background/medium/tt2548396/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "5.6",
+      "cast": [
+        "Gugu Mbatha-Raw",
+        "David Oyelowo",
+        "Daniel Brühl"
+      ],
+      "director": [
+        "Julius Onah"
+      ],
+      "description": "Orbiting above a planet on the brink of war, scientists test a device to solve an energy crisis and end up face-to-face with a dark alternate reality.",
+      "trailers": [
+        {
+          "source": "jrxBaaINseI",
           "type": "Trailer"
         }
       ]

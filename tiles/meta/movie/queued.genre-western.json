@@ -240,6 +240,35 @@
           ]
         },
         {
+          "id": "tt2404435",
+          "type": "movie",
+          "name": "The Magnificent Seven",
+          "poster": "https://images.metahub.space/poster/medium/tt2404435/img",
+          "background": "https://images.metahub.space/background/medium/tt2404435/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Denzel Washington",
+            "Chris Pratt",
+            "Ethan Hawke"
+          ],
+          "director": [
+            "Antoine Fuqua"
+          ],
+          "description": "Looking to mine for gold, greedy industrialist Bartholomew Bogue seizes control of the Old West town of Rose Creek. With their lives in jeopardy, Emma Cullen and other desperate residents turn to bounty hunter Sam Chisolm for help. Chisolm recruits an eclectic group of gunslingers to take on Bogue and his ruthless henchmen. With a deadly showdown on the horizon, the seven mercenaries soon find themselves fighting for more than just money once the bullets start to fly.",
+          "trailers": [
+            {
+              "source": "q-RBA0xoaWU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0058461",
           "type": "movie",
           "name": "A Fistful of Dollars",
@@ -269,30 +298,30 @@
           ]
         },
         {
-          "id": "tt2404435",
+          "id": "tt0059578",
           "type": "movie",
-          "name": "The Magnificent Seven",
-          "poster": "https://images.metahub.space/poster/medium/tt2404435/img",
-          "background": "https://images.metahub.space/background/medium/tt2404435/img",
-          "releaseInfo": "2016",
+          "name": "For a Few Dollars More",
+          "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
+          "background": "https://images.metahub.space/background/medium/tt0059578/img",
+          "releaseInfo": "1965",
           "genres": [
-            "Action",
-            "Adventure",
-            "Drama"
+            "Drama",
+            "Western"
           ],
-          "imdbRating": "6.5",
+          "imdbRating": "8.0",
           "cast": [
-            "Denzel Washington",
-            "Chris Pratt",
-            "Ethan Hawke"
+            "Clint Eastwood",
+            "Lee Van Cleef",
+            "Gian Maria Volontè",
+            "Mara Krupp"
           ],
           "director": [
-            "Antoine Fuqua"
+            "Sergio Leone"
           ],
-          "description": "Looking to mine for gold, greedy industrialist Bartholomew Bogue seizes control of the Old West town of Rose Creek. With their lives in jeopardy, Emma Cullen and other desperate residents turn to bounty hunter Sam Chisolm for help. Chisolm recruits an eclectic group of gunslingers to take on Bogue and his ruthless henchmen. With a deadly showdown on the horizon, the seven mercenaries soon find themselves fighting for more than just money once the bullets start to fly.",
+          "description": "Two bounty hunters form an uneasy partnership to catch the same outlaw.",
           "trailers": [
             {
-              "source": "q-RBA0xoaWU",
+              "source": "xZm8i5sGlWI",
               "type": "Trailer"
             }
           ]
@@ -351,35 +380,6 @@
           "trailers": [
             {
               "source": "N4gr-uXUg1M",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0059578",
-          "type": "movie",
-          "name": "For a Few Dollars More",
-          "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
-          "background": "https://images.metahub.space/background/medium/tt0059578/img",
-          "releaseInfo": "1965",
-          "genres": [
-            "Drama",
-            "Western"
-          ],
-          "imdbRating": "8.0",
-          "cast": [
-            "Clint Eastwood",
-            "Lee Van Cleef",
-            "Gian Maria Volontè",
-            "Mara Krupp"
-          ],
-          "director": [
-            "Sergio Leone"
-          ],
-          "description": "Two bounty hunters form an uneasy partnership to catch the same outlaw.",
-          "trailers": [
-            {
-              "source": "xZm8i5sGlWI",
               "type": "Trailer"
             }
           ]
@@ -504,36 +504,6 @@
           ]
         },
         {
-          "id": "tt0381849",
-          "type": "movie",
-          "name": "3:10 to Yuma",
-          "poster": "https://images.metahub.space/poster/medium/tt0381849/img",
-          "background": "https://images.metahub.space/background/medium/tt0381849/img",
-          "releaseInfo": "2007",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "7.2",
-          "cast": [
-            "Russell Crowe",
-            "Christian Bale",
-            "Ben Foster",
-            "Logan Lerman"
-          ],
-          "director": [
-            "James Mangold"
-          ],
-          "description": "A struggling rancher agrees to escort a captured outlaw to the prison train.",
-          "trailers": [
-            {
-              "source": "Kv6apbWxb5M",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0409847",
           "type": "movie",
           "name": "Cowboys & Aliens",
@@ -563,60 +533,31 @@
           ]
         },
         {
-          "id": "tt6412452",
+          "id": "tt0381849",
           "type": "movie",
-          "name": "The Ballad of Buster Scruggs",
-          "poster": "https://images.metahub.space/poster/medium/tt6412452/img",
-          "background": "https://images.metahub.space/background/medium/tt6412452/img",
-          "releaseInfo": "2018",
+          "name": "3:10 to Yuma",
+          "poster": "https://images.metahub.space/poster/medium/tt0381849/img",
+          "background": "https://images.metahub.space/background/medium/tt0381849/img",
+          "releaseInfo": "2007",
           "genres": [
-            "Comedy",
-            "Drama",
-            "Musical"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Tim Blake Nelson",
-            "Willie Watson",
-            "Clancy Brown"
-          ],
-          "director": [
-            "Ethan Coen",
-            "Joel Coen"
-          ],
-          "description": "Six tales of the American frontier, from a singing gunslinger to a mysterious stagecoach ride.",
-          "trailers": [
-            {
-              "source": "_2PyxzSH1HM",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1212450",
-          "type": "movie",
-          "name": "Lawless",
-          "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
-          "background": "https://images.metahub.space/background/medium/tt1212450/img",
-          "releaseInfo": "2012",
-          "genres": [
-            "Biography",
+            "Action",
             "Crime",
             "Drama"
           ],
-          "imdbRating": "7.1",
+          "imdbRating": "7.2",
           "cast": [
-            "Tom Hardy",
-            "Shia LaBeouf",
-            "Guy Pearce"
+            "Russell Crowe",
+            "Christian Bale",
+            "Ben Foster",
+            "Logan Lerman"
           ],
           "director": [
-            "John Hillcoat"
+            "James Mangold"
           ],
-          "description": "In 1931, the Bondurant brothers of Franklin County, Virginia, run a multipurpose backwoods establishment that hides their true business — bootlegging. Middle brother Forrest is the brain of the operation; older Howard is the brawn, and younger Jack, the lookout. Though the local police have taken bribes and left the brothers alone, a violent war erupts when a sadistic lawman from Chicago arrives and tries to shut down the Bondurants operation.",
+          "description": "A struggling rancher agrees to escort a captured outlaw to the prison train.",
           "trailers": [
             {
-              "source": "HK-Q3wYsOgA",
+              "source": "Kv6apbWxb5M",
               "type": "Trailer"
             }
           ]
@@ -682,6 +623,36 @@
           ]
         },
         {
+          "id": "tt6412452",
+          "type": "movie",
+          "name": "The Ballad of Buster Scruggs",
+          "poster": "https://images.metahub.space/poster/medium/tt6412452/img",
+          "background": "https://images.metahub.space/background/medium/tt6412452/img",
+          "releaseInfo": "2018",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Musical"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Tim Blake Nelson",
+            "Willie Watson",
+            "Clancy Brown"
+          ],
+          "director": [
+            "Ethan Coen",
+            "Joel Coen"
+          ],
+          "description": "Six tales of the American frontier, from a singing gunslinger to a mysterious stagecoach ride.",
+          "trailers": [
+            {
+              "source": "_2PyxzSH1HM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt2557490",
           "type": "movie",
           "name": "A Million Ways to Die in the West",
@@ -734,6 +705,35 @@
           "trailers": [
             {
               "source": "eukojcMn2js",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1212450",
+          "type": "movie",
+          "name": "Lawless",
+          "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
+          "background": "https://images.metahub.space/background/medium/tt1212450/img",
+          "releaseInfo": "2012",
+          "genres": [
+            "Biography",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Tom Hardy",
+            "Shia LaBeouf",
+            "Guy Pearce"
+          ],
+          "director": [
+            "John Hillcoat"
+          ],
+          "description": "In 1931, the Bondurant brothers of Franklin County, Virginia, run a multipurpose backwoods establishment that hides their true business — bootlegging. Middle brother Forrest is the brain of the operation; older Howard is the brawn, and younger Jack, the lookout. Though the local police have taken bribes and left the brothers alone, a violent war erupts when a sadistic lawman from Chicago arrives and tries to shut down the Bondurants operation.",
+          "trailers": [
+            {
+              "source": "HK-Q3wYsOgA",
               "type": "Trailer"
             }
           ]
@@ -826,6 +826,34 @@
           ]
         },
         {
+          "id": "tt10293406",
+          "type": "movie",
+          "name": "The Power of the Dog",
+          "poster": "https://images.metahub.space/poster/medium/tt10293406/img",
+          "background": "https://images.metahub.space/background/medium/tt10293406/img",
+          "releaseInfo": "2021",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "imdbRating": "6.7",
+          "cast": [
+            "Benedict Cumberbatch",
+            "Kirsten Dunst",
+            "Jesse Plemons"
+          ],
+          "director": [
+            "Jane Campion"
+          ],
+          "description": "A domineering but charismatic rancher wages a war of intimidation on his brother's new wife and her teen son, until long-hidden secrets come to light.",
+          "trailers": [
+            {
+              "source": "LRDPo0CHrko",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0064115",
           "type": "movie",
           "name": "Butch Cassidy and the Sundance Kid",
@@ -882,62 +910,6 @@
           "trailers": [
             {
               "source": "pJXgjw_5erE",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0089767",
-          "type": "movie",
-          "name": "Pale Rider",
-          "poster": "https://images.metahub.space/poster/medium/tt0089767/img",
-          "background": "https://images.metahub.space/background/medium/tt0089767/img",
-          "releaseInfo": "1985",
-          "genres": [
-            "Drama",
-            "Western"
-          ],
-          "imdbRating": "7.2",
-          "cast": [
-            "Clint Eastwood",
-            "Michael Moriarty",
-            "Carrie Snodgress"
-          ],
-          "director": [
-            "Clint Eastwood"
-          ],
-          "description": "A mysterious preacher protects a humble prospector village from a greedy mining company trying to encroach on their land.",
-          "trailers": [
-            {
-              "source": "lCVgv2Gsc9E",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt10293406",
-          "type": "movie",
-          "name": "The Power of the Dog",
-          "poster": "https://images.metahub.space/poster/medium/tt10293406/img",
-          "background": "https://images.metahub.space/background/medium/tt10293406/img",
-          "releaseInfo": "2021",
-          "genres": [
-            "Drama",
-            "Western"
-          ],
-          "imdbRating": "6.7",
-          "cast": [
-            "Benedict Cumberbatch",
-            "Kirsten Dunst",
-            "Jesse Plemons"
-          ],
-          "director": [
-            "Jane Campion"
-          ],
-          "description": "A domineering but charismatic rancher wages a war of intimidation on his brother's new wife and her teen son, until long-hidden secrets come to light.",
-          "trailers": [
-            {
-              "source": "LRDPo0CHrko",
               "type": "Trailer"
             }
           ]
@@ -1061,30 +1033,30 @@
           ]
         },
         {
-          "id": "tt0285823",
+          "id": "tt0110478",
           "type": "movie",
-          "name": "Once Upon a Time in Mexico",
-          "poster": "https://images.metahub.space/poster/medium/tt0285823/img",
-          "background": "https://images.metahub.space/background/medium/tt0285823/img",
-          "releaseInfo": "2003",
+          "name": "Maverick",
+          "poster": "https://images.metahub.space/poster/medium/tt0110478/img",
+          "background": "https://images.metahub.space/background/medium/tt0110478/img",
+          "releaseInfo": "1994",
           "genres": [
             "Action",
-            "Crime",
-            "Thriller"
+            "Adventure",
+            "Comedy"
           ],
-          "imdbRating": "6.3",
+          "imdbRating": "6.9",
           "cast": [
-            "Antonio Banderas",
-            "Salma Hayek",
-            "Johnny Depp"
+            "Mel Gibson",
+            "Jodie Foster",
+            "James Garner"
           ],
           "director": [
-            "Robert Rodriguez"
+            "Richard Donner"
           ],
-          "description": "A corrupt CIA agent Sands hires hitman El Mariachi to assassinate a Mexican general hired by a drug kingpin attempting a coup d'état of the President of Mexico.",
+          "description": "Bret Maverick is a gambler who would rather con someone than fight them, and needs an additional $3k in order to enter a winner-takes-all poker game beginning in a few days. He joins forces with a woman with a marvelous Southern accent, and the two try and enter the game.",
           "trailers": [
             {
-              "source": "7JrCqCz6CBA",
+              "source": "mQ69CVbCiow",
               "type": "Trailer"
             }
           ]
@@ -1116,6 +1088,35 @@
           "trailers": [
             {
               "source": "vFRm6xPDLFc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0070909",
+          "type": "movie",
+          "name": "Westworld",
+          "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
+          "background": "https://images.metahub.space/background/medium/tt0070909/img",
+          "releaseInfo": "1973",
+          "genres": [
+            "Action",
+            "Drama",
+            "Sci-Fi"
+          ],
+          "imdbRating": "6.8",
+          "cast": [
+            "Yul Brynner",
+            "Richard Benjamin",
+            "James Brolin"
+          ],
+          "director": [
+            "Michael Crichton"
+          ],
+          "description": "Delos is a futuristic amusement park that features themed worlds populated by human-like androids. After two patrons have a run-in with a menacing gunslinger in West World, the androids at Delos all begin to malfunction, causing havoc throughout the park.",
+          "trailers": [
+            {
+              "source": "_vezkZIMm74",
               "type": "Trailer"
             }
           ]
@@ -1206,6 +1207,63 @@
           ]
         },
         {
+          "id": "tt0089767",
+          "type": "movie",
+          "name": "Pale Rider",
+          "poster": "https://images.metahub.space/poster/medium/tt0089767/img",
+          "background": "https://images.metahub.space/background/medium/tt0089767/img",
+          "releaseInfo": "1985",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "imdbRating": "7.2",
+          "cast": [
+            "Clint Eastwood",
+            "Michael Moriarty",
+            "Carrie Snodgress"
+          ],
+          "director": [
+            "Clint Eastwood"
+          ],
+          "description": "A mysterious preacher protects a humble prospector village from a greedy mining company trying to encroach on their land.",
+          "trailers": [
+            {
+              "source": "lCVgv2Gsc9E",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0285823",
+          "type": "movie",
+          "name": "Once Upon a Time in Mexico",
+          "poster": "https://images.metahub.space/poster/medium/tt0285823/img",
+          "background": "https://images.metahub.space/background/medium/tt0285823/img",
+          "releaseInfo": "2003",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdbRating": "6.3",
+          "cast": [
+            "Antonio Banderas",
+            "Salma Hayek",
+            "Johnny Depp"
+          ],
+          "director": [
+            "Robert Rodriguez"
+          ],
+          "description": "A corrupt CIA agent Sands hires hitman El Mariachi to assassinate a Mexican general hired by a drug kingpin attempting a coup d'état of the President of Mexico.",
+          "trailers": [
+            {
+              "source": "7JrCqCz6CBA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0071230",
           "type": "movie",
           "name": "Blazing Saddles",
@@ -1291,93 +1349,6 @@
           ]
         },
         {
-          "id": "tt0110478",
-          "type": "movie",
-          "name": "Maverick",
-          "poster": "https://images.metahub.space/poster/medium/tt0110478/img",
-          "background": "https://images.metahub.space/background/medium/tt0110478/img",
-          "releaseInfo": "1994",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "6.9",
-          "cast": [
-            "Mel Gibson",
-            "Jodie Foster",
-            "James Garner"
-          ],
-          "director": [
-            "Richard Donner"
-          ],
-          "description": "Bret Maverick is a gambler who would rather con someone than fight them, and needs an additional $3k in order to enter a winner-takes-all poker game beginning in a few days. He joins forces with a woman with a marvelous Southern accent, and the two try and enter the game.",
-          "trailers": [
-            {
-              "source": "mQ69CVbCiow",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0311289",
-          "type": "movie",
-          "name": "Holes",
-          "poster": "https://images.metahub.space/poster/medium/tt0311289/img",
-          "background": "https://images.metahub.space/background/medium/tt0311289/img",
-          "releaseInfo": "2003",
-          "genres": [
-            "Adventure",
-            "Comedy",
-            "Drama"
-          ],
-          "imdbRating": "6.9",
-          "cast": [
-            "Shia LaBeouf",
-            "Sigourney Weaver",
-            "Jon Voight"
-          ],
-          "director": [
-            "Andrew Davis"
-          ],
-          "description": "After being wrongfully convicted for stealing a pair of shoes, Stanley Yelnats is sent away to Camp Green Lake, a boys detention facility where inmates are forced to dig holes all day in the hot desert sun as a form of character building. As he endures the brutal routine, Stanley begins to uncover a hidden truth behind the camp, one that connects to a dangerous secret—and possibly Stanley’s family itself.",
-          "trailers": [
-            {
-              "source": "ehfD-_2zz2w",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0070909",
-          "type": "movie",
-          "name": "Westworld",
-          "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
-          "background": "https://images.metahub.space/background/medium/tt0070909/img",
-          "releaseInfo": "1973",
-          "genres": [
-            "Action",
-            "Drama",
-            "Sci-Fi"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Yul Brynner",
-            "Richard Benjamin",
-            "James Brolin"
-          ],
-          "director": [
-            "Michael Crichton"
-          ],
-          "description": "Delos is a futuristic amusement park that features themed worlds populated by human-like androids. After two patrons have a run-in with a menacing gunslinger in West World, the androids at Delos all begin to malfunction, causing havoc throughout the park.",
-          "trailers": [
-            {
-              "source": "_vezkZIMm74",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0112817",
           "type": "movie",
           "name": "Dead Man",
@@ -1407,56 +1378,30 @@
           ]
         },
         {
-          "id": "tt1924245",
+          "id": "tt0311289",
           "type": "movie",
-          "name": "Cry Macho",
-          "poster": "https://images.metahub.space/poster/medium/tt1924245/img",
-          "background": "https://images.metahub.space/background/medium/tt1924245/img",
-          "releaseInfo": "2021",
+          "name": "Holes",
+          "poster": "https://images.metahub.space/poster/medium/tt0311289/img",
+          "background": "https://images.metahub.space/background/medium/tt0311289/img",
+          "releaseInfo": "2003",
           "genres": [
+            "Adventure",
+            "Comedy",
             "Drama"
-          ],
-          "imdbRating": "6.0",
-          "cast": [
-            "Clint Eastwood",
-            "Dwight Yoakam",
-            "Daniel V. Graulau"
-          ],
-          "director": [
-            "Clint Eastwood"
-          ],
-          "description": "A one-time rodeo star and washed-up horse breeder takes a job from an ex-boss to bring the man's young son home from Mexico.",
-          "trailers": [
-            {
-              "source": "JVc8SI5CAKw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0061747",
-          "type": "movie",
-          "name": "Hang 'Em High",
-          "poster": "https://images.metahub.space/poster/medium/tt0061747/img",
-          "background": "https://images.metahub.space/background/medium/tt0061747/img",
-          "releaseInfo": "1968",
-          "genres": [
-            "Drama",
-            "Western"
           ],
           "imdbRating": "6.9",
           "cast": [
-            "Clint Eastwood",
-            "Inger Stevens",
-            "Pat Hingle"
+            "Shia LaBeouf",
+            "Sigourney Weaver",
+            "Jon Voight"
           ],
           "director": [
-            "Ted Post"
+            "Andrew Davis"
           ],
-          "description": "Marshall Jed Cooper survives a hanging, vowing revenge on the lynch mob that left him dangling. To carry out his oath for vengeance, he returns to his former job as a lawman. Before long, he's caught up with the nine men on his hit list and starts dispensing his own brand of Wild West justice.",
+          "description": "After being wrongfully convicted for stealing a pair of shoes, Stanley Yelnats is sent away to Camp Green Lake, a boys detention facility where inmates are forced to dig holes all day in the hot desert sun as a form of character building. As he endures the brutal routine, Stanley begins to uncover a hidden truth behind the camp, one that connects to a dangerous secret—and possibly Stanley’s family itself.",
           "trailers": [
             {
-              "source": "FtxTu-NTebg",
+              "source": "ehfD-_2zz2w",
               "type": "Trailer"
             }
           ]
@@ -1606,65 +1551,6 @@
           ]
         },
         {
-          "id": "tt0065214",
-          "type": "movie",
-          "name": "The Wild Bunch",
-          "poster": "https://images.metahub.space/poster/medium/tt0065214/img",
-          "background": "https://images.metahub.space/background/medium/tt0065214/img",
-          "releaseInfo": "1969",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Drama"
-          ],
-          "imdbRating": "7.6",
-          "cast": [
-            "William Holden",
-            "Ernest Borgnine",
-            "Robert Ryan",
-            "Edmond O'Brien"
-          ],
-          "director": [
-            "Sam Peckinpah"
-          ],
-          "description": "Ageing outlaws take one last job on the Mexican border as their world disappears.",
-          "trailers": [
-            {
-              "source": "kdy0t_8mQBw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0104231",
-          "type": "movie",
-          "name": "Far and Away",
-          "poster": "https://images.metahub.space/poster/medium/tt0104231/img",
-          "background": "https://images.metahub.space/background/medium/tt0104231/img",
-          "releaseInfo": "1992",
-          "genres": [
-            "Adventure",
-            "Drama",
-            "Romance"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Tom Cruise",
-            "Nicole Kidman",
-            "Thomas Gibson"
-          ],
-          "director": [
-            "Ron Howard"
-          ],
-          "description": "A young free-spirited Irish woman from an affluent Protestant family spontaneously befriends a street-smart commoner cheated by her family’s hostile land takeovers. They escape to America, ready to take advantage of the 19th century Oklahoma land rush.",
-          "trailers": [
-            {
-              "source": "kgpwDLMowBM",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0056217",
           "type": "movie",
           "name": "The Man Who Shot Liberty Valance",
@@ -1688,35 +1574,6 @@
           "trailers": [
             {
               "source": "GqhRXr2Mhn0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0031971",
-          "type": "movie",
-          "name": "Stagecoach",
-          "poster": "https://images.metahub.space/poster/medium/tt0031971/img",
-          "background": "https://images.metahub.space/background/medium/tt0031971/img",
-          "releaseInfo": "1939",
-          "genres": [
-            "Adventure",
-            "Drama",
-            "Western"
-          ],
-          "imdbRating": "7.6",
-          "cast": [
-            "John Wayne",
-            "Claire Trevor",
-            "Andy Devine"
-          ],
-          "director": [
-            "John Ford"
-          ],
-          "description": "A group of people traveling on a stagecoach find their journey complicated by the threat of Geronimo, and learn something about each other in the process.",
-          "trailers": [
-            {
-              "source": "OE-VWDsdkwM",
               "type": "Trailer"
             }
           ]
@@ -1746,6 +1603,147 @@
           "trailers": [
             {
               "source": "4T9bbdEYUoc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0092086",
+          "type": "movie",
+          "name": "¡Three Amigos!",
+          "poster": "https://images.metahub.space/poster/medium/tt0092086/img",
+          "background": "https://images.metahub.space/background/medium/tt0092086/img",
+          "releaseInfo": "1986",
+          "genres": [
+            "Comedy",
+            "Western"
+          ],
+          "imdbRating": "6.3",
+          "cast": [
+            "Steve Martin",
+            "Chevy Chase",
+            "Martin Short"
+          ],
+          "director": [
+            "John Landis"
+          ],
+          "description": "A trio of unemployed silent film actors are mistaken for real heroes by a small Mexican village in search of someone to stop a malevolent bandit.",
+          "trailers": [
+            {
+              "source": "xgOcejbMuq0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1924245",
+          "type": "movie",
+          "name": "Cry Macho",
+          "poster": "https://images.metahub.space/poster/medium/tt1924245/img",
+          "background": "https://images.metahub.space/background/medium/tt1924245/img",
+          "releaseInfo": "2021",
+          "genres": [
+            "Drama"
+          ],
+          "imdbRating": "6.0",
+          "cast": [
+            "Clint Eastwood",
+            "Dwight Yoakam",
+            "Daniel V. Graulau"
+          ],
+          "director": [
+            "Clint Eastwood"
+          ],
+          "description": "A one-time rodeo star and washed-up horse breeder takes a job from an ex-boss to bring the man's young son home from Mexico.",
+          "trailers": [
+            {
+              "source": "JVc8SI5CAKw",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0096487",
+          "type": "movie",
+          "name": "Young Guns",
+          "poster": "https://images.metahub.space/poster/medium/tt0096487/img",
+          "background": "https://images.metahub.space/background/medium/tt0096487/img",
+          "releaseInfo": "1988",
+          "genres": [
+            "Action",
+            "Drama",
+            "Western"
+          ],
+          "imdbRating": "6.7",
+          "cast": [
+            "Emilio Estevez",
+            "Kiefer Sutherland",
+            "Lou Diamond Phillips"
+          ],
+          "director": [
+            "Christopher Cain"
+          ],
+          "description": "A group of young gunmen, led by Billy the Kid, become deputies to avenge the murder of the rancher who became their benefactor. But when Billy takes their authority too far, they become the hunted.",
+          "trailers": [
+            {
+              "source": "2OAF9_lUryk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31176520",
+          "type": "movie",
+          "name": "Eddington",
+          "poster": "https://images.metahub.space/poster/medium/tt31176520/img",
+          "background": "https://images.metahub.space/background/medium/tt31176520/img",
+          "releaseInfo": "2025",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Western"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Joaquin Phoenix",
+            "Deirdre O'Connell",
+            "Emma Stone"
+          ],
+          "director": [
+            "Ari Aster"
+          ],
+          "description": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico.",
+          "trailers": [
+            {
+              "source": "ytyBfsqN3eI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0061747",
+          "type": "movie",
+          "name": "Hang 'Em High",
+          "poster": "https://images.metahub.space/poster/medium/tt0061747/img",
+          "background": "https://images.metahub.space/background/medium/tt0061747/img",
+          "releaseInfo": "1968",
+          "genres": [
+            "Drama",
+            "Western"
+          ],
+          "imdbRating": "6.9",
+          "cast": [
+            "Clint Eastwood",
+            "Inger Stevens",
+            "Pat Hingle"
+          ],
+          "director": [
+            "Ted Post"
+          ],
+          "description": "Marshall Jed Cooper survives a hanging, vowing revenge on the lynch mob that left him dangling. To carry out his oath for vengeance, he returns to his former job as a lawman. Before long, he's caught up with the nine men on his hit list and starts dispensing his own brand of Wild West justice.",
+          "trailers": [
+            {
+              "source": "FtxTu-NTebg",
               "type": "Trailer"
             }
           ]

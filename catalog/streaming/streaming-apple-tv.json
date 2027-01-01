@@ -1,33 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-      "background": "https://images.metahub.space/background/medium/tt26598805/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Liev Schreiber",
-        "Zazie Beetz",
-        "Stephen Graham"
-      ],
-      "director": [],
-      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "trailers": [
-        {
-          "source": "AaEy1f2Dgys",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt32375763",
       "type": "series",
       "name": "12 12 12",
@@ -55,6 +28,33 @@
       ]
     },
     {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+      "background": "https://images.metahub.space/background/medium/tt26598805/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Liev Schreiber",
+        "Zazie Beetz",
+        "Stephen Graham"
+      ],
+      "director": [],
+      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "trailers": [
+        {
+          "source": "AaEy1f2Dgys",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt31710249",
       "type": "series",
       "name": "Stick",
@@ -76,6 +76,33 @@
       "trailers": [
         {
           "source": "72oB_zVF_6o",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+      "background": "https://images.metahub.space/background/medium/tt15203646/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Vince Vaughn",
+        "Natalie Martinez",
+        "L. Scott Caldwell"
+      ],
+      "director": [],
+      "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+      "trailers": [
+        {
+          "source": "RokJ4M2UjNc",
           "type": "Trailer"
         }
       ]
@@ -109,28 +136,54 @@
       ]
     },
     {
-      "id": "tt15203646",
+      "id": "tt33332385",
       "type": "series",
-      "name": "Bad Monkey",
-      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
-      "background": "https://images.metahub.space/background/medium/tt15203646/img",
-      "releaseInfo": "2024–",
+      "name": "Widow's Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
+      "background": "https://images.metahub.space/background/medium/tt33332385/img",
+      "releaseInfo": "2026–",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
+        "Horror",
+        "Mystery",
+        "Thriller"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "8.0",
       "cast": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "L. Scott Caldwell"
+        "Matthew Rhys",
+        "Kate O'Flynn",
+        "Kevin Carroll"
       ],
       "director": [],
-      "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
       "trailers": [
         {
-          "source": "RokJ4M2UjNc",
+          "source": "VcpYPxKeGAc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5875444",
+      "type": "series",
+      "name": "Slow Horses",
+      "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
+      "background": "https://images.metahub.space/background/medium/tt5875444/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Gary Oldman",
+        "Jack Lowden",
+        "Kristin Scott Thomas"
+      ],
+      "director": [],
+      "description": "A team of disgraced MI5 agents under a rude and brilliant boss keeps running into real trouble.",
+      "trailers": [
+        {
+          "source": "O9ZJChzPn0U",
           "type": "Trailer"
         }
       ]
@@ -191,32 +244,6 @@
       "trailers": [
         {
           "source": "xEQP4VVuyrY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5875444",
-      "type": "series",
-      "name": "Slow Horses",
-      "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
-      "background": "https://images.metahub.space/background/medium/tt5875444/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Gary Oldman",
-        "Jack Lowden",
-        "Kristin Scott Thomas"
-      ],
-      "director": [],
-      "description": "A team of disgraced MI5 agents under a rude and brilliant boss keeps running into real trouble.",
-      "trailers": [
-        {
-          "source": "O9ZJChzPn0U",
           "type": "Trailer"
         }
       ]
@@ -335,33 +362,6 @@
       ]
     },
     {
-      "id": "tt33332385",
-      "type": "series",
-      "name": "Widow's Bay",
-      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
-      "background": "https://images.metahub.space/background/medium/tt33332385/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Matthew Rhys",
-        "Kate O'Flynn",
-        "Kevin Carroll"
-      ],
-      "director": [],
-      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
-      "trailers": [
-        {
-          "source": "VcpYPxKeGAc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt22202452",
       "type": "series",
       "name": "Pluribus",
@@ -444,33 +444,6 @@
       ]
     },
     {
-      "id": "tt19231492",
-      "type": "series",
-      "name": "Dark Matter",
-      "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
-      "background": "https://images.metahub.space/background/medium/tt19231492/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Drama",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Joel Edgerton",
-        "Jennifer Connelly",
-        "Alice Braga"
-      ],
-      "director": [],
-      "description": "A physicist is abducted into another version of his life and tries to get back to his family.",
-      "trailers": [
-        {
-          "source": "g8p9o-qAdKQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt15677150",
       "type": "series",
       "name": "Shrinking",
@@ -496,6 +469,33 @@
       "trailers": [
         {
           "source": "YjHfjQDWl1A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt19231492",
+      "type": "series",
+      "name": "Dark Matter",
+      "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
+      "background": "https://images.metahub.space/background/medium/tt19231492/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Joel Edgerton",
+        "Jennifer Connelly",
+        "Alice Braga"
+      ],
+      "director": [],
+      "description": "A physicist is abducted into another version of his life and tries to get back to his family.",
+      "trailers": [
+        {
+          "source": "g8p9o-qAdKQ",
           "type": "Trailer"
         }
       ]
@@ -639,33 +639,6 @@
       ]
     },
     {
-      "id": "tt16418808",
-      "type": "series",
-      "name": "Sugar",
-      "poster": "https://images.metahub.space/poster/medium/tt16418808/img",
-      "background": "https://images.metahub.space/background/medium/tt16418808/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Colin Farrell",
-        "Kirby Howell-Baptiste",
-        "James Cromwell"
-      ],
-      "director": [],
-      "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
-      "trailers": [
-        {
-          "source": "twvPGxuEOEA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt17677860",
       "type": "series",
       "name": "Presumed Innocent",
@@ -693,54 +666,28 @@
       ]
     },
     {
-      "id": "tt8879940",
+      "id": "tt16418808",
       "type": "series",
-      "name": "Mythic Quest",
-      "poster": "https://images.metahub.space/poster/medium/tt8879940/img",
-      "background": "https://images.metahub.space/background/medium/tt8879940/img",
-      "releaseInfo": "2020–2025",
+      "name": "Sugar",
+      "poster": "https://images.metahub.space/poster/medium/tt16418808/img",
+      "background": "https://images.metahub.space/background/medium/tt16418808/img",
+      "releaseInfo": "2024–",
       "genres": [
-        "Comedy"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Rob Mac",
-        "Charlotte Nicdao",
-        "Ashly Burch"
-      ],
-      "director": [],
-      "description": "Meet the team behind the biggest multiplayer video game of all time. But in a workplace focused on building worlds, molding heroes, and creating legends, the most hard-fought battles don’t occur in the game—they happen in the office.",
-      "trailers": [
-        {
-          "source": "50Yz1apB7iw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt23649128",
-      "type": "series",
-      "name": "The Studio",
-      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
-      "background": "https://images.metahub.space/background/medium/tt23649128/img",
-      "releaseInfo": "2025–",
-      "genres": [
-        "Comedy",
+        "Action",
+        "Crime",
         "Drama"
       ],
-      "imdbRating": "7.8",
+      "imdbRating": "7.1",
       "cast": [
-        "Seth Rogen",
-        "Catherine O'Hara",
-        "Ike Barinholtz",
-        "Chase Sui Wonders",
-        "Kathryn Hahn"
+        "Colin Farrell",
+        "Kirby Howell-Baptiste",
+        "James Cromwell"
       ],
       "director": [],
-      "description": "The new head of a Hollywood studio tries to make great films and keep the money flowing.",
+      "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
       "trailers": [
         {
-          "source": "EIQuE7JGXU8",
+          "source": "twvPGxuEOEA",
           "type": "Trailer"
         }
       ]
@@ -768,33 +715,6 @@
       "trailers": [
         {
           "source": "Hm_vHTy9IYA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt34675596",
-      "type": "series",
-      "name": "Cape Fear",
-      "poster": "https://images.metahub.space/poster/medium/tt34675596/img",
-      "background": "https://images.metahub.space/background/medium/tt34675596/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Amy Adams",
-        "Javier Bardem",
-        "Patrick Wilson"
-      ],
-      "director": [],
-      "description": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
-      "trailers": [
-        {
-          "source": "FZ3sN5E-mBU",
           "type": "Trailer"
         }
       ]
@@ -854,6 +774,113 @@
       ]
     },
     {
+      "id": "tt8879940",
+      "type": "series",
+      "name": "Mythic Quest",
+      "poster": "https://images.metahub.space/poster/medium/tt8879940/img",
+      "background": "https://images.metahub.space/background/medium/tt8879940/img",
+      "releaseInfo": "2020–2025",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Rob Mac",
+        "Charlotte Nicdao",
+        "Ashly Burch"
+      ],
+      "director": [],
+      "description": "Meet the team behind the biggest multiplayer video game of all time. But in a workplace focused on building worlds, molding heroes, and creating legends, the most hard-fought battles don’t occur in the game—they happen in the office.",
+      "trailers": [
+        {
+          "source": "50Yz1apB7iw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Seth Rogen",
+        "Catherine O'Hara",
+        "Ike Barinholtz",
+        "Chase Sui Wonders",
+        "Kathryn Hahn"
+      ],
+      "director": [],
+      "description": "The new head of a Hollywood studio tries to make great films and keep the money flowing.",
+      "trailers": [
+        {
+          "source": "EIQuE7JGXU8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34675596",
+      "type": "series",
+      "name": "Cape Fear",
+      "poster": "https://images.metahub.space/poster/medium/tt34675596/img",
+      "background": "https://images.metahub.space/background/medium/tt34675596/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Amy Adams",
+        "Javier Bardem",
+        "Patrick Wilson"
+      ],
+      "director": [],
+      "description": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
+      "trailers": [
+        {
+          "source": "FZ3sN5E-mBU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14417718",
+      "type": "series",
+      "name": "The Crowded Room",
+      "poster": "https://images.metahub.space/poster/medium/tt14417718/img",
+      "background": "https://images.metahub.space/background/medium/tt14417718/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Tom Holland",
+        "Amanda Seyfried",
+        "Sasha Lane"
+      ],
+      "director": [],
+      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
+      "trailers": [
+        {
+          "source": "4w1xZA7pX2c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt30459041",
       "type": "series",
       "name": "Your Friends & Neighbors",
@@ -902,33 +929,6 @@
       "trailers": [
         {
           "source": "w7EvnNIV8_0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt14417718",
-      "type": "series",
-      "name": "The Crowded Room",
-      "poster": "https://images.metahub.space/poster/medium/tt14417718/img",
-      "background": "https://images.metahub.space/background/medium/tt14417718/img",
-      "releaseInfo": "2023",
-      "genres": [
-        "Biography",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Tom Holland",
-        "Amanda Seyfried",
-        "Sasha Lane"
-      ],
-      "director": [],
-      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
-      "trailers": [
-        {
-          "source": "4w1xZA7pX2c",
           "type": "Trailer"
         }
       ]
@@ -1037,6 +1037,33 @@
       ]
     },
     {
+      "id": "tt16294384",
+      "type": "series",
+      "name": "Disclaimer",
+      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
+      "background": "https://images.metahub.space/background/medium/tt16294384/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Cate Blanchett",
+        "Kevin Kline",
+        "Sacha Baron Cohen"
+      ],
+      "director": [],
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret.",
+      "trailers": [
+        {
+          "source": "so6XoqZgbVM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt15469618",
       "type": "series",
       "name": "Bad Sisters",
@@ -1089,6 +1116,32 @@
       ]
     },
     {
+      "id": "tt13366604",
+      "type": "series",
+      "name": "Platonic",
+      "poster": "https://images.metahub.space/poster/medium/tt13366604/img",
+      "background": "https://images.metahub.space/background/medium/tt13366604/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Seth Rogen",
+        "Rose Byrne",
+        "Luke Macfarlane"
+      ],
+      "director": [],
+      "description": "A platonic pair of former best friends approaching midlife reconnect after a long rift. The duo’s friendship becomes more consuming—and destabilizes their lives in a hilarious way.",
+      "trailers": [
+        {
+          "source": "Nnn02jJf5ys",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt7821582",
       "type": "series",
       "name": "Truth Be Told",
@@ -1116,6 +1169,33 @@
       ]
     },
     {
+      "id": "tt6053512",
+      "type": "series",
+      "name": "Home Before Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt6053512/img",
+      "background": "https://images.metahub.space/background/medium/tt6053512/img",
+      "releaseInfo": "2020–2021",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Jim Sturgess",
+        "Brooklynn Prince",
+        "Abby Miller"
+      ],
+      "director": [],
+      "description": "Young investigative journalist Hilde Lisko moves with her family to the small town her father left behind, only to unearth shocking secrets in her pursuit of the truth.",
+      "trailers": [
+        {
+          "source": "jsONbsXCuSg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt5165368",
       "type": "series",
       "name": "Amazing Stories",
@@ -1138,59 +1218,6 @@
       "trailers": [
         {
           "source": "8sa8EDeb3eQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt16294384",
-      "type": "series",
-      "name": "Disclaimer",
-      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
-      "background": "https://images.metahub.space/background/medium/tt16294384/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Cate Blanchett",
-        "Kevin Kline",
-        "Sacha Baron Cohen"
-      ],
-      "director": [],
-      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret.",
-      "trailers": [
-        {
-          "source": "so6XoqZgbVM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt13366604",
-      "type": "series",
-      "name": "Platonic",
-      "poster": "https://images.metahub.space/poster/medium/tt13366604/img",
-      "background": "https://images.metahub.space/background/medium/tt13366604/img",
-      "releaseInfo": "2023–",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Seth Rogen",
-        "Rose Byrne",
-        "Luke Macfarlane"
-      ],
-      "director": [],
-      "description": "A platonic pair of former best friends approaching midlife reconnect after a long rift. The duo’s friendship becomes more consuming—and destabilizes their lives in a hilarious way.",
-      "trailers": [
-        {
-          "source": "Nnn02jJf5ys",
           "type": "Trailer"
         }
       ]
@@ -1274,28 +1301,28 @@
       ]
     },
     {
-      "id": "tt6053512",
+      "id": "tt11041132",
       "type": "series",
-      "name": "Home Before Dark",
-      "poster": "https://images.metahub.space/poster/medium/tt6053512/img",
-      "background": "https://images.metahub.space/background/medium/tt6053512/img",
-      "releaseInfo": "2020–2021",
+      "name": "The Mosquito Coast",
+      "poster": "https://images.metahub.space/poster/medium/tt11041132/img",
+      "background": "https://images.metahub.space/background/medium/tt11041132/img",
+      "releaseInfo": "2021–2023",
       "genres": [
-        "Crime",
+        "Adventure",
         "Drama",
-        "Mystery"
+        "Thriller"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "6.7",
       "cast": [
-        "Jim Sturgess",
-        "Brooklynn Prince",
-        "Abby Miller"
+        "Justin Theroux",
+        "Melissa George",
+        "Logan Polish"
       ],
       "director": [],
-      "description": "Young investigative journalist Hilde Lisko moves with her family to the small town her father left behind, only to unearth shocking secrets in her pursuit of the truth.",
+      "description": "Allie Fox—a brilliant inventor and stubborn idealist—uproots his family for a dangerous quest through Mexico to flee the U.S. government and find safety.",
       "trailers": [
         {
-          "source": "jsONbsXCuSg",
+          "source": "-L7JUzwyNDs",
           "type": "Trailer"
         }
       ]
@@ -1435,33 +1462,6 @@
       ]
     },
     {
-      "id": "tt11041132",
-      "type": "series",
-      "name": "The Mosquito Coast",
-      "poster": "https://images.metahub.space/poster/medium/tt11041132/img",
-      "background": "https://images.metahub.space/background/medium/tt11041132/img",
-      "releaseInfo": "2021–2023",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "6.7",
-      "cast": [
-        "Justin Theroux",
-        "Melissa George",
-        "Logan Polish"
-      ],
-      "director": [],
-      "description": "Allie Fox—a brilliant inventor and stubborn idealist—uproots his family for a dangerous quest through Mexico to flee the U.S. government and find safety.",
-      "trailers": [
-        {
-          "source": "-L7JUzwyNDs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt13745850",
       "type": "series",
       "name": "The Last Thing He Told Me",
@@ -1484,6 +1484,32 @@
       "trailers": [
         {
           "source": "9TIZZhFOY6E",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11828492",
+      "type": "series",
+      "name": "Physical",
+      "poster": "https://images.metahub.space/poster/medium/tt11828492/img",
+      "background": "https://images.metahub.space/background/medium/tt11828492/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "Rose Byrne",
+        "Rory Scovel",
+        "Dierdre Friel"
+      ],
+      "director": [],
+      "description": "Sheila Rubin is a quietly tormented housewife in ’80s San Diego. Behind closed doors, she battles extreme personal demons and a vicious inner voice. But things change when she discovers aerobics, sparking a journey toward empowerment and success.",
+      "trailers": [
+        {
+          "source": "PQTFdslwJYo",
           "type": "Trailer"
         }
       ]
@@ -1542,6 +1568,33 @@
       ]
     },
     {
+      "id": "tt15758760",
+      "type": "series",
+      "name": "Dr. Brain",
+      "poster": "https://images.metahub.space/poster/medium/tt15758760/img",
+      "background": "https://images.metahub.space/background/medium/tt15758760/img",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Lee Sun-kyun",
+        "Park Hee-soon",
+        "Um Tae-goo"
+      ],
+      "director": [],
+      "description": "Brilliant brain scientist Sewon suffers a horrific personal tragedy. Desperate to uncover what happened to his family, he conducts \"brain syncs\" with the dead to access their memories for clues.",
+      "trailers": [
+        {
+          "source": "ZK2nevD7cWA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt11808942",
       "type": "series",
       "name": "Schmigadoon!",
@@ -1564,59 +1617,6 @@
       "trailers": [
         {
           "source": "yKG0RodrzVo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt11828492",
-      "type": "series",
-      "name": "Physical",
-      "poster": "https://images.metahub.space/poster/medium/tt11828492/img",
-      "background": "https://images.metahub.space/background/medium/tt11828492/img",
-      "releaseInfo": "2021–2023",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "6.5",
-      "cast": [
-        "Rose Byrne",
-        "Rory Scovel",
-        "Dierdre Friel"
-      ],
-      "director": [],
-      "description": "Sheila Rubin is a quietly tormented housewife in ’80s San Diego. Behind closed doors, she battles extreme personal demons and a vicious inner voice. But things change when she discovers aerobics, sparking a journey toward empowerment and success.",
-      "trailers": [
-        {
-          "source": "PQTFdslwJYo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt9327706",
-      "type": "series",
-      "name": "Calls",
-      "poster": "https://images.metahub.space/poster/medium/tt9327706/img",
-      "background": "https://images.metahub.space/background/medium/tt9327706/img",
-      "releaseInfo": "2021",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Aubrey Plaza",
-        "Clancy Brown",
-        "Nika Futterman"
-      ],
-      "director": [],
-      "description": "Interconnected phone conversations chronicle the mysterious story of a group of strangers whose lives are thrown into disarray in the lead-up to an apocalyptic event.",
-      "trailers": [
-        {
-          "source": "RfpzdSJlv6o",
           "type": "Trailer"
         }
       ]

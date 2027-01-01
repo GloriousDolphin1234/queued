@@ -8,13 +8,14 @@
       "background": "https://images.metahub.space/background/medium/tt35514120/img",
       "releaseInfo": "2026",
       "genres": [
-        "Horror"
+        "Horror",
+        "Thriller"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "cast": [
-        "Bodhi Rae Breathnach",
         "Aaron Taylor-Johnson",
-        "Willem Dafoe"
+        "Jenneth Ridley Young",
+        "Vidal Arzoni"
       ],
       "director": [
         "Robert Eggers"
@@ -23,6 +24,63 @@
       "trailers": [
         {
           "source": "CL1EFACsWag",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37287335",
+      "type": "movie",
+      "name": "Obsession",
+      "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
+      "background": "https://images.metahub.space/background/medium/tt37287335/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson"
+      ],
+      "director": [
+        "Curry Barker"
+      ],
+      "description": "A young man uses a wish-granting toy to win his crush and gets far more devotion than he wanted.",
+      "trailers": [
+        {
+          "source": "gMC8kkwbIQQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
+      "background": "https://images.metahub.space/background/medium/tt35538033/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Austin Abrams",
+        "Paul Walter Hauser",
+        "Zach Cherry"
+      ],
+      "director": [
+        "Zach Cregger"
+      ],
+      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "trailers": [
+        {
+          "source": "mNd1gb19A-c",
           "type": "Trailer"
         }
       ]
@@ -57,35 +115,6 @@
       ]
     },
     {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
-      "background": "https://images.metahub.space/background/medium/tt26657236/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Chiwetel Ejiofor",
-        "Renate Reinsve",
-        "Mark Duplass"
-      ],
-      "director": [
-        "Kane Parsons"
-      ],
-      "description": "A strange doorway appears in the basement of a furniture showroom.",
-      "trailers": [
-        {
-          "source": "0HjdiohVOik",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt34384661",
       "type": "movie",
       "name": "Godzilla Minus Zero",
@@ -115,6 +144,35 @@
       ]
     },
     {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms",
+      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
+      "background": "https://images.metahub.space/background/medium/tt26657236/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.0",
+      "cast": [
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Mark Duplass"
+      ],
+      "director": [
+        "Kane Parsons"
+      ],
+      "description": "A strange doorway appears in the basement of a furniture showroom.",
+      "trailers": [
+        {
+          "source": "0HjdiohVOik",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt36586020",
       "type": "movie",
       "name": "Other Mommy",
@@ -122,13 +180,14 @@
       "background": "https://images.metahub.space/background/medium/tt36586020/img",
       "releaseInfo": "2026",
       "genres": [
-        "Horror"
+        "Horror",
+        "Thriller"
       ],
       "imdbRating": "6.6",
       "cast": [
         "Jessica Chastain",
-        "Dichen Lachman",
-        "Karen Allen"
+        "Jay Duplass",
+        "Arabella Olivia Clark"
       ],
       "director": [
         "Rob Savage"
@@ -137,35 +196,6 @@
       "trailers": [
         {
           "source": "-mnTITqqiT0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32268691",
-      "type": "movie",
-      "name": "Onslaught",
-      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
-      "background": "https://images.metahub.space/background/medium/tt32268691/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "5.8",
-      "cast": [
-        "Adria Arjona",
-        "Dan Stevens",
-        "Eric Wareheim"
-      ],
-      "director": [
-        "Adam Wingard"
-      ],
-      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-      "trailers": [
-        {
-          "source": "AMLCbpM1fRQ",
           "type": "Trailer"
         }
       ]
@@ -200,29 +230,144 @@
       ]
     },
     {
-      "id": "tt37287335",
+      "id": "tt31170389",
       "type": "movie",
-      "name": "Obsession",
-      "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
-      "background": "https://images.metahub.space/background/medium/tt37287335/img",
+      "name": "Evil Dead Burn",
+      "poster": "https://images.metahub.space/poster/medium/tt31170389/img",
+      "background": "https://images.metahub.space/background/medium/tt31170389/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Souheila Yacoub",
+        "Tandi Wright",
+        "Hunter Doohan"
+      ],
+      "director": [
+        "Sébastien Vanicek"
+      ],
+      "description": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death.",
+      "trailers": [
+        {
+          "source": "RddZObTlmA8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1312221",
+      "type": "movie",
+      "name": "Frankenstein",
+      "poster": "https://images.metahub.space/poster/medium/tt1312221/img",
+      "background": "https://images.metahub.space/background/medium/tt1312221/img",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Oscar Isaac",
+        "Jacob Elordi",
+        "Christoph Waltz"
+      ],
+      "director": [
+        "Guillermo del Toro"
+      ],
+      "description": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+      "trailers": [
+        {
+          "source": "9WZllcEgWrM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32141377",
+      "type": "movie",
+      "name": "28 Years Later: The Bone Temple",
+      "poster": "https://images.metahub.space/poster/medium/tt32141377/img",
+      "background": "https://images.metahub.space/background/medium/tt32141377/img",
       "releaseInfo": "2026",
       "genres": [
         "Horror",
+        "Sci-Fi",
         "Thriller"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "7.1",
       "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson"
+        "Jack O'Connell",
+        "Alfie Williams",
+        "Connor Newall"
       ],
       "director": [
-        "Curry Barker"
+        "Nia DaCosta"
       ],
-      "description": "A young man uses a wish-granting toy to win his crush and gets far more devotion than he wanted.",
+      "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape.",
       "trailers": [
         {
-          "source": "gMC8kkwbIQQ",
+          "source": "rl_DJZCyEH4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Teenage Sex and Death at Camp Miasma",
+      "poster": "https://images.metahub.space/poster/medium/tt35298123/img",
+      "background": "https://images.metahub.space/background/medium/tt35298123/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "6.2",
+      "cast": [
+        "Jack Haven",
+        "Hannah Einbinder",
+        "Jasmin Savoy Brown"
+      ],
+      "director": [
+        "Jane Schoenbrun"
+      ],
+      "description": "After years of slapdash sequels, the Camp Miasma franchise is handed over to an enthusiastic young director for resurrection. But when she visits the original’s star, a now-reclusive actress shrouded in mystery, the two women fall into a blood-soaked world of desire, fear, and delirium.",
+      "trailers": [
+        {
+          "source": "j9TsiTgYZGw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39143902",
+      "type": "movie",
+      "name": "Leviticus",
+      "poster": "https://images.metahub.space/poster/medium/tt39143902/img",
+      "background": "https://images.metahub.space/background/medium/tt39143902/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Tyallah Bullock",
+        "Stacy Clausen",
+        "Joe Bird"
+      ],
+      "director": [
+        "Adrian Chiarella"
+      ],
+      "description": "Two teenage boys must escape a violent entity that takes the form of the person they desire most: each other.",
+      "trailers": [
+        {
+          "source": "WXuK0vlFxII",
           "type": "Trailer"
         }
       ]
@@ -309,35 +454,6 @@
       "trailers": [
         {
           "source": "sVwH0hIvV5k",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
-      "background": "https://images.metahub.space/background/medium/tt35538033/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Austin Abrams",
-        "Paul Walter Hauser",
-        "Zach Cherry"
-      ],
-      "director": [
-        "Zach Cregger"
-      ],
-      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "trailers": [
-        {
-          "source": "mNd1gb19A-c",
           "type": "Trailer"
         }
       ]
@@ -485,35 +601,6 @@
       ]
     },
     {
-      "id": "tt0327597",
-      "type": "movie",
-      "name": "Coraline",
-      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
-      "background": "https://images.metahub.space/background/medium/tt0327597/img",
-      "releaseInfo": "2009",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Dakota Fanning",
-        "Teri Hatcher",
-        "John Hodgman"
-      ],
-      "director": [
-        "Henry Selick"
-      ],
-      "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
-      "trailers": [
-        {
-          "source": "T6iQnnHNF50",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0947798",
       "type": "movie",
       "name": "Black Swan",
@@ -601,28 +688,30 @@
       ]
     },
     {
-      "id": "tt31193180",
+      "id": "tt0327597",
       "type": "movie",
-      "name": "Sinners",
-      "poster": "https://images.metahub.space/poster/medium/tt31193180/img",
-      "background": "https://images.metahub.space/background/medium/tt31193180/img",
-      "releaseInfo": "2025",
+      "name": "Coraline",
+      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+      "background": "https://images.metahub.space/background/medium/tt0327597/img",
+      "releaseInfo": "2009",
       "genres": [
-        "Horror"
+        "Animation",
+        "Drama",
+        "Family"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "8.0",
       "cast": [
-        "Michael B. Jordan",
-        "Jack O'Connell",
-        "Hailee Steinfeld"
+        "Dakota Fanning",
+        "Teri Hatcher",
+        "John Hodgman"
       ],
       "director": [
-        "Ryan Coogler"
+        "Henry Selick"
       ],
-      "description": "Twin brothers open a juke joint in 1932 Mississippi, and something evil comes to the door.",
+      "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
       "trailers": [
         {
-          "source": "l2h2lC0vlX4",
+          "source": "T6iQnnHNF50",
           "type": "Trailer"
         }
       ]
@@ -715,59 +804,57 @@
       ]
     },
     {
-      "id": "tt0084787",
+      "id": "tt4263482",
       "type": "movie",
-      "name": "The Thing",
-      "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
-      "background": "https://images.metahub.space/background/medium/tt0084787/img",
-      "releaseInfo": "1982",
+      "name": "The Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt4263482/img",
+      "background": "https://images.metahub.space/background/medium/tt4263482/img",
+      "releaseInfo": "2016",
       "genres": [
-        "Horror",
-        "Mystery",
-        "Sci-Fi"
+        "Drama",
+        "Fantasy",
+        "Horror"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "7.0",
       "cast": [
-        "Kurt Russell",
-        "Wilford Brimley",
-        "Keith David",
-        "T.K. Carter"
+        "Anya Taylor-Joy",
+        "Ralph Ineson",
+        "Kate Dickie"
       ],
       "director": [
-        "John Carpenter"
+        "Robert Eggers"
       ],
-      "description": "Researchers in Antarctica face a creature that can take the shape of any living thing.",
+      "description": "In 1630s New England, a banished Puritan family is torn apart by fear of witchcraft.",
       "trailers": [
         {
-          "source": "GigeANz21rk",
+          "source": "97OQ7MQC5Ck",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0087363",
+      "id": "tt31193180",
       "type": "movie",
-      "name": "Gremlins",
-      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
-      "background": "https://images.metahub.space/background/medium/tt0087363/img",
-      "releaseInfo": "1984",
+      "name": "Sinners",
+      "poster": "https://images.metahub.space/poster/medium/tt31193180/img",
+      "background": "https://images.metahub.space/background/medium/tt31193180/img",
+      "releaseInfo": "2025",
       "genres": [
-        "Fantasy",
         "Horror"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "7.5",
       "cast": [
-        "Zach Galligan",
-        "Phoebe Cates",
-        "Hoyt Axton"
+        "Michael B. Jordan",
+        "Jack O'Connell",
+        "Hailee Steinfeld"
       ],
       "director": [
-        "Joe Dante"
+        "Ryan Coogler"
       ],
-      "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
+      "description": "Twin brothers open a juke joint in 1932 Mississippi, and something evil comes to the door.",
       "trailers": [
         {
-          "source": "PXXZx6skXrw",
+          "source": "l2h2lC0vlX4",
           "type": "Trailer"
         }
       ]
@@ -860,34 +947,6 @@
       ]
     },
     {
-      "id": "tt0070047",
-      "type": "movie",
-      "name": "The Exorcist",
-      "poster": "https://images.metahub.space/poster/medium/tt0070047/img",
-      "background": "https://images.metahub.space/background/medium/tt0070047/img",
-      "releaseInfo": "1973",
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Ellen Burstyn",
-        "Max von Sydow",
-        "Linda Blair",
-        "Lee J. Cobb"
-      ],
-      "director": [
-        "William Friedkin"
-      ],
-      "description": "A mother turns to two priests when her daughter shows signs of demonic possession.",
-      "trailers": [
-        {
-          "source": "BU2eYAO31Cc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0360486",
       "type": "movie",
       "name": "Constantine",
@@ -912,6 +971,36 @@
       "trailers": [
         {
           "source": "819JCbGfZpg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0084787",
+      "type": "movie",
+      "name": "The Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
+      "background": "https://images.metahub.space/background/medium/tt0084787/img",
+      "releaseInfo": "1982",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Kurt Russell",
+        "Wilford Brimley",
+        "Keith David",
+        "T.K. Carter"
+      ],
+      "director": [
+        "John Carpenter"
+      ],
+      "description": "Researchers in Antarctica face a creature that can take the shape of any living thing.",
+      "trailers": [
+        {
+          "source": "GigeANz21rk",
           "type": "Trailer"
         }
       ]
@@ -945,30 +1034,29 @@
       ]
     },
     {
-      "id": "tt4263482",
+      "id": "tt0087363",
       "type": "movie",
-      "name": "The Witch",
-      "poster": "https://images.metahub.space/poster/medium/tt4263482/img",
-      "background": "https://images.metahub.space/background/medium/tt4263482/img",
-      "releaseInfo": "2016",
+      "name": "Gremlins",
+      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
+      "background": "https://images.metahub.space/background/medium/tt0087363/img",
+      "releaseInfo": "1984",
       "genres": [
-        "Drama",
         "Fantasy",
         "Horror"
       ],
-      "imdbRating": "7.0",
+      "imdbRating": "7.2",
       "cast": [
-        "Anya Taylor-Joy",
-        "Ralph Ineson",
-        "Kate Dickie"
+        "Zach Galligan",
+        "Phoebe Cates",
+        "Hoyt Axton"
       ],
       "director": [
-        "Robert Eggers"
+        "Joe Dante"
       ],
-      "description": "In 1630s New England, a banished Puritan family is torn apart by fear of witchcraft.",
+      "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
       "trailers": [
         {
-          "source": "97OQ7MQC5Ck",
+          "source": "PXXZx6skXrw",
           "type": "Trailer"
         }
       ]
@@ -998,64 +1086,6 @@
       "trailers": [
         {
           "source": "lR5nlovVgvQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2737304",
-      "type": "movie",
-      "name": "Bird Box",
-      "poster": "https://images.metahub.space/poster/medium/tt2737304/img",
-      "background": "https://images.metahub.space/background/medium/tt2737304/img",
-      "releaseInfo": "2018",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.8",
-      "cast": [
-        "Sandra Bullock",
-        "Trevante Rhodes",
-        "John Malkovich"
-      ],
-      "director": [
-        "Susanne Bier"
-      ],
-      "description": "Five years after an ominous unseen presence drives most of society to suicide, a survivor and her two children make a desperate bid to reach safety.",
-      "trailers": [
-        {
-          "source": "INJ2bPFy108",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt7349950",
-      "type": "movie",
-      "name": "It: Chapter Two",
-      "poster": "https://images.metahub.space/poster/medium/tt7349950/img",
-      "background": "https://images.metahub.space/background/medium/tt7349950/img",
-      "releaseInfo": "2019",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "6.8",
-      "cast": [
-        "Jessica Chastain",
-        "James McAvoy",
-        "Bill Hader"
-      ],
-      "director": [
-        "Andy Muschietti"
-      ],
-      "description": "27 years after overcoming the malevolent supernatural entity Pennywise, the former members of the Losers' Club, who have grown up and moved away from Derry, are brought back together by a devastating phone call.",
-      "trailers": [
-        {
-          "source": "xhJ5P7Up3jA",
           "type": "Trailer"
         }
       ]
@@ -1176,6 +1206,34 @@
       ]
     },
     {
+      "id": "tt0070047",
+      "type": "movie",
+      "name": "The Exorcist",
+      "poster": "https://images.metahub.space/poster/medium/tt0070047/img",
+      "background": "https://images.metahub.space/background/medium/tt0070047/img",
+      "releaseInfo": "1973",
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Ellen Burstyn",
+        "Max von Sydow",
+        "Linda Blair",
+        "Lee J. Cobb"
+      ],
+      "director": [
+        "William Friedkin"
+      ],
+      "description": "A mother turns to two priests when her daughter shows signs of demonic possession.",
+      "trailers": [
+        {
+          "source": "BU2eYAO31Cc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt4779682",
       "type": "movie",
       "name": "The Meg",
@@ -1200,35 +1258,6 @@
       "trailers": [
         {
           "source": "b_4uXy2Y1SQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0230600",
-      "type": "movie",
-      "name": "The Others",
-      "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
-      "background": "https://images.metahub.space/background/medium/tt0230600/img",
-      "releaseInfo": "2001",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Nicole Kidman",
-        "Christopher Eccleston",
-        "Fionnula Flanagan"
-      ],
-      "director": [
-        "Alejandro Amenábar"
-      ],
-      "description": "In a dark house on Jersey, a mother becomes convinced that her family is not alone.",
-      "trailers": [
-        {
-          "source": "8upnnx2onik",
           "type": "Trailer"
         }
       ]
@@ -1354,6 +1383,64 @@
       ]
     },
     {
+      "id": "tt2737304",
+      "type": "movie",
+      "name": "Bird Box",
+      "poster": "https://images.metahub.space/poster/medium/tt2737304/img",
+      "background": "https://images.metahub.space/background/medium/tt2737304/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Sandra Bullock",
+        "Trevante Rhodes",
+        "John Malkovich"
+      ],
+      "director": [
+        "Susanne Bier"
+      ],
+      "description": "Five years after an ominous unseen presence drives most of society to suicide, a survivor and her two children make a desperate bid to reach safety.",
+      "trailers": [
+        {
+          "source": "INJ2bPFy108",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7349950",
+      "type": "movie",
+      "name": "It: Chapter Two",
+      "poster": "https://images.metahub.space/poster/medium/tt7349950/img",
+      "background": "https://images.metahub.space/background/medium/tt7349950/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Jessica Chastain",
+        "James McAvoy",
+        "Bill Hader"
+      ],
+      "director": [
+        "Andy Muschietti"
+      ],
+      "description": "27 years after overcoming the malevolent supernatural entity Pennywise, the former members of the Losers' Club, who have grown up and moved away from Derry, are brought back together by a devastating phone call.",
+      "trailers": [
+        {
+          "source": "xhJ5P7Up3jA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt3065204",
       "type": "movie",
       "name": "The Conjuring 2",
@@ -1412,88 +1499,30 @@
       ]
     },
     {
-      "id": "tt1591095",
+      "id": "tt0230600",
       "type": "movie",
-      "name": "Insidious",
-      "poster": "https://images.metahub.space/poster/medium/tt1591095/img",
-      "background": "https://images.metahub.space/background/medium/tt1591095/img",
-      "releaseInfo": "2011",
+      "name": "The Others",
+      "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
+      "background": "https://images.metahub.space/background/medium/tt0230600/img",
+      "releaseInfo": "2001",
       "genres": [
         "Horror",
         "Mystery",
         "Thriller"
       ],
-      "imdbRating": "7.0",
+      "imdbRating": "7.6",
       "cast": [
-        "Patrick Wilson",
-        "Rose Byrne",
-        "Ty Simpkins"
+        "Nicole Kidman",
+        "Christopher Eccleston",
+        "Fionnula Flanagan"
       ],
       "director": [
-        "James Wan"
+        "Alejandro Amenábar"
       ],
-      "description": "A family discovers that dark spirits have invaded their home after their son inexplicably falls into an endless sleep. When they reach out to a professional for help, they learn things are a lot more personal than they thought.",
+      "description": "In a dark house on Jersey, a mother becomes convinced that her family is not alone.",
       "trailers": [
         {
-          "source": "62rpZcMYa0A",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5814060",
-      "type": "movie",
-      "name": "The Nun",
-      "poster": "https://images.metahub.space/poster/medium/tt5814060/img",
-      "background": "https://images.metahub.space/background/medium/tt5814060/img",
-      "releaseInfo": "2018",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "5.9",
-      "cast": [
-        "Demián Bichir",
-        "Taissa Farmiga",
-        "Jonas Bloquet"
-      ],
-      "director": [
-        "Corin Hardy"
-      ],
-      "description": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
-      "trailers": [
-        {
-          "source": "UvMVjwwZOF4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0118971",
-      "type": "movie",
-      "name": "The Devil's Advocate",
-      "poster": "https://images.metahub.space/poster/medium/tt0118971/img",
-      "background": "https://images.metahub.space/background/medium/tt0118971/img",
-      "releaseInfo": "1997",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Mystery"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Keanu Reeves",
-        "Al Pacino",
-        "Charlize Theron"
-      ],
-      "director": [
-        "Taylor Hackford"
-      ],
-      "description": "Aspiring Florida defense lawyer Kevin Lomax accepts a job at a New York law firm. With the stakes getting higher every case, Kevin quickly learns that his boss has something far more evil planned.",
-      "trailers": [
-        {
-          "source": "etrZJJC4ox8",
+          "source": "8upnnx2onik",
           "type": "Trailer"
         }
       ]
@@ -1528,6 +1557,35 @@
       ]
     },
     {
+      "id": "tt1922777",
+      "type": "movie",
+      "name": "Sinister",
+      "poster": "https://images.metahub.space/poster/medium/tt1922777/img",
+      "background": "https://images.metahub.space/background/medium/tt1922777/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Ethan Hawke",
+        "Juliet Rylance",
+        "James Ransone"
+      ],
+      "director": [
+        "Scott Derrickson"
+      ],
+      "description": "True-crime writer Ellison Oswalt is in a slump; he hasn't had a best seller in more than 10 years and is becoming increasingly desperate for a hit. So, when he discovers the existence of a snuff film showing the deaths of a family, he vows to solve the mystery. He moves his own family into the victims' home and gets to work. However, when old film footage and other clues hint at the presence of a supernatural force, Ellison learns that living in the house may be fatal.",
+      "trailers": [
+        {
+          "source": "apghx7q9oeY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt26581740",
       "type": "movie",
       "name": "Weapons",
@@ -1551,35 +1609,6 @@
       "trailers": [
         {
           "source": "QKHySfXqN0I",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1312221",
-      "type": "movie",
-      "name": "Frankenstein",
-      "poster": "https://images.metahub.space/poster/medium/tt1312221/img",
-      "background": "https://images.metahub.space/background/medium/tt1312221/img",
-      "releaseInfo": "2025",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Oscar Isaac",
-        "Jacob Elordi",
-        "Christoph Waltz"
-      ],
-      "director": [
-        "Guillermo del Toro"
-      ],
-      "description": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
-      "trailers": [
-        {
-          "source": "9WZllcEgWrM",
           "type": "Trailer"
         }
       ]
@@ -1696,35 +1725,6 @@
       "trailers": [
         {
           "source": "cuA-xqBw4jE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2345759",
-      "type": "movie",
-      "name": "The Mummy",
-      "poster": "https://images.metahub.space/poster/medium/tt2345759/img",
-      "background": "https://images.metahub.space/background/medium/tt2345759/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "imdbRating": "5.5",
-      "cast": [
-        "Tom Cruise",
-        "Sofia Boutella",
-        "Annabelle Wallis"
-      ],
-      "director": [
-        "Alex Kurtzman"
-      ],
-      "description": "Though safely entombed in a crypt deep beneath the unforgiving desert, an ancient queen whose destiny was unjustly taken from her is awakened in our current day, bringing with her malevolence grown over millennia, and terrors that defy human comprehension.",
-      "trailers": [
-        {
-          "source": "s4C1gnqdrew",
           "type": "Trailer"
         }
       ]

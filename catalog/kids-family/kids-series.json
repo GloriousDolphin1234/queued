@@ -97,162 +97,6 @@
       "description": "Doraemon is an anime TV series created by Fujiko F. Fujio and based on the manga series of the same name. This anime is the much more successful successor of the 1973 anime."
     },
     {
-      "id": "tt0103369",
-      "type": "series",
-      "name": "Sailor Moon",
-      "poster": "https://images.metahub.space/poster/medium/tt0103369/img",
-      "background": "https://images.metahub.space/background/medium/tt0103369/img",
-      "releaseInfo": "1992–1997",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Stephanie Sheh",
-        "Kotono Mitsuishi",
-        "Kate Higgins"
-      ],
-      "director": [],
-      "description": "One day, Usagi Tsukino, clumsy 2nd-year middle school student, stumbles upon a talking cat named Luna. Luna tells her that she is destined to be Sailor Moon, \"champion of love and justice\", and she must search for the fabled Moon Princess. Usagi finds friends that turn out to be destined senshi as well, and together they fight to save the world from the certain doom brought upon by the Dark Kingdom.",
-      "trailers": [
-        {
-          "source": "UL_F6L1tSAM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt6348126",
-      "type": "series",
-      "name": "Beyblade Burst",
-      "poster": "https://images.metahub.space/poster/medium/tt6348126/img",
-      "background": "https://images.metahub.space/background/medium/tt6348126/img",
-      "releaseInfo": "2016–2023",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Matt Hill",
-        "Sabrina Pitre",
-        "Adrian Petriw"
-      ],
-      "director": [],
-      "description": "Middle schooler Valt Aoi, with his Beyblade Valkyrie (Valtryek), faces off against friends, classmates, and rivals to become the world's number one Blader.",
-      "trailers": [
-        {
-          "source": "uH5uQAcSSz8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0210418",
-      "type": "series",
-      "name": "Digimon Adventure",
-      "poster": "https://images.metahub.space/poster/medium/tt0210418/img",
-      "background": "https://images.metahub.space/background/medium/tt0210418/img",
-      "releaseInfo": "1999–2000",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Hiroaki Hirata",
-        "Joshua Seth",
-        "Toshiko Fujita"
-      ],
-      "director": [],
-      "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces.",
-      "trailers": [
-        {
-          "source": "cjcblaS1gwc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0235918",
-      "type": "series",
-      "name": "The Fairly OddParents",
-      "poster": "https://images.metahub.space/poster/medium/tt0235918/img",
-      "background": "https://images.metahub.space/background/medium/tt0235918/img",
-      "releaseInfo": "2001–2017",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Tara Strong",
-        "Daran Norris",
-        "Susanne Blakeslee"
-      ],
-      "director": [],
-      "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
-    },
-    {
-      "id": "tt4839610",
-      "type": "series",
-      "name": "We Bare Bears",
-      "poster": "https://images.metahub.space/poster/medium/tt4839610/img",
-      "background": "https://images.metahub.space/background/medium/tt4839610/img",
-      "releaseInfo": "2014–2019",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Eric Edelstein",
-        "Demetri Martin",
-        "Bobby Moynihan"
-      ],
-      "director": [],
-      "description": "Three brother bears awkwardly attempt to find their place in civilized society, whether they're looking for food, trying to make human friends, or scheming to become famous on the internet. Grizzly, Panda and Ice Bear stack atop one another when they leave their cave and explore the hipster environs of the San Francisco Bay Area, and it's clear the siblings have a lot to learn about a technologically driven world. By their side on many adventures are best friend Chloe (the only human character in the cast), fame-obsessed panda Nom Nom, and Charlie, aka Bigfoot.",
-      "trailers": [
-        {
-          "source": "Pc7_-y4g2Lc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0760437",
-      "type": "series",
-      "name": "Ben 10",
-      "poster": "https://images.metahub.space/poster/medium/tt0760437/img",
-      "background": "https://images.metahub.space/background/medium/tt0760437/img",
-      "releaseInfo": "2005–2008",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Tara Strong",
-        "Paul Eiding",
-        "Meagan Moore"
-      ],
-      "director": [],
-      "description": "When 10-year-old Ben Tennyson discovers a mysterious device, he gains the power to change into ten different alien heroes, each with uniquely awesome powers. With such abilities at his disposal, Ben realizes a greater responsibility to help others and stop evildoers, but that doesn't mean he's above a little superpowered mischief now and then.",
-      "trailers": [
-        {
-          "source": "h8M5ouj-yiw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1604099",
       "type": "series",
       "name": "Victorious",
@@ -280,6 +124,54 @@
       ]
     },
     {
+      "id": "tt0103369",
+      "type": "series",
+      "name": "Sailor Moon",
+      "poster": "https://images.metahub.space/poster/medium/tt0103369/img",
+      "background": "https://images.metahub.space/background/medium/tt0103369/img",
+      "releaseInfo": "1992–1997",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Stephanie Sheh",
+        "Kotono Mitsuishi",
+        "Kate Higgins"
+      ],
+      "director": [],
+      "description": "One day, Usagi Tsukino, clumsy 2nd-year middle school student, stumbles upon a talking cat named Luna. Luna tells her that she is destined to be Sailor Moon, \"champion of love and justice\", and she must search for the fabled Moon Princess. Usagi finds friends that turn out to be destined senshi as well, and together they fight to save the world from the certain doom brought upon by the Dark Kingdom.",
+      "trailers": [
+        {
+          "source": "UL_F6L1tSAM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0235918",
+      "type": "series",
+      "name": "The Fairly OddParents",
+      "poster": "https://images.metahub.space/poster/medium/tt0235918/img",
+      "background": "https://images.metahub.space/background/medium/tt0235918/img",
+      "releaseInfo": "2001–2017",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Tara Strong",
+        "Daran Norris",
+        "Susanne Blakeslee"
+      ],
+      "director": [],
+      "description": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge."
+    },
+    {
       "id": "tt0175058",
       "type": "series",
       "name": "The Powerpuff Girls",
@@ -299,6 +191,33 @@
       ],
       "director": [],
       "description": "A series about Blossom, Bubbles, and Buttercup, three kindergarten-aged girls with superpowers, as well as their \"father\", the brainy scientist Professor Utonium, who all live in the fictional city of Townsville, USA. The girls are frequently called upon by the town's childlike and naive mayor to help fight nearby criminals using their powers."
+    },
+    {
+      "id": "tt0210418",
+      "type": "series",
+      "name": "Digimon Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt0210418/img",
+      "background": "https://images.metahub.space/background/medium/tt0210418/img",
+      "releaseInfo": "1999–2000",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Hiroaki Hirata",
+        "Joshua Seth",
+        "Toshiko Fujita"
+      ],
+      "director": [],
+      "description": "While at summer camp, seven kids come across seven Digivices and are transported to a strange digital world. In this new world they make friends with creatures that call themselves Digimon who were born to defend their world from various evil forces.",
+      "trailers": [
+        {
+          "source": "cjcblaS1gwc",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt1877889",
@@ -356,49 +275,82 @@
       ]
     },
     {
-      "id": "tt1114855",
+      "id": "tt6348126",
       "type": "series",
-      "name": "Bakugan Battle Brawlers",
-      "poster": "https://images.metahub.space/poster/medium/tt1114855/img",
-      "background": "https://images.metahub.space/background/medium/tt1114855/img",
-      "releaseInfo": "2007–2011",
+      "name": "Beyblade Burst",
+      "poster": "https://images.metahub.space/poster/medium/tt6348126/img",
+      "background": "https://images.metahub.space/background/medium/tt6348126/img",
+      "releaseInfo": "2016–2023",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Matt Hill",
+        "Sabrina Pitre",
+        "Adrian Petriw"
+      ],
+      "director": [],
+      "description": "Middle schooler Valt Aoi, with his Beyblade Valkyrie (Valtryek), faces off against friends, classmates, and rivals to become the world's number one Blader.",
+      "trailers": [
+        {
+          "source": "uH5uQAcSSz8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4839610",
+      "type": "series",
+      "name": "We Bare Bears",
+      "poster": "https://images.metahub.space/poster/medium/tt4839610/img",
+      "background": "https://images.metahub.space/background/medium/tt4839610/img",
+      "releaseInfo": "2014–2019",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Eric Edelstein",
+        "Demetri Martin",
+        "Bobby Moynihan"
+      ],
+      "director": [],
+      "description": "Three brother bears awkwardly attempt to find their place in civilized society, whether they're looking for food, trying to make human friends, or scheming to become famous on the internet. Grizzly, Panda and Ice Bear stack atop one another when they leave their cave and explore the hipster environs of the San Francisco Bay Area, and it's clear the siblings have a lot to learn about a technologically driven world. By their side on many adventures are best friend Chloe (the only human character in the cast), fame-obsessed panda Nom Nom, and Charlie, aka Bigfoot.",
+      "trailers": [
+        {
+          "source": "Pc7_-y4g2Lc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0760437",
+      "type": "series",
+      "name": "Ben 10",
+      "poster": "https://images.metahub.space/poster/medium/tt0760437/img",
+      "background": "https://images.metahub.space/background/medium/tt0760437/img",
+      "releaseInfo": "2005–2008",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.3",
+      "imdbRating": "8.1",
       "cast": [
-        "Jason Deline",
-        "Julie Lemieux",
-        "Shawn Meunier"
+        "Tara Strong",
+        "Paul Eiding",
+        "Meagan Moore"
       ],
       "director": [],
-      "description": "Centers on the lives of creatures called Bakugan and the battle brawlers who possess them."
-    },
-    {
-      "id": "tt3596174",
-      "type": "series",
-      "name": "Henry Danger",
-      "poster": "https://images.metahub.space/poster/medium/tt3596174/img",
-      "background": "https://images.metahub.space/background/medium/tt3596174/img",
-      "releaseInfo": "2014–2020",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Jace Norman",
-        "Cooper Barnes",
-        "Riele Downs"
-      ],
-      "director": [],
-      "description": "When 13-year-old Henry Hart lands a job as Danger, the sidekick-in-training to superhero Captain Man, he must learn to navigate a double life balancing the challenges of 8th grade with the crazy adventures of a real-life crime fighter!",
+      "description": "When 10-year-old Ben Tennyson discovers a mysterious device, he gains the power to change into ten different alien heroes, each with uniquely awesome powers. With such abilities at his disposal, Ben realizes a greater responsibility to help others and stop evildoers, but that doesn't mean he's above a little superpowered mischief now and then.",
       "trailers": [
         {
-          "source": "KACpd-9ON2M",
+          "source": "h8M5ouj-yiw",
           "type": "Trailer"
         }
       ]
@@ -479,33 +431,6 @@
       ]
     },
     {
-      "id": "tt1884856",
-      "type": "series",
-      "name": "Masha and the Bear",
-      "poster": "https://images.metahub.space/poster/medium/tt1884856/img",
-      "background": "https://images.metahub.space/background/medium/tt1884856/img",
-      "releaseInfo": "2007–",
-      "genres": [
-        "Animation",
-        "Short",
-        "Adventure"
-      ],
-      "imdbRating": "6.8",
-      "cast": [
-        "Boris Kutnevich",
-        "Alina Kukushkina",
-        "Oriana Medina"
-      ],
-      "director": [],
-      "description": "Masha is an energetic three-year-old who can’t seem to keep herself out of trouble. Bear is a warm, fatherly figure that does his best to guide his friend and keep her from harm, often ending up the unintended victim of her misadventures.",
-      "trailers": [
-        {
-          "source": "Z4MlrXWrMZ8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0220880",
       "type": "series",
       "name": "Courage the Cowardly Dog",
@@ -560,6 +485,33 @@
       ]
     },
     {
+      "id": "tt3596174",
+      "type": "series",
+      "name": "Henry Danger",
+      "poster": "https://images.metahub.space/poster/medium/tt3596174/img",
+      "background": "https://images.metahub.space/background/medium/tt3596174/img",
+      "releaseInfo": "2014–2020",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Jace Norman",
+        "Cooper Barnes",
+        "Riele Downs"
+      ],
+      "director": [],
+      "description": "When 13-year-old Henry Hart lands a job as Danger, the sidekick-in-training to superhero Captain Man, he must learn to navigate a double life balancing the challenges of 8th grade with the crazy adventures of a real-life crime fighter!",
+      "trailers": [
+        {
+          "source": "KACpd-9ON2M",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt1660055",
       "type": "series",
       "name": "Scooby-Doo! Mystery Incorporated",
@@ -582,33 +534,6 @@
       "trailers": [
         {
           "source": "eL7s1RHxKQ8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0105941",
-      "type": "series",
-      "name": "Animaniacs",
-      "poster": "https://images.metahub.space/poster/medium/tt0105941/img",
-      "background": "https://images.metahub.space/background/medium/tt0105941/img",
-      "releaseInfo": "1993–1998",
-      "genres": [
-        "Animation",
-        "Short",
-        "Adventure"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Rob Paulsen",
-        "Jess Harnell",
-        "Tress MacNeille"
-      ],
-      "director": [],
-      "description": "The two Warner Brothers Yakko and Wakko and their Warner sister Dot had been (supposedly) created in the 1930's, but their cartoons were too screwy for the general public to handle. The three Warners were locked up in the studio water tower until they escaped in the 90's. There, they run wild, causing chaos everywhere!",
-      "trailers": [
-        {
-          "source": "BgiZuRUTIlA",
           "type": "Trailer"
         }
       ]
@@ -644,6 +569,87 @@
       ]
     },
     {
+      "id": "tt1884856",
+      "type": "series",
+      "name": "Masha and the Bear",
+      "poster": "https://images.metahub.space/poster/medium/tt1884856/img",
+      "background": "https://images.metahub.space/background/medium/tt1884856/img",
+      "releaseInfo": "2007–",
+      "genres": [
+        "Animation",
+        "Short",
+        "Adventure"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Boris Kutnevich",
+        "Alina Kukushkina",
+        "Oriana Medina"
+      ],
+      "director": [],
+      "description": "Masha is an energetic three-year-old who can’t seem to keep herself out of trouble. Bear is a warm, fatherly figure that does his best to guide his friend and keep her from harm, often ending up the unintended victim of her misadventures.",
+      "trailers": [
+        {
+          "source": "Z4MlrXWrMZ8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0976192",
+      "type": "series",
+      "name": "The Spectacular Spider-Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0976192/img",
+      "background": "https://images.metahub.space/background/medium/tt0976192/img",
+      "releaseInfo": "2008–2009",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.6",
+      "cast": [
+        "Josh Keaton",
+        "Lacey Chabert",
+        "Joshua LeBar"
+      ],
+      "director": [],
+      "description": "Having spent the summer engaging common criminals with his new-found powers, not so typical 16-year-old Peter Parker must conceal his secret identity and battle super-villains in the real world as he enters his junior year of high school.",
+      "trailers": [
+        {
+          "source": "wkbKbeEEr0s",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0105941",
+      "type": "series",
+      "name": "Animaniacs",
+      "poster": "https://images.metahub.space/poster/medium/tt0105941/img",
+      "background": "https://images.metahub.space/background/medium/tt0105941/img",
+      "releaseInfo": "1993–1998",
+      "genres": [
+        "Animation",
+        "Short",
+        "Adventure"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Rob Paulsen",
+        "Jess Harnell",
+        "Tress MacNeille"
+      ],
+      "director": [],
+      "description": "The two Warner Brothers Yakko and Wakko and their Warner sister Dot had been (supposedly) created in the 1930's, but their cartoons were too screwy for the general public to handle. The three Warners were locked up in the studio water tower until they escaped in the 90's. There, they run wild, causing chaos everywhere!",
+      "trailers": [
+        {
+          "source": "BgiZuRUTIlA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0270761",
       "type": "series",
       "name": "Candy Candy",
@@ -665,106 +671,25 @@
       "description": "This story is about a girl, Candy, who is a orphan. She is a nice and optimistic girl and she has a warm heart. When she was a child, she lived in an orphanage called Pony's Home. She had a good friend called Ann. And she met the \"handsome boy on the hill\" who is a important person in her life, on the hill behind the orphanage. She was adopted by the Loka's family. What's awaiting her are the bad-hearted Leo and his sister, Eliza. One day, in the rose garden, she met a boy, who is identical to the \"handsome boy on the hill\" who she had met in her childhood. The boy is called Antony. Thereafter, a fantastic story that she has never expected begins."
     },
     {
-      "id": "tt11645760",
+      "id": "tt1114855",
       "type": "series",
-      "name": "Digimon Adventure:",
-      "poster": "https://images.metahub.space/poster/medium/tt11645760/img",
-      "background": "https://images.metahub.space/background/medium/tt11645760/img",
-      "releaseInfo": "2020–2021",
+      "name": "Bakugan Battle Brawlers",
+      "poster": "https://images.metahub.space/poster/medium/tt1114855/img",
+      "background": "https://images.metahub.space/background/medium/tt1114855/img",
+      "releaseInfo": "2007–2011",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "8.3",
       "cast": [
-        "Cherami Leigh",
-        "Zeno Robinson",
-        "Ben Diskin"
+        "Jason Deline",
+        "Julie Lemieux",
+        "Shawn Meunier"
       ],
       "director": [],
-      "description": "It's the year 2020. The Network has become something humans can no longer do without in their daily lives. But what humans don't know is that on the other side of the Network is the Digital World, a realm of light and darkness. Nor are they aware of the Digimon who live there. Fifth grader Taichi Yagami's mother and little sister Hikari went to Shibuya, and now they're aboard a runaway train. Taichi hurries to Shibuya to save his mother and sister, but the instant he heads toward the station platform... a strange phenomenon befalls the DigiDestined, and Taichi goes to the Digital World!",
-      "trailers": [
-        {
-          "source": "wEc50DYNM_w",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0053502",
-      "type": "series",
-      "name": "The Flintstones",
-      "poster": "https://images.metahub.space/poster/medium/tt0053502/img",
-      "background": "https://images.metahub.space/background/medium/tt0053502/img",
-      "releaseInfo": "1960–1966",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Alan Reed",
-        "Mel Blanc",
-        "Jean Vander Pyl"
-      ],
-      "director": [],
-      "description": "The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles.",
-      "trailers": [
-        {
-          "source": "EtYUAonE4Ks",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0278866",
-      "type": "series",
-      "name": "Kim Possible",
-      "poster": "https://images.metahub.space/poster/medium/tt0278866/img",
-      "background": "https://images.metahub.space/background/medium/tt0278866/img",
-      "releaseInfo": "2002–2007",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Christy Carlson Romano",
-        "Will Friedle",
-        "Nancy Cartwright"
-      ],
-      "director": [],
-      "description": "If there's danger or trouble, Kim Possible is there on the double to save the world from villains... and still make it home in time for cheerleading practice! Luckily, Kim has her sidekick Ron Stoppable and his pet naked mole-rat Rufus by her side."
-    },
-    {
-      "id": "tt8322592",
-      "type": "series",
-      "name": "Fast & Furious Spy Racers",
-      "poster": "https://images.metahub.space/poster/medium/tt8322592/img",
-      "background": "https://images.metahub.space/background/medium/tt8322592/img",
-      "releaseInfo": "2019–2021",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Tyler Posey",
-        "Charlet Takahashi Chung",
-        "Jorge Diaz"
-      ],
-      "director": [],
-      "description": "A government agency recruits teen driver Tony Toretto and his thrill-seeking friends to infiltrate a criminal street racing circuit as undercover spies.",
-      "trailers": [
-        {
-          "source": "ZoabGr0bHe4",
-          "type": "Trailer"
-        }
-      ]
+      "description": "Centers on the lives of creatures called Bakugan and the battle brawlers who possess them."
     },
     {
       "id": "tt10436228",
@@ -794,25 +719,31 @@
       ]
     },
     {
-      "id": "tt0799922",
+      "id": "tt0053502",
       "type": "series",
-      "name": "Wizards of Waverly Place",
-      "poster": "https://images.metahub.space/poster/medium/tt0799922/img",
-      "background": "https://images.metahub.space/background/medium/tt0799922/img",
-      "releaseInfo": "2007–2012",
+      "name": "The Flintstones",
+      "poster": "https://images.metahub.space/poster/medium/tt0053502/img",
+      "background": "https://images.metahub.space/background/medium/tt0053502/img",
+      "releaseInfo": "1960–1966",
       "genres": [
+        "Animation",
         "Adventure",
-        "Comedy",
-        "Family"
+        "Comedy"
       ],
-      "imdbRating": "8.6",
+      "imdbRating": "7.4",
       "cast": [
-        "Selena Gomez",
-        "David Henrie",
-        "Jake T. Austin"
+        "Alan Reed",
+        "Mel Blanc",
+        "Jean Vander Pyl"
       ],
       "director": [],
-      "description": "Alex, Justin and Max Russo are not your ordinary kids - they're wizards in training! While their parents run the Waverly Sub Station, the siblings struggle to balance their ordinary lives while learning to master their extraordinary powers."
+      "description": "The misadventures of two modern-day Stone Age families, the Flintstones and the Rubbles.",
+      "trailers": [
+        {
+          "source": "EtYUAonE4Ks",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt0292800",
@@ -861,6 +792,54 @@
       ],
       "director": [],
       "description": "Jimmy Neutron is the smartest kid in town. As a genius, Jimmy thinks most things can be solved with the invention of a new gizmo. But Jimmy usually takes the easy way out, and his backfiring gadgets result in comedic adventures."
+    },
+    {
+      "id": "tt11645760",
+      "type": "series",
+      "name": "Digimon Adventure:",
+      "poster": "https://images.metahub.space/poster/medium/tt11645760/img",
+      "background": "https://images.metahub.space/background/medium/tt11645760/img",
+      "releaseInfo": "2020–2021",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Cherami Leigh",
+        "Zeno Robinson",
+        "Ben Diskin"
+      ],
+      "director": [],
+      "description": "It's the year 2020. The Network has become something humans can no longer do without in their daily lives. But what humans don't know is that on the other side of the Network is the Digital World, a realm of light and darkness. Nor are they aware of the Digimon who live there. Fifth grader Taichi Yagami's mother and little sister Hikari went to Shibuya, and now they're aboard a runaway train. Taichi hurries to Shibuya to save his mother and sister, but the instant he heads toward the station platform... a strange phenomenon befalls the DigiDestined, and Taichi goes to the Digital World!",
+      "trailers": [
+        {
+          "source": "wEc50DYNM_w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0278866",
+      "type": "series",
+      "name": "Kim Possible",
+      "poster": "https://images.metahub.space/poster/medium/tt0278866/img",
+      "background": "https://images.metahub.space/background/medium/tt0278866/img",
+      "releaseInfo": "2002–2007",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Christy Carlson Romano",
+        "Will Friedle",
+        "Nancy Cartwright"
+      ],
+      "director": [],
+      "description": "If there's danger or trouble, Kim Possible is there on the double to save the world from villains... and still make it home in time for cheerleading practice! Luckily, Kim has her sidekick Ron Stoppable and his pet naked mole-rat Rufus by her side."
     },
     {
       "id": "tt4859164",
@@ -917,90 +896,28 @@
       ]
     },
     {
-      "id": "tt0455295",
+      "id": "tt8322592",
       "type": "series",
-      "name": "Zatch Bell!",
-      "poster": "https://images.metahub.space/poster/medium/tt0455295/img",
-      "background": "https://images.metahub.space/background/medium/tt0455295/img",
-      "releaseInfo": "2003–2013",
+      "name": "Fast & Furious Spy Racers",
+      "poster": "https://images.metahub.space/poster/medium/tt8322592/img",
+      "background": "https://images.metahub.space/background/medium/tt8322592/img",
+      "releaseInfo": "2019–2021",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.5",
+      "imdbRating": "7.0",
       "cast": [
-        "Takahiro Sakurai",
-        "Ikue Otani",
-        "Rie Kugimiya"
+        "Tyler Posey",
+        "Charlet Takahashi Chung",
+        "Jorge Diaz"
       ],
       "director": [],
-      "description": "Takamine Kiyomaro, a depressed don't-care-about-the-world guy, was suddenly given a little demon named Zatch Bell to take care of. Little does he know that Zatch is embroiled in an intense fight to see who is the ruler of the demon world."
-    },
-    {
-      "id": "tt0328733",
-      "type": "series",
-      "name": "Beyblade",
-      "poster": "https://images.metahub.space/poster/medium/tt0328733/img",
-      "background": "https://images.metahub.space/background/medium/tt0328733/img",
-      "releaseInfo": "2001–2005",
-      "genres": [
-        "Animation",
-        "Action",
-        "Family"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Marlowe Gardiner-Heslin",
-        "Katie Hood",
-        "Gage Knox"
-      ],
-      "director": [],
-      "description": "Thirteen-year-old Takao Kinomiya (Tyson Granger), along with his fellow teammates, Kai Hiwatari, Max Mizuhura (Max Tate), and Rei Kon (Ray Kon), strive to become the greatest Beybladers in the world. With the technical help of the team's resident genius, Kyoujyu (Kenny), and with the powerful strength of their BitBeasts, the Bladebreakers armed with their Beys attempt to reach their goal."
-    },
-    {
-      "id": "tt0306365",
-      "type": "series",
-      "name": "Nintama Rantarô",
-      "poster": "https://images.metahub.space/poster/medium/tt0306365/img",
-      "background": "https://images.metahub.space/background/medium/tt0306365/img",
-      "releaseInfo": "1993–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "cast": [
-        "Mayumi Tanaka",
-        "Minami Takayama",
-        "Teiyû Ichiryûsai"
-      ],
-      "director": [],
-      "description": "Rantarō, Shinbei and Kirimaru are ninja apprentices in the Ninja Gakuen, where first grade ones are called \"Nintamas\". They must learn everything a ninja must know, but as for our heroes, money, food or playing are more interesting. The series show the everyday adventures of our heroes."
-    },
-    {
-      "id": "tt7741824",
-      "type": "series",
-      "name": "The Boss Baby: Back in Business",
-      "poster": "https://images.metahub.space/poster/medium/tt7741824/img",
-      "background": "https://images.metahub.space/background/medium/tt7741824/img",
-      "releaseInfo": "2018–2021",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Pierce Gagnon",
-        "JP Karliak",
-        "Flula Borg"
-      ],
-      "director": [],
-      "description": "The Boss Baby brings his big brother Tim to the office to teach him the art of business in this animated series sprung from the hit film.",
+      "description": "A government agency recruits teen driver Tony Toretto and his thrill-seeking friends to infiltrate a criminal street racing circuit as undercover spies.",
       "trailers": [
         {
-          "source": "WGNwOoWnOMw",
+          "source": "ZoabGr0bHe4",
           "type": "Trailer"
         }
       ]
@@ -1027,31 +944,25 @@
       "description": "Four teenage friends move from Minneapolis to Los Angeles to form a potential chart-topping boy band after Kendall is inadvertently discovered by an eccentric record executive, Gustavo Rocque. As they seize this opportunity of a lifetime, these friends embark on an exciting comedy and music-filled journey to prove to themselves and their record label that they are serious about their new career choice."
     },
     {
-      "id": "tt0976192",
+      "id": "tt0799922",
       "type": "series",
-      "name": "The Spectacular Spider-Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0976192/img",
-      "background": "https://images.metahub.space/background/medium/tt0976192/img",
-      "releaseInfo": "2008–2009",
+      "name": "Wizards of Waverly Place",
+      "poster": "https://images.metahub.space/poster/medium/tt0799922/img",
+      "background": "https://images.metahub.space/background/medium/tt0799922/img",
+      "releaseInfo": "2007–2012",
       "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
+        "Adventure",
+        "Comedy",
+        "Family"
       ],
       "imdbRating": "8.6",
       "cast": [
-        "Josh Keaton",
-        "Lacey Chabert",
-        "Joshua LeBar"
+        "Selena Gomez",
+        "David Henrie",
+        "Jake T. Austin"
       ],
       "director": [],
-      "description": "Having spent the summer engaging common criminals with his new-found powers, not so typical 16-year-old Peter Parker must conceal his secret identity and battle super-villains in the real world as he enters his junior year of high school.",
-      "trailers": [
-        {
-          "source": "wkbKbeEEr0s",
-          "type": "Trailer"
-        }
-      ]
+      "description": "Alex, Justin and Max Russo are not your ordinary kids - they're wizards in training! While their parents run the Waverly Sub Station, the siblings struggle to balance their ordinary lives while learning to master their extraordinary powers."
     },
     {
       "id": "tt0131613",
@@ -1073,27 +984,6 @@
       ],
       "director": [],
       "description": "Four turtles fall into the sewers and are befriended by Hamato Yoshi a Japanese man sent to New York who was forced to live in the sewers. One day he sees a strange green glow which transforms the four turtles into human-like creatures. Hamato (now Master Splinter) changes into a giant rat from the green glow and teaches the turtles the skills of the ninja as they team up with news reporter April O'Neil to battle against Yoshi's arch enemy Shredder and Krang, an alien warlord from Dimension X."
-    },
-    {
-      "id": "tt0092345",
-      "type": "series",
-      "name": "DuckTales",
-      "poster": "https://images.metahub.space/poster/medium/tt0092345/img",
-      "background": "https://images.metahub.space/background/medium/tt0092345/img",
-      "releaseInfo": "1987–1990",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Alan Young",
-        "Russi Taylor",
-        "Terence McGovern"
-      ],
-      "director": [],
-      "description": "Scrooge McDuck finds his hands full at home when nephews Huey, Dewey and Louie move to Duckburg. Joined by their loyal pals Launchpad McQuack, Gyro Gearloose and Mrs. Beakley, the DuckTales gang never fails to deliver a wealth of adventure. Get ready for a fortune of fun with DuckTales!"
     },
     {
       "id": "tt1865769",
@@ -1177,51 +1067,52 @@
       ]
     },
     {
-      "id": "tt0106064",
+      "id": "tt7741824",
       "type": "series",
-      "name": "Mighty Morphin Power Rangers",
-      "poster": "https://images.metahub.space/poster/medium/tt0106064/img",
-      "background": "https://images.metahub.space/background/medium/tt0106064/img",
-      "releaseInfo": "1993–1996",
+      "name": "The Boss Baby: Back in Business",
+      "poster": "https://images.metahub.space/poster/medium/tt7741824/img",
+      "background": "https://images.metahub.space/background/medium/tt7741824/img",
+      "releaseInfo": "2018–2021",
       "genres": [
-        "Action",
+        "Animation",
         "Adventure",
-        "Family"
+        "Comedy"
       ],
       "imdbRating": "7.1",
       "cast": [
-        "David Yost",
-        "Richard Steven Horvitz",
-        "Ed Neil"
+        "Pierce Gagnon",
+        "JP Karliak",
+        "Flula Borg"
       ],
       "director": [],
-      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters.",
+      "description": "The Boss Baby brings his big brother Tim to the office to teach him the art of business in this animated series sprung from the hit film.",
       "trailers": [
         {
-          "source": "igDQns34c3s",
+          "source": "WGNwOoWnOMw",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0426371",
+      "id": "tt0092345",
       "type": "series",
-      "name": "The Suite Life of Zack & Cody",
-      "poster": "https://images.metahub.space/poster/medium/tt0426371/img",
-      "background": "https://images.metahub.space/background/medium/tt0426371/img",
-      "releaseInfo": "2005–2008",
+      "name": "DuckTales",
+      "poster": "https://images.metahub.space/poster/medium/tt0092345/img",
+      "background": "https://images.metahub.space/background/medium/tt0092345/img",
+      "releaseInfo": "1987–1990",
       "genres": [
-        "Comedy",
-        "Family"
+        "Animation",
+        "Action",
+        "Adventure"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "7.7",
       "cast": [
-        "Cole Sprouse",
-        "Dylan Sprouse",
-        "Brenda Song"
+        "Alan Young",
+        "Russi Taylor",
+        "Terence McGovern"
       ],
       "director": [],
-      "description": "Meet Zack and Cody, 11 year-old identical twins and the newest residents of Boston's swanky Tipton Hotel. Living in a suite with their mom Carey, the boys treat the Tipton like their own personal playground."
+      "description": "Scrooge McDuck finds his hands full at home when nephews Huey, Dewey and Louie move to Duckburg. Joined by their loyal pals Launchpad McQuack, Gyro Gearloose and Mrs. Beakley, the DuckTales gang never fails to deliver a wealth of adventure. Get ready for a fortune of fun with DuckTales!"
     },
     {
       "id": "tt0364774",
@@ -1314,59 +1205,93 @@
       "description": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals."
     },
     {
-      "id": "tt26692417",
+      "id": "tt0784896",
       "type": "series",
-      "name": "Pokémon Horizons",
-      "poster": "https://images.metahub.space/poster/medium/tt26692417/img",
-      "background": "https://images.metahub.space/background/medium/tt26692417/img",
-      "releaseInfo": "2023–",
+      "name": "Mickey Mouse Clubhouse",
+      "poster": "https://images.metahub.space/poster/medium/tt0784896/img",
+      "background": "https://images.metahub.space/background/medium/tt0784896/img",
+      "releaseInfo": "2006–2016",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Kids"
+        "Adventure",
+        "Comedy"
       ],
-      "imdbRating": "8.6",
+      "imdbRating": "6.8",
       "cast": [
-        "Minori Suzuki",
-        "Yuka Terasaki",
-        "Yoshino Aoyama"
+        "Tony Anselmo",
+        "Bill Farmer",
+        "Tress MacNeille"
       ],
       "director": [],
-      "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!",
+      "description": "Mickey and his friends Minnie, Donald, Pluto, Daisy, Goofy, Pete, Clarabelle and more go on fun and educational adventures.",
       "trailers": [
         {
-          "source": "h7aa23yWmiI",
+          "source": "FNV_evY3yGI",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0303503",
+      "id": "tt0455295",
       "type": "series",
-      "name": "Magical DoReMi",
-      "poster": "https://images.metahub.space/poster/medium/tt0303503/img",
-      "background": "https://images.metahub.space/background/medium/tt0303503/img",
-      "releaseInfo": "1999–2004",
+      "name": "Zatch Bell!",
+      "poster": "https://images.metahub.space/poster/medium/tt0455295/img",
+      "background": "https://images.metahub.space/background/medium/tt0455295/img",
+      "releaseInfo": "2003–2013",
       "genres": [
         "Animation",
         "Action",
         "Adventure"
       ],
-      "imdbRating": "8.4",
+      "imdbRating": "8.5",
       "cast": [
-        "Chiemi Chiba",
-        "Kumiko Yokote",
-        "Sawa Ishige"
+        "Takahiro Sakurai",
+        "Ikue Otani",
+        "Rie Kugimiya"
       ],
       "director": [],
-      "description": "Ojamajo Doremi, known as Magical DoReMi internationally, is a magical girl anime television series created by Toei Animation in 1999. It focuses on elementary school students who become witch apprentices. Led by Doremi Harukaze, the girls must maintain their double lives in secret. Ojamajo Doremi has been followed up by three direct sequels, lasting until its end in 2003. During the television series' runtime, two companion films were released in theaters. The English dub, produced by 4Kids Entertainment, released a preview episode in the US airing on August 13, 2005, and the first episode on September 10, 2005.",
-      "trailers": [
-        {
-          "source": "C_trbPBEUSY",
-          "type": "Trailer"
-        }
-      ]
+      "description": "Takamine Kiyomaro, a depressed don't-care-about-the-world guy, was suddenly given a little demon named Zatch Bell to take care of. Little does he know that Zatch is embroiled in an intense fight to see who is the ruler of the demon world."
+    },
+    {
+      "id": "tt0328733",
+      "type": "series",
+      "name": "Beyblade",
+      "poster": "https://images.metahub.space/poster/medium/tt0328733/img",
+      "background": "https://images.metahub.space/background/medium/tt0328733/img",
+      "releaseInfo": "2001–2005",
+      "genres": [
+        "Animation",
+        "Action",
+        "Family"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Marlowe Gardiner-Heslin",
+        "Katie Hood",
+        "Gage Knox"
+      ],
+      "director": [],
+      "description": "Thirteen-year-old Takao Kinomiya (Tyson Granger), along with his fellow teammates, Kai Hiwatari, Max Mizuhura (Max Tate), and Rei Kon (Ray Kon), strive to become the greatest Beybladers in the world. With the technical help of the team's resident genius, Kyoujyu (Kenny), and with the powerful strength of their BitBeasts, the Bladebreakers armed with their Beys attempt to reach their goal."
+    },
+    {
+      "id": "tt0306365",
+      "type": "series",
+      "name": "Nintama Rantarô",
+      "poster": "https://images.metahub.space/poster/medium/tt0306365/img",
+      "background": "https://images.metahub.space/background/medium/tt0306365/img",
+      "releaseInfo": "1993–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "cast": [
+        "Mayumi Tanaka",
+        "Minami Takayama",
+        "Teiyû Ichiryûsai"
+      ],
+      "director": [],
+      "description": "Rantarō, Shinbei and Kirimaru are ninja apprentices in the Ninja Gakuen, where first grade ones are called \"Nintamas\". They must learn everything a ninja must know, but as for our heroes, money, food or playing are more interesting. The series show the everyday adventures of our heroes."
     },
     {
       "id": "tt0088631",
@@ -1417,52 +1342,51 @@
       ]
     },
     {
-      "id": "tt0184111",
+      "id": "tt0106064",
       "type": "series",
-      "name": "Ed, Edd n Eddy",
-      "poster": "https://images.metahub.space/poster/medium/tt0184111/img",
-      "background": "https://images.metahub.space/background/medium/tt0184111/img",
-      "releaseInfo": "1999–2008",
+      "name": "Mighty Morphin Power Rangers",
+      "poster": "https://images.metahub.space/poster/medium/tt0106064/img",
+      "background": "https://images.metahub.space/background/medium/tt0106064/img",
+      "releaseInfo": "1993–1996",
       "genres": [
-        "Animation",
-        "Comedy",
+        "Action",
+        "Adventure",
         "Family"
       ],
-      "imdbRating": "7.8",
+      "imdbRating": "7.1",
       "cast": [
-        "Matt Hill",
-        "Sam Vincent",
-        "Tony Sampson"
+        "David Yost",
+        "Richard Steven Horvitz",
+        "Ed Neil"
       ],
       "director": [],
-      "description": "Three adolescent boys, Ed, Edd \"Double D\", and Eddy, collectively known as \"the Eds\", constantly invent schemes to make money from their peers to purchase their favorite confectionery, jawbreakers. Their plans usually fail though, leaving them in various predicaments."
-    },
-    {
-      "id": "tt0111987",
-      "type": "series",
-      "name": "Goosebumps",
-      "poster": "https://images.metahub.space/poster/medium/tt0111987/img",
-      "background": "https://images.metahub.space/background/medium/tt0111987/img",
-      "releaseInfo": "1995–1998",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "R.L. Stine",
-        "Kathryn Short",
-        "Cody Jones"
-      ],
-      "director": [],
-      "description": "Anything can turn spooky in this horror anthology series based on the best-selling books by master of kid horror, R.L. Stine. In every episode, see what happens when regular kids find themselves in scary situations, and how they work to confront and overcome their fears.",
+      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters.",
       "trailers": [
         {
-          "source": "UnhOhgVAtjU",
+          "source": "igDQns34c3s",
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt0426371",
+      "type": "series",
+      "name": "The Suite Life of Zack & Cody",
+      "poster": "https://images.metahub.space/poster/medium/tt0426371/img",
+      "background": "https://images.metahub.space/background/medium/tt0426371/img",
+      "releaseInfo": "2005–2008",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Cole Sprouse",
+        "Dylan Sprouse",
+        "Brenda Song"
+      ],
+      "director": [],
+      "description": "Meet Zack and Cody, 11 year-old identical twins and the newest residents of Boston's swanky Tipton Hotel. Living in a suite with their mom Carey, the boys treat the Tipton like their own personal playground."
     },
     {
       "id": "tt0421482",
@@ -1487,6 +1411,87 @@
       "trailers": [
         {
           "source": "S35nFJH8e4Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2136138",
+      "type": "series",
+      "name": "Sofia the First",
+      "poster": "https://images.metahub.space/poster/medium/tt2136138/img",
+      "background": "https://images.metahub.space/background/medium/tt2136138/img",
+      "releaseInfo": "2012–2018",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Ariel Winter",
+        "LC Powell",
+        "Darcy Rose Byrnes"
+      ],
+      "director": [],
+      "description": "Set in the storybook world of Enchancia, this is the story of Princess Sofia, an adventurous little girl who is learning how to adjust to royal life after her mom marries the king and she becomes a princess overnight.",
+      "trailers": [
+        {
+          "source": "5XDG75LPXqE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2293002",
+      "type": "series",
+      "name": "Ben 10: Omniverse",
+      "poster": "https://images.metahub.space/poster/medium/tt2293002/img",
+      "background": "https://images.metahub.space/background/medium/tt2293002/img",
+      "releaseInfo": "2012–2014",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Yuri Lowenthal",
+        "Bumper Robinson",
+        "Eric Bauza"
+      ],
+      "director": [],
+      "description": "A year after the events that took place during the \"Final Battle\" and equipped with an all-new completed Omnitrix, 16-year-old Ben Tennyson has to face new enemies.",
+      "trailers": [
+        {
+          "source": "rg_rjuS2_SU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1415889",
+      "type": "series",
+      "name": "Good Luck Charlie",
+      "poster": "https://images.metahub.space/poster/medium/tt1415889/img",
+      "background": "https://images.metahub.space/background/medium/tt1415889/img",
+      "releaseInfo": "2010–2014",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Bridgit Mendler",
+        "Leigh-Allyn Baker",
+        "Bradley Steven Perry"
+      ],
+      "director": [],
+      "description": "The Duncans a European-American family in Colorado is adjusting to the surprise birth of their fourth child, Charlie. When parents Amy and Bob return to work they put their latest addition in the care of her three older siblings, PJ, Teddy, and Gabe. Teens PJ and Teddy and tween brother Gabe are typical kids -- that is, until their mother has another baby. The arrival of their new sister completely upends the entire household. When their mother heads back to work after Charlie's birth, it's up to the kids and their dad to keep the home fires burning -- and to keep Charlie out of trouble as she learns to sit up, crawl, walk and run. Teddy, as the older sister, makes a personalized video diary for Charlie, in each episode adding a nugget of wisdom for her baby sibling.",
+      "trailers": [
+        {
+          "source": "fZTQPEcNvCE",
           "type": "Trailer"
         }
       ]
