@@ -115,52 +115,31 @@
       ]
     },
     {
-      "id": "tt26439541",
+      "id": "tt29611136",
       "type": "movie",
-      "name": "Irandu Vaanam",
-      "poster": "https://images.metahub.space/poster/medium/tt26439541/img",
-      "background": "https://images.metahub.space/background/medium/tt26439541/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Fantasy"
-      ],
-      "cast": [
-        "Mamitha Baiju",
-        "Vishnu Vishal",
-        "Munishkanth"
-      ],
-      "director": [
-        "Ram Kumar"
-      ],
-      "description": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love."
-    },
-    {
-      "id": "tt35298123",
-      "type": "movie",
-      "name": "Teenage Sex and Death at Camp Miasma",
-      "poster": "https://images.metahub.space/poster/medium/tt35298123/img",
-      "background": "https://images.metahub.space/background/medium/tt35298123/img",
+      "name": "Wicker",
+      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+      "background": "https://images.metahub.space/background/medium/tt29611136/img",
       "releaseInfo": "2026",
       "genres": [
         "Comedy",
-        "Horror",
-        "Romance"
+        "Drama",
+        "Fantasy"
       ],
-      "imdbRating": "6.2",
+      "imdbRating": "7.3",
       "cast": [
-        "Jack Haven",
-        "Hannah Einbinder",
-        "Jasmin Savoy Brown"
+        "Olivia Colman",
+        "Alexander Skarsgård",
+        "Elizabeth Debicki"
       ],
       "director": [
-        "Jane Schoenbrun"
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
       ],
-      "description": "After years of slapdash sequels, the Camp Miasma franchise is handed over to an enthusiastic young director for resurrection. But when she visits the original’s star, a now-reclusive actress shrouded in mystery, the two women fall into a blood-soaked world of desire, fear, and delirium.",
+      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "trailers": [
         {
-          "source": "j9TsiTgYZGw",
+          "source": "kA9NfV4pM_Q",
           "type": "Trailer"
         }
       ]
@@ -195,31 +174,51 @@
       ]
     },
     {
-      "id": "tt29611136",
+      "id": "tt26439541",
       "type": "movie",
-      "name": "Wicker",
-      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "background": "https://images.metahub.space/background/medium/tt29611136/img",
+      "name": "Irandu Vaanam",
+      "poster": "https://images.metahub.space/poster/medium/tt26439541/img",
+      "background": "https://images.metahub.space/background/medium/tt26439541/img",
       "releaseInfo": "2026",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
+        "Romance",
+        "Fantasy",
+        "Drama"
       ],
-      "imdbRating": "7.4",
       "cast": [
-        "Olivia Colman",
-        "Alexander Skarsgård",
-        "Elizabeth Debicki"
+        "Mamitha Baiju",
+        "Vishnu Vishal",
+        "Munishkanth"
       ],
       "director": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
+        "Ram Kumar"
       ],
-      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "description": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love."
+    },
+    {
+      "id": "tt0120338",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
+      "background": "https://images.metahub.space/background/medium/tt0120338/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Kate Winslet",
+        "Billy Zane"
+      ],
+      "director": [
+        "James Cameron"
+      ],
+      "description": "A young woman and a penniless artist fall in love aboard the doomed ocean liner.",
       "trailers": [
         {
-          "source": "kA9NfV4pM_Q",
+          "source": "wO44qBPBG4c",
           "type": "Trailer"
         }
       ]
@@ -248,34 +247,6 @@
       "trailers": [
         {
           "source": "0jKUpBmYO1Q",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0120338",
-      "type": "movie",
-      "name": "Titanic",
-      "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
-      "background": "https://images.metahub.space/background/medium/tt0120338/img",
-      "releaseInfo": "1997",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Leonardo DiCaprio",
-        "Kate Winslet",
-        "Billy Zane"
-      ],
-      "director": [
-        "James Cameron"
-      ],
-      "description": "A young woman and a penniless artist fall in love aboard the doomed ocean liner.",
-      "trailers": [
-        {
-          "source": "wO44qBPBG4c",
           "type": "Trailer"
         }
       ]
@@ -1124,62 +1095,6 @@
       ]
     },
     {
-      "id": "tt0100405",
-      "type": "movie",
-      "name": "Pretty Woman",
-      "poster": "https://images.metahub.space/poster/medium/tt0100405/img",
-      "background": "https://images.metahub.space/background/medium/tt0100405/img",
-      "releaseInfo": "1990",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Richard Gere",
-        "Julia Roberts",
-        "Jason Alexander"
-      ],
-      "director": [
-        "Garry Marshall"
-      ],
-      "description": "A wealthy businessman hires an escort for a week in Los Angeles, and neither expects to fall in love.",
-      "trailers": [
-        {
-          "source": "2EBAVoN8L_U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3281548",
-      "type": "movie",
-      "name": "Little Women",
-      "poster": "https://images.metahub.space/poster/medium/tt3281548/img",
-      "background": "https://images.metahub.space/background/medium/tt3281548/img",
-      "releaseInfo": "2019",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Saoirse Ronan",
-        "Emma Watson",
-        "Florence Pugh"
-      ],
-      "director": [
-        "Greta Gerwig"
-      ],
-      "description": "Four sisters come of age in America in the aftermath of the Civil War.",
-      "trailers": [
-        {
-          "source": "AST2-4db4ic",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1355644",
       "type": "movie",
       "name": "Passengers",
@@ -1295,30 +1210,29 @@
       ]
     },
     {
-      "id": "tt0446029",
+      "id": "tt0100405",
       "type": "movie",
-      "name": "Scott Pilgrim vs. the World",
-      "poster": "https://images.metahub.space/poster/medium/tt0446029/img",
-      "background": "https://images.metahub.space/background/medium/tt0446029/img",
-      "releaseInfo": "2010",
+      "name": "Pretty Woman",
+      "poster": "https://images.metahub.space/poster/medium/tt0100405/img",
+      "background": "https://images.metahub.space/background/medium/tt0100405/img",
+      "releaseInfo": "1990",
       "genres": [
-        "Action",
         "Comedy",
-        "Fantasy"
+        "Romance"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "cast": [
-        "Michael Cera",
-        "Mary Elizabeth Winstead",
-        "Kieran Culkin"
+        "Richard Gere",
+        "Julia Roberts",
+        "Jason Alexander"
       ],
       "director": [
-        "Edgar Wright"
+        "Garry Marshall"
       ],
-      "description": "As bass guitarist for a garage-rock band, Scott Pilgrim has never had trouble getting a girlfriend; usually, the problem is getting rid of them. But when Ramona Flowers skates into his heart, he finds she has the most troublesome baggage of all: an army of ex-boyfriends who will stop at nothing to eliminate him from her list of suitors.",
+      "description": "A wealthy businessman hires an escort for a week in Los Angeles, and neither expects to fall in love.",
       "trailers": [
         {
-          "source": "5wL2I_JVzgw",
+          "source": "2EBAVoN8L_U",
           "type": "Trailer"
         }
       ]
@@ -1351,6 +1265,65 @@
       ]
     },
     {
+      "id": "tt4477536",
+      "type": "movie",
+      "name": "Fifty Shades Freed",
+      "poster": "https://images.metahub.space/poster/medium/tt4477536/img",
+      "background": "https://images.metahub.space/background/medium/tt4477536/img",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Dakota Johnson",
+        "Jamie Dornan",
+        "Eric Johnson"
+      ],
+      "director": [
+        "James Foley"
+      ],
+      "description": "Believing they have left behind shadowy figures from their past, newlyweds Christian and Ana fully embrace an inextricable connection and shared life of luxury. But just as she steps into her role as Mrs. Grey and he relaxes into an unfamiliar stability, new threats could jeopardize their happy ending before it even begins.",
+      "trailers": [
+        {
+          "source": "nJCc5HRPxYA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0119282",
+      "type": "movie",
+      "name": "Hercules",
+      "poster": "https://images.metahub.space/poster/medium/tt0119282/img",
+      "background": "https://images.metahub.space/background/medium/tt0119282/img",
+      "releaseInfo": "1997",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Tate Donovan",
+        "Susan Egan",
+        "James Woods"
+      ],
+      "director": [
+        "Ron Clements",
+        "John Musker"
+      ],
+      "description": "Bestowed with superhuman strength, a young mortal named Hercules sets out to prove himself a hero in the eyes of his father, the great god Zeus. Along with his friends Pegasus, a flying horse, and Phil, a personal trainer, Hercules is tricked by the hilarious, hotheaded villain Hades, who's plotting to take over Mount Olympus!",
+      "trailers": [
+        {
+          "source": "mXRDoJqg5Oo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt1661199",
       "type": "movie",
       "name": "Cinderella",
@@ -1375,6 +1348,63 @@
       "trailers": [
         {
           "source": "n44EWI92Tc8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt3281548",
+      "type": "movie",
+      "name": "Little Women",
+      "poster": "https://images.metahub.space/poster/medium/tt3281548/img",
+      "background": "https://images.metahub.space/background/medium/tt3281548/img",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Saoirse Ronan",
+        "Emma Watson",
+        "Florence Pugh"
+      ],
+      "director": [
+        "Greta Gerwig"
+      ],
+      "description": "Four sisters come of age in America in the aftermath of the Civil War.",
+      "trailers": [
+        {
+          "source": "AST2-4db4ic",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0034583",
+      "type": "movie",
+      "name": "Casablanca",
+      "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
+      "background": "https://images.metahub.space/background/medium/tt0034583/img",
+      "releaseInfo": "1943",
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Humphrey Bogart",
+        "Ingrid Bergman",
+        "Paul Henreid"
+      ],
+      "director": [
+        "Michael Curtiz"
+      ],
+      "description": "In Casablanca, Morocco in December 1941, a cynical American expatriate meets a former lover, with unforeseen complications.",
+      "trailers": [
+        {
+          "source": "MF7JH_54d8c",
           "type": "Trailer"
         }
       ]
@@ -1525,36 +1555,6 @@
       ]
     },
     {
-      "id": "tt1570728",
-      "type": "movie",
-      "name": "Crazy, Stupid, Love.",
-      "poster": "https://images.metahub.space/poster/medium/tt1570728/img",
-      "background": "https://images.metahub.space/background/medium/tt1570728/img",
-      "releaseInfo": "2011",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.3",
-      "cast": [
-        "Steve Carell",
-        "Ryan Gosling",
-        "Julianne Moore"
-      ],
-      "director": [
-        "Glenn Ficarra",
-        "John Requa"
-      ],
-      "description": "Cal Weaver is living the American dream. He has a good job, a beautiful house, great children and a beautiful wife, named Emily. Cal's seemingly perfect life unravels, however, when he learns that Emily has been unfaithful and wants a divorce. Over 40 and suddenly single, Cal is adrift in the fickle world of dating. Enter, Jacob Palmer, a self-styled player who takes Cal under his wing and teaches him how to be a hit with the ladies.",
-      "trailers": [
-        {
-          "source": "W7U03cW7k-Y",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1673434",
       "type": "movie",
       "name": "The Twilight Saga: Breaking Dawn - Part 2",
@@ -1608,6 +1608,35 @@
       "trailers": [
         {
           "source": "PQNLfo-SOR4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0446029",
+      "type": "movie",
+      "name": "Scott Pilgrim vs. the World",
+      "poster": "https://images.metahub.space/poster/medium/tt0446029/img",
+      "background": "https://images.metahub.space/background/medium/tt0446029/img",
+      "releaseInfo": "2010",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Michael Cera",
+        "Mary Elizabeth Winstead",
+        "Kieran Culkin"
+      ],
+      "director": [
+        "Edgar Wright"
+      ],
+      "description": "As bass guitarist for a garage-rock band, Scott Pilgrim has never had trouble getting a girlfriend; usually, the problem is getting rid of them. But when Ramona Flowers skates into his heart, he finds she has the most troublesome baggage of all: an army of ex-boyfriends who will stop at nothing to eliminate him from her list of suitors.",
+      "trailers": [
+        {
+          "source": "5wL2I_JVzgw",
           "type": "Trailer"
         }
       ]
@@ -1669,60 +1698,30 @@
       ]
     },
     {
-      "id": "tt4477536",
+      "id": "tt0343660",
       "type": "movie",
-      "name": "Fifty Shades Freed",
-      "poster": "https://images.metahub.space/poster/medium/tt4477536/img",
-      "background": "https://images.metahub.space/background/medium/tt4477536/img",
-      "releaseInfo": "2018",
+      "name": "50 First Dates",
+      "poster": "https://images.metahub.space/poster/medium/tt0343660/img",
+      "background": "https://images.metahub.space/background/medium/tt0343660/img",
+      "releaseInfo": "2004",
       "genres": [
+        "Comedy",
         "Drama",
-        "Mystery",
         "Romance"
       ],
-      "imdbRating": "6.7",
+      "imdbRating": "6.9",
       "cast": [
-        "Dakota Johnson",
-        "Jamie Dornan",
-        "Eric Johnson"
+        "Adam Sandler",
+        "Drew Barrymore",
+        "Rob Schneider"
       ],
       "director": [
-        "James Foley"
+        "Peter Segal"
       ],
-      "description": "Believing they have left behind shadowy figures from their past, newlyweds Christian and Ana fully embrace an inextricable connection and shared life of luxury. But just as she steps into her role as Mrs. Grey and he relaxes into an unfamiliar stability, new threats could jeopardize their happy ending before it even begins.",
+      "description": "Henry is a player skilled at seducing women. But when this veterinarian meets Lucy, a girl with a quirky problem when it comes to total recall, he realizes it's possible to fall in love all over again…and again, and again. That's because the delightful Lucy has no short-term memory, so Henry must woo her day after day until he finally sweeps her off her feet.",
       "trailers": [
         {
-          "source": "nJCc5HRPxYA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0119282",
-      "type": "movie",
-      "name": "Hercules",
-      "poster": "https://images.metahub.space/poster/medium/tt0119282/img",
-      "background": "https://images.metahub.space/background/medium/tt0119282/img",
-      "releaseInfo": "1997",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Tate Donovan",
-        "Susan Egan",
-        "James Woods"
-      ],
-      "director": [
-        "Ron Clements",
-        "John Musker"
-      ],
-      "description": "Bestowed with superhuman strength, a young mortal named Hercules sets out to prove himself a hero in the eyes of his father, the great god Zeus. Along with his friends Pegasus, a flying horse, and Phil, a personal trainer, Hercules is tricked by the hilarious, hotheaded villain Hades, who's plotting to take over Mount Olympus!",
-      "trailers": [
-        {
-          "source": "mXRDoJqg5Oo",
+          "source": "17KJk3ErIx0",
           "type": "Trailer"
         }
       ]

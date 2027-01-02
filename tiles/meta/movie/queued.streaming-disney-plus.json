@@ -8,6 +8,33 @@
     "collection": {
       "items": [
         {
+          "id": "tt13622776",
+          "type": "series",
+          "name": "Ahsoka",
+          "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+          "background": "https://images.metahub.space/background/medium/tt13622776/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Rosario Dawson",
+            "Natasha Liu Bordizzo",
+            "Mary Elizabeth Winstead"
+          ],
+          "director": [],
+          "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
+          "trailers": [
+            {
+              "source": "J_1EXWNETiI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt23112594",
           "type": "series",
           "name": "VisionQuest",
@@ -28,6 +55,34 @@
           "trailers": [
             {
               "source": "sXKnmgmbkoE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt12324366",
+          "type": "series",
+          "name": "Percy Jackson and the Olympians",
+          "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
+          "background": "https://images.metahub.space/background/medium/tt12324366/img",
+          "releaseInfo": "2023–",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Family"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Walker Scobell",
+            "Leah Sava' Jeffries",
+            "Aryan Simhadri",
+            "Charlie Bushnell"
+          ],
+          "director": [],
+          "description": "A twelve-year-old finds out he is the son of a Greek god and is accused of stealing Zeus's lightning bolt.",
+          "trailers": [
+            {
+              "source": "yT1ng2tiwLA",
               "type": "Trailer"
             }
           ]
@@ -54,33 +109,6 @@
           "trailers": [
             {
               "source": "_jgYEYERYFQ",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt18923754",
-          "type": "series",
-          "name": "Daredevil: Born Again",
-          "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
-          "background": "https://images.metahub.space/background/medium/tt18923754/img",
-          "releaseInfo": "2025–2027",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Charlie Cox",
-            "Vincent D'Onofrio",
-            "Arty Froushan"
-          ],
-          "director": [],
-          "description": "Matt Murdock's work as a lawyer collides with Wilson Fisk's run for mayor of New York.",
-          "trailers": [
-            {
-              "source": "7xALolZzhSM",
               "type": "Trailer"
             }
           ]
@@ -227,33 +255,6 @@
           ]
         },
         {
-          "id": "tt3322312",
-          "type": "series",
-          "name": "Daredevil",
-          "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
-          "background": "https://images.metahub.space/background/medium/tt3322312/img",
-          "releaseInfo": "2015–2018",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "8.2",
-          "cast": [
-            "Charlie Cox",
-            "Vincent D'Onofrio",
-            "Deborah Ann Woll"
-          ],
-          "director": [],
-          "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
-          "trailers": [
-            {
-              "source": "jAy6NJ_D5vU",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0212671",
           "type": "series",
           "name": "Malcolm in the Middle",
@@ -303,6 +304,33 @@
           "trailers": [
             {
               "source": "T3T-evQZiQo",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3322312",
+          "type": "series",
+          "name": "Daredevil",
+          "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+          "background": "https://images.metahub.space/background/medium/tt3322312/img",
+          "releaseInfo": "2015–2018",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Charlie Cox",
+            "Vincent D'Onofrio",
+            "Deborah Ann Woll"
+          ],
+          "director": [],
+          "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
+          "trailers": [
+            {
+              "source": "jAy6NJ_D5vU",
               "type": "Trailer"
             }
           ]
@@ -362,6 +390,33 @@
           ]
         },
         {
+          "id": "tt5675620",
+          "type": "series",
+          "name": "The Punisher",
+          "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
+          "background": "https://images.metahub.space/background/medium/tt5675620/img",
+          "releaseInfo": "2017–2019",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Jon Bernthal",
+            "Amber Rose Revah",
+            "Ben Barnes"
+          ],
+          "director": [],
+          "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+          "trailers": [
+            {
+              "source": "s4QV6OZdmWY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt1843230",
           "type": "series",
           "name": "Once Upon a Time",
@@ -411,33 +466,6 @@
           "trailers": [
             {
               "source": "5VYb3B1ETlk",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt5675620",
-          "type": "series",
-          "name": "The Punisher",
-          "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
-          "background": "https://images.metahub.space/background/medium/tt5675620/img",
-          "releaseInfo": "2017–2019",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama"
-          ],
-          "imdbRating": "8.2",
-          "cast": [
-            "Jon Bernthal",
-            "Amber Rose Revah",
-            "Ben Barnes"
-          ],
-          "director": [],
-          "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
-          "trailers": [
-            {
-              "source": "s4QV6OZdmWY",
               "type": "Trailer"
             }
           ]
@@ -693,34 +721,6 @@
           ]
         },
         {
-          "id": "tt12324366",
-          "type": "series",
-          "name": "Percy Jackson and the Olympians",
-          "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
-          "background": "https://images.metahub.space/background/medium/tt12324366/img",
-          "releaseInfo": "2023–",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Family"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Walker Scobell",
-            "Leah Sava' Jeffries",
-            "Aryan Simhadri",
-            "Charlie Bushnell"
-          ],
-          "director": [],
-          "description": "A twelve-year-old finds out he is the son of a Greek god and is accused of stealing Zeus's lightning bolt.",
-          "trailers": [
-            {
-              "source": "yT1ng2tiwLA",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0103584",
           "type": "series",
           "name": "X-Men",
@@ -748,25 +748,31 @@
           ]
         },
         {
-          "id": "tt0112175",
+          "id": "tt18923754",
           "type": "series",
-          "name": "Spider-Man: The Animated Series",
-          "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
-          "background": "https://images.metahub.space/background/medium/tt0112175/img",
-          "releaseInfo": "1994–1998",
+          "name": "Daredevil: Born Again",
+          "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
+          "background": "https://images.metahub.space/background/medium/tt18923754/img",
+          "releaseInfo": "2025–2027",
           "genres": [
-            "Animation",
             "Action",
-            "Adventure"
+            "Crime",
+            "Drama"
           ],
-          "imdbRating": "8.3",
+          "imdbRating": "8.1",
           "cast": [
-            "Christopher Daniel Barnes",
-            "Sara Ballantine",
-            "Edward Asner"
+            "Charlie Cox",
+            "Vincent D'Onofrio",
+            "Arty Froushan"
           ],
           "director": [],
-          "description": "Bitten by a neogenetic spider, Peter Parker develops spider-like superpowers. He uses these to fight crime while trying to balance it with the struggles of his personal life."
+          "description": "Matt Murdock's work as a lawyer collides with Wilson Fisk's run for mayor of New York.",
+          "trailers": [
+            {
+              "source": "7xALolZzhSM",
+              "type": "Trailer"
+            }
+          ]
         },
         {
           "id": "tt0101081",
@@ -871,25 +877,25 @@
           ]
         },
         {
-          "id": "tt3322314",
+          "id": "tt0112175",
           "type": "series",
-          "name": "Luke Cage",
-          "poster": "https://images.metahub.space/poster/medium/tt3322314/img",
-          "background": "https://images.metahub.space/background/medium/tt3322314/img",
-          "releaseInfo": "2016–2018",
+          "name": "Spider-Man: The Animated Series",
+          "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
+          "background": "https://images.metahub.space/background/medium/tt0112175/img",
+          "releaseInfo": "1994–1998",
           "genres": [
+            "Animation",
             "Action",
-            "Crime",
-            "Drama"
+            "Adventure"
           ],
-          "imdbRating": "6.9",
+          "imdbRating": "8.3",
           "cast": [
-            "Mike Colter",
-            "Simone Missick",
-            "Theo Rossi"
+            "Christopher Daniel Barnes",
+            "Sara Ballantine",
+            "Edward Asner"
           ],
           "director": [],
-          "description": "Given superstrength and durability by a sabotaged experiment, a wrongly accused man escapes prison to become a superhero for hire."
+          "description": "Bitten by a neogenetic spider, Peter Parker develops spider-like superpowers. He uses these to fight crime while trying to balance it with the struggles of his personal life."
         },
         {
           "id": "tt2930604",
@@ -946,6 +952,27 @@
           ]
         },
         {
+          "id": "tt3322314",
+          "type": "series",
+          "name": "Luke Cage",
+          "poster": "https://images.metahub.space/poster/medium/tt3322314/img",
+          "background": "https://images.metahub.space/background/medium/tt3322314/img",
+          "releaseInfo": "2016–2018",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdbRating": "6.9",
+          "cast": [
+            "Mike Colter",
+            "Simone Missick",
+            "Theo Rossi"
+          ],
+          "director": [],
+          "description": "Given superstrength and durability by a sabotaged experiment, a wrongly accused man escapes prison to become a superhero for hire."
+        },
+        {
           "id": "tt3475734",
           "type": "series",
           "name": "Agent Carter",
@@ -968,33 +995,6 @@
           "trailers": [
             {
               "source": "V13W9gQ_1GA",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt13622776",
-          "type": "series",
-          "name": "Ahsoka",
-          "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
-          "background": "https://images.metahub.space/background/medium/tt13622776/img",
-          "releaseInfo": "2023–",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Rosario Dawson",
-            "Natasha Liu Bordizzo",
-            "Mary Elizabeth Winstead"
-          ],
-          "director": [],
-          "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
-          "trailers": [
-            {
-              "source": "J_1EXWNETiI",
               "type": "Trailer"
             }
           ]
@@ -1031,33 +1031,6 @@
           ]
         },
         {
-          "id": "tt0383126",
-          "type": "series",
-          "name": "MythBusters",
-          "poster": "https://images.metahub.space/poster/medium/tt0383126/img",
-          "background": "https://images.metahub.space/background/medium/tt0383126/img",
-          "releaseInfo": "2003–2018",
-          "genres": [
-            "Documentary",
-            "Mystery",
-            "Reality-TV"
-          ],
-          "imdbRating": "7.8",
-          "cast": [
-            "Robert Lee",
-            "Jamie Hyneman",
-            "Adam Savage"
-          ],
-          "director": [],
-          "description": "MythBusters is a science entertainment television program created and produced by Australia's Beyond Television Productions for the Discovery Channel. The show's hosts, special effects experts Adam Savage and Jamie Hyneman, use elements of the scientific method to test the validity of rumors, myths, movie scenes, adages, Internet videos, and news stories.",
-          "trailers": [
-            {
-              "source": "Hy265SKypYk",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0278866",
           "type": "series",
           "name": "Kim Possible",
@@ -1077,35 +1050,6 @@
           ],
           "director": [],
           "description": "If there's danger or trouble, Kim Possible is there on the double to save the world from villains... and still make it home in time for cheerleading practice! Luckily, Kim has her sidekick Ron Stoppable and his pet naked mole-rat Rufus by her side."
-        },
-        {
-          "id": "tt10857164",
-          "type": "series",
-          "name": "Ms. Marvel",
-          "poster": "https://images.metahub.space/poster/medium/tt10857164/img",
-          "background": "https://images.metahub.space/background/medium/tt10857164/img",
-          "releaseInfo": "2022",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "6.2",
-          "cast": [
-            "Iman Vellani",
-            "Matt Lintz",
-            "Zenobia Shroff"
-          ],
-          "director": [
-            "Bisha K. Ali"
-          ],
-          "description": "A New Jersey teenager who adores the Avengers gains powers of her own.",
-          "trailers": [
-            {
-              "source": "m9EX0f6V11Y",
-              "type": "Trailer"
-            }
-          ]
         },
         {
           "id": "tt0799922",
@@ -1154,27 +1098,6 @@
           ]
         },
         {
-          "id": "tt0493093",
-          "type": "series",
-          "name": "Hannah Montana",
-          "poster": "https://images.metahub.space/poster/medium/tt0493093/img",
-          "background": "https://images.metahub.space/background/medium/tt0493093/img",
-          "releaseInfo": "2006–2011",
-          "genres": [
-            "Comedy",
-            "Family",
-            "Music"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Miley Cyrus",
-            "Emily Osment",
-            "Jason Earles"
-          ],
-          "director": [],
-          "description": "At home and school, she's Miley Stewart, a typical teenager, but when the lights go down and the curtain goes up, she emerges as the glamorous and talented Hannah Montana. Having the \"Best of Both Worlds\" is a complicated proposition, and keeping her identity under wraps leads Miley and her friends into some hilarious capers as she tries to balance her normal life with her rock star persona."
-        },
-        {
           "id": "tt1865769",
           "type": "series",
           "name": "Jessie",
@@ -1197,6 +1120,62 @@
           "trailers": [
             {
               "source": "L6vTO_Ui_TU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0383126",
+          "type": "series",
+          "name": "MythBusters",
+          "poster": "https://images.metahub.space/poster/medium/tt0383126/img",
+          "background": "https://images.metahub.space/background/medium/tt0383126/img",
+          "releaseInfo": "2003–2018",
+          "genres": [
+            "Documentary",
+            "Mystery",
+            "Reality-TV"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Robert Lee",
+            "Jamie Hyneman",
+            "Adam Savage"
+          ],
+          "director": [],
+          "description": "MythBusters is a science entertainment television program created and produced by Australia's Beyond Television Productions for the Discovery Channel. The show's hosts, special effects experts Adam Savage and Jamie Hyneman, use elements of the scientific method to test the validity of rumors, myths, movie scenes, adages, Internet videos, and news stories.",
+          "trailers": [
+            {
+              "source": "Hy265SKypYk",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt10857164",
+          "type": "series",
+          "name": "Ms. Marvel",
+          "poster": "https://images.metahub.space/poster/medium/tt10857164/img",
+          "background": "https://images.metahub.space/background/medium/tt10857164/img",
+          "releaseInfo": "2022",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "6.2",
+          "cast": [
+            "Iman Vellani",
+            "Matt Lintz",
+            "Zenobia Shroff"
+          ],
+          "director": [
+            "Bisha K. Ali"
+          ],
+          "description": "A New Jersey teenager who adores the Avengers gains powers of her own.",
+          "trailers": [
+            {
+              "source": "m9EX0f6V11Y",
               "type": "Trailer"
             }
           ]
@@ -1305,6 +1284,27 @@
           ],
           "director": [],
           "description": "Scrooge McDuck finds his hands full at home when nephews Huey, Dewey and Louie move to Duckburg. Joined by their loyal pals Launchpad McQuack, Gyro Gearloose and Mrs. Beakley, the DuckTales gang never fails to deliver a wealth of adventure. Get ready for a fortune of fun with DuckTales!"
+        },
+        {
+          "id": "tt0493093",
+          "type": "series",
+          "name": "Hannah Montana",
+          "poster": "https://images.metahub.space/poster/medium/tt0493093/img",
+          "background": "https://images.metahub.space/background/medium/tt0493093/img",
+          "releaseInfo": "2006–2011",
+          "genres": [
+            "Comedy",
+            "Family",
+            "Music"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Miley Cyrus",
+            "Emily Osment",
+            "Jason Earles"
+          ],
+          "director": [],
+          "description": "At home and school, she's Miley Stewart, a typical teenager, but when the lights go down and the curtain goes up, she emerges as the glamorous and talented Hannah Montana. Having the \"Best of Both Worlds\" is a complicated proposition, and keeping her identity under wraps leads Miley and her friends into some hilarious capers as she tries to balance her normal life with her rock star persona."
         },
         {
           "id": "tt0364774",
@@ -1510,33 +1510,6 @@
           "description": "Meet Zack and Cody, 11 year-old identical twins and the newest residents of Boston's swanky Tipton Hotel. Living in a suite with their mom Carey, the boys treat the Tipton like their own personal playground."
         },
         {
-          "id": "tt2455546",
-          "type": "series",
-          "name": "Avengers Assemble",
-          "poster": "https://images.metahub.space/poster/medium/tt2455546/img",
-          "background": "https://images.metahub.space/background/medium/tt2455546/img",
-          "releaseInfo": "2012–2019",
-          "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
-          ],
-          "imdbRating": "7.5",
-          "cast": [
-            "Roger Craig Smith",
-            "Troy Baker",
-            "Fred Tatasciore"
-          ],
-          "director": [],
-          "description": "The further adventures of the Marvel Universe's mightiest general membership superhero team. With an all-star roster consisting of Iron Man, Captain America, Thor, Hulk, Hawkeye, Falcon and, occasionally--when she feels like it and only when she feels like it--Black Widow, the Avengers are a team in the truest sense. The Avengers save the world from the biggest threats imaginable--threats no single super hero could withstand.",
-          "trailers": [
-            {
-              "source": "30Gy8Q8wQMo",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt2136138",
           "type": "series",
           "name": "Sofia the First",
@@ -1564,28 +1537,53 @@
           ]
         },
         {
-          "id": "tt0108783",
+          "id": "tt1415889",
           "type": "series",
-          "name": "Gargoyles",
-          "poster": "https://images.metahub.space/poster/medium/tt0108783/img",
-          "background": "https://images.metahub.space/background/medium/tt0108783/img",
-          "releaseInfo": "1994–1997",
+          "name": "Good Luck Charlie",
+          "poster": "https://images.metahub.space/poster/medium/tt1415889/img",
+          "background": "https://images.metahub.space/background/medium/tt1415889/img",
+          "releaseInfo": "2010–2014",
           "genres": [
-            "Animation",
-            "Action",
-            "Adventure"
+            "Comedy",
+            "Drama",
+            "Family"
           ],
-          "imdbRating": "8.1",
+          "imdbRating": "7.9",
           "cast": [
-            "Keith David",
-            "Salli Richardson-Whitfield",
-            "Jeff Bennett"
+            "Bridgit Mendler",
+            "Leigh-Allyn Baker",
+            "Bradley Steven Perry"
           ],
           "director": [],
-          "description": "In Scotland, 994 A.D. Goliath and his clan of gargoyles defend a medieval castle. In present day, David Xanatos buys the castle and moves it to New York City. When the castle is attacked the gargoyles are awakened from a 1000 year curse.",
+          "description": "The Duncans a European-American family in Colorado is adjusting to the surprise birth of their fourth child, Charlie. When parents Amy and Bob return to work they put their latest addition in the care of her three older siblings, PJ, Teddy, and Gabe. Teens PJ and Teddy and tween brother Gabe are typical kids -- that is, until their mother has another baby. The arrival of their new sister completely upends the entire household. When their mother heads back to work after Charlie's birth, it's up to the kids and their dad to keep the home fires burning -- and to keep Charlie out of trouble as she learns to sit up, crawl, walk and run. Teddy, as the older sister, makes a personalized video diary for Charlie, in each episode adding a nugget of wisdom for her baby sibling.",
           "trailers": [
             {
-              "source": "iNGdN4YRnsM",
+              "source": "fZTQPEcNvCE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt3487356",
+          "type": "series",
+          "name": "Black-ish",
+          "poster": "https://images.metahub.space/poster/medium/tt3487356/img",
+          "background": "https://images.metahub.space/background/medium/tt3487356/img",
+          "releaseInfo": "2014–2022",
+          "genres": [
+            "Comedy"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Anthony Anderson",
+            "Tracee Ellis Ross",
+            "Marcus Scribner"
+          ],
+          "director": [],
+          "description": "A family man struggles to gain a sense of cultural identity while raising his kids in a predominantly white, upper-middle-class neighborhood.",
+          "trailers": [
+            {
+              "source": "f2oHMze7RwY",
               "type": "Trailer"
             }
           ]

@@ -56,12 +56,95 @@
       ]
     },
     {
-      "id": "tt0364845",
+      "id": "tt11041332",
       "type": "series",
-      "name": "NCIS",
-      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
-      "background": "https://images.metahub.space/background/medium/tt0364845/img",
-      "releaseInfo": "2003–",
+      "name": "Yellowjackets",
+      "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+      "background": "https://images.metahub.space/background/medium/tt11041332/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Melanie Lynskey",
+        "Sophie Nélisse",
+        "Jasmin Savoy Brown"
+      ],
+      "director": [],
+      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "trailers": [
+        {
+          "source": "Axx9Qhct49w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+      "background": "https://images.metahub.space/background/medium/tt16358384/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Sylvester Stallone",
+        "Andrea Savage",
+        "Martin Starr",
+        "Jay Will"
+      ],
+      "director": [
+        "Taylor Sheridan"
+      ],
+      "description": "After twenty-five years in prison, a New York mobster is sent to build an empire in Oklahoma.",
+      "trailers": [
+        {
+          "source": "aaQSScwZPbA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31510819",
+      "type": "series",
+      "name": "MobLand",
+      "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+      "background": "https://images.metahub.space/background/medium/tt31510819/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Tom Hardy",
+        "Pierce Brosnan",
+        "Paddy Considine"
+      ],
+      "director": [],
+      "description": "A fixer is caught in the middle as two London crime families go to war.",
+      "trailers": [
+        {
+          "source": "qKGgw7Ob5f4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13875494",
+      "type": "series",
+      "name": "Tracker",
+      "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
+      "background": "https://images.metahub.space/background/medium/tt13875494/img",
+      "releaseInfo": "2024–",
       "genres": [
         "Action",
         "Crime",
@@ -69,15 +152,69 @@
       ],
       "imdbRating": "7.6",
       "cast": [
-        "Sean Murray",
-        "David McCallum",
-        "Mark Harmon"
+        "Justin Hartley",
+        "Fiona Rene",
+        "Chris Lee"
       ],
       "director": [],
-      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+      "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
       "trailers": [
         {
-          "source": "BhtDgn31XZo",
+          "source": "Hw6RlFyPbNM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36849871",
+      "type": "series",
+      "name": "Marshals",
+      "poster": "https://images.metahub.space/poster/medium/tt36849871/img",
+      "background": "https://images.metahub.space/background/medium/tt36849871/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Luke Grimes",
+        "Ash Santos",
+        "Logan Marshall-Green"
+      ],
+      "director": [],
+      "description": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
+      "trailers": [
+        {
+          "source": "FGKuQa6ulEQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11712058",
+      "type": "series",
+      "name": "Mayor of Kingstown",
+      "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
+      "background": "https://images.metahub.space/background/medium/tt11712058/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Jeremy Renner",
+        "Hugh Dillon",
+        "Tobi Bamtefa"
+      ],
+      "director": [],
+      "description": "In a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the police, criminals, inmates, prison guards and politicians in a city completely dependent on prisons and the prisoners they contain.",
+      "trailers": [
+        {
+          "source": "VkQzvwxOp0s",
           "type": "Trailer"
         }
       ]
@@ -104,54 +241,27 @@
       "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
     },
     {
-      "id": "tt3121722",
+      "id": "tt0121955",
       "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
-      "background": "https://images.metahub.space/background/medium/tt3121722/img",
-      "releaseInfo": "2013–",
+      "name": "South Park",
+      "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+      "background": "https://images.metahub.space/background/medium/tt0121955/img",
+      "releaseInfo": "1997–",
       "genres": [
         "Animation",
-        "Adventure",
         "Comedy"
       ],
-      "imdbRating": "7.0",
+      "imdbRating": "8.3",
       "cast": [
-        "Ron Pardo",
-        "Lilly Noelle Bartlam",
-        "Justin Paul Kelly"
+        "Trey Parker",
+        "Matt Stone",
+        "Isaac Hayes"
       ],
       "director": [],
-      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+      "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
       "trailers": [
         {
-          "source": "L7jRlusWNzg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt11379026",
-      "type": "series",
-      "name": "Ghosts",
-      "poster": "https://images.metahub.space/poster/medium/tt11379026/img",
-      "background": "https://images.metahub.space/background/medium/tt11379026/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Comedy",
-        "Fantasy"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Rose McIver",
-        "Utkarsh Ambudkar",
-        "Brandon Scott Jones"
-      ],
-      "director": [],
-      "description": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
-      "trailers": [
-        {
-          "source": "kaOCCmwAhGc",
+          "source": "uLrlLDLJpMo",
           "type": "Trailer"
         }
       ]
@@ -211,57 +321,28 @@
       ]
     },
     {
-      "id": "tt0121955",
+      "id": "tt0364845",
       "type": "series",
-      "name": "South Park",
-      "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
-      "background": "https://images.metahub.space/background/medium/tt0121955/img",
-      "releaseInfo": "1997–",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Trey Parker",
-        "Matt Stone",
-        "Isaac Hayes"
-      ],
-      "director": [],
-      "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-      "trailers": [
-        {
-          "source": "uLrlLDLJpMo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
-      "background": "https://images.metahub.space/background/medium/tt16358384/img",
-      "releaseInfo": "2022–",
+      "name": "NCIS",
+      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+      "background": "https://images.metahub.space/background/medium/tt0364845/img",
+      "releaseInfo": "2003–",
       "genres": [
         "Action",
         "Crime",
         "Drama"
       ],
-      "imdbRating": "8.3",
+      "imdbRating": "7.6",
       "cast": [
-        "Sylvester Stallone",
-        "Andrea Savage",
-        "Martin Starr",
-        "Jay Will"
+        "Sean Murray",
+        "David McCallum",
+        "Mark Harmon"
       ],
-      "director": [
-        "Taylor Sheridan"
-      ],
-      "description": "After twenty-five years in prison, a New York mobster is sent to build an empire in Oklahoma.",
+      "director": [],
+      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
       "trailers": [
         {
-          "source": "aaQSScwZPbA",
+          "source": "BhtDgn31XZo",
           "type": "Trailer"
         }
       ]
@@ -372,59 +453,6 @@
       "description": "The show follows Crime Scene Investigators working for the Miami-Dade Police Department as they use physical evidence, similar to their Las Vegas counterparts, to solve grisly murders. The series mixes deduction, gritty subject matter, and character-driven drama in the same vein as the original series in the CSI franchise, except that the Miami CSIs are cops first, scientists second."
     },
     {
-      "id": "tt31510819",
-      "type": "series",
-      "name": "MobLand",
-      "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
-      "background": "https://images.metahub.space/background/medium/tt31510819/img",
-      "releaseInfo": "2025–",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Tom Hardy",
-        "Pierce Brosnan",
-        "Paddy Considine"
-      ],
-      "director": [],
-      "description": "A fixer is caught in the middle as two London crime families go to war.",
-      "trailers": [
-        {
-          "source": "qKGgw7Ob5f4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3514324",
-      "type": "series",
-      "name": "Scorpion",
-      "poster": "https://images.metahub.space/poster/medium/tt3514324/img",
-      "background": "https://images.metahub.space/background/medium/tt3514324/img",
-      "releaseInfo": "2014–2018",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Elyes Gabel",
-        "Katharine McPhee",
-        "Eddie Kaye Thomas"
-      ],
-      "director": [],
-      "description": "Eccentric genius Walter O’Brien and his team of brilliant misfits comprise the last line of defense against complex, high-tech threats of the modern age. As Homeland Security’s new think tank, O’Brien’s “Scorpion” team includes Toby Curtis, an expert behaviorist who can read anyone; Happy Quinn, a mechanical prodigy; and Sylvester Dodd, a statistics guru.",
-      "trailers": [
-        {
-          "source": "U402uMSRq1g",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0098936",
       "type": "series",
       "name": "Twin Peaks",
@@ -506,28 +534,55 @@
       ]
     },
     {
-      "id": "tt1604099",
+      "id": "tt3514324",
       "type": "series",
-      "name": "Victorious",
-      "poster": "https://images.metahub.space/poster/medium/tt1604099/img",
-      "background": "https://images.metahub.space/background/medium/tt1604099/img",
-      "releaseInfo": "2010–2013",
+      "name": "Scorpion",
+      "poster": "https://images.metahub.space/poster/medium/tt3514324/img",
+      "background": "https://images.metahub.space/background/medium/tt3514324/img",
+      "releaseInfo": "2014–2018",
       "genres": [
-        "Comedy",
-        "Family",
-        "Music"
+        "Action",
+        "Crime",
+        "Drama"
       ],
       "imdbRating": "8.2",
       "cast": [
-        "Victoria Justice",
-        "Leon Thomas III",
-        "Matt Bennett"
+        "Elyes Gabel",
+        "Katharine McPhee",
+        "Eddie Kaye Thomas"
       ],
       "director": [],
-      "description": "Aspiring singer Tori Vega navigates life while attending a performing arts high school called Hollywood Arts.",
+      "description": "Eccentric genius Walter O’Brien and his team of brilliant misfits comprise the last line of defense against complex, high-tech threats of the modern age. As Homeland Security’s new think tank, O’Brien’s “Scorpion” team includes Toby Curtis, an expert behaviorist who can read anyone; Happy Quinn, a mechanical prodigy; and Sylvester Dodd, a statistics guru.",
       "trailers": [
         {
-          "source": "XwoSe9OfM9Y",
+          "source": "U402uMSRq1g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6473344",
+      "type": "series",
+      "name": "SEAL Team",
+      "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
+      "background": "https://images.metahub.space/background/medium/tt6473344/img",
+      "releaseInfo": "2017–2024",
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "David Boreanaz",
+        "Neil Brown Jr.",
+        "A.J. Buckley"
+      ],
+      "director": [],
+      "description": "Military drama following the professional and personal lives of the most elite unit of Navy SEALs as they train, plan and execute the most dangerous, high stakes missions our country can ask of them.",
+      "trailers": [
+        {
+          "source": "3k9o6y-wjMg",
           "type": "Trailer"
         }
       ]
@@ -552,6 +607,27 @@
       ],
       "director": [],
       "description": "Space. The Final Frontier. The U.S.S. Enterprise embarks on a five year mission to explore the galaxy. The Enterprise is under the command of Captain James T. Kirk with First Officer Mr. Spock, from the planet Vulcan. With a determined crew, the Enterprise encounters Klingons, Romulans, time paradoxes, tribbles and genetic supermen led by Khan Noonian Singh. Their mission is to explore strange new worlds, to seek new life and new civilizations, and to boldly go where no man has gone before."
+    },
+    {
+      "id": "tt0366005",
+      "type": "series",
+      "name": "Danny Phantom",
+      "poster": "https://images.metahub.space/poster/medium/tt0366005/img",
+      "background": "https://images.metahub.space/background/medium/tt0366005/img",
+      "releaseInfo": "2003–2007",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "David Kaufman",
+        "Rickey D'Shon Collins",
+        "Grey DeLisle"
+      ],
+      "director": [],
+      "description": "Danny Fenton was once your typical kid until he accidentally blew up his parents' laboratory and became ghost-hunting superhero Danny Phantom. Now half-ghost, Danny's picked up paranormal powers, but only his sister, Jazz, and best friends, Samantha and Tucker, know his secret. Danny's busy fighting ghosts, saving Casper High and hiding his new identity all while trying to graduate."
     },
     {
       "id": "tt1595859",
@@ -602,28 +678,28 @@
       "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe."
     },
     {
-      "id": "tt6473344",
+      "id": "tt1604099",
       "type": "series",
-      "name": "SEAL Team",
-      "poster": "https://images.metahub.space/poster/medium/tt6473344/img",
-      "background": "https://images.metahub.space/background/medium/tt6473344/img",
-      "releaseInfo": "2017–2024",
+      "name": "Victorious",
+      "poster": "https://images.metahub.space/poster/medium/tt1604099/img",
+      "background": "https://images.metahub.space/background/medium/tt1604099/img",
+      "releaseInfo": "2010–2013",
       "genres": [
-        "Action",
-        "Drama",
-        "War"
+        "Comedy",
+        "Family",
+        "Music"
       ],
-      "imdbRating": "8.0",
+      "imdbRating": "8.2",
       "cast": [
-        "David Boreanaz",
-        "Neil Brown Jr.",
-        "A.J. Buckley"
+        "Victoria Justice",
+        "Leon Thomas III",
+        "Matt Bennett"
       ],
       "director": [],
-      "description": "Military drama following the professional and personal lives of the most elite unit of Navy SEALs as they train, plan and execute the most dangerous, high stakes missions our country can ask of them.",
+      "description": "Aspiring singer Tori Vega navigates life while attending a performing arts high school called Hollywood Arts.",
       "trailers": [
         {
-          "source": "3k9o6y-wjMg",
+          "source": "XwoSe9OfM9Y",
           "type": "Trailer"
         }
       ]
@@ -656,47 +732,28 @@
       ]
     },
     {
-      "id": "tt0366005",
+      "id": "tt3121722",
       "type": "series",
-      "name": "Danny Phantom",
-      "poster": "https://images.metahub.space/poster/medium/tt0366005/img",
-      "background": "https://images.metahub.space/background/medium/tt0366005/img",
-      "releaseInfo": "2003–2007",
+      "name": "PAW Patrol",
+      "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
+      "background": "https://images.metahub.space/background/medium/tt3121722/img",
+      "releaseInfo": "2013–",
       "genres": [
         "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "David Kaufman",
-        "Rickey D'Shon Collins",
-        "Grey DeLisle"
-      ],
-      "director": [],
-      "description": "Danny Fenton was once your typical kid until he accidentally blew up his parents' laboratory and became ghost-hunting superhero Danny Phantom. Now half-ghost, Danny's picked up paranormal powers, but only his sister, Jazz, and best friends, Samantha and Tucker, know his secret. Danny's busy fighting ghosts, saving Casper High and hiding his new identity all while trying to graduate."
-    },
-    {
-      "id": "tt0106004",
-      "type": "series",
-      "name": "Frasier",
-      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
-      "background": "https://images.metahub.space/background/medium/tt0106004/img",
-      "releaseInfo": "1993–2004",
-      "genres": [
+        "Adventure",
         "Comedy"
       ],
-      "imdbRating": "7.7",
+      "imdbRating": "7.0",
       "cast": [
-        "Kelsey Grammer",
-        "Jane Leeves",
-        "David Hyde Pierce"
+        "Ron Pardo",
+        "Lilly Noelle Bartlam",
+        "Justin Paul Kelly"
       ],
       "director": [],
-      "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty.",
+      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
       "trailers": [
         {
-          "source": "d6rIzxICCio",
+          "source": "L7jRlusWNzg",
           "type": "Trailer"
         }
       ]
@@ -817,33 +874,6 @@
       ]
     },
     {
-      "id": "tt0112178",
-      "type": "series",
-      "name": "Star Trek: Voyager",
-      "poster": "https://images.metahub.space/poster/medium/tt0112178/img",
-      "background": "https://images.metahub.space/background/medium/tt0112178/img",
-      "releaseInfo": "1995–2001",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "Kate Mulgrew",
-        "Robert Beltran",
-        "Roxann Dawson"
-      ],
-      "director": [],
-      "description": "Pulled to the far side of the galaxy, where the Federation is 75 years away at maximum warp speed, a Starfleet ship must cooperate with Maquis rebels to find a way home.",
-      "trailers": [
-        {
-          "source": "b1PX9E2RsgU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0235918",
       "type": "series",
       "name": "The Fairly OddParents",
@@ -885,6 +915,58 @@
       "trailers": [
         {
           "source": "_raEUMLL-ZI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0106004",
+      "type": "series",
+      "name": "Frasier",
+      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+      "background": "https://images.metahub.space/background/medium/tt0106004/img",
+      "releaseInfo": "1993–2004",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Kelsey Grammer",
+        "Jane Leeves",
+        "David Hyde Pierce"
+      ],
+      "director": [],
+      "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty.",
+      "trailers": [
+        {
+          "source": "d6rIzxICCio",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0426769",
+      "type": "series",
+      "name": "Peppa Pig",
+      "poster": "https://images.metahub.space/poster/medium/tt0426769/img",
+      "background": "https://images.metahub.space/background/medium/tt0426769/img",
+      "releaseInfo": "2004–",
+      "genres": [
+        "Animation",
+        "Short",
+        "Adventure"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "John Sparkes",
+        "Morwenna Banks",
+        "Oliver May"
+      ],
+      "director": [],
+      "description": "A little pig enjoys everyday adventures with her family and friends.",
+      "trailers": [
+        {
+          "source": "1dLn60P4ncI",
           "type": "Trailer"
         }
       ]
@@ -944,28 +1026,55 @@
       ]
     },
     {
-      "id": "tt11041332",
+      "id": "tt0112178",
       "type": "series",
-      "name": "Yellowjackets",
-      "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
-      "background": "https://images.metahub.space/background/medium/tt11041332/img",
-      "releaseInfo": "2021–",
+      "name": "Star Trek: Voyager",
+      "poster": "https://images.metahub.space/poster/medium/tt0112178/img",
+      "background": "https://images.metahub.space/background/medium/tt0112178/img",
+      "releaseInfo": "1995–2001",
       "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
+        "Action",
+        "Adventure",
+        "Drama"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "7.8",
       "cast": [
-        "Melanie Lynskey",
-        "Sophie Nélisse",
-        "Jasmin Savoy Brown"
+        "Kate Mulgrew",
+        "Robert Beltran",
+        "Roxann Dawson"
       ],
       "director": [],
-      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "description": "Pulled to the far side of the galaxy, where the Federation is 75 years away at maximum warp speed, a Starfleet ship must cooperate with Maquis rebels to find a way home.",
       "trailers": [
         {
-          "source": "Axx9Qhct49w",
+          "source": "b1PX9E2RsgU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0439100",
+      "type": "series",
+      "name": "Weeds",
+      "poster": "https://images.metahub.space/poster/medium/tt0439100/img",
+      "background": "https://images.metahub.space/background/medium/tt0439100/img",
+      "releaseInfo": "2005–2012",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Mary-Louise Parker",
+        "Hunter Parrish",
+        "Alexander Gould"
+      ],
+      "director": [],
+      "description": "After the unexpected death of her husband, a suburban mom resorts to selling weed to support her family.",
+      "trailers": [
+        {
+          "source": "qZDIH2gbJMM",
           "type": "Trailer"
         }
       ]
@@ -1019,113 +1128,6 @@
       "description": "He's everyone's favorite action hero... but he's a hero with a difference. Angus MacGyver is a secret agent whose wits are his deadliest weapon. Armed with only a knapsack filled with everyday items he picks up along the way, he improvises his way out of every peril the bad guys throw at him. Making a bomb out of chewing gum? Fixing a speeding car's brakes... while he's riding in it? Using soda pop to cook up tear gas? That's all in a day's adventures for MacGyver. He's part Boy Scout, part genius. And all hero."
     },
     {
-      "id": "tt0426769",
-      "type": "series",
-      "name": "Peppa Pig",
-      "poster": "https://images.metahub.space/poster/medium/tt0426769/img",
-      "background": "https://images.metahub.space/background/medium/tt0426769/img",
-      "releaseInfo": "2004–",
-      "genres": [
-        "Animation",
-        "Short",
-        "Adventure"
-      ],
-      "imdbRating": "6.5",
-      "cast": [
-        "John Sparkes",
-        "Morwenna Banks",
-        "Oliver May"
-      ],
-      "director": [],
-      "description": "A little pig enjoys everyday adventures with her family and friends.",
-      "trailers": [
-        {
-          "source": "1dLn60P4ncI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1442462",
-      "type": "series",
-      "name": "The Good Wife",
-      "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
-      "background": "https://images.metahub.space/background/medium/tt1442462/img",
-      "releaseInfo": "2009–2016",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Julianna Margulies",
-        "Chris Noth",
-        "Josh Charles"
-      ],
-      "director": [],
-      "description": "Alicia Florrick boldly assumes full responsibility for her family and re-enters the workforce after her husband's very public sex and political corruption scandal lands him in jail.",
-      "trailers": [
-        {
-          "source": "bybDgWgp-Vo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0904208",
-      "type": "series",
-      "name": "Californication",
-      "poster": "https://images.metahub.space/poster/medium/tt0904208/img",
-      "background": "https://images.metahub.space/background/medium/tt0904208/img",
-      "releaseInfo": "2007–2014",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "David Duchovny",
-        "Natascha McElhone",
-        "Evan Handler"
-      ],
-      "director": [],
-      "description": "A self-loathing, alcoholic writer attempts to repair his damaged relationships with his daughter and her mother while combating sex addiction, a budding drug problem, and the seeming inability to avoid making bad decisions.",
-      "trailers": [
-        {
-          "source": "gQ7yaQhXJAI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0439100",
-      "type": "series",
-      "name": "Weeds",
-      "poster": "https://images.metahub.space/poster/medium/tt0439100/img",
-      "background": "https://images.metahub.space/background/medium/tt0439100/img",
-      "releaseInfo": "2005–2012",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Mary-Louise Parker",
-        "Hunter Parrish",
-        "Alexander Gould"
-      ],
-      "director": [],
-      "description": "After the unexpected death of her husband, a suburban mom resorts to selling weed to support her family.",
-      "trailers": [
-        {
-          "source": "qZDIH2gbJMM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0098749",
       "type": "series",
       "name": "Beverly Hills, 90210",
@@ -1173,25 +1175,31 @@
       "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings."
     },
     {
-      "id": "tt0112022",
+      "id": "tt1442462",
       "type": "series",
-      "name": "JAG",
-      "poster": "https://images.metahub.space/poster/medium/tt0112022/img",
-      "background": "https://images.metahub.space/background/medium/tt0112022/img",
-      "releaseInfo": "1995–2005",
+      "name": "The Good Wife",
+      "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
+      "background": "https://images.metahub.space/background/medium/tt1442462/img",
+      "releaseInfo": "2009–2016",
       "genres": [
-        "Action",
         "Crime",
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "7.6",
       "cast": [
-        "David James Elliott",
-        "Catherine Bell",
-        "Patrick Labyorteaux"
+        "Julianna Margulies",
+        "Chris Noth",
+        "Josh Charles"
       ],
       "director": [],
-      "description": "Harmon \"Harm\" Rabb Jr. is a former pilot turned lawyer working for the military's JAG (Judge Advocate General) division, the elite legal wing of officers that prosecutes and defends those accused of military-related crimes. He works closely with Lt. Col. Sarah Mackenzie, and together they do what needs to be done to find the truth."
+      "description": "Alicia Florrick boldly assumes full responsibility for her family and re-enters the workforce after her husband's very public sex and political corruption scandal lands him in jail.",
+      "trailers": [
+        {
+          "source": "bybDgWgp-Vo",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt8806524",
@@ -1246,6 +1254,32 @@
       "trailers": [
         {
           "source": "NEKpuyOj4kI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0904208",
+      "type": "series",
+      "name": "Californication",
+      "poster": "https://images.metahub.space/poster/medium/tt0904208/img",
+      "background": "https://images.metahub.space/background/medium/tt0904208/img",
+      "releaseInfo": "2007–2014",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "David Duchovny",
+        "Natascha McElhone",
+        "Evan Handler"
+      ],
+      "director": [],
+      "description": "A self-loathing, alcoholic writer attempts to repair his damaged relationships with his daughter and her mother while combating sex addiction, a budding drug problem, and the seeming inability to avoid making bad decisions.",
+      "trailers": [
+        {
+          "source": "gQ7yaQhXJAI",
           "type": "Trailer"
         }
       ]
@@ -1385,27 +1419,28 @@
       ]
     },
     {
-      "id": "tt1837576",
+      "id": "tt14186672",
       "type": "series",
-      "name": "Scandal",
-      "poster": "https://images.metahub.space/poster/medium/tt1837576/img",
-      "background": "https://images.metahub.space/background/medium/tt1837576/img",
-      "releaseInfo": "2012–2018",
+      "name": "Landman",
+      "poster": "https://images.metahub.space/poster/medium/tt14186672/img",
+      "background": "https://images.metahub.space/background/medium/tt14186672/img",
+      "releaseInfo": "2024–",
       "genres": [
+        "Crime",
         "Drama",
-        "Thriller"
+        "Western"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "8.2",
       "cast": [
-        "Kerry Washington",
-        "Darby Stanchfield",
-        "Katie Lowes"
+        "Billy Bob Thornton",
+        "Ali Larter",
+        "Demi Moore"
       ],
       "director": [],
-      "description": "Everyone has secrets and Olivia Pope has dedicated her life to protecting and defending the public images of the elite by keeping those secrets under wraps. Pope and her team are at the top of their game when it comes to getting the job done for their clients, but it becomes apparent that these \"gladiators in suits,\" who specialize in fixing the lives of other people, have trouble fixing those closest at hand -- their own.",
+      "description": "Set in the proverbial boomtowns of West-Texas and a modern-day tale of fortune-seeking in the world of oil rigs, the series is an upstairs/downstairs story of roughnecks and wildcat billionaires that are fueling a boom so big it’s reshaping our climate, our economy and our geopolitics.",
       "trailers": [
         {
-          "source": "PhOR6DIS_Ho",
+          "source": "wXzhEhCOlnM",
           "type": "Trailer"
         }
       ]
@@ -1430,6 +1465,27 @@
       ],
       "director": [],
       "description": "Allison Dubois works in the District Attorney’s office using her natural intuition about people and her ability to communicate with the dead to help to solve crimes. Her dreams often give her clues to the whereabouts of missing people."
+    },
+    {
+      "id": "tt0112022",
+      "type": "series",
+      "name": "JAG",
+      "poster": "https://images.metahub.space/poster/medium/tt0112022/img",
+      "background": "https://images.metahub.space/background/medium/tt0112022/img",
+      "releaseInfo": "1995–2005",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "David James Elliott",
+        "Catherine Bell",
+        "Patrick Labyorteaux"
+      ],
+      "director": [],
+      "description": "Harmon \"Harm\" Rabb Jr. is a former pilot turned lawyer working for the military's JAG (Judge Advocate General) division, the elite legal wing of officers that prosecutes and defends those accused of military-related crimes. He works closely with Lt. Col. Sarah Mackenzie, and together they do what needs to be done to find the truth."
     },
     {
       "id": "tt0244365",
@@ -1497,60 +1553,6 @@
       ],
       "director": [],
       "description": "Life’s good for deliveryman Doug Heffernan, until his newly widowed father-in-law, Arthur, moves in with him and his wife Carrie. Doug is no longer the king of his domain, and instead of having a big screen television in his recently renovated basement, he now has a crazy old man."
-    },
-    {
-      "id": "tt11712058",
-      "type": "series",
-      "name": "Mayor of Kingstown",
-      "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
-      "background": "https://images.metahub.space/background/medium/tt11712058/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Jeremy Renner",
-        "Hugh Dillon",
-        "Tobi Bamtefa"
-      ],
-      "director": [],
-      "description": "In a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the police, criminals, inmates, prison guards and politicians in a city completely dependent on prisons and the prisoners they contain.",
-      "trailers": [
-        {
-          "source": "VkQzvwxOp0s",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt14186672",
-      "type": "series",
-      "name": "Landman",
-      "poster": "https://images.metahub.space/poster/medium/tt14186672/img",
-      "background": "https://images.metahub.space/background/medium/tt14186672/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Western"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Billy Bob Thornton",
-        "Ali Larter",
-        "Demi Moore"
-      ],
-      "director": [],
-      "description": "Set in the proverbial boomtowns of West-Texas and a modern-day tale of fortune-seeking in the world of oil rigs, the series is an upstairs/downstairs story of roughnecks and wildcat billionaires that are fueling a boom so big it’s reshaping our climate, our economy and our geopolitics.",
-      "trailers": [
-        {
-          "source": "wXzhEhCOlnM",
-          "type": "Trailer"
-        }
-      ]
     }
   ]
 }

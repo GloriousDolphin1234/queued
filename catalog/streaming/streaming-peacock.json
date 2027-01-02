@@ -1,33 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0460681",
-      "type": "series",
-      "name": "Supernatural",
-      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
-      "background": "https://images.metahub.space/background/medium/tt0460681/img",
-      "releaseInfo": "2005–2020",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Jared Padalecki",
-        "Jensen Ackles",
-        "Jim Beaver"
-      ],
-      "director": [],
-      "description": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way.",
-      "trailers": [
-        {
-          "source": "yy96yJjkvjo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0203259",
       "type": "series",
       "name": "Law & Order: Special Victims Unit",
@@ -50,6 +23,59 @@
       "trailers": [
         {
           "source": "O53wYUc_fA4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2261391",
+      "type": "series",
+      "name": "Chicago Fire",
+      "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
+      "background": "https://images.metahub.space/background/medium/tt2261391/img",
+      "releaseInfo": "2012–",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Taylor Kinney",
+        "Christian Stolte",
+        "Joe Minoso"
+      ],
+      "director": [],
+      "description": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite who forge headfirst into danger when everyone else is running the other way and whose actions make the difference between life and death.",
+      "trailers": [
+        {
+          "source": "IIeSDILTE5M",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0460681",
+      "type": "series",
+      "name": "Supernatural",
+      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+      "background": "https://images.metahub.space/background/medium/tt0460681/img",
+      "releaseInfo": "2005–2020",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Jared Padalecki",
+        "Jensen Ackles",
+        "Jim Beaver"
+      ],
+      "director": [],
+      "description": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way.",
+      "trailers": [
+        {
+          "source": "yy96yJjkvjo",
           "type": "Trailer"
         }
       ]
@@ -266,27 +292,28 @@
       ]
     },
     {
-      "id": "tt2261391",
+      "id": "tt0098844",
       "type": "series",
-      "name": "Chicago Fire",
-      "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
-      "background": "https://images.metahub.space/background/medium/tt2261391/img",
-      "releaseInfo": "2012–",
+      "name": "Law & Order",
+      "poster": "https://images.metahub.space/poster/medium/tt0098844/img",
+      "background": "https://images.metahub.space/background/medium/tt0098844/img",
+      "releaseInfo": "1990–",
       "genres": [
-        "Action",
-        "Drama"
+        "Crime",
+        "Drama",
+        "Mystery"
       ],
-      "imdbRating": "8.4",
+      "imdbRating": "7.3",
       "cast": [
-        "Taylor Kinney",
-        "Christian Stolte",
-        "Joe Minoso"
+        "Jerry Orbach",
+        "Jesse L. Martin",
+        "Dennis Farina"
       ],
       "director": [],
-      "description": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite who forge headfirst into danger when everyone else is running the other way and whose actions make the difference between life and death.",
+      "description": "New York crimes are followed from the police investigation to the courtroom.",
       "trailers": [
         {
-          "source": "IIeSDILTE5M",
+          "source": "RzN8cPlcMTU",
           "type": "Trailer"
         }
       ]
@@ -338,33 +365,6 @@
       ],
       "director": [],
       "description": "Three sisters (Prue, Piper and Phoebe) reunite and unlock their powers to become the Charmed Ones, the most powerful good witches of all time, whose prophesied destiny is to protect innocent lives from evil beings such as demons and warlocks. Each sister possesses unique magical powers that grow and evolve, while they attempt to maintain normal lives in modern day San Francisco."
-    },
-    {
-      "id": "tt0098844",
-      "type": "series",
-      "name": "Law & Order",
-      "poster": "https://images.metahub.space/poster/medium/tt0098844/img",
-      "background": "https://images.metahub.space/background/medium/tt0098844/img",
-      "releaseInfo": "1990–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.3",
-      "cast": [
-        "Jerry Orbach",
-        "Jesse L. Martin",
-        "Dennis Farina"
-      ],
-      "director": [],
-      "description": "New York crimes are followed from the police investigation to the courtroom.",
-      "trailers": [
-        {
-          "source": "RzN8cPlcMTU",
-          "type": "Trailer"
-        }
-      ]
     },
     {
       "id": "tt1839578",
@@ -446,57 +446,6 @@
       ]
     },
     {
-      "id": "tt1266020",
-      "type": "series",
-      "name": "Parks and Recreation",
-      "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
-      "background": "https://images.metahub.space/background/medium/tt1266020/img",
-      "releaseInfo": "2009–2015",
-      "genres": [
-        "Comedy"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Amy Poehler",
-        "Jim O'Heir",
-        "Nick Offerman"
-      ],
-      "director": [],
-      "description": "In an attempt to beautify her town — and advance her career — Leslie Knope, a mid-level bureaucrat in the Parks and Recreation Department of Pawnee, Indiana, takes on bureaucrats, cranky neighbors, and single-issue fanatics whose weapons are lawsuits, the jumble of city codes, and the democratic process she loves so much.",
-      "trailers": [
-        {
-          "source": "5IZWeAwdJ-s",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1826940",
-      "type": "series",
-      "name": "New Girl",
-      "poster": "https://images.metahub.space/poster/medium/tt1826940/img",
-      "background": "https://images.metahub.space/background/medium/tt1826940/img",
-      "releaseInfo": "2011–2018",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Zooey Deschanel",
-        "Jake Johnson",
-        "Max Greenfield"
-      ],
-      "director": [],
-      "description": "Jessica Day is an offbeat and adorable girl in her late 20s who, after a bad breakup, moves in with three single guys. Goofy, positive, vulnerable and honest to a fault, Jess has faith in people, even when she shouldn't. Although she's dorky and awkward, she's comfortable in her own skin. More prone to friendships with women, she's not used to hanging with the boys—especially at home.",
-      "trailers": [
-        {
-          "source": "0U1v971lit8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt4655480",
       "type": "series",
       "name": "Chicago Med",
@@ -544,6 +493,33 @@
       "trailers": [
         {
           "source": "8ZOHmz3bfAI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0275140",
+      "type": "series",
+      "name": "Law & Order: Criminal Intent",
+      "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
+      "background": "https://images.metahub.space/background/medium/tt0275140/img",
+      "releaseInfo": "2001–2011",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Kathryn Erbe",
+        "Vincent D'Onofrio",
+        "Jamey Sheridan"
+      ],
+      "director": [],
+      "description": "The third installment of the “Law & Order” franchise takes viewers deep into the minds of its criminals while following the intense psychological approaches the Major Case Squad uses to solve its crimes.",
+      "trailers": [
+        {
+          "source": "75IXY062Iqw",
           "type": "Trailer"
         }
       ]
@@ -603,6 +579,57 @@
       ]
     },
     {
+      "id": "tt1266020",
+      "type": "series",
+      "name": "Parks and Recreation",
+      "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
+      "background": "https://images.metahub.space/background/medium/tt1266020/img",
+      "releaseInfo": "2009–2015",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Amy Poehler",
+        "Jim O'Heir",
+        "Nick Offerman"
+      ],
+      "director": [],
+      "description": "In an attempt to beautify her town — and advance her career — Leslie Knope, a mid-level bureaucrat in the Parks and Recreation Department of Pawnee, Indiana, takes on bureaucrats, cranky neighbors, and single-issue fanatics whose weapons are lawsuits, the jumble of city codes, and the democratic process she loves so much.",
+      "trailers": [
+        {
+          "source": "5IZWeAwdJ-s",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1826940",
+      "type": "series",
+      "name": "New Girl",
+      "poster": "https://images.metahub.space/poster/medium/tt1826940/img",
+      "background": "https://images.metahub.space/background/medium/tt1826940/img",
+      "releaseInfo": "2011–2018",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Zooey Deschanel",
+        "Jake Johnson",
+        "Max Greenfield"
+      ],
+      "director": [],
+      "description": "Jessica Day is an offbeat and adorable girl in her late 20s who, after a bad breakup, moves in with three single guys. Goofy, positive, vulnerable and honest to a fault, Jess has faith in people, even when she shouldn't. Although she's dorky and awkward, she's comfortable in her own skin. More prone to friendships with women, she's not used to hanging with the boys—especially at home.",
+      "trailers": [
+        {
+          "source": "0U1v971lit8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0165598",
       "type": "series",
       "name": "That '70s Show",
@@ -625,33 +652,6 @@
       "trailers": [
         {
           "source": "b1za7d3KvHw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0275140",
-      "type": "series",
-      "name": "Law & Order: Criminal Intent",
-      "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
-      "background": "https://images.metahub.space/background/medium/tt0275140/img",
-      "releaseInfo": "2001–2011",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Kathryn Erbe",
-        "Vincent D'Onofrio",
-        "Jamey Sheridan"
-      ],
-      "director": [],
-      "description": "The third installment of the “Law & Order” franchise takes viewers deep into the minds of its criminals while following the intense psychological approaches the Major Case Squad uses to solve its crimes.",
-      "trailers": [
-        {
-          "source": "75IXY062Iqw",
           "type": "Trailer"
         }
       ]
@@ -682,6 +682,27 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt0090390",
+      "type": "series",
+      "name": "ALF",
+      "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+      "background": "https://images.metahub.space/background/medium/tt0090390/img",
+      "releaseInfo": "1986–1990",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Mihaly 'Michu' Meszaros",
+        "Paul Fusco",
+        "Max Wright"
+      ],
+      "director": [],
+      "description": "A furry alien wiseguy comes to live with a terran family after crashing into their garage."
     },
     {
       "id": "tt1442464",
@@ -764,6 +785,33 @@
       ]
     },
     {
+      "id": "tt24053860",
+      "type": "series",
+      "name": "The Day of the Jackal",
+      "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
+      "background": "https://images.metahub.space/background/medium/tt24053860/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Eddie Redmayne",
+        "Lashana Lynch",
+        "Eleanor Matsuura"
+      ],
+      "director": [],
+      "description": "An elusive assassin is hunted across Europe by a British intelligence officer.",
+      "trailers": [
+        {
+          "source": "EUb_04MdnMI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt1606375",
       "type": "series",
       "name": "Downton Abbey",
@@ -790,27 +838,6 @@
       ]
     },
     {
-      "id": "tt0090390",
-      "type": "series",
-      "name": "ALF",
-      "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
-      "background": "https://images.metahub.space/background/medium/tt0090390/img",
-      "releaseInfo": "1986–1990",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Mihaly 'Michu' Meszaros",
-        "Paul Fusco",
-        "Max Wright"
-      ],
-      "director": [],
-      "description": "A furry alien wiseguy comes to live with a terran family after crashing into their garage."
-    },
-    {
       "id": "tt0071007",
       "type": "series",
       "name": "Little House on the Prairie",
@@ -833,56 +860,6 @@
       "trailers": [
         {
           "source": "3SFkrgW2i8U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt4477976",
-      "type": "series",
-      "name": "Superstore",
-      "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
-      "background": "https://images.metahub.space/background/medium/tt4477976/img",
-      "releaseInfo": "2015–2021",
-      "genres": [
-        "Comedy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Ben Feldman",
-        "Lauren Ash",
-        "Colton Dunn"
-      ],
-      "director": [],
-      "description": "A hilarious workplace comedy about a unique family of employees at a super-sized mega store. From the bright-eyed newbies and the seen-it-all veterans to the clueless summer hires and the in-it-for-life managers, together they hilariously tackle the day-to-day grind of rabid bargain hunters, riot-causing sales and nap-worthy training sessions.",
-      "trailers": [
-        {
-          "source": "NgZXnTZbF3g",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0496424",
-      "type": "series",
-      "name": "30 Rock",
-      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
-      "background": "https://images.metahub.space/background/medium/tt0496424/img",
-      "releaseInfo": "2006–2013",
-      "genres": [
-        "Comedy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Tina Fey",
-        "Alec Baldwin",
-        "Tracy Morgan"
-      ],
-      "director": [],
-      "description": "Liz Lemon, the head writer for a late-night TV variety show in New York, tries to juggle all the egos around her while chasing her own dream.",
-      "trailers": [
-        {
-          "source": "aYGbfKuBBBk",
           "type": "Trailer"
         }
       ]
@@ -942,28 +919,51 @@
       ]
     },
     {
-      "id": "tt24053860",
+      "id": "tt4477976",
       "type": "series",
-      "name": "The Day of the Jackal",
-      "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
-      "background": "https://images.metahub.space/background/medium/tt24053860/img",
-      "releaseInfo": "2024–",
+      "name": "Superstore",
+      "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+      "background": "https://images.metahub.space/background/medium/tt4477976/img",
+      "releaseInfo": "2015–2021",
       "genres": [
-        "Action",
-        "Crime",
-        "Drama"
+        "Comedy"
       ],
-      "imdbRating": "8.2",
+      "imdbRating": "7.5",
       "cast": [
-        "Eddie Redmayne",
-        "Lashana Lynch",
-        "Eleanor Matsuura"
+        "Ben Feldman",
+        "Lauren Ash",
+        "Colton Dunn"
       ],
       "director": [],
-      "description": "An elusive assassin is hunted across Europe by a British intelligence officer.",
+      "description": "A hilarious workplace comedy about a unique family of employees at a super-sized mega store. From the bright-eyed newbies and the seen-it-all veterans to the clueless summer hires and the in-it-for-life managers, together they hilariously tackle the day-to-day grind of rabid bargain hunters, riot-causing sales and nap-worthy training sessions.",
       "trailers": [
         {
-          "source": "EUb_04MdnMI",
+          "source": "NgZXnTZbF3g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0496424",
+      "type": "series",
+      "name": "30 Rock",
+      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+      "background": "https://images.metahub.space/background/medium/tt0496424/img",
+      "releaseInfo": "2006–2013",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Tina Fey",
+        "Alec Baldwin",
+        "Tracy Morgan"
+      ],
+      "director": [],
+      "description": "Liz Lemon, the head writer for a late-night TV variety show in New York, tries to juggle all the egos around her while chasing her own dream.",
+      "trailers": [
+        {
+          "source": "aYGbfKuBBBk",
           "type": "Trailer"
         }
       ]
@@ -1014,28 +1014,28 @@
       ]
     },
     {
-      "id": "tt1519931",
+      "id": "tt11640018",
       "type": "series",
-      "name": "Haven",
-      "poster": "https://images.metahub.space/poster/medium/tt1519931/img",
-      "background": "https://images.metahub.space/background/medium/tt1519931/img",
-      "releaseInfo": "2010–2015",
+      "name": "La Brea",
+      "poster": "https://images.metahub.space/poster/medium/tt11640018/img",
+      "background": "https://images.metahub.space/background/medium/tt11640018/img",
+      "releaseInfo": "2021–2024",
       "genres": [
-        "Crime",
         "Drama",
-        "Fantasy"
+        "Mystery",
+        "Sci-Fi"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "cast": [
-        "Emily Rose",
-        "Lucas Bryant",
-        "Eric Balfour"
+        "Eoin Macken",
+        "Chiké Okonkwo",
+        "Zyra Gorecki"
       ],
       "director": [],
-      "description": "FBI agent Audrey Parker arrives in the small town of Haven, Maine to solve a murder and soon discovers the town's many secrets—which also hold the key to unlocking the mysteries of her lost past.",
+      "description": "An epic adventure begins when a massive sinkhole opens in the middle of Los Angeles, pulling hundreds of people and buildings into its depths. Those who fell in find themselves in a mysterious and dangerous primeval land, where they have no choice but to band together to survive. Meanwhile, the rest of the world desperately seeks to understand what happened. In the search for answers, one family torn apart by this disaster will have to unlock the secrets of this inexplicable event to find a way back to each other.",
       "trailers": [
         {
-          "source": "YB4v6fRVjf0",
+          "source": "UioFjPmKT5Y",
           "type": "Trailer"
         }
       ]
@@ -1052,7 +1052,7 @@
         "Adventure",
         "Crime"
       ],
-      "imdbRating": "6.0",
+      "imdbRating": "5.9",
       "cast": [
         "David Hasselhoff",
         "Pamela Anderson",
@@ -1095,28 +1095,82 @@
       ]
     },
     {
-      "id": "tt11640018",
+      "id": "tt3647998",
       "type": "series",
-      "name": "La Brea",
-      "poster": "https://images.metahub.space/poster/medium/tt11640018/img",
-      "background": "https://images.metahub.space/background/medium/tt11640018/img",
-      "releaseInfo": "2021–2024",
+      "name": "Taboo",
+      "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
+      "background": "https://images.metahub.space/background/medium/tt3647998/img",
+      "releaseInfo": "2017",
       "genres": [
         "Drama",
         "Mystery",
-        "Sci-Fi"
+        "Thriller"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "7.9",
       "cast": [
-        "Eoin Macken",
-        "Chiké Okonkwo",
-        "Zyra Gorecki"
+        "Tom Hardy",
+        "Oona Chaplin",
+        "Richard Dixon"
       ],
       "director": [],
-      "description": "An epic adventure begins when a massive sinkhole opens in the middle of Los Angeles, pulling hundreds of people and buildings into its depths. Those who fell in find themselves in a mysterious and dangerous primeval land, where they have no choice but to band together to survive. Meanwhile, the rest of the world desperately seeks to understand what happened. In the search for answers, one family torn apart by this disaster will have to unlock the secrets of this inexplicable event to find a way back to each other.",
+      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father.",
       "trailers": [
         {
-          "source": "UioFjPmKT5Y",
+          "source": "W1fiijqrKuc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1954347",
+      "type": "series",
+      "name": "Continuum",
+      "poster": "https://images.metahub.space/poster/medium/tt1954347/img",
+      "background": "https://images.metahub.space/background/medium/tt1954347/img",
+      "releaseInfo": "2012–2015",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Rachel Nichols",
+        "Victor Webster",
+        "Erik Knudsen"
+      ],
+      "director": [],
+      "description": "The series centers on the conflict between a group of rebels from the year 2077 who time-travel to Vancouver, BC, in 2012, and a police officer who accidentally accompanies them. In spite of being many years early, the rebel group decides to continue its violent campaign to stop corporations of the future from replacing governments, while the police officer endeavours to stop them without revealing to anyone that she and the rebels are from the future.",
+      "trailers": [
+        {
+          "source": "lk_UElPrW6A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1519931",
+      "type": "series",
+      "name": "Haven",
+      "poster": "https://images.metahub.space/poster/medium/tt1519931/img",
+      "background": "https://images.metahub.space/background/medium/tt1519931/img",
+      "releaseInfo": "2010–2015",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Emily Rose",
+        "Lucas Bryant",
+        "Eric Balfour"
+      ],
+      "director": [],
+      "description": "FBI agent Audrey Parker arrives in the small town of Haven, Maine to solve a murder and soon discovers the town's many secrets—which also hold the key to unlocking the mysteries of her lost past.",
+      "trailers": [
+        {
+          "source": "YB4v6fRVjf0",
           "type": "Trailer"
         }
       ]
@@ -1176,33 +1230,6 @@
       ]
     },
     {
-      "id": "tt1954347",
-      "type": "series",
-      "name": "Continuum",
-      "poster": "https://images.metahub.space/poster/medium/tt1954347/img",
-      "background": "https://images.metahub.space/background/medium/tt1954347/img",
-      "releaseInfo": "2012–2015",
-      "genres": [
-        "Action",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Rachel Nichols",
-        "Victor Webster",
-        "Erik Knudsen"
-      ],
-      "director": [],
-      "description": "The series centers on the conflict between a group of rebels from the year 2077 who time-travel to Vancouver, BC, in 2012, and a police officer who accidentally accompanies them. In spite of being many years early, the rebel group decides to continue its violent campaign to stop corporations of the future from replacing governments, while the police officer endeavours to stop them without revealing to anyone that she and the rebels are from the future.",
-      "trailers": [
-        {
-          "source": "lk_UElPrW6A",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0187636",
       "type": "series",
       "name": "Farscape",
@@ -1225,6 +1252,33 @@
       "trailers": [
         {
           "source": "IvGmRULJ4R8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2303687",
+      "type": "series",
+      "name": "Line of Duty",
+      "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
+      "background": "https://images.metahub.space/background/medium/tt2303687/img",
+      "releaseInfo": "2012–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Martin Compston",
+        "Vicky McClure",
+        "Adrian Dunbar"
+      ],
+      "director": [],
+      "description": "A drama about the investigations of AC-12, a controversial police anticorruption unit.",
+      "trailers": [
+        {
+          "source": "gUzQhOmroIY",
           "type": "Trailer"
         }
       ]
@@ -1257,54 +1311,6 @@
       ]
     },
     {
-      "id": "tt0315008",
-      "type": "series",
-      "name": "Great Teacher Onizuka",
-      "poster": "https://images.metahub.space/poster/medium/tt0315008/img",
-      "background": "https://images.metahub.space/background/medium/tt0315008/img",
-      "releaseInfo": "1999–2000",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Steve Blum",
-        "Kirk Thornton",
-        "Jun'ichi Suwabe"
-      ],
-      "director": [],
-      "description": "A former gang member wants to be Japan's best teacher. When he's hired to supervise a class of hopeless cases, it's his chance to prove himself."
-    },
-    {
-      "id": "tt3647998",
-      "type": "series",
-      "name": "Taboo",
-      "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
-      "background": "https://images.metahub.space/background/medium/tt3647998/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "7.9",
-      "cast": [
-        "Tom Hardy",
-        "Oona Chaplin",
-        "Richard Dixon"
-      ],
-      "director": [],
-      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father.",
-      "trailers": [
-        {
-          "source": "W1fiijqrKuc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0094469",
       "type": "series",
       "name": "Garfield and Friends",
@@ -1324,33 +1330,6 @@
       ],
       "director": [],
       "description": "The animated stories of Garfield the cat, Odie the dog, their owner Jon and the trouble they get into. And also Orson the Pig and his adventures on a farm with his fellow farm animals."
-    },
-    {
-      "id": "tt1839337",
-      "type": "series",
-      "name": "The Voice",
-      "poster": "https://images.metahub.space/poster/medium/tt1839337/img",
-      "background": "https://images.metahub.space/background/medium/tt1839337/img",
-      "releaseInfo": "2011–",
-      "genres": [
-        "Game-Show",
-        "Music",
-        "Reality-TV"
-      ],
-      "imdbRating": "5.8",
-      "cast": [
-        "Carson Daly",
-        "Blake Shelton",
-        "Adam Levine"
-      ],
-      "director": [],
-      "description": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
-      "trailers": [
-        {
-          "source": "fBh1SHLs02Q",
-          "type": "Trailer"
-        }
-      ]
     },
     {
       "id": "tt0387763",
@@ -1454,28 +1433,100 @@
       ]
     },
     {
-      "id": "tt2303687",
+      "id": "tt0437005",
       "type": "series",
-      "name": "Line of Duty",
-      "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
-      "background": "https://images.metahub.space/background/medium/tt2303687/img",
-      "releaseInfo": "2012–",
+      "name": "Hell's Kitchen",
+      "poster": "https://images.metahub.space/poster/medium/tt0437005/img",
+      "background": "https://images.metahub.space/background/medium/tt0437005/img",
+      "releaseInfo": "2005–",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
+        "Game-Show",
+        "Reality-TV"
       ],
-      "imdbRating": "8.2",
+      "imdbRating": "6.9",
       "cast": [
-        "Martin Compston",
-        "Vicky McClure",
-        "Adrian Dunbar"
+        "Gordon Ramsay",
+        "Jean Philippe Susilovic",
+        "Scott Leibfried"
       ],
       "director": [],
-      "description": "A drama about the investigations of AC-12, a controversial police anticorruption unit.",
+      "description": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize.",
       "trailers": [
         {
-          "source": "gUzQhOmroIY",
+          "source": "wj04fJmqkvQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0315008",
+      "type": "series",
+      "name": "Great Teacher Onizuka",
+      "poster": "https://images.metahub.space/poster/medium/tt0315008/img",
+      "background": "https://images.metahub.space/background/medium/tt0315008/img",
+      "releaseInfo": "1999–2000",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Steve Blum",
+        "Kirk Thornton",
+        "Jun'ichi Suwabe"
+      ],
+      "director": [],
+      "description": "A former gang member wants to be Japan's best teacher. When he's hired to supervise a class of hopeless cases, it's his chance to prove himself."
+    },
+    {
+      "id": "tt1839337",
+      "type": "series",
+      "name": "The Voice",
+      "poster": "https://images.metahub.space/poster/medium/tt1839337/img",
+      "background": "https://images.metahub.space/background/medium/tt1839337/img",
+      "releaseInfo": "2011–",
+      "genres": [
+        "Game-Show",
+        "Music",
+        "Reality-TV"
+      ],
+      "imdbRating": "5.8",
+      "cast": [
+        "Carson Daly",
+        "Blake Shelton",
+        "Adam Levine"
+      ],
+      "director": [],
+      "description": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
+      "trailers": [
+        {
+          "source": "fBh1SHLs02Q",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0159881",
+      "type": "series",
+      "name": "Jeopardy!",
+      "poster": "https://images.metahub.space/poster/medium/tt0159881/img",
+      "background": "https://images.metahub.space/background/medium/tt0159881/img",
+      "releaseInfo": "1984–",
+      "genres": [
+        "Game-Show"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Alex Trebek",
+        "Johnny Gilbert",
+        "Jimmy McGuire"
+      ],
+      "director": [],
+      "description": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "trailers": [
+        {
+          "source": "UNiCrolP7hA",
           "type": "Trailer"
         }
       ]
@@ -1503,57 +1554,6 @@
       "trailers": [
         {
           "source": "7PfEmwy7wAQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0437005",
-      "type": "series",
-      "name": "Hell's Kitchen",
-      "poster": "https://images.metahub.space/poster/medium/tt0437005/img",
-      "background": "https://images.metahub.space/background/medium/tt0437005/img",
-      "releaseInfo": "2005–",
-      "genres": [
-        "Game-Show",
-        "Reality-TV"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Gordon Ramsay",
-        "Jean Philippe Susilovic",
-        "Scott Leibfried"
-      ],
-      "director": [],
-      "description": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize.",
-      "trailers": [
-        {
-          "source": "wj04fJmqkvQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0159881",
-      "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://images.metahub.space/poster/medium/tt0159881/img",
-      "background": "https://images.metahub.space/background/medium/tt0159881/img",
-      "releaseInfo": "1984–",
-      "genres": [
-        "Game-Show"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Alex Trebek",
-        "Johnny Gilbert",
-        "Jimmy McGuire"
-      ],
-      "director": [],
-      "description": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-      "trailers": [
-        {
-          "source": "UNiCrolP7hA",
           "type": "Trailer"
         }
       ]

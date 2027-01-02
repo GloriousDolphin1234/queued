@@ -66,65 +66,6 @@
           ]
         },
         {
-          "id": "tt2321555",
-          "type": "movie",
-          "name": "The Cat in the Hat",
-          "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-          "background": "https://images.metahub.space/background/medium/tt2321555/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Bill Hader",
-            "Mayabella Sage Mccrillis",
-            "Johnny Haemmerle"
-          ],
-          "director": [
-            "Alessandro Carloni",
-            "Erica Rivinoja"
-          ],
-          "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-          "trailers": [
-            {
-              "source": "tkZpcypT8Z4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt16995302",
-          "type": "movie",
-          "name": "The Man with the Bag",
-          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-          "background": "https://images.metahub.space/background/medium/tt16995302/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.4",
-          "cast": [
-            "Arnold Schwarzenegger",
-            "Alan Ritchson",
-            "Awkwafina"
-          ],
-          "director": [
-            "Adam Shankman"
-          ],
-          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-          "trailers": [
-            {
-              "source": "PEVkJHLq4rQ",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt1756855",
           "type": "movie",
           "name": "Coyote vs. Acme",
@@ -179,6 +120,123 @@
           "trailers": [
             {
               "source": "9ke5KSOUl-U",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt36583977",
+          "type": "movie",
+          "name": "Forgotten Island",
+          "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+          "background": "https://images.metahub.space/background/medium/tt36583977/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "H.E.R.",
+            "Liza Soberano",
+            "Dave Franco"
+          ],
+          "director": [
+            "Joel Crawford",
+            "Januel P. Mercado"
+          ],
+          "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+          "trailers": [
+            {
+              "source": "PhgY8cOJiQA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27419466",
+          "type": "movie",
+          "name": "Moana",
+          "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+          "background": "https://images.metahub.space/background/medium/tt27419466/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Dwayne Johnson",
+            "Catherine Laga'aia",
+            "Rena Owen"
+          ],
+          "director": [
+            "Thomas Kail"
+          ],
+          "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+          "trailers": [
+            {
+              "source": "EEz5xbzYPKI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt16995302",
+          "type": "movie",
+          "name": "The Man with the Bag",
+          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+          "background": "https://images.metahub.space/background/medium/tt16995302/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime"
+          ],
+          "imdbRating": "6.4",
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Alan Ritchson",
+            "Awkwafina"
+          ],
+          "director": [
+            "Adam Shankman"
+          ],
+          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+          "trailers": [
+            {
+              "source": "PEVkJHLq4rQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt26443616",
+          "type": "movie",
+          "name": "Hoppers",
+          "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+          "background": "https://images.metahub.space/background/medium/tt26443616/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Piper Curda",
+            "Bobby Moynihan",
+            "Jon Hamm"
+          ],
+          "director": [
+            "Daniel Chong"
+          ],
+          "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+          "trailers": [
+            {
+              "source": "PypDSyIRRSs",
               "type": "Trailer"
             }
           ]
@@ -240,35 +298,6 @@
           "trailers": [
             {
               "source": "En5QZmL5R1s",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt26443616",
-          "type": "movie",
-          "name": "Hoppers",
-          "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-          "background": "https://images.metahub.space/background/medium/tt26443616/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "8.1",
-          "cast": [
-            "Piper Curda",
-            "Bobby Moynihan",
-            "Jon Hamm"
-          ],
-          "director": [
-            "Daniel Chong"
-          ],
-          "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
-          "trailers": [
-            {
-              "source": "PypDSyIRRSs",
               "type": "Trailer"
             }
           ]
@@ -358,35 +387,6 @@
           "trailers": [
             {
               "source": "GAp2_0JJskk",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0104431",
-          "type": "movie",
-          "name": "Home Alone 2: Lost in New York",
-          "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
-          "background": "https://images.metahub.space/background/medium/tt0104431/img",
-          "releaseInfo": "1992",
-          "genres": [
-            "Adventure",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Macaulay Culkin",
-            "Joe Pesci",
-            "Daniel Stern"
-          ],
-          "director": [
-            "Chris Columbus"
-          ],
-          "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
-          "trailers": [
-            {
-              "source": "k0kJieJ1k6k",
               "type": "Trailer"
             }
           ]
@@ -482,6 +482,35 @@
           ]
         },
         {
+          "id": "tt0104431",
+          "type": "movie",
+          "name": "Home Alone 2: Lost in New York",
+          "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+          "background": "https://images.metahub.space/background/medium/tt0104431/img",
+          "releaseInfo": "1992",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Crime"
+          ],
+          "imdbRating": "6.8",
+          "cast": [
+            "Macaulay Culkin",
+            "Joe Pesci",
+            "Daniel Stern"
+          ],
+          "director": [
+            "Chris Columbus"
+          ],
+          "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+          "trailers": [
+            {
+              "source": "k0kJieJ1k6k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt1049413",
           "type": "movie",
           "name": "Up",
@@ -541,32 +570,31 @@
           ]
         },
         {
-          "id": "tt0198781",
+          "id": "tt0266543",
           "type": "movie",
-          "name": "Monsters, Inc.",
-          "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
-          "background": "https://images.metahub.space/background/medium/tt0198781/img",
-          "releaseInfo": "2001",
+          "name": "Finding Nemo",
+          "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
+          "background": "https://images.metahub.space/background/medium/tt0266543/img",
+          "releaseInfo": "2003",
           "genres": [
             "Animation",
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "7.9",
+          "imdbRating": "7.8",
           "cast": [
-            "Billy Crystal",
-            "John Goodman",
-            "Mary Gibbs"
+            "Albert Brooks",
+            "Ellen DeGeneres",
+            "Alexander Gould"
           ],
           "director": [
-            "Pete Docter",
-            "David Silverman",
+            "Andrew Stanton",
             "Lee Unkrich"
           ],
-          "description": "Two monsters whose job is scaring children must return a little girl to her world.",
+          "description": "A nervous clownfish crosses the ocean to find his captured son.",
           "trailers": [
             {
-              "source": "GnuQH_ASzu8",
+              "source": "ZS_8btMjx2U",
               "type": "Trailer"
             }
           ]
@@ -663,31 +691,32 @@
           ]
         },
         {
-          "id": "tt0266543",
+          "id": "tt0198781",
           "type": "movie",
-          "name": "Finding Nemo",
-          "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
-          "background": "https://images.metahub.space/background/medium/tt0266543/img",
-          "releaseInfo": "2003",
+          "name": "Monsters, Inc.",
+          "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
+          "background": "https://images.metahub.space/background/medium/tt0198781/img",
+          "releaseInfo": "2001",
           "genres": [
             "Animation",
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "7.8",
+          "imdbRating": "7.9",
           "cast": [
-            "Albert Brooks",
-            "Ellen DeGeneres",
-            "Alexander Gould"
+            "Billy Crystal",
+            "John Goodman",
+            "Mary Gibbs"
           ],
           "director": [
-            "Andrew Stanton",
+            "Pete Docter",
+            "David Silverman",
             "Lee Unkrich"
           ],
-          "description": "A nervous clownfish crosses the ocean to find his captured son.",
+          "description": "Two monsters whose job is scaring children must return a little girl to her world.",
           "trailers": [
             {
-              "source": "ZS_8btMjx2U",
+              "source": "GnuQH_ASzu8",
               "type": "Trailer"
             }
           ]
@@ -872,6 +901,36 @@
           ]
         },
         {
+          "id": "tt2948372",
+          "type": "movie",
+          "name": "Soul",
+          "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
+          "background": "https://images.metahub.space/background/medium/tt2948372/img",
+          "releaseInfo": "2020",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Jamie Foxx",
+            "Tina Fey",
+            "Graham Norton"
+          ],
+          "director": [
+            "Pete Docter",
+            "Kemp Powers"
+          ],
+          "description": "A music teacher's soul is separated from his body just before his big break.",
+          "trailers": [
+            {
+              "source": "Gs--6c7Hn_A",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0892769",
           "type": "movie",
           "name": "How to Train Your Dragon",
@@ -933,60 +992,30 @@
           ]
         },
         {
-          "id": "tt2948372",
+          "id": "tt0327597",
           "type": "movie",
-          "name": "Soul",
-          "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
-          "background": "https://images.metahub.space/background/medium/tt2948372/img",
-          "releaseInfo": "2020",
+          "name": "Coraline",
+          "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+          "background": "https://images.metahub.space/background/medium/tt0327597/img",
+          "releaseInfo": "2009",
           "genres": [
             "Animation",
-            "Adventure",
-            "Comedy"
+            "Drama",
+            "Family"
           ],
-          "imdbRating": "8.1",
+          "imdbRating": "8.0",
           "cast": [
-            "Jamie Foxx",
-            "Tina Fey",
-            "Graham Norton"
+            "Dakota Fanning",
+            "Teri Hatcher",
+            "John Hodgman"
           ],
           "director": [
-            "Pete Docter",
-            "Kemp Powers"
+            "Henry Selick"
           ],
-          "description": "A music teacher's soul is separated from his body just before his big break.",
+          "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
           "trailers": [
             {
-              "source": "Gs--6c7Hn_A",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0170016",
-          "type": "movie",
-          "name": "How the Grinch Stole Christmas",
-          "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
-          "background": "https://images.metahub.space/background/medium/tt0170016/img",
-          "releaseInfo": "2000",
-          "genres": [
-            "Comedy",
-            "Family",
-            "Fantasy"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Jim Carrey",
-            "Taylor Momsen",
-            "Kelley"
-          ],
-          "director": [
-            "Ron Howard"
-          ],
-          "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-          "trailers": [
-            {
-              "source": "UnyPPS1Z-Vs",
+              "source": "T6iQnnHNF50",
               "type": "Trailer"
             }
           ]
@@ -1075,6 +1104,36 @@
           "trailers": [
             {
               "source": "hYO2Ga4WDk4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0317219",
+          "type": "movie",
+          "name": "Cars",
+          "poster": "https://images.metahub.space/poster/medium/tt0317219/img",
+          "background": "https://images.metahub.space/background/medium/tt0317219/img",
+          "releaseInfo": "2006",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.1",
+          "cast": [
+            "Owen Wilson",
+            "Bonnie Hunt",
+            "Paul Newman"
+          ],
+          "director": [
+            "John Lasseter",
+            "Joe Ranft"
+          ],
+          "description": "A self-centred race car is stranded in a forgotten town on Route 66.",
+          "trailers": [
+            {
+              "source": "XszNWHhpaTc",
               "type": "Trailer"
             }
           ]
@@ -1201,6 +1260,36 @@
           ]
         },
         {
+          "id": "tt1690953",
+          "type": "movie",
+          "name": "Despicable Me 2",
+          "poster": "https://images.metahub.space/poster/medium/tt1690953/img",
+          "background": "https://images.metahub.space/background/medium/tt1690953/img",
+          "releaseInfo": "2013",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Steve Carell",
+            "Kristen Wiig",
+            "Benjamin Bratt"
+          ],
+          "director": [
+            "Pierre Coffin",
+            "Chris Renaud"
+          ],
+          "description": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
+          "trailers": [
+            {
+              "source": "EK3j98PHaGM",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt0363771",
           "type": "movie",
           "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
@@ -1230,6 +1319,35 @@
           ]
         },
         {
+          "id": "tt0170016",
+          "type": "movie",
+          "name": "How the Grinch Stole Christmas",
+          "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
+          "background": "https://images.metahub.space/background/medium/tt0170016/img",
+          "releaseInfo": "2000",
+          "genres": [
+            "Comedy",
+            "Family",
+            "Fantasy"
+          ],
+          "imdbRating": "6.8",
+          "cast": [
+            "Jim Carrey",
+            "Taylor Momsen",
+            "Kelley"
+          ],
+          "director": [
+            "Ron Howard"
+          ],
+          "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+          "trailers": [
+            {
+              "source": "UnyPPS1Z-Vs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt22022452",
           "type": "movie",
           "name": "Inside Out 2",
@@ -1254,36 +1372,6 @@
           "trailers": [
             {
               "source": "u69y5Ie519M",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0317219",
-          "type": "movie",
-          "name": "Cars",
-          "poster": "https://images.metahub.space/poster/medium/tt0317219/img",
-          "background": "https://images.metahub.space/background/medium/tt0317219/img",
-          "releaseInfo": "2006",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Owen Wilson",
-            "Bonnie Hunt",
-            "Paul Newman"
-          ],
-          "director": [
-            "John Lasseter",
-            "Joe Ranft"
-          ],
-          "description": "A self-centred race car is stranded in a forgotten town on Route 66.",
-          "trailers": [
-            {
-              "source": "XszNWHhpaTc",
               "type": "Trailer"
             }
           ]
@@ -1378,35 +1466,6 @@
           ]
         },
         {
-          "id": "tt1772341",
-          "type": "movie",
-          "name": "Wreck-It Ralph",
-          "poster": "https://images.metahub.space/poster/medium/tt1772341/img",
-          "background": "https://images.metahub.space/background/medium/tt1772341/img",
-          "releaseInfo": "2012",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "John C. Reilly",
-            "Jack McBrayer",
-            "Jane Lynch"
-          ],
-          "director": [
-            "Rich Moore"
-          ],
-          "description": "Wreck-It Ralph is the 9-foot-tall, 643-pound villain of an arcade video game named Fix-It Felix Jr., in which the game's titular hero fixes buildings that Ralph destroys. Wanting to prove he can be a good guy and not just a villain, Ralph escapes his game and lands in Hero's Duty, a first-person shooter where he helps the game's hero battle against alien invaders. He later enters Sugar Rush, a kart racing game set on tracks made of candies, cookies and other sweets. There, Ralph meets Vanellope von Schweetz who has learned that her game is faced with a dire threat that could affect the entire arcade, and one that Ralph may have inadvertently started.",
-          "trailers": [
-            {
-              "source": "87E6N7ToCxs",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0083866",
           "type": "movie",
           "name": "E.T. the Extra-Terrestrial",
@@ -1431,36 +1490,6 @@
           "trailers": [
             {
               "source": "NsvdZ_z56c0",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1690953",
-          "type": "movie",
-          "name": "Despicable Me 2",
-          "poster": "https://images.metahub.space/poster/medium/tt1690953/img",
-          "background": "https://images.metahub.space/background/medium/tt1690953/img",
-          "releaseInfo": "2013",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.0",
-          "cast": [
-            "Steve Carell",
-            "Kristen Wiig",
-            "Benjamin Bratt"
-          ],
-          "director": [
-            "Pierre Coffin",
-            "Chris Renaud"
-          ],
-          "description": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
-          "trailers": [
-            {
-              "source": "EK3j98PHaGM",
               "type": "Trailer"
             }
           ]
@@ -1645,30 +1674,32 @@
           ]
         },
         {
-          "id": "tt0327597",
+          "id": "tt2953050",
           "type": "movie",
-          "name": "Coraline",
-          "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
-          "background": "https://images.metahub.space/background/medium/tt0327597/img",
-          "releaseInfo": "2009",
+          "name": "Encanto",
+          "poster": "https://images.metahub.space/poster/medium/tt2953050/img",
+          "background": "https://images.metahub.space/background/medium/tt2953050/img",
+          "releaseInfo": "2021",
           "genres": [
             "Animation",
-            "Drama",
+            "Comedy",
             "Family"
           ],
-          "imdbRating": "8.0",
+          "imdbRating": "7.6",
           "cast": [
-            "Dakota Fanning",
-            "Teri Hatcher",
-            "John Hodgman"
+            "Stephanie Beatriz",
+            "María Cecilia Botero",
+            "John Leguizamo"
           ],
           "director": [
-            "Henry Selick"
+            "Jared Bush",
+            "Byron Howard",
+            "Charise Castro Smith"
           ],
-          "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
+          "description": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto. The magic of the Encanto has blessed every child in the family—every child except one, Mirabel. But when she discovers that the magic surrounding the Encanto is in danger, Mirabel decides that she, the only ordinary Madrigal, might just be her exceptional family's last hope.",
           "trailers": [
             {
-              "source": "T6iQnnHNF50",
+              "source": "CaimKeDcudo",
               "type": "Trailer"
             }
           ]
@@ -1703,35 +1734,6 @@
           ]
         },
         {
-          "id": "tt0338348",
-          "type": "movie",
-          "name": "The Polar Express",
-          "poster": "https://images.metahub.space/poster/medium/tt0338348/img",
-          "background": "https://images.metahub.space/background/medium/tt0338348/img",
-          "releaseInfo": "2004",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Family"
-          ],
-          "imdbRating": "6.7",
-          "cast": [
-            "Tom Hanks",
-            "Chris Coppola",
-            "Michael Jeter"
-          ],
-          "director": [
-            "Robert Zemeckis"
-          ],
-          "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-          "trailers": [
-            {
-              "source": "f0oyHtZiJJs",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt1587310",
           "type": "movie",
           "name": "Maleficent",
@@ -1761,30 +1763,30 @@
           ]
         },
         {
-          "id": "tt0477347",
+          "id": "tt1772341",
           "type": "movie",
-          "name": "Night at the Museum",
-          "poster": "https://images.metahub.space/poster/medium/tt0477347/img",
-          "background": "https://images.metahub.space/background/medium/tt0477347/img",
-          "releaseInfo": "2006",
+          "name": "Wreck-It Ralph",
+          "poster": "https://images.metahub.space/poster/medium/tt1772341/img",
+          "background": "https://images.metahub.space/background/medium/tt1772341/img",
+          "releaseInfo": "2012",
           "genres": [
+            "Animation",
             "Adventure",
-            "Comedy",
-            "Family"
+            "Comedy"
           ],
-          "imdbRating": "6.6",
+          "imdbRating": "7.4",
           "cast": [
-            "Ben Stiller",
-            "Carla Gugino",
-            "Ricky Gervais"
+            "John C. Reilly",
+            "Jack McBrayer",
+            "Jane Lynch"
           ],
           "director": [
-            "Shawn Levy"
+            "Rich Moore"
           ],
-          "description": "Chaos reigns at the natural history museum when night watchman Larry Daley accidentally stirs up an ancient curse, awakening Attila the Hun, an army of gladiators, a Tyrannosaurus rex and other exhibits.",
+          "description": "Wreck-It Ralph is the 9-foot-tall, 643-pound villain of an arcade video game named Fix-It Felix Jr., in which the game's titular hero fixes buildings that Ralph destroys. Wanting to prove he can be a good guy and not just a villain, Ralph escapes his game and lands in Hero's Duty, a first-person shooter where he helps the game's hero battle against alien invaders. He later enters Sugar Rush, a kart racing game set on tracks made of candies, cookies and other sweets. There, Ralph meets Vanellope von Schweetz who has learned that her game is faced with a dire threat that could affect the entire arcade, and one that Ralph may have inadvertently started.",
           "trailers": [
             {
-              "source": "Ltba1_-tRT4",
+              "source": "87E6N7ToCxs",
               "type": "Trailer"
             }
           ]

@@ -18,7 +18,7 @@
             "Comedy",
             "Drama"
           ],
-          "imdbRating": "7.4",
+          "imdbRating": "7.3",
           "cast": [
             "Tom Cruise",
             "Riz Ahmed",
@@ -65,6 +65,34 @@
           ]
         },
         {
+          "id": "tt34966140",
+          "type": "movie",
+          "name": "Focker-In-Law",
+          "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+          "background": "https://images.metahub.space/background/medium/tt34966140/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdbRating": "6.7",
+          "cast": [
+            "Robert De Niro",
+            "Ben Stiller",
+            "Ariana Grande"
+          ],
+          "director": [
+            "John Hamburg"
+          ],
+          "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+          "trailers": [
+            {
+              "source": "9CKu3WoMYCg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt36408401",
           "type": "movie",
           "name": "The Further Mis-Adventures of Cliff Booth",
@@ -76,7 +104,7 @@
             "Comedy",
             "Crime"
           ],
-          "imdbRating": "7.3",
+          "imdbRating": "7.2",
           "cast": [
             "Brad Pitt",
             "Elizabeth Debicki",
@@ -123,34 +151,6 @@
           ]
         },
         {
-          "id": "tt34966140",
-          "type": "movie",
-          "name": "Focker-In-Law",
-          "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
-          "background": "https://images.metahub.space/background/medium/tt34966140/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Comedy",
-            "Drama"
-          ],
-          "imdbRating": "6.7",
-          "cast": [
-            "Robert De Niro",
-            "Ben Stiller",
-            "Ariana Grande"
-          ],
-          "director": [
-            "John Hamburg"
-          ],
-          "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-          "trailers": [
-            {
-              "source": "9CKu3WoMYCg",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt38058097",
           "type": "movie",
           "name": "Club Kid",
@@ -174,34 +174,6 @@
           "trailers": [
             {
               "source": "guKEdb_iRXw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt38958590",
-          "type": "movie",
-          "name": "Mission Cross 2",
-          "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
-          "background": "https://images.metahub.space/background/medium/tt38958590/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy"
-          ],
-          "cast": [
-            "Hwang Jung-min",
-            "Yum Jung-ah",
-            "Jeong Man-sik"
-          ],
-          "director": [
-            "Lee Myung Hoon"
-          ],
-          "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-          "trailers": [
-            {
-              "source": "aDrr_NnPoAY",
               "type": "Trailer"
             }
           ]
@@ -260,6 +232,64 @@
           "trailers": [
             {
               "source": "FjYzudbOzlY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt29355505",
+          "type": "movie",
+          "name": "Toy Story 5",
+          "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
+          "background": "https://images.metahub.space/background/medium/tt29355505/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.2",
+          "cast": [
+            "Tom Hanks",
+            "Tim Allen",
+            "Joan Cusack"
+          ],
+          "director": [
+            "McKenna Harris",
+            "Andrew Stanton"
+          ],
+          "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+          "trailers": [
+            {
+              "source": "QftAW9TTmuQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt38958590",
+          "type": "movie",
+          "name": "Mission Cross 2",
+          "poster": "https://images.metahub.space/poster/medium/tt38958590/img",
+          "background": "https://images.metahub.space/background/medium/tt38958590/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "cast": [
+            "Hwang Jung-min",
+            "Yum Jung-ah",
+            "Jeong Man-sik"
+          ],
+          "director": [
+            "Lee Myung Hoon"
+          ],
+          "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+          "trailers": [
+            {
+              "source": "aDrr_NnPoAY",
               "type": "Trailer"
             }
           ]
@@ -334,6 +364,7 @@
             "Comedy",
             "Drama"
           ],
+          "imdbRating": "7.4",
           "cast": [
             "Julianne Moore",
             "Paul Giamatti",
@@ -346,36 +377,6 @@
           "trailers": [
             {
               "source": "lF9n06SMDPU",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt29355505",
-          "type": "movie",
-          "name": "Toy Story 5",
-          "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
-          "background": "https://images.metahub.space/background/medium/tt29355505/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "8.2",
-          "cast": [
-            "Tom Hanks",
-            "Tim Allen",
-            "Joan Cusack"
-          ],
-          "director": [
-            "McKenna Harris",
-            "Andrew Stanton"
-          ],
-          "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-          "trailers": [
-            {
-              "source": "QftAW9TTmuQ",
               "type": "Trailer"
             }
           ]
@@ -405,143 +406,6 @@
           "trailers": [
             {
               "source": "kqxuamKxRTo",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt2321555",
-          "type": "movie",
-          "name": "The Cat in the Hat",
-          "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-          "background": "https://images.metahub.space/background/medium/tt2321555/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Bill Hader",
-            "Mayabella Sage Mccrillis",
-            "Johnny Haemmerle"
-          ],
-          "director": [
-            "Alessandro Carloni",
-            "Erica Rivinoja"
-          ],
-          "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-          "trailers": [
-            {
-              "source": "tkZpcypT8Z4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt39384188",
-          "type": "movie",
-          "name": "Revenge",
-          "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
-          "background": "https://images.metahub.space/background/medium/tt39384188/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Comedy",
-            "Thriller"
-          ],
-          "cast": [
-            "Vanessa Aleksander",
-            "Izabela Kuna",
-            "Michał Żebrowski"
-          ],
-          "director": [
-            "Kalina Alabrudzińska"
-          ],
-          "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
-        },
-        {
-          "id": "tt31349844",
-          "type": "movie",
-          "name": "Runner",
-          "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
-          "background": "https://images.metahub.space/background/medium/tt31349844/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Thriller"
-          ],
-          "imdbRating": "8.0",
-          "cast": [
-            "Alan Ritchson",
-            "Owen Wilson",
-            "Rodrigo Santoro"
-          ],
-          "director": [
-            "Scott Waugh"
-          ],
-          "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
-          "trailers": [
-            {
-              "source": "B6Z9MM1LhEA",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt37593192",
-          "type": "movie",
-          "name": "Bad Day",
-          "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
-          "background": "https://images.metahub.space/background/medium/tt37593192/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy"
-          ],
-          "imdbRating": "6.3",
-          "cast": [
-            "Cameron Diaz",
-            "Sherry Cola",
-            "Mark Duplass"
-          ],
-          "director": [
-            "Jake Szymanski"
-          ],
-          "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-          "trailers": [
-            {
-              "source": "zHSYXDLH4io",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt16995302",
-          "type": "movie",
-          "name": "The Man with the Bag",
-          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-          "background": "https://images.metahub.space/background/medium/tt16995302/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.4",
-          "cast": [
-            "Arnold Schwarzenegger",
-            "Alan Ritchson",
-            "Awkwafina"
-          ],
-          "director": [
-            "Adam Shankman"
-          ],
-          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-          "trailers": [
-            {
-              "source": "PEVkJHLq4rQ",
               "type": "Trailer"
             }
           ]
@@ -606,6 +470,238 @@
           ]
         },
         {
+          "id": "tt29611136",
+          "type": "movie",
+          "name": "Wicker",
+          "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+          "background": "https://images.metahub.space/background/medium/tt29611136/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Fantasy"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Olivia Colman",
+            "Alexander Skarsgård",
+            "Elizabeth Debicki"
+          ],
+          "director": [
+            "Alex Huston Fischer",
+            "Eleanor Wilson"
+          ],
+          "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+          "trailers": [
+            {
+              "source": "kA9NfV4pM_Q",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt36583977",
+          "type": "movie",
+          "name": "Forgotten Island",
+          "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+          "background": "https://images.metahub.space/background/medium/tt36583977/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "H.E.R.",
+            "Liza Soberano",
+            "Dave Franco"
+          ],
+          "director": [
+            "Joel Crawford",
+            "Januel P. Mercado"
+          ],
+          "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+          "trailers": [
+            {
+              "source": "PhgY8cOJiQA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt37593192",
+          "type": "movie",
+          "name": "Bad Day",
+          "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
+          "background": "https://images.metahub.space/background/medium/tt37593192/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy"
+          ],
+          "imdbRating": "6.3",
+          "cast": [
+            "Cameron Diaz",
+            "Sherry Cola",
+            "Mark Duplass"
+          ],
+          "director": [
+            "Jake Szymanski"
+          ],
+          "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+          "trailers": [
+            {
+              "source": "zHSYXDLH4io",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27419466",
+          "type": "movie",
+          "name": "Moana",
+          "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+          "background": "https://images.metahub.space/background/medium/tt27419466/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Dwayne Johnson",
+            "Catherine Laga'aia",
+            "Rena Owen"
+          ],
+          "director": [
+            "Thomas Kail"
+          ],
+          "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+          "trailers": [
+            {
+              "source": "EEz5xbzYPKI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt16995302",
+          "type": "movie",
+          "name": "The Man with the Bag",
+          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+          "background": "https://images.metahub.space/background/medium/tt16995302/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime"
+          ],
+          "imdbRating": "6.4",
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Alan Ritchson",
+            "Awkwafina"
+          ],
+          "director": [
+            "Adam Shankman"
+          ],
+          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+          "trailers": [
+            {
+              "source": "PEVkJHLq4rQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt26443616",
+          "type": "movie",
+          "name": "Hoppers",
+          "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+          "background": "https://images.metahub.space/background/medium/tt26443616/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Piper Curda",
+            "Bobby Moynihan",
+            "Jon Hamm"
+          ],
+          "director": [
+            "Daniel Chong"
+          ],
+          "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+          "trailers": [
+            {
+              "source": "PypDSyIRRSs",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt31349844",
+          "type": "movie",
+          "name": "Runner",
+          "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
+          "background": "https://images.metahub.space/background/medium/tt31349844/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Thriller"
+          ],
+          "imdbRating": "8.0",
+          "cast": [
+            "Alan Ritchson",
+            "Owen Wilson",
+            "Rodrigo Santoro"
+          ],
+          "director": [
+            "Scott Waugh"
+          ],
+          "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+          "trailers": [
+            {
+              "source": "B6Z9MM1LhEA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt33612209",
+          "type": "movie",
+          "name": "The Devil Wears Prada 2",
+          "poster": "https://images.metahub.space/poster/medium/tt33612209/img",
+          "background": "https://images.metahub.space/background/medium/tt33612209/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdbRating": "7.0",
+          "cast": [
+            "Meryl Streep",
+            "Anne Hathaway",
+            "Emily Blunt"
+          ],
+          "director": [
+            "David Frankel"
+          ],
+          "description": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
+          "trailers": [
+            {
+              "source": "PMd1at7OwiE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt32890033",
           "type": "movie",
           "name": "Minions & Monsters",
@@ -631,65 +727,6 @@
           "trailers": [
             {
               "source": "V-O-uBaHk3c",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt35298123",
-          "type": "movie",
-          "name": "Teenage Sex and Death at Camp Miasma",
-          "poster": "https://images.metahub.space/poster/medium/tt35298123/img",
-          "background": "https://images.metahub.space/background/medium/tt35298123/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Comedy",
-            "Horror",
-            "Romance"
-          ],
-          "imdbRating": "6.2",
-          "cast": [
-            "Jack Haven",
-            "Hannah Einbinder",
-            "Jasmin Savoy Brown"
-          ],
-          "director": [
-            "Jane Schoenbrun"
-          ],
-          "description": "After years of slapdash sequels, the Camp Miasma franchise is handed over to an enthusiastic young director for resurrection. But when she visits the original’s star, a now-reclusive actress shrouded in mystery, the two women fall into a blood-soaked world of desire, fear, and delirium.",
-          "trailers": [
-            {
-              "source": "j9TsiTgYZGw",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt29611136",
-          "type": "movie",
-          "name": "Wicker",
-          "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-          "background": "https://images.metahub.space/background/medium/tt29611136/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Fantasy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Olivia Colman",
-            "Alexander Skarsgård",
-            "Elizabeth Debicki"
-          ],
-          "director": [
-            "Alex Huston Fischer",
-            "Eleanor Wilson"
-          ],
-          "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-          "trailers": [
-            {
-              "source": "kA9NfV4pM_Q",
               "type": "Trailer"
             }
           ]
@@ -726,30 +763,79 @@
           ]
         },
         {
-          "id": "tt26443616",
+          "id": "tt32432428",
           "type": "movie",
-          "name": "Hoppers",
-          "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-          "background": "https://images.metahub.space/background/medium/tt26443616/img",
+          "name": "Violent Night 2",
+          "poster": "https://images.metahub.space/poster/medium/tt32432428/img",
+          "background": "https://images.metahub.space/background/medium/tt32432428/img",
           "releaseInfo": "2026",
           "genres": [
-            "Animation",
-            "Adventure",
+            "Action",
             "Comedy"
           ],
-          "imdbRating": "8.1",
+          "imdbRating": "7.0",
           "cast": [
-            "Piper Curda",
-            "Bobby Moynihan",
-            "Jon Hamm"
+            "David Harbour",
+            "Kristen Bell",
+            "Jared Harris"
           ],
           "director": [
-            "Daniel Chong"
+            "Tommy Wirkola"
           ],
-          "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+          "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
           "trailers": [
             {
-              "source": "PypDSyIRRSs",
+              "source": "FmM2giDwLAE",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt39384188",
+          "type": "movie",
+          "name": "Revenge",
+          "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
+          "background": "https://images.metahub.space/background/medium/tt39384188/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Comedy",
+            "Thriller"
+          ],
+          "cast": [
+            "Vanessa Aleksander",
+            "Izabela Kuna",
+            "Michał Żebrowski"
+          ],
+          "director": [
+            "Kalina Alabrudzińska"
+          ],
+          "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance."
+        },
+        {
+          "id": "tt37281055",
+          "type": "movie",
+          "name": "Buddy",
+          "poster": "https://images.metahub.space/poster/medium/tt37281055/img",
+          "background": "https://images.metahub.space/background/medium/tt37281055/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Fantasy",
+            "Horror",
+            "Thriller"
+          ],
+          "imdbRating": "6.6",
+          "cast": [
+            "Cristin Milioti",
+            "Delaney Quinn",
+            "Topher Grace"
+          ],
+          "director": [
+            "Casper Kelly"
+          ],
+          "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+          "trailers": [
+            {
+              "source": "pHPx4LzCna0",
               "type": "Trailer"
             }
           ]
@@ -778,6 +864,35 @@
           "trailers": [
             {
               "source": "sptc2IcHnc4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1431045",
+          "type": "movie",
+          "name": "Deadpool",
+          "poster": "https://images.metahub.space/poster/medium/tt1431045/img",
+          "background": "https://images.metahub.space/background/medium/tt1431045/img",
+          "releaseInfo": "2016",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Sci-Fi"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Ryan Reynolds",
+            "Morena Baccarin",
+            "T.J. Miller"
+          ],
+          "director": [
+            "Tim Miller"
+          ],
+          "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
+          "trailers": [
+            {
+              "source": "9vN6DHB6bJc",
               "type": "Trailer"
             }
           ]
@@ -862,64 +977,6 @@
           "trailers": [
             {
               "source": "bM9QabAojCg",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1431045",
-          "type": "movie",
-          "name": "Deadpool",
-          "poster": "https://images.metahub.space/poster/medium/tt1431045/img",
-          "background": "https://images.metahub.space/background/medium/tt1431045/img",
-          "releaseInfo": "2016",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Sci-Fi"
-          ],
-          "imdbRating": "7.6",
-          "cast": [
-            "Ryan Reynolds",
-            "Morena Baccarin",
-            "T.J. Miller"
-          ],
-          "director": [
-            "Tim Miller"
-          ],
-          "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
-          "trailers": [
-            {
-              "source": "9vN6DHB6bJc",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0104431",
-          "type": "movie",
-          "name": "Home Alone 2: Lost in New York",
-          "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
-          "background": "https://images.metahub.space/background/medium/tt0104431/img",
-          "releaseInfo": "1992",
-          "genres": [
-            "Adventure",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Macaulay Culkin",
-            "Joe Pesci",
-            "Daniel Stern"
-          ],
-          "director": [
-            "Chris Columbus"
-          ],
-          "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
-          "trailers": [
-            {
-              "source": "k0kJieJ1k6k",
               "type": "Trailer"
             }
           ]
@@ -1073,6 +1130,35 @@
           ]
         },
         {
+          "id": "tt0104431",
+          "type": "movie",
+          "name": "Home Alone 2: Lost in New York",
+          "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+          "background": "https://images.metahub.space/background/medium/tt0104431/img",
+          "releaseInfo": "1992",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Crime"
+          ],
+          "imdbRating": "6.8",
+          "cast": [
+            "Macaulay Culkin",
+            "Joe Pesci",
+            "Daniel Stern"
+          ],
+          "director": [
+            "Chris Columbus"
+          ],
+          "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+          "trailers": [
+            {
+              "source": "k0kJieJ1k6k",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt3501632",
           "type": "movie",
           "name": "Thor: Ragnarok",
@@ -1160,37 +1246,6 @@
           ]
         },
         {
-          "id": "tt0198781",
-          "type": "movie",
-          "name": "Monsters, Inc.",
-          "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
-          "background": "https://images.metahub.space/background/medium/tt0198781/img",
-          "releaseInfo": "2001",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.9",
-          "cast": [
-            "Billy Crystal",
-            "John Goodman",
-            "Mary Gibbs"
-          ],
-          "director": [
-            "Pete Docter",
-            "David Silverman",
-            "Lee Unkrich"
-          ],
-          "description": "Two monsters whose job is scaring children must return a little girl to her world.",
-          "trailers": [
-            {
-              "source": "GnuQH_ASzu8",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0126029",
           "type": "movie",
           "name": "Shrek",
@@ -1244,6 +1299,37 @@
           "trailers": [
             {
               "source": "vKgITiP1UMg",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0198781",
+          "type": "movie",
+          "name": "Monsters, Inc.",
+          "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
+          "background": "https://images.metahub.space/background/medium/tt0198781/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Billy Crystal",
+            "John Goodman",
+            "Mary Gibbs"
+          ],
+          "director": [
+            "Pete Docter",
+            "David Silverman",
+            "Lee Unkrich"
+          ],
+          "description": "Two monsters whose job is scaring children must return a little girl to her world.",
+          "trailers": [
+            {
+              "source": "GnuQH_ASzu8",
               "type": "Trailer"
             }
           ]
@@ -1368,6 +1454,62 @@
           ]
         },
         {
+          "id": "tt5463162",
+          "type": "movie",
+          "name": "Deadpool 2",
+          "poster": "https://images.metahub.space/poster/medium/tt5463162/img",
+          "background": "https://images.metahub.space/background/medium/tt5463162/img",
+          "releaseInfo": "2018",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.5",
+          "cast": [
+            "Ryan Reynolds",
+            "Josh Brolin",
+            "Morena Baccarin"
+          ],
+          "director": [
+            "David Leitch"
+          ],
+          "description": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
+          "trailers": [
+            {
+              "source": "20bpjtCbCz0",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1119646",
+          "type": "movie",
+          "name": "The Hangover",
+          "poster": "https://images.metahub.space/poster/medium/tt1119646/img",
+          "background": "https://images.metahub.space/background/medium/tt1119646/img",
+          "releaseInfo": "2009",
+          "genres": [
+            "Comedy"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Zach Galifianakis",
+            "Bradley Cooper",
+            "Justin Bartha"
+          ],
+          "director": [
+            "Todd Phillips"
+          ],
+          "description": "When three friends finally come to after a raucous night of bachelor-party revelry, they find a baby in the closet and a tiger in the bathroom. But they can't seem to locate their best friend, Doug – who's supposed to be tying the knot. Launching a frantic search for Doug, the trio perseveres through a nasty hangover to try to make it to the church on time.",
+          "trailers": [
+            {
+              "source": "tlize92ffnY",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt2245084",
           "type": "movie",
           "name": "Big Hero 6",
@@ -1457,6 +1599,35 @@
           ]
         },
         {
+          "id": "tt0435761",
+          "type": "movie",
+          "name": "Toy Story 3",
+          "poster": "https://images.metahub.space/poster/medium/tt0435761/img",
+          "background": "https://images.metahub.space/background/medium/tt0435761/img",
+          "releaseInfo": "2010",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.8",
+          "cast": [
+            "Tom Hanks",
+            "Tim Allen",
+            "Joan Cusack"
+          ],
+          "director": [
+            "Lee Unkrich"
+          ],
+          "description": "With Andy leaving for college, his toys end up at a day-care centre that is not what it seems.",
+          "trailers": [
+            {
+              "source": "6c3K7LhA9Yc",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
           "id": "tt2283362",
           "type": "movie",
           "name": "Jumanji: Welcome to the Jungle",
@@ -1481,35 +1652,6 @@
           "trailers": [
             {
               "source": "10VphsyJhbU",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt5463162",
-          "type": "movie",
-          "name": "Deadpool 2",
-          "poster": "https://images.metahub.space/poster/medium/tt5463162/img",
-          "background": "https://images.metahub.space/background/medium/tt5463162/img",
-          "releaseInfo": "2018",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.5",
-          "cast": [
-            "Ryan Reynolds",
-            "Josh Brolin",
-            "Morena Baccarin"
-          ],
-          "director": [
-            "David Leitch"
-          ],
-          "description": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
-          "trailers": [
-            {
-              "source": "20bpjtCbCz0",
               "type": "Trailer"
             }
           ]
@@ -1544,57 +1686,30 @@
           ]
         },
         {
-          "id": "tt1119646",
+          "id": "tt2802144",
           "type": "movie",
-          "name": "The Hangover",
-          "poster": "https://images.metahub.space/poster/medium/tt1119646/img",
-          "background": "https://images.metahub.space/background/medium/tt1119646/img",
-          "releaseInfo": "2009",
+          "name": "Kingsman: The Secret Service",
+          "poster": "https://images.metahub.space/poster/medium/tt2802144/img",
+          "background": "https://images.metahub.space/background/medium/tt2802144/img",
+          "releaseInfo": "2015",
           "genres": [
-            "Comedy"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Zach Galifianakis",
-            "Bradley Cooper",
-            "Justin Bartha"
-          ],
-          "director": [
-            "Todd Phillips"
-          ],
-          "description": "When three friends finally come to after a raucous night of bachelor-party revelry, they find a baby in the closet and a tiger in the bathroom. But they can't seem to locate their best friend, Doug – who's supposed to be tying the knot. Launching a frantic search for Doug, the trio perseveres through a nasty hangover to try to make it to the church on time.",
-          "trailers": [
-            {
-              "source": "tlize92ffnY",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0435761",
-          "type": "movie",
-          "name": "Toy Story 3",
-          "poster": "https://images.metahub.space/poster/medium/tt0435761/img",
-          "background": "https://images.metahub.space/background/medium/tt0435761/img",
-          "releaseInfo": "2010",
-          "genres": [
-            "Animation",
+            "Action",
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "7.8",
+          "imdbRating": "7.6",
           "cast": [
-            "Tom Hanks",
-            "Tim Allen",
-            "Joan Cusack"
+            "Colin Firth",
+            "Taron Egerton",
+            "Samuel L. Jackson"
           ],
           "director": [
-            "Lee Unkrich"
+            "Matthew Vaughn"
           ],
-          "description": "With Andy leaving for college, his toys end up at a day-care centre that is not what it seems.",
+          "description": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius.",
           "trailers": [
             {
-              "source": "6c3K7LhA9Yc",
+              "source": "Th_KrhqmHk8",
               "type": "Trailer"
             }
           ]
@@ -1624,122 +1739,6 @@
           "trailers": [
             {
               "source": "qOg3AoRc4nI",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0268380",
-          "type": "movie",
-          "name": "Ice Age",
-          "poster": "https://images.metahub.space/poster/medium/tt0268380/img",
-          "background": "https://images.metahub.space/background/medium/tt0268380/img",
-          "releaseInfo": "2002",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Denis Leary",
-            "John Leguizamo",
-            "Ray Romano"
-          ],
-          "director": [
-            "Carlos Saldanha",
-            "Chris Wedge"
-          ],
-          "description": "Manny the mammoth, Sid the loquacious sloth, and Diego the sabre-toothed tiger go on a comical quest to return a human baby back to his father, across a world on the brink of an ice age.",
-          "trailers": [
-            {
-              "source": "i4noiCRJRoE",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0458352",
-          "type": "movie",
-          "name": "The Devil Wears Prada",
-          "poster": "https://images.metahub.space/poster/medium/tt0458352/img",
-          "background": "https://images.metahub.space/background/medium/tt0458352/img",
-          "releaseInfo": "2006",
-          "genres": [
-            "Comedy",
-            "Drama"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Anne Hathaway",
-            "Meryl Streep",
-            "Adrian Grenier"
-          ],
-          "director": [
-            "David Frankel"
-          ],
-          "description": "A young woman from the Midwest gets more than she bargained for when she moves to New York to become a writer and ends up as the assistant to the tyrannical, larger-than-life editor-in-chief of a major fashion magazine.",
-          "trailers": [
-            {
-              "source": "6ZOZwUQKu3E",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1517268",
-          "type": "movie",
-          "name": "Barbie",
-          "poster": "https://images.metahub.space/poster/medium/tt1517268/img",
-          "background": "https://images.metahub.space/background/medium/tt1517268/img",
-          "releaseInfo": "2023",
-          "genres": [
-            "Adventure",
-            "Comedy",
-            "Fantasy"
-          ],
-          "imdbRating": "6.9",
-          "cast": [
-            "Margot Robbie",
-            "Ryan Gosling",
-            "Issa Rae"
-          ],
-          "director": [
-            "Greta Gerwig"
-          ],
-          "description": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
-          "trailers": [
-            {
-              "source": "Y1IgAEejvqM",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0170016",
-          "type": "movie",
-          "name": "How the Grinch Stole Christmas",
-          "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
-          "background": "https://images.metahub.space/background/medium/tt0170016/img",
-          "releaseInfo": "2000",
-          "genres": [
-            "Comedy",
-            "Family",
-            "Fantasy"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Jim Carrey",
-            "Taylor Momsen",
-            "Kelley"
-          ],
-          "director": [
-            "Ron Howard"
-          ],
-          "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-          "trailers": [
-            {
-              "source": "UnyPPS1Z-Vs",
               "type": "Trailer"
             }
           ]

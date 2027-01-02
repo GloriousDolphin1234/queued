@@ -1,33 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-      "background": "https://images.metahub.space/background/medium/tt32375763/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "6.2",
-      "cast": [
-        "Anthony Mackie",
-        "Jamie Dornan",
-        "Julius Feldmeier"
-      ],
-      "director": [],
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "trailers": [
-        {
-          "source": "pWdt8WMCqnc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt26598805",
       "type": "series",
       "name": "Nocturne",
@@ -65,7 +38,7 @@
         "Comedy",
         "Sport"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "7.5",
       "cast": [
         "Owen Wilson",
         "Lilli Kay",
@@ -81,28 +54,54 @@
       ]
     },
     {
-      "id": "tt15203646",
+      "id": "tt32375763",
       "type": "series",
-      "name": "Bad Monkey",
-      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
-      "background": "https://images.metahub.space/background/medium/tt15203646/img",
-      "releaseInfo": "2024–",
+      "name": "12 12 12",
+      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+      "background": "https://images.metahub.space/background/medium/tt32375763/img",
+      "releaseInfo": "2026–",
       "genres": [
-        "Comedy",
         "Crime",
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "6.2",
       "cast": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "L. Scott Caldwell"
+        "Anthony Mackie",
+        "Jamie Dornan",
+        "Julius Feldmeier"
       ],
       "director": [],
-      "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "trailers": [
         {
-          "source": "RokJ4M2UjNc",
+          "source": "pWdt8WMCqnc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5875444",
+      "type": "series",
+      "name": "Slow Horses",
+      "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
+      "background": "https://images.metahub.space/background/medium/tt5875444/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Gary Oldman",
+        "Jack Lowden",
+        "Kristin Scott Thomas"
+      ],
+      "director": [],
+      "description": "A team of disgraced MI5 agents under a rude and brilliant boss keeps running into real trouble.",
+      "trailers": [
+        {
+          "source": "O9ZJChzPn0U",
           "type": "Trailer"
         }
       ]
@@ -136,59 +135,6 @@
       ]
     },
     {
-      "id": "tt33332385",
-      "type": "series",
-      "name": "Widow's Bay",
-      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
-      "background": "https://images.metahub.space/background/medium/tt33332385/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Matthew Rhys",
-        "Kate O'Flynn",
-        "Kevin Carroll"
-      ],
-      "director": [],
-      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
-      "trailers": [
-        {
-          "source": "VcpYPxKeGAc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5875444",
-      "type": "series",
-      "name": "Slow Horses",
-      "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
-      "background": "https://images.metahub.space/background/medium/tt5875444/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Gary Oldman",
-        "Jack Lowden",
-        "Kristin Scott Thomas"
-      ],
-      "director": [],
-      "description": "A team of disgraced MI5 agents under a rude and brilliant boss keeps running into real trouble.",
-      "trailers": [
-        {
-          "source": "O9ZJChzPn0U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt10986410",
       "type": "series",
       "name": "Ted Lasso",
@@ -214,6 +160,33 @@
       "trailers": [
         {
           "source": "BwPcMIDFVKw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+      "background": "https://images.metahub.space/background/medium/tt15203646/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Vince Vaughn",
+        "Natalie Martinez",
+        "L. Scott Caldwell"
+      ],
+      "director": [],
+      "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
+      "trailers": [
+        {
+          "source": "RokJ4M2UjNc",
           "type": "Trailer"
         }
       ]
@@ -330,6 +303,33 @@
       "trailers": [
         {
           "source": "HZS9M52Bd_w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt33332385",
+      "type": "series",
+      "name": "Widow's Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
+      "background": "https://images.metahub.space/background/medium/tt33332385/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Matthew Rhys",
+        "Kate O'Flynn",
+        "Kevin Carroll"
+      ],
+      "director": [],
+      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
+      "trailers": [
+        {
+          "source": "VcpYPxKeGAc",
           "type": "Trailer"
         }
       ]
@@ -666,60 +666,6 @@
       ]
     },
     {
-      "id": "tt16418808",
-      "type": "series",
-      "name": "Sugar",
-      "poster": "https://images.metahub.space/poster/medium/tt16418808/img",
-      "background": "https://images.metahub.space/background/medium/tt16418808/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Colin Farrell",
-        "Kirby Howell-Baptiste",
-        "James Cromwell"
-      ],
-      "director": [],
-      "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
-      "trailers": [
-        {
-          "source": "twvPGxuEOEA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt10577736",
-      "type": "series",
-      "name": "Tehran",
-      "poster": "https://images.metahub.space/poster/medium/tt10577736/img",
-      "background": "https://images.metahub.space/background/medium/tt10577736/img",
-      "releaseInfo": "2020–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Niv Sultan",
-        "Shaun Toub",
-        "Shila Ommi"
-      ],
-      "director": [],
-      "description": "Tamar is a Mossad hacker-agent who infiltrates Tehran under a false identity to help destroy Iran's nuclear reactor. But when her mission fails, Tamar must plan an operation that will place everyone dear to her in jeopardy.",
-      "trailers": [
-        {
-          "source": "Hm_vHTy9IYA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt2640044",
       "type": "series",
       "name": "Masters of the Air",
@@ -827,6 +773,60 @@
       ]
     },
     {
+      "id": "tt16418808",
+      "type": "series",
+      "name": "Sugar",
+      "poster": "https://images.metahub.space/poster/medium/tt16418808/img",
+      "background": "https://images.metahub.space/background/medium/tt16418808/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "cast": [
+        "Colin Farrell",
+        "Kirby Howell-Baptiste",
+        "James Cromwell"
+      ],
+      "director": [],
+      "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
+      "trailers": [
+        {
+          "source": "twvPGxuEOEA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt10577736",
+      "type": "series",
+      "name": "Tehran",
+      "poster": "https://images.metahub.space/poster/medium/tt10577736/img",
+      "background": "https://images.metahub.space/background/medium/tt10577736/img",
+      "releaseInfo": "2020–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Niv Sultan",
+        "Shaun Toub",
+        "Shila Ommi"
+      ],
+      "director": [],
+      "description": "Tamar is a Mossad hacker-agent who infiltrates Tehran under a false identity to help destroy Iran's nuclear reactor. But when her mission fails, Tamar must plan an operation that will place everyone dear to her in jeopardy.",
+      "trailers": [
+        {
+          "source": "Hm_vHTy9IYA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt34675596",
       "type": "series",
       "name": "Cape Fear",
@@ -849,33 +849,6 @@
       "trailers": [
         {
           "source": "FZ3sN5E-mBU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt14417718",
-      "type": "series",
-      "name": "The Crowded Room",
-      "poster": "https://images.metahub.space/poster/medium/tt14417718/img",
-      "background": "https://images.metahub.space/background/medium/tt14417718/img",
-      "releaseInfo": "2023",
-      "genres": [
-        "Biography",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Tom Holland",
-        "Amanda Seyfried",
-        "Sasha Lane"
-      ],
-      "director": [],
-      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
-      "trailers": [
-        {
-          "source": "4w1xZA7pX2c",
           "type": "Trailer"
         }
       ]
@@ -934,6 +907,33 @@
       ]
     },
     {
+      "id": "tt14417718",
+      "type": "series",
+      "name": "The Crowded Room",
+      "poster": "https://images.metahub.space/poster/medium/tt14417718/img",
+      "background": "https://images.metahub.space/background/medium/tt14417718/img",
+      "releaseInfo": "2023",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Tom Holland",
+        "Amanda Seyfried",
+        "Sasha Lane"
+      ],
+      "director": [],
+      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
+      "trailers": [
+        {
+          "source": "4w1xZA7pX2c",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt19395018",
       "type": "series",
       "name": "Constellation",
@@ -987,31 +987,6 @@
       ]
     },
     {
-      "id": "tt13911628",
-      "type": "series",
-      "name": "Lessons in Chemistry",
-      "poster": "https://images.metahub.space/poster/medium/tt13911628/img",
-      "background": "https://images.metahub.space/background/medium/tt13911628/img",
-      "releaseInfo": "2023",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Brie Larson",
-        "Lewis Pullman",
-        "Aja Naomi King"
-      ],
-      "director": [],
-      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere. She accepts a job on a TV cooking show and sets out to teach a nation of overlooked housewives way more than recipes.",
-      "trailers": [
-        {
-          "source": "-1PuK8mxASE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt13567344",
       "type": "series",
       "name": "Acapulco",
@@ -1037,28 +1012,26 @@
       ]
     },
     {
-      "id": "tt16294384",
+      "id": "tt13911628",
       "type": "series",
-      "name": "Disclaimer",
-      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
-      "background": "https://images.metahub.space/background/medium/tt16294384/img",
-      "releaseInfo": "2024",
+      "name": "Lessons in Chemistry",
+      "poster": "https://images.metahub.space/poster/medium/tt13911628/img",
+      "background": "https://images.metahub.space/background/medium/tt13911628/img",
+      "releaseInfo": "2023",
       "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
+        "Drama"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "8.2",
       "cast": [
-        "Cate Blanchett",
-        "Kevin Kline",
-        "Sacha Baron Cohen"
+        "Brie Larson",
+        "Lewis Pullman",
+        "Aja Naomi King"
       ],
       "director": [],
-      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret.",
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere. She accepts a job on a TV cooking show and sets out to teach a nation of overlooked housewives way more than recipes.",
       "trailers": [
         {
-          "source": "so6XoqZgbVM",
+          "source": "-1PuK8mxASE",
           "type": "Trailer"
         }
       ]
@@ -1169,6 +1142,32 @@
       ]
     },
     {
+      "id": "tt31137273",
+      "type": "series",
+      "name": "Margo's Got Money Troubles",
+      "poster": "https://images.metahub.space/poster/medium/tt31137273/img",
+      "background": "https://images.metahub.space/background/medium/tt31137273/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Elle Fanning",
+        "Nick Offerman",
+        "Greg Kinnear"
+      ],
+      "director": [],
+      "description": "The daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to pay them, Margo must find a way forward.",
+      "trailers": [
+        {
+          "source": "AjI52haEerU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt6053512",
       "type": "series",
       "name": "Home Before Dark",
@@ -1223,54 +1222,28 @@
       ]
     },
     {
-      "id": "tt31137273",
+      "id": "tt16294384",
       "type": "series",
-      "name": "Margo's Got Money Troubles",
-      "poster": "https://images.metahub.space/poster/medium/tt31137273/img",
-      "background": "https://images.metahub.space/background/medium/tt31137273/img",
-      "releaseInfo": "2026–",
+      "name": "Disclaimer",
+      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
+      "background": "https://images.metahub.space/background/medium/tt16294384/img",
+      "releaseInfo": "2024",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Mystery",
+        "Thriller"
       ],
-      "imdbRating": "7.8",
+      "imdbRating": "7.5",
       "cast": [
-        "Elle Fanning",
-        "Nick Offerman",
-        "Greg Kinnear"
+        "Cate Blanchett",
+        "Kevin Kline",
+        "Sacha Baron Cohen"
       ],
       "director": [],
-      "description": "The daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to pay them, Margo must find a way forward.",
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret.",
       "trailers": [
         {
-          "source": "AjI52haEerU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0085017",
-      "type": "series",
-      "name": "Fraggle Rock",
-      "poster": "https://images.metahub.space/poster/medium/tt0085017/img",
-      "background": "https://images.metahub.space/background/medium/tt0085017/img",
-      "releaseInfo": "1983–1987",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Karen Prell",
-        "Gerard Parkes",
-        "Kathryn Mullen"
-      ],
-      "director": [],
-      "description": "The Fraggles are a fun-loving community of creatures who live in a subterranean fantasy land where they love to play, sing and dance their cares away, sharing their world with the tiny Doozers and the giant Gorgs. The series teaches empathy and tolerance and encourages children to understand people different from themselves.",
-      "trailers": [
-        {
-          "source": "ykPv8L-aBLU",
+          "source": "so6XoqZgbVM",
           "type": "Trailer"
         }
       ]
@@ -1296,33 +1269,6 @@
       "trailers": [
         {
           "source": "ktzAq7wjJgs",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt11041132",
-      "type": "series",
-      "name": "The Mosquito Coast",
-      "poster": "https://images.metahub.space/poster/medium/tt11041132/img",
-      "background": "https://images.metahub.space/background/medium/tt11041132/img",
-      "releaseInfo": "2021–2023",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "6.7",
-      "cast": [
-        "Justin Theroux",
-        "Melissa George",
-        "Logan Polish"
-      ],
-      "director": [],
-      "description": "Allie Fox—a brilliant inventor and stubborn idealist—uproots his family for a dangerous quest through Mexico to flee the U.S. government and find safety.",
-      "trailers": [
-        {
-          "source": "-L7JUzwyNDs",
           "type": "Trailer"
         }
       ]
@@ -1489,53 +1435,28 @@
       ]
     },
     {
-      "id": "tt11828492",
+      "id": "tt0085017",
       "type": "series",
-      "name": "Physical",
-      "poster": "https://images.metahub.space/poster/medium/tt11828492/img",
-      "background": "https://images.metahub.space/background/medium/tt11828492/img",
-      "releaseInfo": "2021–2023",
+      "name": "Fraggle Rock",
+      "poster": "https://images.metahub.space/poster/medium/tt0085017/img",
+      "background": "https://images.metahub.space/background/medium/tt0085017/img",
+      "releaseInfo": "1983–1987",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Animation",
+        "Adventure",
+        "Comedy"
       ],
-      "imdbRating": "6.5",
+      "imdbRating": "7.4",
       "cast": [
-        "Rose Byrne",
-        "Rory Scovel",
-        "Dierdre Friel"
+        "Karen Prell",
+        "Gerard Parkes",
+        "Kathryn Mullen"
       ],
       "director": [],
-      "description": "Sheila Rubin is a quietly tormented housewife in ’80s San Diego. Behind closed doors, she battles extreme personal demons and a vicious inner voice. But things change when she discovers aerobics, sparking a journey toward empowerment and success.",
+      "description": "The Fraggles are a fun-loving community of creatures who live in a subterranean fantasy land where they love to play, sing and dance their cares away, sharing their world with the tiny Doozers and the giant Gorgs. The series teaches empathy and tolerance and encourages children to understand people different from themselves.",
       "trailers": [
         {
-          "source": "PQTFdslwJYo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt8005626",
-      "type": "series",
-      "name": "Swagger",
-      "poster": "https://images.metahub.space/poster/medium/tt8005626/img",
-      "background": "https://images.metahub.space/background/medium/tt8005626/img",
-      "releaseInfo": "2021–2023",
-      "genres": [
-        "Drama",
-        "Sport"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "O'Shea Jackson Jr.",
-        "Isaiah R. Hill",
-        "Shinelle Azoroh"
-      ],
-      "director": [],
-      "description": "A basketball prodigy must navigate a maze of pressure if he's going to overcome the odds against him and learn what it truly means to have swagger.",
-      "trailers": [
-        {
-          "source": "87A_aLJOY4g",
+          "source": "ykPv8L-aBLU",
           "type": "Trailer"
         }
       ]
@@ -1568,6 +1489,32 @@
       ]
     },
     {
+      "id": "tt8005626",
+      "type": "series",
+      "name": "Swagger",
+      "poster": "https://images.metahub.space/poster/medium/tt8005626/img",
+      "background": "https://images.metahub.space/background/medium/tt8005626/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "O'Shea Jackson Jr.",
+        "Isaiah R. Hill",
+        "Shinelle Azoroh"
+      ],
+      "director": [],
+      "description": "A basketball prodigy must navigate a maze of pressure if he's going to overcome the odds against him and learn what it truly means to have swagger.",
+      "trailers": [
+        {
+          "source": "87A_aLJOY4g",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt15758760",
       "type": "series",
       "name": "Dr. Brain",
@@ -1590,6 +1537,59 @@
       "trailers": [
         {
           "source": "ZK2nevD7cWA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11828492",
+      "type": "series",
+      "name": "Physical",
+      "poster": "https://images.metahub.space/poster/medium/tt11828492/img",
+      "background": "https://images.metahub.space/background/medium/tt11828492/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "cast": [
+        "Rose Byrne",
+        "Rory Scovel",
+        "Dierdre Friel"
+      ],
+      "director": [],
+      "description": "Sheila Rubin is a quietly tormented housewife in ’80s San Diego. Behind closed doors, she battles extreme personal demons and a vicious inner voice. But things change when she discovers aerobics, sparking a journey toward empowerment and success.",
+      "trailers": [
+        {
+          "source": "PQTFdslwJYo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11041132",
+      "type": "series",
+      "name": "The Mosquito Coast",
+      "poster": "https://images.metahub.space/poster/medium/tt11041132/img",
+      "background": "https://images.metahub.space/background/medium/tt11041132/img",
+      "releaseInfo": "2021–2023",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Justin Theroux",
+        "Melissa George",
+        "Logan Polish"
+      ],
+      "director": [],
+      "description": "Allie Fox—a brilliant inventor and stubborn idealist—uproots his family for a dangerous quest through Mexico to flee the U.S. government and find safety.",
+      "trailers": [
+        {
+          "source": "-L7JUzwyNDs",
           "type": "Trailer"
         }
       ]

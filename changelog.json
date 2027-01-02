@@ -1,6 +1,522 @@
 {
   "entries": [
     {
+      "date": "2027-01-02T12:17:54Z",
+      "added": 126,
+      "removed": 126,
+      "healed": 24,
+      "duplicatesRemoved": 0,
+      "rows": [
+        {
+          "id": "trending-movies",
+          "added": [
+            "You Can See Everything",
+            "Wicker",
+            "Verity",
+            "Forgotten Island",
+            "Moana",
+            "Fjord",
+            "The End of Oak Street",
+            "Hoppers",
+            "Thunderbolts*"
+          ],
+          "removed": [
+            "Batman Knightfall Part 2: Knightquest",
+            "The Cat in the Hat",
+            "Revenge",
+            "How to Rob a Bank",
+            "Runner",
+            "Hotel Tehran",
+            "Evil Dead Burn",
+            "Minions & Monsters",
+            "The Only Living Pickpocket in New York"
+          ],
+          "healed": 7
+        },
+        {
+          "id": "trending-series",
+          "added": [
+            "The Undertow",
+            "Grey's Anatomy",
+            "Law & Order: Special Victims Unit",
+            "Yellowjackets",
+            "Tulsa King",
+            "Ahsoka",
+            "Liao Zhai",
+            "MobLand",
+            "American Horror Story",
+            "Good Partner",
+            "Percy Jackson and the Olympians",
+            "A Knight of the Seven Kingdoms",
+            "Abbott Elementary",
+            "Dragon Ball Super: Beerus",
+            "Blue Box",
+            "Xi Ren Qi Miao Ye",
+            "The Boys",
+            "Old Dog, New Tricks",
+            "Tracker",
+            "The Solitary Gourmet",
+            "Ted Lasso",
+            "Bleach",
+            "The Lowdown",
+            "Sweetpea",
+            "Marshals",
+            "Black Mirror",
+            "Murdoch Mysteries"
+          ],
+          "removed": [
+            "Black Clover",
+            "Black Snow",
+            "Fool Night",
+            "Blade Runner 2099",
+            "I Miss You",
+            "Bad Monkey",
+            "3 Body Problem",
+            "Tokyo Revengers",
+            "NCIS",
+            "Scrubs",
+            "Family Plan",
+            "Even the Student Council Has Its Holes!",
+            "Cyberpunk: Edgerunners",
+            "Firefly Wedding",
+            "Euphoria",
+            "SpongeBob SquarePants",
+            "Off Campus",
+            "The Iceblade Sorcerer Shall Rule the World",
+            "Invincible",
+            "Widow's Bay",
+            "Daredevil: Born Again",
+            "The Detective Is Already Dead",
+            "PAW Patrol",
+            "Maxton Hall: The World Between Us",
+            "Yunchu's Vengeance",
+            "Ghosts",
+            "Game of Thrones"
+          ],
+          "healed": 4
+        },
+        {
+          "id": "streaming-netflix",
+          "added": [
+            "Yellowjackets",
+            "Percy Jackson and the Olympians",
+            "Dragon Ball Super: Beerus",
+            "Blue Box",
+            "Old Dog, New Tricks",
+            "Mayor of Kingstown",
+            "Mayfair Witches",
+            "Outer Banks",
+            "Bridgerton"
+          ],
+          "removed": [
+            "Fool Night",
+            "Cyberpunk: Edgerunners",
+            "PAW Patrol",
+            "Demon Slayer: Kimetsu no Yaiba",
+            "Stargate SG-1",
+            "Hawaii Five-0",
+            "S.W.A.T.",
+            "Detective Conan",
+            "Fear the Walking Dead"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-hbo-max",
+          "added": [
+            "Abbott Elementary",
+            "The Gilded Age"
+          ],
+          "removed": [
+            "His Dark Materials",
+            "The Outsider"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "streaming-disney-plus",
+          "added": [
+            "Good Luck Charlie",
+            "Black-ish"
+          ],
+          "removed": [
+            "Avengers Assemble",
+            "Gargoyles"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-prime-video",
+          "added": [
+            "Yellowjackets",
+            "Mayfair Witches",
+            "The 100",
+            "Peppa Pig"
+          ],
+          "removed": [
+            "Off Campus",
+            "Maxton Hall: The World Between Us",
+            "Batman: The Animated Series",
+            "Jack Ryan"
+          ],
+          "healed": 3
+        },
+        {
+          "id": "streaming-apple-tv",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "streaming-hulu",
+          "added": [
+            "Ahsoka",
+            "Percy Jackson and the Olympians",
+            "Abbott Elementary",
+            "Dragon Ball Super: Beerus",
+            "Tracker",
+            "The Lowdown",
+            "Murdoch Mysteries",
+            "The Bear"
+          ],
+          "removed": [
+            "Tokyo Revengers",
+            "Scrubs",
+            "Once Upon a Time",
+            "Spy x Family",
+            "Hunter X Hunter",
+            "Sword Art Online",
+            "Inuyasha",
+            "Elementary"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-paramount-plus",
+          "added": [
+            "Tracker",
+            "Marshals"
+          ],
+          "removed": [
+            "Ghosts",
+            "Scandal"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "streaming-peacock",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "genre-action",
+          "added": [
+            "Violent Night 2",
+            "The Fantastic Four: First Steps",
+            "Shang-Chi and the Legend of the Ten Rings",
+            "The Hobbit: An Unexpected Journey"
+          ],
+          "removed": [
+            "Batman Knightfall Part 2: Knightquest",
+            "The Dog Stars",
+            "Star Wars: The Mandalorian and Grogu",
+            "The Hunger Games: Catching Fire"
+          ],
+          "healed": 3
+        },
+        {
+          "id": "genre-adventure",
+          "added": [
+            "Forgotten Island",
+            "Moana",
+            "The Fantastic Four: First Steps",
+            "Guardians of the Galaxy"
+          ],
+          "removed": [
+            "Batman Knightfall Part 2: Knightquest",
+            "The Cat in the Hat",
+            "Star Wars: The Mandalorian and Grogu",
+            "Guardians of the Galaxy: Vol. 2"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-animation",
+          "added": [
+            "Forgotten Island",
+            "The Grinch"
+          ],
+          "removed": [
+            "Batman Knightfall Part 2: Knightquest",
+            "The Cat in the Hat"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "genre-comedy",
+          "added": [
+            "Forgotten Island",
+            "Moana",
+            "The Devil Wears Prada 2",
+            "Violent Night 2",
+            "Buddy",
+            "Kingsman: The Secret Service"
+          ],
+          "removed": [
+            "The Cat in the Hat",
+            "Teenage Sex and Death at Camp Miasma",
+            "Ice Age",
+            "The Devil Wears Prada",
+            "Barbie",
+            "How the Grinch Stole Christmas"
+          ],
+          "healed": 4
+        },
+        {
+          "id": "genre-crime",
+          "added": [
+            "Saw",
+            "Fast X",
+            "21 Jump Street"
+          ],
+          "removed": [
+            "The Only Living Pickpocket in New York",
+            "Trainspotting",
+            "Snatch"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-drama",
+          "added": [
+            "Fjord",
+            "The Devil Wears Prada 2",
+            "Léon: The Professional",
+            "Soul"
+          ],
+          "removed": [
+            "The Only Living Pickpocket in New York",
+            "The Social Reckoning",
+            "The Intouchables",
+            "Catch Me If You Can"
+          ],
+          "healed": 3
+        },
+        {
+          "id": "genre-fantasy",
+          "added": [
+            "Forgotten Island",
+            "Moana",
+            "Buddy",
+            "Coraline",
+            "The Hobbit: The Desolation of Smaug"
+          ],
+          "removed": [
+            "The Cat in the Hat",
+            "How the Grinch Stole Christmas",
+            "Suicide Squad",
+            "Pirates of the Caribbean: At World's End",
+            "Alice in Wonderland"
+          ],
+          "healed": 3
+        },
+        {
+          "id": "genre-horror",
+          "added": [
+            "Buddy",
+            "The Devil's Advocate"
+          ],
+          "removed": [
+            "Teenage Sex and Death at Camp Miasma",
+            "Life"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-mystery",
+          "added": [
+            "Verity",
+            "Buddy",
+            "The Devil's Advocate",
+            "Enemy"
+          ],
+          "removed": [
+            "The Game",
+            "Sleepy Hollow",
+            "Angels & Demons",
+            "Tomorrowland"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "genre-romance",
+          "added": [
+            "Casablanca",
+            "50 First Dates"
+          ],
+          "removed": [
+            "Teenage Sex and Death at Camp Miasma",
+            "Crazy, Stupid, Love."
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-thriller",
+          "added": [
+            "Verity",
+            "Nightcrawler"
+          ],
+          "removed": [
+            "The Only Living Pickpocket in New York",
+            "The Dog Stars"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-documentary",
+          "added": [
+            "Touching the Void",
+            "Flee"
+          ],
+          "removed": [
+            "David Attenborough: A Life on Our Planet",
+            "The Salt of the Earth"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "genre-western",
+          "added": [
+            "Stagecoach",
+            "The Good, the Bad, the Weird"
+          ],
+          "removed": [
+            "The Ridiculous 6",
+            "¡Three Amigos!"
+          ],
+          "healed": 1
+        },
+        {
+          "id": "anime-series",
+          "added": [
+            "Dragon Ball Super: Beerus",
+            "Blue Box",
+            "Kaguya-sama: Love Is War",
+            "Rurouni Kenshin",
+            "Komi Can't Communicate",
+            "Beastars"
+          ],
+          "removed": [
+            "Fool Night",
+            "Even the Student Council Has Its Holes!",
+            "Firefly Wedding",
+            "The Iceblade Sorcerer Shall Rule the World",
+            "The Detective Is Already Dead",
+            "That Time I Got Reincarnated as a Slime"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "anime-movies",
+          "added": [
+            "Ocean Waves"
+          ],
+          "removed": [
+            "Evangelion: 3.0+1.0 Thrice Upon a Time"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "mind-bending-movies",
+          "added": [
+            "25th Hour"
+          ],
+          "removed": [
+            "Twin Peaks: Fire Walk with Me"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "sci-fi-series",
+          "added": [
+            "Ahsoka",
+            "Liao Zhai",
+            "Percy Jackson and the Olympians",
+            "A Knight of the Seven Kingdoms",
+            "Dragon Ball Super: Beerus",
+            "Bleach",
+            "Mayfair Witches",
+            "The Expanse"
+          ],
+          "removed": [
+            "Black Clover",
+            "Fool Night",
+            "Cyberpunk: Edgerunners",
+            "The Iceblade Sorcerer Shall Rule the World",
+            "Ghosts",
+            "Charmed",
+            "Doraemon",
+            "The Umbrella Academy"
+          ],
+          "healed": 2
+        },
+        {
+          "id": "a24",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "pixar",
+          "added": [
+            "Dug's Special Mission"
+          ],
+          "removed": [
+            "The Blue Umbrella"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "studio-ghibli",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "best-of-the-80s",
+          "added": [],
+          "removed": [],
+          "healed": 1
+        },
+        {
+          "id": "family-movies",
+          "added": [
+            "Forgotten Island",
+            "Moana",
+            "Encanto"
+          ],
+          "removed": [
+            "The Cat in the Hat",
+            "The Polar Express",
+            "Night at the Museum"
+          ],
+          "healed": 0
+        },
+        {
+          "id": "kids-series",
+          "added": [
+            "Pokémon Horizons"
+          ],
+          "removed": [
+            "Nintama Rantarô"
+          ],
+          "healed": 0
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2027-01-01T13:44:39Z",
       "added": 139,
       "removed": 139,

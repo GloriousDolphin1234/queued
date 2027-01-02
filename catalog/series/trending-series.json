@@ -12,7 +12,7 @@
         "Drama",
         "Fantasy"
       ],
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "cast": [
         "Arabella Stanton",
         "Dominic McLaughlin",
@@ -61,28 +61,396 @@
       ]
     },
     {
-      "id": "tt7441658",
+      "id": "tt30495117",
       "type": "series",
-      "name": "Black Clover",
-      "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
-      "background": "https://images.metahub.space/background/medium/tt7441658/img",
-      "releaseInfo": "2017–2026",
+      "name": "The Undertow",
+      "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
+      "background": "https://images.metahub.space/background/medium/tt30495117/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Jamie Dornan",
+        "Mackenzie Davis",
+        "Iain De Caestecker"
+      ],
+      "director": [],
+      "description": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
+      "trailers": [
+        {
+          "source": "OCdw-QVXUbU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Grey's Anatomy",
+      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+      "background": "https://images.metahub.space/background/medium/tt0413573/img",
+      "releaseInfo": "2005–",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Ellen Pompeo",
+        "Chandra Wilson",
+        "James Pickens Jr."
+      ],
+      "director": [],
+      "description": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital."
+    },
+    {
+      "id": "tt0203259",
+      "type": "series",
+      "name": "Law & Order: Special Victims Unit",
+      "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+      "background": "https://images.metahub.space/background/medium/tt0203259/img",
+      "releaseInfo": "1999–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Mariska Hargitay",
+        "Christopher Meloni",
+        "Ice-T"
+      ],
+      "director": [],
+      "description": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+      "trailers": [
+        {
+          "source": "O53wYUc_fA4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+      "background": "https://images.metahub.space/background/medium/tt37196475/img",
+      "releaseInfo": "2027–",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Jake Elliot Slaughter",
+        "Isabella Ecklund",
+        "Cosette Abinante"
+      ],
+      "director": [],
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "trailers": [
+        {
+          "source": "s3EPaBCzwXM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5332206",
+      "type": "series",
+      "name": "Signal",
+      "poster": "https://images.metahub.space/poster/medium/tt5332206/img",
+      "background": "https://images.metahub.space/background/medium/tt5332206/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Lee Je-hoon",
+        "Kim Hye-su",
+        "Cho Jin-woong"
+      ],
+      "director": [],
+      "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "trailers": [
+        {
+          "source": "JnX9ctyNrAI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "poster": "https://images.metahub.space/poster/medium/tt11041332/img",
+      "background": "https://images.metahub.space/background/medium/tt11041332/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Melanie Lynskey",
+        "Sophie Nélisse",
+        "Jasmin Savoy Brown"
+      ],
+      "director": [],
+      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "trailers": [
+        {
+          "source": "Axx9Qhct49w",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1480925",
+      "type": "series",
+      "name": "Bakemonogatari",
+      "poster": "https://images.metahub.space/poster/medium/tt1480925/img",
+      "background": "https://images.metahub.space/background/medium/tt1480925/img",
+      "releaseInfo": "2009–2013",
       "genres": [
         "Animation",
         "Action",
-        "Adventure"
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Hiroshi Kamiya",
+        "Eri Kitamura",
+        "Yuka Iguchi"
+      ],
+      "director": [],
+      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+      "trailers": [
+        {
+          "source": "PugZi9QKL64",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "poster": "https://images.metahub.space/poster/medium/tt16358384/img",
+      "background": "https://images.metahub.space/background/medium/tt16358384/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Sylvester Stallone",
+        "Andrea Savage",
+        "Martin Starr"
+      ],
+      "director": [],
+      "description": "After twenty-five years in prison, a New York mobster is sent to build an empire in Oklahoma.",
+      "trailers": [
+        {
+          "source": "aaQSScwZPbA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily in Paris",
+      "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
+      "background": "https://images.metahub.space/background/medium/tt8962124/img",
+      "releaseInfo": "2020–2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Lily Collins",
+        "Ashley Park",
+        "Lucas Bravo"
+      ],
+      "director": [],
+      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "trailers": [
+        {
+          "source": "lptctjAT-Mk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
+      "background": "https://images.metahub.space/background/medium/tt31938062/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Noah Wyle",
+        "Patrick Ball",
+        "Katherine LaNasa",
+        "Fiona Dourif"
+      ],
+      "director": [
+        "R. Scott Gemmill"
+      ],
+      "description": "Each season follows one gruelling shift in a Pittsburgh emergency room.",
+      "trailers": [
+        {
+          "source": "ufR_08V38sQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13622776",
+      "type": "series",
+      "name": "Ahsoka",
+      "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+      "background": "https://images.metahub.space/background/medium/tt13622776/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Rosario Dawson",
+        "Natasha Liu Bordizzo",
+        "Mary Elizabeth Winstead"
+      ],
+      "director": [],
+      "description": "Former Jedi Ahsoka Tano looks for a lost friend and tries to stop the return of Grand Admiral Thrawn.",
+      "trailers": [
+        {
+          "source": "J_1EXWNETiI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+      "background": "https://images.metahub.space/background/medium/tt7631058/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "cast": [
+        "Morfydd Clark",
+        "Charlie Vickers",
+        "Robert Aramayo"
+      ],
+      "director": [],
+      "description": "Thousands of years before The Hobbit, evil returns to Middle-earth and the great rings are made.",
+      "trailers": [
+        {
+          "source": "x8UAUAuKNcU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+      "background": "https://images.metahub.space/background/medium/tt11691774/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Steve Martin",
+        "Martin Short",
+        "Selena Gomez",
+        "Michael Cyril Creighton"
+      ],
+      "director": [],
+      "description": "Three neighbours who love true crime start a podcast about a death in their own building.",
+      "trailers": [
+        {
+          "source": "dKyX8rocAB8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
+      "background": "https://images.metahub.space/background/medium/tt7587890/img",
+      "releaseInfo": "2018–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
       ],
       "imdbRating": "8.5",
       "cast": [
-        "Gakuto Kajiwara",
-        "Dallas Reid",
-        "Jill Harris"
+        "Nathan Fillion",
+        "Alyssa Diaz",
+        "Richard T. Jones"
       ],
       "director": [],
-      "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+      "description": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "trailers": [
         {
-          "source": "QwNWY6z93O4",
+          "source": "8BPlx6eK1vc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36721183",
+      "type": "series",
+      "name": "Liao Zhai",
+      "poster": "https://images.metahub.space/poster/medium/tt36721183/img",
+      "background": "https://images.metahub.space/background/medium/tt36721183/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "cast": [
+        "Zhang Miaoyi",
+        "Chang Huasen"
+      ],
+      "director": [
+        "Sha Weiqi"
+      ],
+      "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
+      "trailers": [
+        {
+          "source": "MV5opBO-RCI",
           "type": "Trailer"
         }
       ]
@@ -97,7 +465,7 @@
       "genres": [
         "Drama"
       ],
-      "imdbRating": "9.0",
+      "imdbRating": "8.8",
       "cast": [
         "Çağatay Ulusoy",
         "Aybüke Pusat",
@@ -140,132 +508,28 @@
       ]
     },
     {
-      "id": "tt5332206",
+      "id": "tt0388629",
       "type": "series",
-      "name": "Signal",
-      "poster": "https://images.metahub.space/poster/medium/tt5332206/img",
-      "background": "https://images.metahub.space/background/medium/tt5332206/img",
-      "releaseInfo": "2016",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "background": "https://images.metahub.space/background/medium/tt0388629/img",
+      "releaseInfo": "1999–",
       "genres": [
-        "Crime",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Lee Je-hoon",
-        "Kim Hye-su",
-        "Cho Jin-woong"
-      ],
-      "director": [],
-      "description": "Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "trailers": [
-        {
-          "source": "JnX9ctyNrAI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
-      "background": "https://images.metahub.space/background/medium/tt37196475/img",
-      "releaseInfo": "2027–",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "cast": [
-        "Jake Elliot Slaughter",
-        "Isabella Ecklund",
-        "Cosette Abinante"
-      ],
-      "director": [],
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "trailers": [
-        {
-          "source": "s3EPaBCzwXM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35685457",
-      "type": "series",
-      "name": "Show Business",
-      "poster": "https://images.metahub.space/poster/medium/tt35685457/img",
-      "background": "https://images.metahub.space/background/medium/tt35685457/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "cast": [
-        "Song Hye-kyo",
-        "Gong Yoo",
-        "Kim Seol-hyun"
-      ],
-      "director": [],
-      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "trailers": [
-        {
-          "source": "jotnnMcKTBU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt8962124",
-      "type": "series",
-      "name": "Emily in Paris",
-      "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
-      "background": "https://images.metahub.space/background/medium/tt8962124/img",
-      "releaseInfo": "2020–2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Lily Collins",
-        "Ashley Park",
-        "Lucas Bravo"
-      ],
-      "director": [],
-      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-      "trailers": [
-        {
-          "source": "lptctjAT-Mk",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt7631058",
-      "type": "series",
-      "name": "The Lord of the Rings: The Rings of Power",
-      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
-      "background": "https://images.metahub.space/background/medium/tt7631058/img",
-      "releaseInfo": "2022–",
-      "genres": [
+        "Animation",
         "Action",
-        "Adventure",
-        "Drama"
+        "Adventure"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "8.8",
       "cast": [
-        "Morfydd Clark",
-        "Charlie Vickers",
-        "Robert Aramayo"
+        "Mayumi Tanaka",
+        "Akemi Okamura",
+        "Kazuya Nakai"
       ],
       "director": [],
-      "description": "Thousands of years before The Hobbit, evil returns to Middle-earth and the great rings are made.",
+      "description": "A boy with a body like rubber sails with his crew in search of the greatest pirate treasure.",
       "trailers": [
         {
-          "source": "x8UAUAuKNcU",
+          "source": "1KMcoJBMWE4",
           "type": "Trailer"
         }
       ]
@@ -296,108 +560,53 @@
       ]
     },
     {
-      "id": "tt21263178",
+      "id": "tt35685457",
       "type": "series",
-      "name": "Black Snow",
-      "poster": "https://images.metahub.space/poster/medium/tt21263178/img",
-      "background": "https://images.metahub.space/background/medium/tt21263178/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Travis Fimmel",
-        "Renee Lim",
-        "George Mason"
-      ],
-      "director": [],
-      "description": "Unsolved murders, missing people, cold cases. How do you cope with not knowing what happened? Detective James Cormack (Travis Fimmel) is focused on solving cold-case mysteries. At the same time, he’s haunted by his personal quest to find his younger brother, who vanished when they were children.",
-      "trailers": [
-        {
-          "source": "6gCM4Yhk-yc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37626996",
-      "type": "series",
-      "name": "Us in Wonderland",
-      "poster": "https://images.metahub.space/poster/medium/tt37626996/img",
-      "background": "https://images.metahub.space/background/medium/tt37626996/img",
+      "name": "Show Business",
+      "poster": "https://images.metahub.space/poster/medium/tt35685457/img",
+      "background": "https://images.metahub.space/background/medium/tt35685457/img",
       "releaseInfo": "2026–",
       "genres": [
-        "Sci-Fi & Fantasy"
+        "Drama",
+        "History"
       ],
       "cast": [
-        "Zhong Chuxi",
-        "Yin Fang",
-        "Ao Ziyi"
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Kim Seol-hyun"
       ],
-      "director": [
-        "Yang Yufei"
-      ],
-      "description": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
+      "director": [],
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "trailers": [
         {
-          "source": "VXZ4Vje2ewA",
+          "source": "jotnnMcKTBU",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt1480925",
+      "id": "tt8014982",
       "type": "series",
-      "name": "Bakemonogatari",
-      "poster": "https://images.metahub.space/poster/medium/tt1480925/img",
-      "background": "https://images.metahub.space/background/medium/tt1480925/img",
-      "releaseInfo": "2009–2013",
+      "name": "The Body",
+      "poster": "https://images.metahub.space/poster/medium/tt8014982/img",
+      "background": "https://images.metahub.space/background/medium/tt8014982/img",
+      "releaseInfo": "2026–",
       "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
+        "Drama",
+        "Horror",
+        "Thriller"
       ],
       "imdbRating": "8.1",
       "cast": [
-        "Hiroshi Kamiya",
-        "Eri Kitamura",
-        "Yuka Iguchi"
+        "Sara Boustany",
+        "Bella Neuspiel",
+        "Al Sapienza"
       ],
       "director": [],
-      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "trailers": [
         {
-          "source": "PugZi9QKL64",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-      "background": "https://images.metahub.space/background/medium/tt32375763/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "6.2",
-      "cast": [
-        "Anthony Mackie",
-        "Jamie Dornan",
-        "Julius Feldmeier"
-      ],
-      "director": [],
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "trailers": [
-        {
-          "source": "pWdt8WMCqnc",
+          "source": "wl7uj7n7DoY",
           "type": "Trailer"
         }
       ]
@@ -433,81 +642,54 @@
       ]
     },
     {
-      "id": "tt43613803",
+      "id": "tt31510819",
       "type": "series",
-      "name": "Fool Night",
-      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
-      "background": "https://images.metahub.space/background/medium/tt43613803/img",
-      "releaseInfo": "2026–",
+      "name": "MobLand",
+      "poster": "https://images.metahub.space/poster/medium/tt31510819/img",
+      "background": "https://images.metahub.space/background/medium/tt31510819/img",
+      "releaseInfo": "2025–",
       "genres": [
-        "Animation",
-        "Sci-Fi",
-        "Thriller"
+        "Crime",
+        "Drama"
       ],
-      "imdbRating": "8.1",
+      "imdbRating": "8.7",
       "cast": [
-        "Koki Uchiyama",
-        "Jun'ya Enoki",
-        "Aya Endô"
+        "Tom Hardy",
+        "Pierce Brosnan",
+        "Paddy Considine"
       ],
       "director": [],
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "description": "A fixer is caught in the middle as two London crime families go to war.",
       "trailers": [
         {
-          "source": "2Qg_AfPF2sM",
+          "source": "qKGgw7Ob5f4",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt8014982",
+      "id": "tt1844624",
       "type": "series",
-      "name": "The Body",
-      "poster": "https://images.metahub.space/poster/medium/tt8014982/img",
-      "background": "https://images.metahub.space/background/medium/tt8014982/img",
-      "releaseInfo": "2026–",
+      "name": "American Horror Story",
+      "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
+      "background": "https://images.metahub.space/background/medium/tt1844624/img",
+      "releaseInfo": "2011–",
       "genres": [
         "Drama",
         "Horror",
-        "Thriller"
+        "Sci-Fi"
       ],
       "imdbRating": "8.1",
       "cast": [
-        "Sara Boustany",
-        "Bella Neuspiel",
-        "Al Sapienza"
+        "Lady Gaga",
+        "Kathy Bates",
+        "Angela Bassett"
       ],
       "director": [],
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "description": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
       "trailers": [
         {
-          "source": "wl7uj7n7DoY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "name": "The Simpsons",
-      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-      "background": "https://images.metahub.space/background/medium/tt0096697/img",
-      "releaseInfo": "1989–",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Dan Castellaneta",
-        "Nancy Cartwright",
-        "Julie Kavner"
-      ],
-      "director": [],
-      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "trailers": [
-        {
-          "source": "_jgYEYERYFQ",
+          "source": "nLJR2twdK00",
           "type": "Trailer"
         }
       ]
@@ -540,269 +722,6 @@
       ]
     },
     {
-      "id": "tt31938062",
-      "type": "series",
-      "name": "The Pitt",
-      "poster": "https://images.metahub.space/poster/medium/tt31938062/img",
-      "background": "https://images.metahub.space/background/medium/tt31938062/img",
-      "releaseInfo": "2025–",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Noah Wyle",
-        "Patrick Ball",
-        "Katherine LaNasa",
-        "Fiona Dourif"
-      ],
-      "director": [
-        "R. Scott Gemmill"
-      ],
-      "description": "Each season follows one gruelling shift in a Pittsburgh emergency room.",
-      "trailers": [
-        {
-          "source": "ufR_08V38sQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt11198330",
-      "type": "series",
-      "name": "House of the Dragon",
-      "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
-      "background": "https://images.metahub.space/background/medium/tt11198330/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Matt Smith",
-        "Emma D'Arcy",
-        "Olivia Cooke"
-      ],
-      "director": [],
-      "description": "Two hundred years before Game of Thrones, a fight over succession splits the Targaryen family.",
-      "trailers": [
-        {
-          "source": "DotnJ7tTA34",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt18224594",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
-      "background": "https://images.metahub.space/background/medium/tt18224594/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "6.5",
-      "cast": [
-        "Dimitri Abold",
-        "Tom Burke",
-        "Lewis Gribben"
-      ],
-      "director": [],
-      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "trailers": [
-        {
-          "source": "1d4x_eSdqNc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31710249",
-      "type": "series",
-      "name": "Stick",
-      "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
-      "background": "https://images.metahub.space/background/medium/tt31710249/img",
-      "releaseInfo": "2025–",
-      "genres": [
-        "Comedy",
-        "Sport"
-      ],
-      "imdbRating": "7.4",
-      "cast": [
-        "Owen Wilson",
-        "Lilli Kay",
-        "Mariana Treviño"
-      ],
-      "director": [],
-      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "trailers": [
-        {
-          "source": "72oB_zVF_6o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt50596623",
-      "type": "series",
-      "name": "I Miss You",
-      "poster": "https://images.metahub.space/poster/medium/tt50596623/img",
-      "background": "https://images.metahub.space/background/medium/tt50596623/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Reality"
-      ],
-      "cast": [
-        "Xu Fei",
-        "Li Na",
-        "Ma Tianyu"
-      ],
-      "director": [
-        "赵文海"
-      ],
-      "description": "Reunited long-time friends travel together through extreme landscapes, exploring life and rediscovering true friendship."
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Bad Monkey",
-      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
-      "background": "https://images.metahub.space/background/medium/tt15203646/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.2",
-      "cast": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "L. Scott Caldwell"
-      ],
-      "director": [],
-      "description": "A suspended Florida detective investigates a severed arm pulled up by a tourist.",
-      "trailers": [
-        {
-          "source": "RokJ4M2UjNc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-      "background": "https://images.metahub.space/background/medium/tt11691774/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Steve Martin",
-        "Martin Short",
-        "Selena Gomez",
-        "Michael Cyril Creighton"
-      ],
-      "director": [],
-      "description": "Three neighbours who love true crime start a podcast about a death in their own building.",
-      "trailers": [
-        {
-          "source": "dKyX8rocAB8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt13016388",
-      "type": "series",
-      "name": "3 Body Problem",
-      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
-      "background": "https://images.metahub.space/background/medium/tt13016388/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Jovan Adepo",
-        "Liam Cunningham",
-        "Eiza González"
-      ],
-      "director": [],
-      "description": "Scientists discover that a decision made in 1960s China has drawn an alien civilisation toward Earth.",
-      "trailers": [
-        {
-          "source": "SdvzhCL7vIA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26545992",
-      "type": "series",
-      "name": "Lanterns",
-      "poster": "https://images.metahub.space/poster/medium/tt26545992/img",
-      "background": "https://images.metahub.space/background/medium/tt26545992/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Kyle Chandler",
-        "Aaron Pierre",
-        "Kelly Macdonald"
-      ],
-      "director": [],
-      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
-      "trailers": [
-        {
-          "source": "7UIBOsuUwc4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39123061",
-      "type": "series",
-      "name": "Koori no Jyouheki",
-      "poster": "https://images.metahub.space/poster/medium/tt39123061/img",
-      "background": "https://images.metahub.space/background/medium/tt39123061/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation",
-        "Romance"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Chiaki Kobayashi",
-        "Shoya Chiba",
-        "Anna Nagase"
-      ],
-      "director": [],
-      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
-      "trailers": [
-        {
-          "source": "NXhYsJFZ8bE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt26743760",
       "type": "series",
       "name": "The Apothecary Diaries",
@@ -825,601 +744,6 @@
       "trailers": [
         {
           "source": "3lfb_KeqdEM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt27846061",
-      "type": "series",
-      "name": "Ludwig",
-      "poster": "https://images.metahub.space/poster/medium/tt27846061/img",
-      "background": "https://images.metahub.space/background/medium/tt27846061/img",
-      "releaseInfo": "2024–",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.8",
-      "cast": [
-        "David Mitchell",
-        "Anna Maxwell Martin",
-        "Dylan Hughes"
-      ],
-      "director": [],
-      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
-      "trailers": [
-        {
-          "source": "imTyEPCAbc8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0388629",
-      "type": "series",
-      "name": "One Piece",
-      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
-      "background": "https://images.metahub.space/background/medium/tt0388629/img",
-      "releaseInfo": "1999–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.8",
-      "cast": [
-        "Mayumi Tanaka",
-        "Akemi Okamura",
-        "Kazuya Nakai"
-      ],
-      "director": [],
-      "description": "A boy with a body like rubber sails with his crew in search of the greatest pirate treasure.",
-      "trailers": [
-        {
-          "source": "1KMcoJBMWE4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt14688458",
-      "type": "series",
-      "name": "Silo",
-      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
-      "background": "https://images.metahub.space/background/medium/tt14688458/img",
-      "releaseInfo": "2023–",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "8.2",
-      "cast": [
-        "Rebecca Ferguson",
-        "Shane McRae",
-        "Common"
-      ],
-      "director": [],
-      "description": "The last ten thousand people on Earth live underground, and no one is allowed to ask why.",
-      "trailers": [
-        {
-          "source": "8ZYhuvIv1pA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt13196080",
-      "type": "series",
-      "name": "Tokyo Revengers",
-      "poster": "https://images.metahub.space/poster/medium/tt13196080/img",
-      "background": "https://images.metahub.space/background/medium/tt13196080/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Drama"
-      ],
-      "imdbRating": "8.4",
-      "cast": [
-        "Yuuki Shin",
-        "Darren O'Hare",
-        "Yu Hayashi"
-      ],
-      "director": [],
-      "description": "Takemichi Hanagaki is a freelancer that’s reached the absolute pits of despair in his life. He finds out that the only girlfriend he ever had, in middle school, Hinata Tachibana, had been killed by the ruthless Tokyo Manji Gang. The day after hearing about her death, he’s standing on the station platform and ends up being pushed over onto the tracks by a herd of people. He closes his eyes thinking he’s about to die, but when he opens his eyes back up, he somehow had gone back in time 12 years. Now that he’s back living the best days of his life, Takemichi decides to get revenge on his life.",
-      "trailers": [
-        {
-          "source": "idlLFNNpZiI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
-      "background": "https://images.metahub.space/background/medium/tt0364845/img",
-      "releaseInfo": "2003–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Sean Murray",
-        "David McCallum",
-        "Mark Harmon"
-      ],
-      "director": [],
-      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-      "trailers": [
-        {
-          "source": "BhtDgn31XZo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt40197357",
-      "type": "series",
-      "name": "Scrubs",
-      "poster": "https://images.metahub.space/poster/medium/tt40197357/img",
-      "background": "https://images.metahub.space/background/medium/tt40197357/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Sarah Chalke",
-        "Donald Faison",
-        "Ava Bunn"
-      ],
-      "director": [],
-      "description": "J.D. & Turk scrub in together for the first time in a long time–medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
-      "trailers": [
-        {
-          "source": "YY4__ZDJCnA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31510539",
-      "type": "series",
-      "name": "Family Plan",
-      "poster": "https://images.metahub.space/poster/medium/tt31510539/img",
-      "background": "https://images.metahub.space/background/medium/tt31510539/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "cast": [
-        "Bae Doona",
-        "Ryu Seung-beom",
-        "Baek Yoon-shik"
-      ],
-      "director": [],
-      "description": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate."
-    },
-    {
-      "id": "tt43650242",
-      "type": "series",
-      "name": "Even the Student Council Has Its Holes!",
-      "poster": "https://images.metahub.space/poster/medium/tt43650242/img",
-      "background": "https://images.metahub.space/background/medium/tt43650242/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "cast": [
-        "Yu Kobayashi",
-        "Makoto Koichi",
-        "Hitomi Ueda"
-      ],
-      "director": [],
-      "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!",
-      "trailers": [
-        {
-          "source": "VTRVLnzhl90",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt12590266",
-      "type": "series",
-      "name": "Cyberpunk: Edgerunners",
-      "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
-      "background": "https://images.metahub.space/background/medium/tt12590266/img",
-      "releaseInfo": "2022–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "KENN",
-        "Koki Uchiyama",
-        "Momoka Terasawa"
-      ],
-      "director": [],
-      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
-      "trailers": [
-        {
-          "source": "JtqIas3bYhg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39394153",
-      "type": "series",
-      "name": "Firefly Wedding",
-      "poster": "https://images.metahub.space/poster/medium/tt39394153/img",
-      "background": "https://images.metahub.space/background/medium/tt39394153/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "History",
-        "Romance"
-      ],
-      "imdbRating": "8.7",
-      "cast": [
-        "Kôki Uchiyama",
-        "Lynn"
-      ],
-      "director": [],
-      "description": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both."
-    },
-    {
-      "id": "tt8772296",
-      "type": "series",
-      "name": "Euphoria",
-      "poster": "https://images.metahub.space/poster/medium/tt8772296/img",
-      "background": "https://images.metahub.space/background/medium/tt8772296/img",
-      "releaseInfo": "2019–2026",
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "8.3",
-      "cast": [
-        "Zendaya",
-        "Hunter Schafer",
-        "Maude Apatow"
-      ],
-      "director": [],
-      "description": "A teenager returns from rehab with no plan to stay clean as her classmates face troubles of their own.",
-      "trailers": [
-        {
-          "source": "UR4Pxgnm-GA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
-      "background": "https://images.metahub.space/background/medium/tt0206512/img",
-      "releaseInfo": "1999–",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Tom Kenny",
-        "Rodger Bumpass",
-        "Bill Fagerbakke"
-      ],
-      "director": [],
-      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
-    },
-    {
-      "id": "tt33546863",
-      "type": "series",
-      "name": "Off Campus",
-      "poster": "https://images.metahub.space/poster/medium/tt33546863/img",
-      "background": "https://images.metahub.space/background/medium/tt33546863/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sport"
-      ],
-      "imdbRating": "8.8",
-      "cast": [
-        "Ella Bright",
-        "Belmont Cameli",
-        "Mika Abdalla"
-      ],
-      "director": [],
-      "description": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
-      "trailers": [
-        {
-          "source": "wAozjf2frxw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt25531288",
-      "type": "series",
-      "name": "The Iceblade Sorcerer Shall Rule the World",
-      "poster": "https://images.metahub.space/poster/medium/tt25531288/img",
-      "background": "https://images.metahub.space/background/medium/tt25531288/img",
-      "releaseInfo": "2023–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Clifford Chapin",
-        "Emi Lo",
-        "Alexis Tipton"
-      ],
-      "director": [],
-      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
-      "trailers": [
-        {
-          "source": "E40Fw6vIl_U",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2359704",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure",
-      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
-      "background": "https://images.metahub.space/background/medium/tt2359704/img",
-      "releaseInfo": "2012–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "David Vincent",
-        "Daisuke Ono",
-        "Matthew Mercer"
-      ],
-      "director": [],
-      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-      "trailers": [
-        {
-          "source": "fOvrr5izejw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5607616",
-      "type": "series",
-      "name": "Re: Zero - Starting Life in Another World",
-      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
-      "background": "https://images.metahub.space/background/medium/tt5607616/img",
-      "releaseInfo": "2016–",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Yusuke Kobayashi",
-        "Rie Takahashi",
-        "Rie Murakawa"
-      ],
-      "director": [],
-      "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
-      "trailers": [
-        {
-          "source": "P4l9d-rlD4o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt6741278",
-      "type": "series",
-      "name": "Invincible",
-      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
-      "background": "https://images.metahub.space/background/medium/tt6741278/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "8.6",
-      "cast": [
-        "Steven Yeun",
-        "J.K. Simmons",
-        "Sandra Oh"
-      ],
-      "director": [],
-      "description": "A teenager gains superpowers and learns the truth about his father, the strongest hero on Earth.",
-      "trailers": [
-        {
-          "source": "-bfAVpuko5o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt33332385",
-      "type": "series",
-      "name": "Widow's Bay",
-      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
-      "background": "https://images.metahub.space/background/medium/tt33332385/img",
-      "releaseInfo": "2026–",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "8.0",
-      "cast": [
-        "Matthew Rhys",
-        "Kate O'Flynn",
-        "Kevin Carroll"
-      ],
-      "director": [],
-      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
-      "trailers": [
-        {
-          "source": "VcpYPxKeGAc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt7587890",
-      "type": "series",
-      "name": "The Rookie",
-      "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
-      "background": "https://images.metahub.space/background/medium/tt7587890/img",
-      "releaseInfo": "2018–",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.5",
-      "cast": [
-        "Nathan Fillion",
-        "Alyssa Diaz",
-        "Richard T. Jones"
-      ],
-      "director": [],
-      "description": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-      "trailers": [
-        {
-          "source": "8BPlx6eK1vc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt18923754",
-      "type": "series",
-      "name": "Daredevil: Born Again",
-      "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
-      "background": "https://images.metahub.space/background/medium/tt18923754/img",
-      "releaseInfo": "2025–2027",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Charlie Cox",
-        "Vincent D'Onofrio",
-        "Arty Froushan"
-      ],
-      "director": [],
-      "description": "Matt Murdock's work as a lawyer collides with Wilson Fisk's run for mayor of New York.",
-      "trailers": [
-        {
-          "source": "7xALolZzhSM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt13884052",
-      "type": "series",
-      "name": "The Detective Is Already Dead",
-      "poster": "https://images.metahub.space/poster/medium/tt13884052/img",
-      "background": "https://images.metahub.space/background/medium/tt13884052/img",
-      "releaseInfo": "2021–2026",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "5.7",
-      "cast": [
-        "Arata Nagai",
-        "Austin Tindle",
-        "Akiko Tanimae"
-      ],
-      "director": [],
-      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
-      "trailers": [
-        {
-          "source": "MghFONe--0Q",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3121722",
-      "type": "series",
-      "name": "PAW Patrol",
-      "poster": "https://images.metahub.space/poster/medium/tt3121722/img",
-      "background": "https://images.metahub.space/background/medium/tt3121722/img",
-      "releaseInfo": "2013–",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.0",
-      "cast": [
-        "Ron Pardo",
-        "Lilly Noelle Bartlam",
-        "Justin Paul Kelly"
-      ],
-      "director": [],
-      "description": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
-      "trailers": [
-        {
-          "source": "L7jRlusWNzg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt2531336",
-      "type": "series",
-      "name": "Lupin",
-      "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
-      "background": "https://images.metahub.space/background/medium/tt2531336/img",
-      "releaseInfo": "2021–",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.7",
-      "cast": [
-        "Omar Sy",
-        "Ludivine Sagnier",
-        "Antoine Gouy"
-      ],
-      "director": [],
-      "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
-      "trailers": [
-        {
-          "source": "ga0iTWXCGa0",
           "type": "Trailer"
         }
       ]
@@ -1452,27 +776,290 @@
       ]
     },
     {
-      "id": "tt27792190",
+      "id": "tt32840498",
       "type": "series",
-      "name": "Maxton Hall: The World Between Us",
-      "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
-      "background": "https://images.metahub.space/background/medium/tt27792190/img",
-      "releaseInfo": "2024–2026",
+      "name": "Good Partner",
+      "poster": "https://images.metahub.space/poster/medium/tt32840498/img",
+      "background": "https://images.metahub.space/background/medium/tt32840498/img",
+      "releaseInfo": "2024–",
       "genres": [
-        "Drama",
-        "Romance"
+        "Comedy",
+        "Crime",
+        "Drama"
       ],
-      "imdbRating": "8.3",
       "cast": [
-        "Harriet Herbig-Matten",
-        "Damian Hardung",
-        "Sonja Weißer"
+        "Jang Na-ra",
+        "Nam Ji-hyun",
+        "Kim Jun-han"
       ],
       "director": [],
-      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "description": "Cha Eun-kyung, a 17-year veteran divorce lawyer, faces a personal crisis when her own marriage is threatened while working alongside rookie lawyer Han Yu-ri, whose differing values lead to tension as they navigate their complex cases at Law Firm Daejung.",
       "trailers": [
         {
-          "source": "Y3Bu20arE4A",
+          "source": "sOnai8g7QhE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37626996",
+      "type": "series",
+      "name": "Us in Wonderland",
+      "poster": "https://images.metahub.space/poster/medium/tt37626996/img",
+      "background": "https://images.metahub.space/background/medium/tt37626996/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Mystery"
+      ],
+      "cast": [
+        "Zhong Chuxi",
+        "Yin Fang",
+        "Ao Ziyi"
+      ],
+      "director": [
+        "Yang Yufei"
+      ],
+      "description": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
+      "trailers": [
+        {
+          "source": "VXZ4Vje2ewA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31710249",
+      "type": "series",
+      "name": "Stick",
+      "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+      "background": "https://images.metahub.space/background/medium/tt31710249/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Comedy",
+        "Sport"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Owen Wilson",
+        "Lilli Kay",
+        "Mariana Treviño"
+      ],
+      "director": [],
+      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+      "trailers": [
+        {
+          "source": "72oB_zVF_6o",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+      "background": "https://images.metahub.space/background/medium/tt32375763/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "cast": [
+        "Anthony Mackie",
+        "Jamie Dornan",
+        "Julius Feldmeier"
+      ],
+      "director": [],
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "trailers": [
+        {
+          "source": "pWdt8WMCqnc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "Koori no Jyouheki",
+      "poster": "https://images.metahub.space/poster/medium/tt39123061/img",
+      "background": "https://images.metahub.space/background/medium/tt39123061/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Animation",
+        "Romance"
+      ],
+      "imdbRating": "8.7",
+      "cast": [
+        "Chiaki Kobayashi",
+        "Shoya Chiba",
+        "Anna Nagase"
+      ],
+      "director": [],
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+      "trailers": [
+        {
+          "source": "NXhYsJFZ8bE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt12324366",
+      "type": "series",
+      "name": "Percy Jackson and the Olympians",
+      "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
+      "background": "https://images.metahub.space/background/medium/tt12324366/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "7.3",
+      "cast": [
+        "Walker Scobell",
+        "Leah Sava' Jeffries",
+        "Aryan Simhadri"
+      ],
+      "director": [],
+      "description": "A twelve-year-old finds out he is the son of a Greek god and is accused of stealing Zeus's lightning bolt.",
+      "trailers": [
+        {
+          "source": "yT1ng2tiwLA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
+      "background": "https://images.metahub.space/background/medium/tt11198330/img",
+      "releaseInfo": "2022–",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Matt Smith",
+        "Emma D'Arcy",
+        "Olivia Cooke"
+      ],
+      "director": [],
+      "description": "Two hundred years before Game of Thrones, a fight over succession splits the Targaryen family.",
+      "trailers": [
+        {
+          "source": "DotnJ7tTA34",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27497448",
+      "type": "series",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
+      "background": "https://images.metahub.space/background/medium/tt27497448/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Peter Claffey",
+        "Dexter Sol Ansell",
+        "Daniel Ings"
+      ],
+      "director": [],
+      "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends.",
+      "trailers": [
+        {
+          "source": "sItUCKJQLTU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14218830",
+      "type": "series",
+      "name": "Abbott Elementary",
+      "poster": "https://images.metahub.space/poster/medium/tt14218830/img",
+      "background": "https://images.metahub.space/background/medium/tt14218830/img",
+      "releaseInfo": "2021–",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Quinta Brunson",
+        "Tyler James Williams",
+        "Janelle James"
+      ],
+      "director": [],
+      "description": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.",
+      "trailers": [
+        {
+          "source": "l4lP8roLz3I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
+      "background": "https://images.metahub.space/background/medium/tt39395275/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Animation"
+      ],
+      "imdbRating": "9.6",
+      "cast": [
+        "Kôichi Yamadera",
+        "Masako Nozawa",
+        "Ryô Horikawa"
+      ],
+      "director": [],
+      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth. Remastered and re-edited version of Dragon Ball Super.",
+      "trailers": [
+        {
+          "source": "lJMXyiENRAM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32639706",
+      "type": "series",
+      "name": "Blue Box",
+      "poster": "https://images.metahub.space/poster/medium/tt32639706/img",
+      "background": "https://images.metahub.space/background/medium/tt32639706/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "Zach Aguilar",
+        "Xanthe Huynh",
+        "Reina Ueda"
+      ],
+      "director": [],
+      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+      "trailers": [
+        {
+          "source": "tcK9Eghsfq8",
           "type": "Trailer"
         }
       ]
@@ -1504,79 +1091,498 @@
       ]
     },
     {
-      "id": "tt41427617",
+      "id": "tt27846061",
       "type": "series",
-      "name": "Yunchu's Vengeance",
-      "poster": "https://images.metahub.space/poster/medium/tt41427617/img",
-      "background": "https://images.metahub.space/background/medium/tt41427617/img",
-      "releaseInfo": "2026–2026",
+      "name": "Ludwig",
+      "poster": "https://images.metahub.space/poster/medium/tt27846061/img",
+      "background": "https://images.metahub.space/background/medium/tt27846061/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "cast": [
+        "David Mitchell",
+        "Anna Maxwell Martin",
+        "Dylan Hughes"
+      ],
+      "director": [],
+      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+      "trailers": [
+        {
+          "source": "imTyEPCAbc8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+      "background": "https://images.metahub.space/background/medium/tt2359704/img",
+      "releaseInfo": "2012–",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.5",
+      "cast": [
+        "David Vincent",
+        "Daisuke Ono",
+        "Matthew Mercer"
+      ],
+      "director": [],
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
+      "trailers": [
+        {
+          "source": "fOvrr5izejw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32862759",
+      "type": "series",
+      "name": "Xi Ren Qi Miao Ye",
+      "poster": "https://images.metahub.space/poster/medium/tt32862759/img",
+      "background": "https://images.metahub.space/background/medium/tt32862759/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Reality-TV"
+      ],
+      "cast": [
+        "Huang Bo",
+        "Xi Chen",
+        "Yuanyuan Gao"
+      ],
+      "director": [],
+      "description": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!"
+    },
+    {
+      "id": "tt0096697",
+      "type": "series",
+      "name": "The Simpsons",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "background": "https://images.metahub.space/background/medium/tt0096697/img",
+      "releaseInfo": "1989–",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "cast": [
+        "Dan Castellaneta",
+        "Nancy Cartwright",
+        "Julie Kavner"
+      ],
+      "director": [],
+      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "trailers": [
+        {
+          "source": "_jgYEYERYFQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "releaseInfo": "2023–",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "cast": [
+        "Rebecca Ferguson",
+        "Shane McRae",
+        "Common"
+      ],
+      "director": [],
+      "description": "The last ten thousand people on Earth live underground, and no one is allowed to ask why.",
+      "trailers": [
+        {
+          "source": "8ZYhuvIv1pA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
+      "background": "https://images.metahub.space/background/medium/tt1190634/img",
+      "releaseInfo": "2019–2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Karl Urban",
+        "Jack Quaid",
+        "Antony Starr"
+      ],
+      "director": [],
+      "description": "A group of vigilantes takes on corrupt superheroes run by a powerful company.",
+      "trailers": [
+        {
+          "source": "tcrNsIaQkb4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt30817086",
+      "type": "series",
+      "name": "Old Dog, New Tricks",
+      "poster": "https://images.metahub.space/poster/medium/tt30817086/img",
+      "background": "https://images.metahub.space/background/medium/tt30817086/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.7",
+      "cast": [
+        "Luis Zahera",
+        "Lucía Caraballo",
+        "Raquel Nogueira"
+      ],
+      "director": [],
+      "description": "Cash-strapped vet Antón takes a job at a fancy pet store, going from treating rural farm animals to peddling premium treats for pampered pooches.",
+      "trailers": [
+        {
+          "source": "UQI8Ac7OJEA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt13875494",
+      "type": "series",
+      "name": "Tracker",
+      "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
+      "background": "https://images.metahub.space/background/medium/tt13875494/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Justin Hartley",
+        "Fiona Rene",
+        "Chris Lee"
+      ],
+      "director": [],
+      "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
+      "trailers": [
+        {
+          "source": "Hw6RlFyPbNM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2146543",
+      "type": "series",
+      "name": "The Solitary Gourmet",
+      "poster": "https://images.metahub.space/poster/medium/tt2146543/img",
+      "background": "https://images.metahub.space/background/medium/tt2146543/img",
+      "releaseInfo": "2012–",
       "genres": [
         "Drama"
       ],
       "cast": [
-        "Yu Shuxin",
-        "Leon Zhang",
-        "Zhang Tianyang"
+        "Yutaka Matsushige",
+        "Tomoki Uekusa",
+        "Atsushi Kashiwagi"
       ],
-      "director": [
-        "Chu Yui-bun"
-      ],
-      "description": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
+      "director": [],
+      "description": "Centered around typical Japanese food, a solitary salesman travelling through the country for business purposes, eats at its various establishments and experiences the various delicacies of Japanese cuisine.",
       "trailers": [
         {
-          "source": "f6c_a5GNQfk",
+          "source": "oo_Q5G-uxi0",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt11379026",
+      "id": "tt10986410",
       "type": "series",
-      "name": "Ghosts",
-      "poster": "https://images.metahub.space/poster/medium/tt11379026/img",
-      "background": "https://images.metahub.space/background/medium/tt11379026/img",
-      "releaseInfo": "2021–",
+      "name": "Ted Lasso",
+      "poster": "https://images.metahub.space/poster/medium/tt10986410/img",
+      "background": "https://images.metahub.space/background/medium/tt10986410/img",
+      "releaseInfo": "2020–",
       "genres": [
         "Comedy",
-        "Fantasy"
+        "Sport"
+      ],
+      "imdbRating": "8.4",
+      "cast": [
+        "Jason Sudeikis",
+        "Hannah Waddingham",
+        "Jeremy Swift"
+      ],
+      "director": [],
+      "description": "An American football coach is hired to manage an English soccer team.",
+      "trailers": [
+        {
+          "source": "BwPcMIDFVKw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt5607616",
+      "type": "series",
+      "name": "Re: Zero - Starting Life in Another World",
+      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+      "background": "https://images.metahub.space/background/medium/tt5607616/img",
+      "releaseInfo": "2016–",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
       ],
       "imdbRating": "8.1",
       "cast": [
-        "Rose McIver",
-        "Utkarsh Ambudkar",
-        "Brandon Scott Jones"
+        "Yusuke Kobayashi",
+        "Rie Takahashi",
+        "Rie Murakawa"
       ],
       "director": [],
-      "description": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
+      "description": "Natsuki Subaru, an ordinary high school student, is on his way home from the convenience store when he finds himself transported to another world. As he's lost and confused in a new world where he doesn't even know left from right, the only person to reach out to him was a beautiful girl with silver hair. Determined to repay her somehow for saving him from his own despair, Subaru agrees to help the girl find something she's looking for.",
       "trailers": [
         {
-          "source": "kaOCCmwAhGc",
+          "source": "P4l9d-rlD4o",
           "type": "Trailer"
         }
       ]
     },
     {
-      "id": "tt0944947",
+      "id": "tt2531336",
       "type": "series",
-      "name": "Game of Thrones",
-      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
-      "background": "https://images.metahub.space/background/medium/tt0944947/img",
-      "releaseInfo": "2011–2019",
+      "name": "Lupin",
+      "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
+      "background": "https://images.metahub.space/background/medium/tt2531336/img",
+      "releaseInfo": "2021–",
       "genres": [
+        "Crime",
         "Drama",
-        "Fantasy"
+        "Mystery"
       ],
-      "imdbRating": "8.5",
+      "imdbRating": "7.7",
       "cast": [
-        "Emilia Clarke",
-        "Peter Dinklage",
-        "Kit Harington"
+        "Omar Sy",
+        "Ludivine Sagnier",
+        "Antoine Gouy"
       ],
       "director": [],
-      "description": "Noble families fight for the Iron Throne while an ancient threat stirs in the north.",
+      "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
       "trailers": [
         {
-          "source": "KPLWWIOCOOQ",
+          "source": "ga0iTWXCGa0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0434665",
+      "type": "series",
+      "name": "Bleach",
+      "poster": "https://images.metahub.space/poster/medium/tt0434665/img",
+      "background": "https://images.metahub.space/background/medium/tt0434665/img",
+      "releaseInfo": "2004–2012",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Johnny Yong Bosch",
+        "Michelle Ruff",
+        "Stephanie Sheh"
+      ],
+      "director": [],
+      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
+      "trailers": [
+        {
+          "source": "0c4IoCA5fY0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Lanterns",
+      "poster": "https://images.metahub.space/poster/medium/tt26545992/img",
+      "background": "https://images.metahub.space/background/medium/tt26545992/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Kyle Chandler",
+        "Aaron Pierre",
+        "Kelly Macdonald"
+      ],
+      "director": [],
+      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
+      "trailers": [
+        {
+          "source": "7UIBOsuUwc4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31289994",
+      "type": "series",
+      "name": "The Lowdown",
+      "poster": "https://images.metahub.space/poster/medium/tt31289994/img",
+      "background": "https://images.metahub.space/background/medium/tt31289994/img",
+      "releaseInfo": "2025–",
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Ethan Hawke",
+        "Keith David",
+        "Ryan Kiera Armstrong"
+      ],
+      "director": [],
+      "description": "Follow the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
+      "trailers": [
+        {
+          "source": "cE9bq37W3Qo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "name": "Sweetpea",
+      "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
+      "background": "https://images.metahub.space/background/medium/tt11218290/img",
+      "releaseInfo": "2024–",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Ella Purnell",
+        "Calam Lynch",
+        "Tim Samuels"
+      ],
+      "director": [],
+      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+      "trailers": [
+        {
+          "source": "7-Zb6aYhAsk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36849871",
+      "type": "series",
+      "name": "Marshals",
+      "poster": "https://images.metahub.space/poster/medium/tt36849871/img",
+      "background": "https://images.metahub.space/background/medium/tt36849871/img",
+      "releaseInfo": "2026–",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Luke Grimes",
+        "Ash Santos",
+        "Logan Marshall-Green"
+      ],
+      "director": [],
+      "description": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
+      "trailers": [
+        {
+          "source": "FGKuQa6ulEQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2085059",
+      "type": "series",
+      "name": "Black Mirror",
+      "poster": "https://images.metahub.space/poster/medium/tt2085059/img",
+      "background": "https://images.metahub.space/background/medium/tt2085059/img",
+      "releaseInfo": "2011–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.3",
+      "cast": [
+        "Anjana Vasan",
+        "Cristin Milioti",
+        "Jesse Plemons"
+      ],
+      "director": [],
+      "description": "Stand-alone stories explore the dark side of technology.",
+      "trailers": [
+        {
+          "source": "1iqra1ojEvM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1091909",
+      "type": "series",
+      "name": "Murdoch Mysteries",
+      "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
+      "background": "https://images.metahub.space/background/medium/tt1091909/img",
+      "releaseInfo": "2008–",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.7",
+      "cast": [
+        "Yannick Bisson",
+        "Thomas Craig",
+        "Jonny Harris"
+      ],
+      "director": [],
+      "description": "A Victorian-era Toronto detective uses then-cutting edge forensic techniques to solve crimes, with the assistance of a female coroner who is also struggling for recognition in the face of tradition, based on the books by Maureen Jennings.",
+      "trailers": [
+        {
+          "source": "f17UNwtTMgQ",
           "type": "Trailer"
         }
       ]

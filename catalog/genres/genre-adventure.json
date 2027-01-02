@@ -262,35 +262,6 @@
       ]
     },
     {
-      "id": "tt38807532",
-      "type": "movie",
-      "name": "Batman Knightfall Part 2: Knightquest",
-      "poster": "https://images.metahub.space/poster/medium/tt38807532/img",
-      "background": "https://images.metahub.space/background/medium/tt38807532/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Crime"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Jack Griffo",
-        "Michael Mando",
-        "Anson Mount"
-      ],
-      "director": [
-        "Jeff Wamester"
-      ],
-      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "trailers": [
-        {
-          "source": "zG8TU7GTaoo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt29355505",
       "type": "movie",
       "name": "Toy Story 5",
@@ -321,36 +292,6 @@
       ]
     },
     {
-      "id": "tt2321555",
-      "type": "movie",
-      "name": "The Cat in the Hat",
-      "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-      "background": "https://images.metahub.space/background/medium/tt2321555/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.1",
-      "cast": [
-        "Bill Hader",
-        "Mayabella Sage Mccrillis",
-        "Johnny Haemmerle"
-      ],
-      "director": [
-        "Alessandro Carloni",
-        "Erica Rivinoja"
-      ],
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "trailers": [
-        {
-          "source": "tkZpcypT8Z4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt27988879",
       "type": "movie",
       "name": "Ramayana",
@@ -362,7 +303,7 @@
         "Adventure",
         "Drama"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "7.3",
       "cast": [
         "Ranbir Kapoor",
         "Yash",
@@ -439,36 +380,6 @@
       ]
     },
     {
-      "id": "tt32890033",
-      "type": "movie",
-      "name": "Minions & Monsters",
-      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
-      "background": "https://images.metahub.space/background/medium/tt32890033/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.5",
-      "cast": [
-        "Pierre Coffin",
-        "Trey Parker",
-        "Allison Janney"
-      ],
-      "director": [
-        "Pierre Coffin",
-        "Patrick Delage"
-      ],
-      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
-      "trailers": [
-        {
-          "source": "V-O-uBaHk3c",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt7526136",
       "type": "movie",
       "name": "Heart of the Beast",
@@ -498,6 +409,94 @@
       ]
     },
     {
+      "id": "tt36583977",
+      "type": "movie",
+      "name": "Forgotten Island",
+      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+      "background": "https://images.metahub.space/background/medium/tt36583977/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "H.E.R.",
+        "Liza Soberano",
+        "Dave Franco"
+      ],
+      "director": [
+        "Joel Crawford",
+        "Januel P. Mercado"
+      ],
+      "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+      "trailers": [
+        {
+          "source": "PhgY8cOJiQA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27419466",
+      "type": "movie",
+      "name": "Moana",
+      "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+      "background": "https://images.metahub.space/background/medium/tt27419466/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.4",
+      "cast": [
+        "Dwayne Johnson",
+        "Catherine Laga'aia",
+        "Rena Owen"
+      ],
+      "director": [
+        "Thomas Kail"
+      ],
+      "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+      "trailers": [
+        {
+          "source": "EEz5xbzYPKI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26443616",
+      "type": "movie",
+      "name": "Hoppers",
+      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+      "background": "https://images.metahub.space/background/medium/tt26443616/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm"
+      ],
+      "director": [
+        "Daniel Chong"
+      ],
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "trailers": [
+        {
+          "source": "PypDSyIRRSs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt20969586",
       "type": "movie",
       "name": "Thunderbolts*",
@@ -522,6 +521,36 @@
       "trailers": [
         {
           "source": "7rs_HhSA7XY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32890033",
+      "type": "movie",
+      "name": "Minions & Monsters",
+      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
+      "background": "https://images.metahub.space/background/medium/tt32890033/img",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.5",
+      "cast": [
+        "Pierre Coffin",
+        "Trey Parker",
+        "Allison Janney"
+      ],
+      "director": [
+        "Pierre Coffin",
+        "Patrick Delage"
+      ],
+      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+      "trailers": [
+        {
+          "source": "V-O-uBaHk3c",
           "type": "Trailer"
         }
       ]
@@ -558,59 +587,30 @@
       ]
     },
     {
-      "id": "tt30825738",
+      "id": "tt10676052",
       "type": "movie",
-      "name": "Star Wars: The Mandalorian and Grogu",
-      "poster": "https://images.metahub.space/poster/medium/tt30825738/img",
-      "background": "https://images.metahub.space/background/medium/tt30825738/img",
-      "releaseInfo": "2026",
+      "name": "The Fantastic Four: First Steps",
+      "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
+      "background": "https://images.metahub.space/background/medium/tt10676052/img",
+      "releaseInfo": "2025",
       "genres": [
         "Action",
         "Adventure",
-        "Family"
+        "Sci-Fi"
       ],
-      "imdbRating": "7.4",
+      "imdbRating": "6.9",
       "cast": [
         "Pedro Pascal",
-        "Brendan Wayne",
-        "Lateef Crowder"
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach"
       ],
       "director": [
-        "Jon Favreau"
+        "Matt Shakman"
       ],
-      "description": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
+      "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
       "trailers": [
         {
-          "source": "uwild1rw7Aw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt26443616",
-      "type": "movie",
-      "name": "Hoppers",
-      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-      "background": "https://images.metahub.space/background/medium/tt26443616/img",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Piper Curda",
-        "Bobby Moynihan",
-        "Jon Hamm"
-      ],
-      "director": [
-        "Daniel Chong"
-      ],
-      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
-      "trailers": [
-        {
-          "source": "PypDSyIRRSs",
+          "source": "LJa5wv93YGM",
           "type": "Trailer"
         }
       ]
@@ -673,6 +673,34 @@
       ]
     },
     {
+      "id": "tt0848228",
+      "type": "movie",
+      "name": "The Avengers",
+      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
+      "background": "https://images.metahub.space/background/medium/tt0848228/img",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Scarlett Johansson"
+      ],
+      "director": [
+        "Joss Whedon"
+      ],
+      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+      "trailers": [
+        {
+          "source": "hIR8Ar-Z4hw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt4154756",
       "type": "movie",
       "name": "Avengers: Infinity War",
@@ -703,34 +731,6 @@
       ]
     },
     {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "The Avengers",
-      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
-      "background": "https://images.metahub.space/background/medium/tt0848228/img",
-      "releaseInfo": "2012",
-      "genres": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Scarlett Johansson"
-      ],
-      "director": [
-        "Joss Whedon"
-      ],
-      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
-      "trailers": [
-        {
-          "source": "hIR8Ar-Z4hw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt0371746",
       "type": "movie",
       "name": "Iron Man",
@@ -755,6 +755,35 @@
       "trailers": [
         {
           "source": "8ugaeA-nMTc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "background": "https://images.metahub.space/background/medium/tt15239678/img",
+      "releaseInfo": "2024",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson"
+      ],
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "description": "Paul Atreides joins the Fremen and leads their war against the family that destroyed his own.",
+      "trailers": [
+        {
+          "source": "U2Qp5pL3ovA",
           "type": "Trailer"
         }
       ]
@@ -814,35 +843,6 @@
       "trailers": [
         {
           "source": "w0HgHet0sxg",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt15239678",
-      "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
-      "background": "https://images.metahub.space/background/medium/tt15239678/img",
-      "releaseInfo": "2024",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "imdbRating": "8.1",
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson"
-      ],
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "description": "Paul Atreides joins the Fremen and leads their war against the family that destroyed his own.",
-      "trailers": [
-        {
-          "source": "U2Qp5pL3ovA",
           "type": "Trailer"
         }
       ]
@@ -964,6 +964,35 @@
       ]
     },
     {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "poster": "https://images.metahub.space/poster/medium/tt1431045/img",
+      "background": "https://images.metahub.space/background/medium/tt1431045/img",
+      "releaseInfo": "2016",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.6",
+      "cast": [
+        "Ryan Reynolds",
+        "Morena Baccarin",
+        "T.J. Miller"
+      ],
+      "director": [
+        "Tim Miller"
+      ],
+      "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
+      "trailers": [
+        {
+          "source": "9vN6DHB6bJc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt0167260",
       "type": "movie",
       "name": "The Lord of the Rings: The Return of the King",
@@ -1046,35 +1075,6 @@
       "trailers": [
         {
           "source": "VwErvYgoH70",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1431045",
-      "type": "movie",
-      "name": "Deadpool",
-      "poster": "https://images.metahub.space/poster/medium/tt1431045/img",
-      "background": "https://images.metahub.space/background/medium/tt1431045/img",
-      "releaseInfo": "2016",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Ryan Reynolds",
-        "Morena Baccarin",
-        "T.J. Miller"
-      ],
-      "director": [
-        "Tim Miller"
-      ],
-      "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
-      "trailers": [
-        {
-          "source": "9vN6DHB6bJc",
           "type": "Trailer"
         }
       ]
@@ -1314,35 +1314,6 @@
       ]
     },
     {
-      "id": "tt0104431",
-      "type": "movie",
-      "name": "Home Alone 2: Lost in New York",
-      "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
-      "background": "https://images.metahub.space/background/medium/tt0104431/img",
-      "releaseInfo": "1992",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": "6.8",
-      "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern"
-      ],
-      "director": [
-        "Chris Columbus"
-      ],
-      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
-      "trailers": [
-        {
-          "source": "k0kJieJ1k6k",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1392190",
       "type": "movie",
       "name": "Mad Max: Fury Road",
@@ -1367,6 +1338,34 @@
       "trailers": [
         {
           "source": "MonFNCgK4WE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt1300854",
+      "type": "movie",
+      "name": "Iron Man 3",
+      "poster": "https://images.metahub.space/poster/medium/tt1300854/img",
+      "background": "https://images.metahub.space/background/medium/tt1300854/img",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "6.9",
+      "cast": [
+        "Robert Downey Jr.",
+        "Guy Pearce",
+        "Gwyneth Paltrow"
+      ],
+      "director": [
+        "Shane Black"
+      ],
+      "description": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
+      "trailers": [
+        {
+          "source": "YLorLVa95Xo",
           "type": "Trailer"
         }
       ]
@@ -1637,6 +1636,64 @@
       ]
     },
     {
+      "id": "tt0104431",
+      "type": "movie",
+      "name": "Home Alone 2: Lost in New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+      "background": "https://images.metahub.space/background/medium/tt0104431/img",
+      "releaseInfo": "1992",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.8",
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern"
+      ],
+      "director": [
+        "Chris Columbus"
+      ],
+      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+      "trailers": [
+        {
+          "source": "k0kJieJ1k6k",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt2015381",
+      "type": "movie",
+      "name": "Guardians of the Galaxy",
+      "poster": "https://images.metahub.space/poster/medium/tt2015381/img",
+      "background": "https://images.metahub.space/background/medium/tt2015381/img",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.9",
+      "cast": [
+        "Chris Pratt",
+        "Vin Diesel",
+        "Bradley Cooper"
+      ],
+      "director": [
+        "James Gunn"
+      ],
+      "description": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
+      "trailers": [
+        {
+          "source": "3CqymRQ1uUU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt1825683",
       "type": "movie",
       "name": "Black Panther",
@@ -1690,63 +1747,6 @@
       "trailers": [
         {
           "source": "h7gvFravm4A",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt1300854",
-      "type": "movie",
-      "name": "Iron Man 3",
-      "poster": "https://images.metahub.space/poster/medium/tt1300854/img",
-      "background": "https://images.metahub.space/background/medium/tt1300854/img",
-      "releaseInfo": "2013",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": "6.9",
-      "cast": [
-        "Robert Downey Jr.",
-        "Guy Pearce",
-        "Gwyneth Paltrow"
-      ],
-      "director": [
-        "Shane Black"
-      ],
-      "description": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
-      "trailers": [
-        {
-          "source": "YLorLVa95Xo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt3896198",
-      "type": "movie",
-      "name": "Guardians of the Galaxy: Vol. 2",
-      "poster": "https://images.metahub.space/poster/medium/tt3896198/img",
-      "background": "https://images.metahub.space/background/medium/tt3896198/img",
-      "releaseInfo": "2017",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "7.6",
-      "cast": [
-        "Chris Pratt",
-        "Zoe Saldaña",
-        "Dave Bautista"
-      ],
-      "director": [
-        "James Gunn"
-      ],
-      "description": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
-      "trailers": [
-        {
-          "source": "wUn05hdkhjM",
           "type": "Trailer"
         }
       ]

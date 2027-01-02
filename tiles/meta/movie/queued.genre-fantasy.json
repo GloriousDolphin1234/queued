@@ -124,36 +124,6 @@
           ]
         },
         {
-          "id": "tt2321555",
-          "type": "movie",
-          "name": "The Cat in the Hat",
-          "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-          "background": "https://images.metahub.space/background/medium/tt2321555/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
-          ],
-          "imdbRating": "7.1",
-          "cast": [
-            "Bill Hader",
-            "Mayabella Sage Mccrillis",
-            "Johnny Haemmerle"
-          ],
-          "director": [
-            "Alessandro Carloni",
-            "Erica Rivinoja"
-          ],
-          "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-          "trailers": [
-            {
-              "source": "tkZpcypT8Z4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt27988879",
           "type": "movie",
           "name": "Ramayana",
@@ -165,7 +135,7 @@
             "Adventure",
             "Drama"
           ],
-          "imdbRating": "7.4",
+          "imdbRating": "7.3",
           "cast": [
             "Ranbir Kapoor",
             "Yash",
@@ -178,62 +148,6 @@
           "trailers": [
             {
               "source": "AYkPRN874m8",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt27419420",
-          "type": "movie",
-          "name": "Street Fighter",
-          "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-          "background": "https://images.metahub.space/background/medium/tt27419420/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action"
-          ],
-          "imdbRating": "6.5",
-          "cast": [
-            "Noah Centineo",
-            "Andrew Koji",
-            "Callina Liang"
-          ],
-          "director": [
-            "Kitao Sakurai"
-          ],
-          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-          "trailers": [
-            {
-              "source": "U6sbm1OaJb8",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt16995302",
-          "type": "movie",
-          "name": "The Man with the Bag",
-          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-          "background": "https://images.metahub.space/background/medium/tt16995302/img",
-          "releaseInfo": "2026",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Crime"
-          ],
-          "imdbRating": "6.4",
-          "cast": [
-            "Arnold Schwarzenegger",
-            "Alan Ritchson",
-            "Awkwafina"
-          ],
-          "director": [
-            "Adam Shankman"
-          ],
-          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-          "trailers": [
-            {
-              "source": "PEVkJHLq4rQ",
               "type": "Trailer"
             }
           ]
@@ -269,31 +183,146 @@
           ]
         },
         {
-          "id": "tt32890033",
+          "id": "tt27419420",
           "type": "movie",
-          "name": "Minions & Monsters",
-          "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
-          "background": "https://images.metahub.space/background/medium/tt32890033/img",
+          "name": "Street Fighter",
+          "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+          "background": "https://images.metahub.space/background/medium/tt27419420/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Noah Centineo",
+            "Andrew Koji",
+            "Callina Liang"
+          ],
+          "director": [
+            "Kitao Sakurai"
+          ],
+          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+          "trailers": [
+            {
+              "source": "U6sbm1OaJb8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt29611136",
+          "type": "movie",
+          "name": "Wicker",
+          "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+          "background": "https://images.metahub.space/background/medium/tt29611136/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Fantasy"
+          ],
+          "imdbRating": "7.3",
+          "cast": [
+            "Olivia Colman",
+            "Alexander Skarsgård",
+            "Elizabeth Debicki"
+          ],
+          "director": [
+            "Alex Huston Fischer",
+            "Eleanor Wilson"
+          ],
+          "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+          "trailers": [
+            {
+              "source": "kA9NfV4pM_Q",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt36583977",
+          "type": "movie",
+          "name": "Forgotten Island",
+          "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+          "background": "https://images.metahub.space/background/medium/tt36583977/img",
           "releaseInfo": "2026",
           "genres": [
             "Animation",
+            "Action",
+            "Adventure"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "H.E.R.",
+            "Liza Soberano",
+            "Dave Franco"
+          ],
+          "director": [
+            "Joel Crawford",
+            "Januel P. Mercado"
+          ],
+          "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+          "trailers": [
+            {
+              "source": "PhgY8cOJiQA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt27419466",
+          "type": "movie",
+          "name": "Moana",
+          "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+          "background": "https://images.metahub.space/background/medium/tt27419466/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
             "Adventure",
             "Comedy"
           ],
-          "imdbRating": "7.5",
+          "imdbRating": "7.4",
           "cast": [
-            "Pierre Coffin",
-            "Trey Parker",
-            "Allison Janney"
+            "Dwayne Johnson",
+            "Catherine Laga'aia",
+            "Rena Owen"
           ],
           "director": [
-            "Pierre Coffin",
-            "Patrick Delage"
+            "Thomas Kail"
           ],
-          "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+          "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
           "trailers": [
             {
-              "source": "V-O-uBaHk3c",
+              "source": "EEz5xbzYPKI",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt16995302",
+          "type": "movie",
+          "name": "The Man with the Bag",
+          "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+          "background": "https://images.metahub.space/background/medium/tt16995302/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Crime"
+          ],
+          "imdbRating": "6.4",
+          "cast": [
+            "Arnold Schwarzenegger",
+            "Alan Ritchson",
+            "Awkwafina"
+          ],
+          "director": [
+            "Adam Shankman"
+          ],
+          "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+          "trailers": [
+            {
+              "source": "PEVkJHLq4rQ",
               "type": "Trailer"
             }
           ]
@@ -336,8 +365,8 @@
           "releaseInfo": "2026",
           "genres": [
             "Romance",
-            "Drama",
-            "Fantasy"
+            "Fantasy",
+            "Drama"
           ],
           "cast": [
             "Mamitha Baiju",
@@ -350,31 +379,31 @@
           "description": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love."
         },
         {
-          "id": "tt29611136",
+          "id": "tt32890033",
           "type": "movie",
-          "name": "Wicker",
-          "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-          "background": "https://images.metahub.space/background/medium/tt29611136/img",
+          "name": "Minions & Monsters",
+          "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
+          "background": "https://images.metahub.space/background/medium/tt32890033/img",
           "releaseInfo": "2026",
           "genres": [
-            "Comedy",
-            "Drama",
-            "Fantasy"
+            "Animation",
+            "Adventure",
+            "Comedy"
           ],
-          "imdbRating": "7.4",
+          "imdbRating": "7.5",
           "cast": [
-            "Olivia Colman",
-            "Alexander Skarsgård",
-            "Elizabeth Debicki"
+            "Pierre Coffin",
+            "Trey Parker",
+            "Allison Janney"
           ],
           "director": [
-            "Alex Huston Fischer",
-            "Eleanor Wilson"
+            "Pierre Coffin",
+            "Patrick Delage"
           ],
-          "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+          "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
           "trailers": [
             {
-              "source": "kA9NfV4pM_Q",
+              "source": "V-O-uBaHk3c",
               "type": "Trailer"
             }
           ]
@@ -406,6 +435,35 @@
           "trailers": [
             {
               "source": "En5QZmL5R1s",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt37281055",
+          "type": "movie",
+          "name": "Buddy",
+          "poster": "https://images.metahub.space/poster/medium/tt37281055/img",
+          "background": "https://images.metahub.space/background/medium/tt37281055/img",
+          "releaseInfo": "2026",
+          "genres": [
+            "Fantasy",
+            "Horror",
+            "Thriller"
+          ],
+          "imdbRating": "6.6",
+          "cast": [
+            "Cristin Milioti",
+            "Delaney Quinn",
+            "Topher Grace"
+          ],
+          "director": [
+            "Casper Kelly"
+          ],
+          "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+          "trailers": [
+            {
+              "source": "pHPx4LzCna0",
               "type": "Trailer"
             }
           ]
@@ -847,32 +905,30 @@
           ]
         },
         {
-          "id": "tt0198781",
+          "id": "tt0120689",
           "type": "movie",
-          "name": "Monsters, Inc.",
-          "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
-          "background": "https://images.metahub.space/background/medium/tt0198781/img",
-          "releaseInfo": "2001",
+          "name": "The Green Mile",
+          "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
+          "background": "https://images.metahub.space/background/medium/tt0120689/img",
+          "releaseInfo": "1999",
           "genres": [
-            "Animation",
-            "Adventure",
-            "Comedy"
+            "Crime",
+            "Drama",
+            "Fantasy"
           ],
-          "imdbRating": "7.9",
+          "imdbRating": "8.5",
           "cast": [
-            "Billy Crystal",
-            "John Goodman",
-            "Mary Gibbs"
+            "Tom Hanks",
+            "Michael Clarke Duncan",
+            "David Morse"
           ],
           "director": [
-            "Pete Docter",
-            "David Silverman",
-            "Lee Unkrich"
+            "Frank Darabont"
           ],
-          "description": "Two monsters whose job is scaring children must return a little girl to her world.",
+          "description": "Prison guards on death row discover that a gentle giant awaiting execution has a miraculous gift.",
           "trailers": [
             {
-              "source": "GnuQH_ASzu8",
+              "source": "Bg7epsq0OIQ",
               "type": "Trailer"
             }
           ]
@@ -938,30 +994,89 @@
           ]
         },
         {
-          "id": "tt0120689",
+          "id": "tt9376612",
           "type": "movie",
-          "name": "The Green Mile",
-          "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
-          "background": "https://images.metahub.space/background/medium/tt0120689/img",
-          "releaseInfo": "1999",
+          "name": "Shang-Chi and the Legend of the Ten Rings",
+          "poster": "https://images.metahub.space/poster/medium/tt9376612/img",
+          "background": "https://images.metahub.space/background/medium/tt9376612/img",
+          "releaseInfo": "2021",
           "genres": [
-            "Crime",
-            "Drama",
+            "Action",
+            "Adventure",
             "Fantasy"
           ],
-          "imdbRating": "8.5",
+          "imdbRating": "7.5",
           "cast": [
-            "Tom Hanks",
-            "Michael Clarke Duncan",
-            "David Morse"
+            "Simu Liu",
+            "Awkwafina",
+            "Tony Leung Chiu-wai"
           ],
           "director": [
-            "Frank Darabont"
+            "Destin Daniel Cretton"
           ],
-          "description": "Prison guards on death row discover that a gentle giant awaiting execution has a miraculous gift.",
+          "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
           "trailers": [
             {
-              "source": "Bg7epsq0OIQ",
+              "source": "8YjFbMbfXaQ",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0198781",
+          "type": "movie",
+          "name": "Monsters, Inc.",
+          "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
+          "background": "https://images.metahub.space/background/medium/tt0198781/img",
+          "releaseInfo": "2001",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "7.9",
+          "cast": [
+            "Billy Crystal",
+            "John Goodman",
+            "Mary Gibbs"
+          ],
+          "director": [
+            "Pete Docter",
+            "David Silverman",
+            "Lee Unkrich"
+          ],
+          "description": "Two monsters whose job is scaring children must return a little girl to her world.",
+          "trailers": [
+            {
+              "source": "GnuQH_ASzu8",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt0903624",
+          "type": "movie",
+          "name": "The Hobbit: An Unexpected Journey",
+          "poster": "https://images.metahub.space/poster/medium/tt0903624/img",
+          "background": "https://images.metahub.space/background/medium/tt0903624/img",
+          "releaseInfo": "2012",
+          "genres": [
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "7.4",
+          "cast": [
+            "Martin Freeman",
+            "Ian McKellen",
+            "Richard Armitage"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon.",
+          "trailers": [
+            {
+              "source": "CXqZK-nbZ74",
               "type": "Trailer"
             }
           ]
@@ -997,63 +1112,6 @@
           ]
         },
         {
-          "id": "tt9376612",
-          "type": "movie",
-          "name": "Shang-Chi and the Legend of the Ten Rings",
-          "poster": "https://images.metahub.space/poster/medium/tt9376612/img",
-          "background": "https://images.metahub.space/background/medium/tt9376612/img",
-          "releaseInfo": "2021",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "7.5",
-          "cast": [
-            "Simu Liu",
-            "Awkwafina",
-            "Tony Leung Chiu-wai"
-          ],
-          "director": [
-            "Destin Daniel Cretton"
-          ],
-          "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
-          "trailers": [
-            {
-              "source": "8YjFbMbfXaQ",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0903624",
-          "type": "movie",
-          "name": "The Hobbit: An Unexpected Journey",
-          "poster": "https://images.metahub.space/poster/medium/tt0903624/img",
-          "background": "https://images.metahub.space/background/medium/tt0903624/img",
-          "releaseInfo": "2012",
-          "genres": [
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "7.4",
-          "cast": [
-            "Martin Freeman",
-            "Ian McKellen",
-            "Richard Armitage"
-          ],
-          "director": [
-            "Peter Jackson"
-          ],
-          "description": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon.",
-          "trailers": [
-            {
-              "source": "CXqZK-nbZ74",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt2310332",
           "type": "movie",
           "name": "The Hobbit: The Battle of the Five Armies",
@@ -1077,6 +1135,35 @@
           "trailers": [
             {
               "source": "Y6Fv5StfAxA",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1981115",
+          "type": "movie",
+          "name": "Thor: The Dark World",
+          "poster": "https://images.metahub.space/poster/medium/tt1981115/img",
+          "background": "https://images.metahub.space/background/medium/tt1981115/img",
+          "releaseInfo": "2013",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "6.5",
+          "cast": [
+            "Chris Hemsworth",
+            "Natalie Portman",
+            "Tom Hiddleston"
+          ],
+          "director": [
+            "Alan Taylor"
+          ],
+          "description": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
+          "trailers": [
+            {
+              "source": "npvJ9FTgZbM",
               "type": "Trailer"
             }
           ]
@@ -1106,6 +1193,36 @@
           "trailers": [
             {
               "source": "10VphsyJhbU",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt2948372",
+          "type": "movie",
+          "name": "Soul",
+          "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
+          "background": "https://images.metahub.space/background/medium/tt2948372/img",
+          "releaseInfo": "2020",
+          "genres": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+          ],
+          "imdbRating": "8.1",
+          "cast": [
+            "Jamie Foxx",
+            "Tina Fey",
+            "Graham Norton"
+          ],
+          "director": [
+            "Pete Docter",
+            "Kemp Powers"
+          ],
+          "description": "A music teacher's soul is separated from his body just before his big break.",
+          "trailers": [
+            {
+              "source": "Gs--6c7Hn_A",
               "type": "Trailer"
             }
           ]
@@ -1254,35 +1371,6 @@
           ]
         },
         {
-          "id": "tt1981115",
-          "type": "movie",
-          "name": "Thor: The Dark World",
-          "poster": "https://images.metahub.space/poster/medium/tt1981115/img",
-          "background": "https://images.metahub.space/background/medium/tt1981115/img",
-          "releaseInfo": "2013",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "6.5",
-          "cast": [
-            "Chris Hemsworth",
-            "Natalie Portman",
-            "Tom Hiddleston"
-          ],
-          "director": [
-            "Alan Taylor"
-          ],
-          "description": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
-          "trailers": [
-            {
-              "source": "npvJ9FTgZbM",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
           "id": "tt0892769",
           "type": "movie",
           "name": "How to Train Your Dragon",
@@ -1371,60 +1459,30 @@
           ]
         },
         {
-          "id": "tt2948372",
+          "id": "tt0327597",
           "type": "movie",
-          "name": "Soul",
-          "poster": "https://images.metahub.space/poster/medium/tt2948372/img",
-          "background": "https://images.metahub.space/background/medium/tt2948372/img",
-          "releaseInfo": "2020",
+          "name": "Coraline",
+          "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+          "background": "https://images.metahub.space/background/medium/tt0327597/img",
+          "releaseInfo": "2009",
           "genres": [
             "Animation",
-            "Adventure",
-            "Comedy"
+            "Drama",
+            "Family"
           ],
-          "imdbRating": "8.1",
+          "imdbRating": "8.0",
           "cast": [
-            "Jamie Foxx",
-            "Tina Fey",
-            "Graham Norton"
+            "Dakota Fanning",
+            "Teri Hatcher",
+            "John Hodgman"
           ],
           "director": [
-            "Pete Docter",
-            "Kemp Powers"
+            "Henry Selick"
           ],
-          "description": "A music teacher's soul is separated from his body just before his big break.",
+          "description": "A girl finds a door to a better version of her home, where her other mother has buttons for eyes.",
           "trailers": [
             {
-              "source": "Gs--6c7Hn_A",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0170016",
-          "type": "movie",
-          "name": "How the Grinch Stole Christmas",
-          "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
-          "background": "https://images.metahub.space/background/medium/tt0170016/img",
-          "releaseInfo": "2000",
-          "genres": [
-            "Comedy",
-            "Family",
-            "Fantasy"
-          ],
-          "imdbRating": "6.8",
-          "cast": [
-            "Jim Carrey",
-            "Taylor Momsen",
-            "Kelley"
-          ],
-          "director": [
-            "Ron Howard"
-          ],
-          "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-          "trailers": [
-            {
-              "source": "UnyPPS1Z-Vs",
+              "source": "T6iQnnHNF50",
               "type": "Trailer"
             }
           ]
@@ -1512,6 +1570,63 @@
           "trailers": [
             {
               "source": "hYO2Ga4WDk4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1298650",
+          "type": "movie",
+          "name": "Pirates of the Caribbean: On Stranger Tides",
+          "poster": "https://images.metahub.space/poster/medium/tt1298650/img",
+          "background": "https://images.metahub.space/background/medium/tt1298650/img",
+          "releaseInfo": "2011",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "6.6",
+          "cast": [
+            "Johnny Depp",
+            "Penélope Cruz",
+            "Ian McShane"
+          ],
+          "director": [
+            "Rob Marshall"
+          ],
+          "description": "When Jack crosses paths with a woman from his past, he's not sure if it's love...or if she's a ruthless con artist using him to find the fabled Fountain of Youth.",
+          "trailers": [
+            {
+              "source": "0BXCVe8Yww4",
+              "type": "Trailer"
+            }
+          ]
+        },
+        {
+          "id": "tt1170358",
+          "type": "movie",
+          "name": "The Hobbit: The Desolation of Smaug",
+          "poster": "https://images.metahub.space/poster/medium/tt1170358/img",
+          "background": "https://images.metahub.space/background/medium/tt1170358/img",
+          "releaseInfo": "2013",
+          "genres": [
+            "Adventure",
+            "Fantasy"
+          ],
+          "imdbRating": "7.6",
+          "cast": [
+            "Ian McKellen",
+            "Martin Freeman",
+            "Richard Armitage"
+          ],
+          "director": [
+            "Peter Jackson"
+          ],
+          "description": "The Dwarves, Bilbo and Gandalf have successfully escaped the Misty Mountains, and Bilbo has gained the One Ring. They all continue their journey to get their gold back from the Dragon, Smaug.",
+          "trailers": [
+            {
+              "source": "gAo95e7_XKA",
               "type": "Trailer"
             }
           ]
@@ -1633,122 +1748,6 @@
           "trailers": [
             {
               "source": "F6QaLsw8EWY",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1386697",
-          "type": "movie",
-          "name": "Suicide Squad",
-          "poster": "https://images.metahub.space/poster/medium/tt1386697/img",
-          "background": "https://images.metahub.space/background/medium/tt1386697/img",
-          "releaseInfo": "2016",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "5.9",
-          "cast": [
-            "Will Smith",
-            "Jared Leto",
-            "Margot Robbie"
-          ],
-          "director": [
-            "David Ayer"
-          ],
-          "description": "From DC Comics comes the Suicide Squad, an antihero team of incarcerated supervillains who act as deniable assets for the United States government, undertaking high-risk black ops missions in exchange for commuted prison sentences.",
-          "trailers": [
-            {
-              "source": "m0Xb9BhfVjY",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt0449088",
-          "type": "movie",
-          "name": "Pirates of the Caribbean: At World's End",
-          "poster": "https://images.metahub.space/poster/medium/tt0449088/img",
-          "background": "https://images.metahub.space/background/medium/tt0449088/img",
-          "releaseInfo": "2007",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "7.3",
-          "cast": [
-            "Johnny Depp",
-            "Orlando Bloom",
-            "Keira Knightley"
-          ],
-          "director": [
-            "Gore Verbinski"
-          ],
-          "description": "After losing Captain Jack Sparrow to the locker of Davy Jones, Will Turner, Elizabeth Swann, and Captain Barbossa journey to the ends of the earth to rescue him. And as the East India Trading Company tightens its grip on the seas under Lord Cutler Beckett—now in control of Davy Jones—the fate of piracy hangs by a thread, forcing them to unite the pirate lords for one final stand. But as loyalties are tested and alliances shift, each must ultimately choose where they stand in the battle for freedom on the high seas.",
-          "trailers": [
-            {
-              "source": "HKSZtp_OGHY",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1298650",
-          "type": "movie",
-          "name": "Pirates of the Caribbean: On Stranger Tides",
-          "poster": "https://images.metahub.space/poster/medium/tt1298650/img",
-          "background": "https://images.metahub.space/background/medium/tt1298650/img",
-          "releaseInfo": "2011",
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "imdbRating": "6.6",
-          "cast": [
-            "Johnny Depp",
-            "Penélope Cruz",
-            "Ian McShane"
-          ],
-          "director": [
-            "Rob Marshall"
-          ],
-          "description": "When Jack crosses paths with a woman from his past, he's not sure if it's love...or if she's a ruthless con artist using him to find the fabled Fountain of Youth.",
-          "trailers": [
-            {
-              "source": "0BXCVe8Yww4",
-              "type": "Trailer"
-            }
-          ]
-        },
-        {
-          "id": "tt1014759",
-          "type": "movie",
-          "name": "Alice in Wonderland",
-          "poster": "https://images.metahub.space/poster/medium/tt1014759/img",
-          "background": "https://images.metahub.space/background/medium/tt1014759/img",
-          "releaseInfo": "2010",
-          "genres": [
-            "Adventure",
-            "Family",
-            "Fantasy"
-          ],
-          "imdbRating": "6.6",
-          "cast": [
-            "Mia Wasikowska",
-            "Johnny Depp",
-            "Helena Bonham Carter"
-          ],
-          "director": [
-            "Tim Burton"
-          ],
-          "description": "Alice, now 19 years old, returns to the whimsical world she first entered as a child and embarks on a journey to discover her true destiny.",
-          "trailers": [
-            {
-              "source": "9POCgSRVvf0",
               "type": "Trailer"
             }
           ]
